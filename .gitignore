@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.tmp
+.env
+.venv/
+.DS_Store
+
+# Ham veriden her gün yeniden üretilir (scripts/arsiv.py); repoyu şişirmesin diye commit edilmez.
+data/arsiv/maclar.jsonl
+.venv/
+.claude/

@@ -1,0 +1,67 @@
+{
+  "leagues": [
+    "basketball_nba",
+    "basketball_euroleague"
+  ],
+  "lig_ayarlari": {
+    "basketball_nba": {
+      "kilit_slotu": "aksam",
+      "tazeleme_slotlari": ["sabah"],
+      "kilit_penceresi_saat": 16
+    },
+    "basketball_euroleague": {
+      "kilit_slotu": "sabah",
+      "tazeleme_slotlari": [],
+      "kilit_penceresi_saat": 16
+    }
+  },
+  "slotlar": {
+    "sabah_bitis_saati_utc": 13
+  },
+  "odds": {
+    "regions": "eu",
+    "markets": "h2h,totals,spreads",
+    "odds_format": "decimal",
+    "min_remaining_credits": 30,
+    "kredi_rezerv": 60,
+    "kredi_yenilenme_gunu": 1,
+    "odds_lookahead_hours": 48,
+    "odds_refresh_days": 3,
+    "scores_days_from": 3,
+    "scores_after_kickoff_hours": 3,
+    "stale_odds_max_days": 3
+  },
+  "probability": {
+    "min_overround": 1.0,
+    "max_overround": 1.15,
+    "min_bookmakers": 3,
+    "min_sayi_kaynak": 2
+  },
+  "prediction": {
+    "window_hours": 48,
+    "bos_donem_max_gun": 7,
+    "bos_donem_min_mac": 5
+  },
+  "openrouter": {
+    "model": "anthropic/claude-haiku-5.5",
+    "max_tokens": 600,
+    "temperature": 0.4,
+    "timeout_seconds": 60,
+    "reasoning": {
+      "enabled": false
+    },
+    "ceviri_dilleri": ["en", "es", "de", "fr", "it", "pt"],
+    "ceviri_model": "anthropic/claude-haiku-5.5",
+    "calisma_tavani_usd": 0.3
+  },
+  "izleme": {
+    "tetikleyici_token_bitis": null,
+    "token_uyari_gun": 30,
+    "kredi_uyari_kalan": 75,
+    "aylik_kredi_limiti": 500,
+    "haftalik_ozet_gunu": 0
+  },
+  "premium": {
+    "gunluk_ucretsiz_guclu": 1
+  }
+}

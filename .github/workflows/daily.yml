@@ -1,0 +1,136 @@
+name: daily
+
+# Günde iki asıl çalışma:
+#   sabah (~08:10 UTC): EuroLeague tahminleri kilitlenir, gecenin NBA sonuçları işlenir, NBA ön görüntüsü (pay izin verirse).
+#   akşam (~18:40 UTC): NBA tahminleri kilitlenir (ABD'de sakatlık raporlarından sonra), gecenin seçimleri yapılır.
+# Gün içinde kredisiz güncellemeler (sadece_ai): ücretsiz skorlar, sakatlıklar, eksik AI yorumları.
+on:
+  schedule:
+    - cron: "11 8 * * *"   # sabah
+    - cron: "41 18 * * *"  # akşam
+    - cron: "23 12 * * *"  # kredisiz ara güncelleme
+    - cron: "17 23 * * *"  # kredisiz ara güncelleme (EuroLeague sonuçları)
+  workflow_dispatch:
+    inputs:
+      otomatik:
+        description: "Dış zamanlayıcı tarafından başlatıldı (bu slot zaten çalıştıysa tekrar çekmez)"
+        type: boolean
+        default: false
+      slot:
+        description: "sabah / aksam (boşsa UTC saatine göre)"
+        type: string
+        default: ""
+      sadece_yayinla:
+        description: "Veri çekme, sadece mevcut public/*.json dosyalarını yayınla (kredi harcamaz)"
+        type: boolean
+        default: false
+      sadece_ai:
+        description: "Kredisiz güncelleme: ücretsiz skorlar, sakatlıklar, eksik AI yorumları"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+env:
+  PUBLIC_REPO: kaanciner-design/basket-analiz-public
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Mod
+        id: mode
+        run: |
+          slot="${{ inputs.slot }}"
+          if [ -z "$slot" ]; then
+            h=$(date -u +%H); if [ "$h" -lt 13 ]; then slot=sabah; else slot=aksam; fi
+          fi
+          ai=""
+          if [ "${{ inputs.sadece_ai }}" = "true" ] || [ "${{ github.event.schedule }}" = "23 12 * * *" ] \
+             || [ "${{ github.event.schedule }}" = "17 23 * * *" ]; then ai=1; fi
+          echo "slot=$slot" >> "$GITHUB_OUTPUT"
+          echo "ai=$ai" >> "$GITHUB_OUTPUT"
+          # Otomatik asıl çalışma, bu slotun verisi zaten çekildiyse kredi harcamasın.
+          if [ -z "$ai" ] && { [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.otomatik }}" = "true" ]; } \
+             && [ -f "data/health/$(date -u +%F)-$slot.json" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Bu slot ($slot) bugün zaten çalıştı, veri çekme atlanıyor."
+          fi
+
+      - uses: actions/setup-python@v5
+        if: ${{ !inputs.sadece_yayinla && steps.mode.outputs.skip != 'true' }}
+        with:
+          python-version: "3.11"
+
+      - name: Bağımlılıklar
+        if: ${{ !inputs.sadece_yayinla && steps.mode.outputs.skip != 'true' }}
+        run: pip install -r requirements.txt
+
+      - name: Günlük script
+        id: daily
+        if: ${{ !inputs.sadece_yayinla && steps.mode.outputs.skip != 'true' }}
+        continue-on-error: true
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          SADECE_AI: ${{ steps.mode.outputs.ai }}
+          SLOT: ${{ steps.mode.outputs.slot }}
+        run: python scripts/run_daily.py
+
+      - name: Commit ve push
+        id: commit
+        if: ${{ !inputs.sadece_yayinla && steps.mode.outputs.skip != 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data public
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok"
+            exit 0
+          fi
+          git commit -m "data: $(date -u +%F) ${{ steps.mode.outputs.slot }}${{ steps.mode.outputs.ai && ' (kredisiz)' || '' }}"
+          git pull --rebase
+          git push
+
+      # Bu repo private; uygulama sadece türetilmiş public/*.json dosyalarını ayrı public repodan okur.
+      - name: Uygulama verisini yayınla
+        id: publish
+        if: ${{ !cancelled() }}
+        env:
+          DEPLOY_KEY: ${{ secrets.PUBLIC_DEPLOY_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+          git clone --depth 1 "git@github.com:${PUBLIC_REPO}.git" "$RUNNER_TEMP/pub"
+          cp public/*.json "$RUNNER_TEMP/pub/"
+          cd "$RUNNER_TEMP/pub"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Yayınlanacak değişiklik yok"
+            exit 0
+          fi
+          git commit -m "data: $(date -u +%F)"
+          git push
+
+      - name: Durum kontrolü ve bildirim
+        if: ${{ !cancelled() && steps.daily.outcome != 'skipped' }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DAILY_OUTCOME: ${{ steps.daily.outcome }}
+          COMMIT_OUTCOME: ${{ steps.commit.outcome }}
+          PUBLISH_OUTCOME: ${{ steps.publish.outcome }}
+          HEALTH_SLOT: ${{ steps.mode.outputs.ai && 'ai' || steps.mode.outputs.slot }}
+        run: python scripts/health_check.py
