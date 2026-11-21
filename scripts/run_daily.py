@@ -968,6 +968,9 @@ def fill_ai_translations(cfg: dict) -> None:
 
 
 def fill_missing_ai(cfg: dict) -> None:
+    if not OPENROUTER_API_KEY:  # anahtarsız çalışma deneme hakkını harcamasın
+        log("OPENROUTER_API_KEY yok, eksik AI yorumları sonraki çalışmaya kaldı")
+        return
     history = load_all_predictions()
     record = read_json(PUBLIC_RECORD)
     filled = failed = 0
