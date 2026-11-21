@@ -1506,47 +1506,48 @@ def write_public(computed: list[dict], cfg: dict, slot: str) -> None:
     HEALTH["sayilar"]["bugun_mac"] = len(matches)
 
 
-def _night_ready(night: str, matches: list[dict], slot: str) -> bool:
-    """O gecenin bütün maçları kilitlendi mi? NBA kilidi akşam slotunda olduğundan seçim akşam yapılır;
-    gece geçmişse (çalışma atlandıysa) her slotta yapılabilir."""
-    games = [m for m in matches if m["gece"] == night]
-    if any(m["durum"] == "kilit_bekliyor" for m in games):
-        return False
-    return slot == "aksam" or night < tonight()
+SELECTION_WINDOW_H = 24  # günlük seçim: önümüzdeki 24 saatte başlayacak kesinleşmiş tahminler
 
 
-def choose_free_picks(matches: list[dict], per_night: int, slot: str) -> set[str]:
-    """Her gece en güçlü N yüksek güvenli tahmini herkese açar. Seçim kaydedilir ve değişmez."""
+def selection_due(slot: str) -> bool:
+    """Günün seçimi (3'lü ve ücretsiz tahmin) akşam çalışmasında yapılır: NBA tahminleri sakatlık raporlarından
+    sonra o çalışmada kesinleşir. Akşam çalışması atlandıysa, akşam kilit saatinden sonraki ilk asıl çalışmada."""
+    if slot == "aksam":
+        return True
+    hour, minute = SLOT_LOCK_TIME["aksam"]
+    return slot in SLOT_LOCK_TIME and (NOW.hour, NOW.minute) >= (hour, minute)
+
+
+def selection_candidates(matches: list[dict]) -> list[dict]:
+    """Seçime girebilecek tahminler: kesinleşmiş, henüz BAŞLAMAMIŞ ve önümüzdeki 24 saatte başlayacak maçlar.
+    Başlamış ya da bitmiş maç asla seçilmez (seçim sonucu bilinmeden yapılmalı)."""
+    horizon = NOW + timedelta(hours=SELECTION_WINDOW_H)
+    return [m for m in matches if m["durum"] == "ok" and NOW < parse_time(m["baslama_utc"]) <= horizon]
+
+
+def choose_free_picks(matches: list[dict], per_day: int, slot: str) -> set[str]:
+    """Her gün en güçlü N yüksek güvenli tahmini herkese açar (seçim günü anahtarıyla). Kaydedilir, değişmez."""
     picks: dict[str, list[str]] = read_json(FREE_PICKS, {})
-    by_night: dict[str, list[dict]] = {}
-    for m in matches:
-        if m["durum"] == "ok" and m["guven"] >= HIGH_CONFIDENCE:
-            by_night.setdefault(m["gece"], []).append(m)
-    for night, candidates in by_night.items():
-        if night not in picks and not _night_ready(night, matches, slot):
-            continue
-        chosen = picks.setdefault(night, [])
-        for m in sorted(candidates, key=lambda x: x["guven"], reverse=True):
-            if len(chosen) >= per_night:
-                break
-            if m["mac_id"] not in chosen:
-                chosen.append(m["mac_id"])
+    day = tonight()
+    if day not in picks and selection_due(slot):
+        strong = [m for m in selection_candidates(matches) if m["guven"] >= HIGH_CONFIDENCE]
+        picks[day] = [m["mac_id"] for m in sorted(strong, key=lambda x: x["guven"], reverse=True)[:per_day]]
     write_json(FREE_PICKS, dict(sorted(picks.items())))
     return {mid for ids in picks.values() for mid in ids}
 
 
 def choose_top_picks(matches: list[dict], slot: str) -> dict[str, list[str]]:
-    """Her gece güveni en yüksek 3 tahmin: "Gecenin En Güçlü 3'ü". Bir kez seçilir, değişmez."""
+    """Günün En Güçlü 3'ü: günde bir kez, akşam çalışmasında, henüz başlamamış kesinleşmiş tahminler arasından
+    güveni en yüksek 3'ü. Seçim günü anahtarıyla kaydedilir ve değişmez."""
     picks: dict[str, list[str]] = read_json(TOP_PICKS, {})
-    by_night: dict[str, list[dict]] = {}
-    for m in matches:
-        if m["durum"] == "ok":
-            by_night.setdefault(m["gece"], []).append(m)
-    for night, candidates in by_night.items():
-        if night in picks or len(candidates) < TOP_PICKS_SIZE or not _night_ready(night, matches, slot):
-            continue
-        best = sorted(candidates, key=lambda x: x["guven"], reverse=True)[:TOP_PICKS_SIZE]
-        picks[night] = [m["mac_id"] for m in best]
+    day = tonight()
+    if day not in picks and selection_due(slot):
+        candidates = selection_candidates(matches)
+        if len(candidates) >= TOP_PICKS_SIZE:
+            best = sorted(candidates, key=lambda x: x["guven"], reverse=True)[:TOP_PICKS_SIZE]
+            picks[day] = [m["mac_id"] for m in best]
+        else:
+            log(f"günün 3'lüsü seçilmedi: başlamamış kesinleşmiş tahmin sayısı {len(candidates)}")
     write_json(TOP_PICKS, dict(sorted(picks.items())))
     return picks
 
