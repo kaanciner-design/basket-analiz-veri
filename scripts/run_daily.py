@@ -351,6 +351,11 @@ def plan_odds(leagues: list[str], cfg: dict, remaining: int | None, slot: str) -
                 mandatory.append(lg)
             else:
                 log(f"{lg}: kilit penceresinde tahmini bekleyen maç yok")
+        elif slot in SLOT_LOCK_TIME and any(ev["id"] not in predicted and starts_before_lock(parse_time(ev["commence_time"]), la)
+                 for ev in upcoming):
+            # Bir sonraki kilit çalışmasından önce başlayan maç (NBA öğle maçı vb.) bu slotta kilitlenmeli.
+            log(f"{lg}: kilit saatinden önce başlayan maç var, oran zorunlu")
+            mandatory.append(lg)
         elif slot in la.get("tazeleme_slotlari", []) and (upcoming or lg == "basketball_nba"):
             first = min((parse_time(ev["commence_time"]) for ev in upcoming), default=horizon)
             optional.append((first, lg))
@@ -1030,8 +1035,25 @@ def window_end(computed: list[dict], cfg: dict) -> datetime:
     return max(base, min(cap, kth + timedelta(hours=24)))
 
 
+SLOT_LOCK_TIME = {"sabah": (8, 15), "aksam": (18, 45)}  # asıl çalışmaların yaklaşık tahmin kaydı saati (UTC)
+
+
+def next_lock_run(la: dict, after: datetime) -> datetime:
+    """Ligin kilit slotunun `after` sonrasındaki ilk çalışma saati."""
+    hour, minute = SLOT_LOCK_TIME.get(la.get("kilit_slotu"), (18, 45))
+    t = after.replace(hour=hour, minute=minute, second=0, microsecond=0)
+    return t if t > after else t + timedelta(days=1)
+
+
+def starts_before_lock(start: datetime, la: dict) -> bool:
+    """Maç, ligin bir sonraki kilit çalışmasından önce (ya da hemen ardından) başlıyor mu? Örn. NBA hafta sonu
+    öğle maçları akşam kilidinden önce başlar; bunlar sabah çalışmasında kilitlenir."""
+    return start <= next_lock_run(la, NOW) + timedelta(minutes=30)
+
+
 def lock_due(m: dict, cfg: dict, slot: str) -> bool:
     """Bu maçın tahmini bu çalışmada kilitlenir mi? Ligin kilit slotunda ve kilit penceresi içindeyse.
+    Ligin bir sonraki kilit çalışmasından önce başlayan maç, oranı çekilen bu çalışmada kilitlenir.
     Kilit slotu kaçırıldıysa (çalışma atlandı) maça 3 saatten az kalınca hangi slot olursa olsun kilitlenir."""
     la = cfg["lig_ayarlari"].get(m["lig"], {})
     start = parse_time(m["baslama_utc"])
@@ -1039,21 +1061,28 @@ def lock_due(m: dict, cfg: dict, slot: str) -> bool:
         return False
     if slot == la.get("kilit_slotu") and start <= NOW + timedelta(hours=la.get("kilit_penceresi_saat", 16)):
         return True
+    if slot in SLOT_LOCK_TIME and starts_before_lock(start, la):
+        return True
     return start <= NOW + timedelta(hours=3)
 
 
 def lock_time_text(m: dict, cfg: dict) -> str | None:
-    """Kilit bekleyen maç için tahminin yayınlanacağı yaklaşık saat (UTC ISO)."""
+    """Kilit bekleyen maç için tahminin yayınlanacağı yaklaşık saat (UTC ISO): maçtan en az 30 dk önceki, kilit
+    penceresine giren son kilit slotu; o yoksa (maç kilit saatinden önce başlıyorsa) maçtan önceki son asıl çalışma."""
     la = cfg["lig_ayarlari"].get(m["lig"], {})
-    slot = la.get("kilit_slotu")
-    hour, minute = (18, 45) if slot == "aksam" else (8, 15)
     start = parse_time(m["baslama_utc"])
-    t = start.replace(hour=hour, minute=minute, second=0, microsecond=0)
-    while t > start - timedelta(hours=1):
-        t -= timedelta(days=1)
-    while t + timedelta(days=1) < start - timedelta(hours=la.get("kilit_penceresi_saat", 16)) + timedelta(days=1) \
-            and t + timedelta(days=1) < start - timedelta(hours=1):
-        t += timedelta(days=1)
+    latest_ok = start - timedelta(minutes=30)
+    window = start - timedelta(hours=la.get("kilit_penceresi_saat", 16))
+    day = start.replace(hour=0, minute=0, second=0, microsecond=0)
+    def slot_times(names):
+        return sorted(day + timedelta(days=d, hours=SLOT_LOCK_TIME[n][0], minutes=SLOT_LOCK_TIME[n][1])
+                      for d in (-1, 0) for n in names)
+    own = [t for t in slot_times([la.get("kilit_slotu", "aksam")]) if window <= t <= latest_ok]
+    if own:
+        t = own[-1]
+    else:
+        any_slot = [t for t in slot_times(SLOT_LOCK_TIME) if t <= latest_ok]
+        t = any_slot[-1] if any_slot else NOW
     return iso(max(t, NOW))
 
 
