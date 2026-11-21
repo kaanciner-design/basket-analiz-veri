@@ -35,3 +35,18 @@ data/predictions/YYYY-MM-DD.json         kilitlenen tahminler (sadece ekleme)
 data/health/YYYY-MM-DD-<slot>.json       çalışma durumu (health_check.py okur)
 public/bugun.json · basari.json · gecmis.json   uygulamanın okuduğu türetilmiş veri
 ```
+
+## Günlük tetikleme
+
+GitHub bu hesabın yeni repolarında `schedule` olaylarını başlatmıyor (21 Kasım 2026: 08:11 cron'u çalışmadı; futbol reposunda da aynı durum). Workflow [cron-job.org](https://cron-job.org) üzerinden API ile başlatılır. Dört iş, hepsi UTC:
+
+| İş | Saat (UTC) | Gövde |
+|---|---|---|
+| sabah | 08:11 | `{"ref":"main","inputs":{"otomatik":"true","slot":"sabah"}}` |
+| ara | 12:23 | `{"ref":"main","inputs":{"otomatik":"true"}}` |
+| akşam | 18:41 | `{"ref":"main","inputs":{"otomatik":"true","slot":"aksam"}}` |
+| gece | 23:17 | `{"ref":"main","inputs":{"otomatik":"true"}}` |
+
+- `POST https://api.github.com/repos/kaanciner-design/basket-analiz-veri/actions/workflows/daily.yml/dispatches`
+- Başlıklar: `Accept: application/vnd.github+json`, `Authorization: Bearer <token>`, `X-GitHub-Api-Version: 2022-11-28`
+- Başarılı yanıt `204`. Token: yalnızca bu repoya erişen, sadece **Actions: Read and write** izinli fine-grained token (futbol token'ına bu repo eklenebilir). `otomatik=true` ile aynı slot ikinci kez çalışırsa kredi harcamaz.
