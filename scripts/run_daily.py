@@ -528,10 +528,16 @@ def fetch_free_scores(leagues: list[str], cfg: dict) -> None:
         if lg not in ESPN_LEAGUES and lg != "basketball_euroleague":
             continue
         events: dict[str, dict] = {}
-        for folder in sorted(p for p in RAW_ODDS.glob("*") if p.is_dir()):
-            if folder.name < (TODAY - timedelta(days=LOOKBACK_DAYS + 4)).isoformat():
+        # Günün önceki (sabah) görüntüsü akşam çalışmasında _onceki'ye taşınır; o maçlar da aranmalı.
+        files = []
+        for base in (DATA / "raw" / "_onceki" / "odds", RAW_ODDS):
+            if not base.exists():
                 continue
-            for ev in (read_json(folder / f"{lg}.json", {}) or {}).get("response") or []:
+            for folder in sorted(p for p in base.glob("*") if p.is_dir()):
+                if folder.name >= (TODAY - timedelta(days=LOOKBACK_DAYS + 4)).isoformat():
+                    files += sorted(folder.glob(f"{lg}.json")) + sorted(folder.glob(f"{lg}@*.json"))
+        for f in files:
+            for ev in (read_json(f, {}) or {}).get("response") or []:
                 if oldest < parse_time(ev["commence_time"]) <= newest:
                     events[ev["id"]] = ev
         pending = [ev for ev in events.values() if ev["id"] not in known]
