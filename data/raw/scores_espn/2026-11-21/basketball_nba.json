@@ -1,10 +1,9 @@
 {
-  "fetched_at_utc": "2026-11-21T11:03:57Z",
+  "fetched_at_utc": "2026-11-21T23:17:15Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2026-11-20",
       "2026-11-21"
     ]
   },
@@ -367,6 +366,46 @@
       "kaynak": "espn",
       "kaynak_id": "401909313",
       "kaynak_mac": "Los Angeles Lakers - Sacramento Kings",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "6cd4587453e4da55317b2c1e3576e75b",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-21T18:10:00Z",
+      "completed": true,
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Milwaukee Bucks",
+      "scores": [
+        {
+          "name": "Philadelphia 76ers",
+          "score": "132"
+        },
+        {
+          "name": "Milwaukee Bucks",
+          "score": "129"
+        }
+      ],
+      "periyotlar": [
+        [
+          29,
+          30
+        ],
+        [
+          31,
+          29
+        ],
+        [
+          38,
+          33
+        ],
+        [
+          34,
+          37
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910023",
+      "kaynak_mac": "Philadelphia 76ers - Milwaukee Bucks",
       "benzerlik": 1.0
     }
   ]
