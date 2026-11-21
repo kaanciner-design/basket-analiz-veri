@@ -1,6 +1,6 @@
-# Canlı skor ara sunucusu (Cloudflare Worker, ücretsiz plan).
+# Pota canlı skor ara sunucusu (Cloudflare Worker, ücretsiz plan).
 # Kurulum: npx wrangler deploy  (bu klasörde)
-name = "mac-analiz-canli"
+name = "pota-canli"
 main = "src/index.js"
 compatibility_date = "2026-05-01"
 workers_dev = true
