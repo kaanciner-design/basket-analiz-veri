@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-22T19:47:04Z",
+  "fetched_at_utc": "2026-11-22T23:17:22Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -26,9 +26,31 @@
         "durum": "oynamayacak"
       }
     ],
-    "Boston Celtics": [],
-    "Brooklyn Nets": [],
+    "Boston Celtics": [
+      {
+        "oyuncu": "Mitchell Robinson",
+        "durum": "oynamayacak"
+      },
+      {
+        "oyuncu": "Paul George",
+        "durum": "oynamayacak"
+      }
+    ],
+    "Brooklyn Nets": [
+      {
+        "oyuncu": "Nolan Traore",
+        "durum": "oynamayacak"
+      }
+    ],
     "Charlotte Hornets": [
+      {
+        "oyuncu": "Grayson Allen",
+        "durum": "oynamayacak"
+      },
+      {
+        "oyuncu": "Grant Williams",
+        "durum": "oynamayacak"
+      },
       {
         "oyuncu": "Kon Knueppel",
         "durum": "oynamayacak"
@@ -39,6 +61,10 @@
       }
     ],
     "Chicago Bulls": [
+      {
+        "oyuncu": "Nic Claxton",
+        "durum": "oynamayacak"
+      },
       {
         "oyuncu": "Norman Powell",
         "durum": "oynamayacak"
@@ -64,6 +90,10 @@
     ],
     "Dallas Mavericks": [
       {
+        "oyuncu": "P.J. Washington",
+        "durum": "oynamayacak"
+      },
+      {
         "oyuncu": "Tobi Lawal",
         "durum": "oynamayacak"
       },
@@ -87,10 +117,6 @@
       }
     ],
     "Detroit Pistons": [
-      {
-        "oyuncu": "Ebuka Okorie",
-        "durum": "oynamayacak"
-      },
       {
         "oyuncu": "Taurean Prince",
         "durum": "oynamayacak"
@@ -123,12 +149,6 @@
       },
       {
         "oyuncu": "Jimmy Butler III",
-        "durum": "oynamayacak"
-      }
-    ],
-    "Houston Rockets": [
-      {
-        "oyuncu": "Clint Capela",
         "durum": "oynamayacak"
       }
     ],
@@ -172,6 +192,10 @@
     ],
     "Memphis Grizzlies": [
       {
+        "oyuncu": "Cameron Boozer",
+        "durum": "oynamayacak"
+      },
+      {
         "oyuncu": "GG Jackson",
         "durum": "oynamayacak"
       },
@@ -184,7 +208,12 @@
         "durum": "oynamayacak"
       }
     ],
-    "Miami Heat": [],
+    "Miami Heat": [
+      {
+        "oyuncu": "Giannis Antetokounmpo",
+        "durum": "oynamayacak"
+      }
+    ],
     "Milwaukee Bucks": [
       {
         "oyuncu": "Ousmane Dieng",
@@ -207,11 +236,11 @@
     ],
     "New Orleans Pelicans": [
       {
-        "oyuncu": "Trendon Watford",
+        "oyuncu": "Bryce McGowens",
         "durum": "oynamayacak"
       },
       {
-        "oyuncu": "Bryce McGowens",
+        "oyuncu": "Trendon Watford",
         "durum": "oynamayacak"
       },
       {
@@ -234,6 +263,14 @@
       }
     ],
     "Oklahoma City Thunder": [
+      {
+        "oyuncu": "Aday Mara",
+        "durum": "oynamayacak"
+      },
+      {
+        "oyuncu": "Shai Gilgeous-Alexander",
+        "durum": "oynamayacak"
+      },
       {
         "oyuncu": "Nikola Topic",
         "durum": "oynamayacak"
@@ -341,15 +378,15 @@
     ],
     "Toronto Raptors": [
       {
+        "oyuncu": "Nate Bittle",
+        "durum": "oynamayacak"
+      },
+      {
         "oyuncu": "Kawhi Leonard",
         "durum": "oynamayacak"
       },
       {
         "oyuncu": "RJ Barrett",
-        "durum": "oynamayacak"
-      },
-      {
-        "oyuncu": "Nate Bittle",
         "durum": "oynamayacak"
       }
     ],
