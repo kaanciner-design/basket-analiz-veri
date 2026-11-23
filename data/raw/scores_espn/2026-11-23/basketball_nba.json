@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-23T03:46:30Z",
+  "fetched_at_utc": "2026-11-23T08:11:16Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -211,6 +211,86 @@
       "kaynak": "espn",
       "kaynak_id": "401910031",
       "kaynak_mac": "Washington Wizards - Orlando Magic",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "031fa761cc38e1b5afd9309b731b38b2",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-23T01:10:00Z",
+      "completed": true,
+      "home_team": "New York Knicks",
+      "away_team": "Indiana Pacers",
+      "scores": [
+        {
+          "name": "New York Knicks",
+          "score": "113"
+        },
+        {
+          "name": "Indiana Pacers",
+          "score": "106"
+        }
+      ],
+      "periyotlar": [
+        [
+          26,
+          26
+        ],
+        [
+          29,
+          25
+        ],
+        [
+          34,
+          27
+        ],
+        [
+          24,
+          28
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910034",
+      "kaynak_mac": "New York Knicks - Indiana Pacers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "b8c5bdb50209c7d050400c7d28c32e30",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-23T01:40:00Z",
+      "completed": true,
+      "home_team": "Golden State Warriors",
+      "away_team": "Boston Celtics",
+      "scores": [
+        {
+          "name": "Golden State Warriors",
+          "score": "88"
+        },
+        {
+          "name": "Boston Celtics",
+          "score": "87"
+        }
+      ],
+      "periyotlar": [
+        [
+          27,
+          20
+        ],
+        [
+          17,
+          22
+        ],
+        [
+          25,
+          33
+        ],
+        [
+          19,
+          12
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910035",
+      "kaynak_mac": "Golden State Warriors - Boston Celtics",
       "benzerlik": 1.0
     }
   ]
