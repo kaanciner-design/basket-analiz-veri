@@ -1,0 +1,217 @@
+{
+  "fetched_at_utc": "2026-11-23T03:46:30Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-22",
+      "2026-11-23"
+    ]
+  },
+  "response": [
+    {
+      "id": "222a2887819bb18d9b9572aef63d9b9e",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-22T20:40:00Z",
+      "completed": true,
+      "home_team": "Atlanta Hawks",
+      "away_team": "Detroit Pistons",
+      "scores": [
+        {
+          "name": "Atlanta Hawks",
+          "score": "107"
+        },
+        {
+          "name": "Detroit Pistons",
+          "score": "97"
+        }
+      ],
+      "periyotlar": [
+        [
+          29,
+          26
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          23,
+          33
+        ],
+        [
+          33,
+          12
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910029",
+      "kaynak_mac": "Atlanta Hawks - Detroit Pistons",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "90da1cde4144fac00d41f2c0db2cc921",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-22T23:10:00Z",
+      "completed": true,
+      "home_team": "Miami Heat",
+      "away_team": "Oklahoma City Thunder",
+      "scores": [
+        {
+          "name": "Miami Heat",
+          "score": "123"
+        },
+        {
+          "name": "Oklahoma City Thunder",
+          "score": "113"
+        }
+      ],
+      "periyotlar": [
+        [
+          36,
+          24
+        ],
+        [
+          31,
+          30
+        ],
+        [
+          28,
+          26
+        ],
+        [
+          28,
+          33
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910030",
+      "kaynak_mac": "Miami Heat - Oklahoma City Thunder",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "15a079f55e23d26237844224f258c972",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-23T00:10:00Z",
+      "completed": true,
+      "home_team": "Chicago Bulls",
+      "away_team": "Denver Nuggets",
+      "scores": [
+        {
+          "name": "Chicago Bulls",
+          "score": "145"
+        },
+        {
+          "name": "Denver Nuggets",
+          "score": "151"
+        }
+      ],
+      "periyotlar": [
+        [
+          31,
+          33
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          25,
+          33
+        ],
+        [
+          36,
+          26
+        ],
+        [
+          14,
+          20
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910032",
+      "kaynak_mac": "Chicago Bulls - Denver Nuggets",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "1e7b9477c6c55aea5efd9c1a47039f5c",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-23T00:10:00Z",
+      "completed": true,
+      "home_team": "Utah Jazz",
+      "away_team": "Dallas Mavericks",
+      "scores": [
+        {
+          "name": "Utah Jazz",
+          "score": "114"
+        },
+        {
+          "name": "Dallas Mavericks",
+          "score": "116"
+        }
+      ],
+      "periyotlar": [
+        [
+          35,
+          33
+        ],
+        [
+          22,
+          31
+        ],
+        [
+          17,
+          27
+        ],
+        [
+          40,
+          25
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910033",
+      "kaynak_mac": "Utah Jazz - Dallas Mavericks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "335ad5604b51b7742fd1dee92d78da35",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-23T00:10:00Z",
+      "completed": true,
+      "home_team": "Washington Wizards",
+      "away_team": "Orlando Magic",
+      "scores": [
+        {
+          "name": "Washington Wizards",
+          "score": "116"
+        },
+        {
+          "name": "Orlando Magic",
+          "score": "96"
+        }
+      ],
+      "periyotlar": [
+        [
+          38,
+          21
+        ],
+        [
+          25,
+          30
+        ],
+        [
+          34,
+          26
+        ],
+        [
+          19,
+          19
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910031",
+      "kaynak_mac": "Washington Wizards - Orlando Magic",
+      "benzerlik": 1.0
+    }
+  ]
+}
