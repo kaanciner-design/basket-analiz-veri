@@ -1,0 +1,172 @@
+{
+  "fetched_at_utc": "2026-11-24T22:32:16Z",
+  "league": "basketball_euroleague",
+  "endpoint": "euroleague/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-24"
+    ]
+  },
+  "response": [
+    {
+      "id": "3e065ed32915a4afefae3a851f6df12a",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-11-24T17:00:00Z",
+      "completed": true,
+      "home_team": "Beşiktaş J.K.",
+      "away_team": "Paris Basketball",
+      "scores": [
+        {
+          "name": "Beşiktaş J.K.",
+          "score": "76"
+        },
+        {
+          "name": "Paris Basketball",
+          "score": "88"
+        }
+      ],
+      "periyotlar": [
+        [
+          18,
+          21
+        ],
+        [
+          15,
+          24
+        ],
+        [
+          25,
+          18
+        ],
+        [
+          18,
+          25
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_132",
+      "kaynak_mac": "Besiktas - Paris",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "d563569f19780b306d14d3c29b67f3bf",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-11-24T18:00:00Z",
+      "completed": true,
+      "home_team": "KK Crvena zvezda",
+      "away_team": "Virtus Segafredo Bologna",
+      "scores": [
+        {
+          "name": "KK Crvena zvezda",
+          "score": "84"
+        },
+        {
+          "name": "Virtus Segafredo Bologna",
+          "score": "108"
+        }
+      ],
+      "periyotlar": [
+        [
+          17,
+          23
+        ],
+        [
+          24,
+          27
+        ],
+        [
+          20,
+          28
+        ],
+        [
+          23,
+          30
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_131",
+      "kaynak_mac": "Crvena - Virtus",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "6bcef0e5f7b2a021b7e07514cdfa6493",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-11-24T19:00:00Z",
+      "completed": true,
+      "home_team": "FC Bayern München",
+      "away_team": "Maccabi Tel Aviv",
+      "scores": [
+        {
+          "name": "FC Bayern München",
+          "score": "79"
+        },
+        {
+          "name": "Maccabi Tel Aviv",
+          "score": "87"
+        }
+      ],
+      "periyotlar": [
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          29
+        ],
+        [
+          25,
+          16
+        ],
+        [
+          11,
+          21
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_134",
+      "kaynak_mac": "Bayern - Maccabi",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "767cda572a9aefe0c057a4fe3199dfa4",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-11-24T19:30:00Z",
+      "completed": true,
+      "home_team": "Valencia Basket",
+      "away_team": "Panathinaikos",
+      "scores": [
+        {
+          "name": "Valencia Basket",
+          "score": "83"
+        },
+        {
+          "name": "Panathinaikos",
+          "score": "86"
+        }
+      ],
+      "periyotlar": [
+        [
+          19,
+          19
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          24,
+          22
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_135",
+      "kaynak_mac": "Valencia - Panathinaikos",
+      "benzerlik": 1.0
+    }
+  ]
+}
