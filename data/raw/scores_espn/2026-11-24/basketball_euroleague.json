@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-24T22:32:16Z",
+  "fetched_at_utc": "2026-11-24T23:17:16Z",
   "league": "basketball_euroleague",
   "endpoint": "euroleague/scoreboard",
   "params": {
@@ -167,6 +167,86 @@
       "kaynak_id": "E2026_135",
       "kaynak_mac": "Valencia - Panathinaikos",
       "benzerlik": 1.0
+    },
+    {
+      "id": "1707b8c728b9116472624aa8178ebfce",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-11-24T19:45:00Z",
+      "completed": true,
+      "home_team": "ASVEL Lyon Villeurbanne",
+      "away_team": "Pallacanestro Olimpia Milano",
+      "scores": [
+        {
+          "name": "ASVEL Lyon Villeurbanne",
+          "score": "91"
+        },
+        {
+          "name": "Pallacanestro Olimpia Milano",
+          "score": "95"
+        }
+      ],
+      "periyotlar": [
+        [
+          24,
+          24
+        ],
+        [
+          19,
+          34
+        ],
+        [
+          15,
+          24
+        ],
+        [
+          33,
+          13
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_136",
+      "kaynak_mac": "ASVEL - Milan",
+      "benzerlik": 0.5
+    },
+    {
+      "id": "0f9b0defd0a6c9603d7c70e7962bb628",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-11-24T20:00:00Z",
+      "completed": true,
+      "home_team": "FC Barcelona Bàsquet",
+      "away_team": "Fenerbahce SK",
+      "scores": [
+        {
+          "name": "FC Barcelona Bàsquet",
+          "score": "77"
+        },
+        {
+          "name": "Fenerbahce SK",
+          "score": "83"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          21
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          16,
+          14
+        ],
+        [
+          16,
+          30
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_133",
+      "kaynak_mac": "Barca - Fenerbahce",
+      "benzerlik": 0.86
     }
   ]
 }
