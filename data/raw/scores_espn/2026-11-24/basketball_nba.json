@@ -1,0 +1,213 @@
+{
+  "fetched_at_utc": "2026-11-24T04:05:06Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-23",
+      "2026-11-24"
+    ]
+  },
+  "response": [
+    {
+      "id": "35ca45d3e548dc7207fd7f1696ab16f5",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-24T00:10:00Z",
+      "completed": true,
+      "home_team": "Charlotte Hornets",
+      "away_team": "Memphis Grizzlies",
+      "scores": [
+        {
+          "name": "Charlotte Hornets",
+          "score": "111"
+        },
+        {
+          "name": "Memphis Grizzlies",
+          "score": "117"
+        }
+      ],
+      "periyotlar": [
+        [
+          32,
+          28
+        ],
+        [
+          28,
+          34
+        ],
+        [
+          22,
+          27
+        ],
+        [
+          29,
+          28
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910036",
+      "kaynak_mac": "Charlotte Hornets - Memphis Grizzlies",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "ac6fb079d66ef35a2a77e22b5e94ef8d",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-24T00:10:00Z",
+      "completed": true,
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Portland Trail Blazers",
+      "scores": [
+        {
+          "name": "Philadelphia 76ers",
+          "score": "111"
+        },
+        {
+          "name": "Portland Trail Blazers",
+          "score": "128"
+        }
+      ],
+      "periyotlar": [
+        [
+          32,
+          30
+        ],
+        [
+          37,
+          39
+        ],
+        [
+          23,
+          32
+        ],
+        [
+          19,
+          27
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910037",
+      "kaynak_mac": "Philadelphia 76ers - Portland Trail Blazers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "a72a1703f7a92b80768255d1d977a761",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-24T00:40:00Z",
+      "completed": true,
+      "home_team": "Minnesota Timberwolves",
+      "away_team": "Brooklyn Nets",
+      "scores": [
+        {
+          "name": "Minnesota Timberwolves",
+          "score": "142"
+        },
+        {
+          "name": "Brooklyn Nets",
+          "score": "116"
+        }
+      ],
+      "periyotlar": [
+        [
+          41,
+          28
+        ],
+        [
+          33,
+          33
+        ],
+        [
+          41,
+          30
+        ],
+        [
+          27,
+          25
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910040",
+      "kaynak_mac": "Minnesota Timberwolves - Brooklyn Nets",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "c9b6c9f77fd3628308dd34f50854a9c0",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-24T00:40:00Z",
+      "completed": true,
+      "home_team": "Indiana Pacers",
+      "away_team": "Oklahoma City Thunder",
+      "scores": [
+        {
+          "name": "Indiana Pacers",
+          "score": "125"
+        },
+        {
+          "name": "Oklahoma City Thunder",
+          "score": "120"
+        }
+      ],
+      "periyotlar": [
+        [
+          27,
+          27
+        ],
+        [
+          29,
+          24
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          29,
+          29
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910038",
+      "kaynak_mac": "Indiana Pacers - Oklahoma City Thunder",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "a5184238c27b9c3bfca29220f9d5d14a",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-24T00:40:00Z",
+      "completed": true,
+      "home_team": "Toronto Raptors",
+      "away_team": "Milwaukee Bucks",
+      "scores": [
+        {
+          "name": "Toronto Raptors",
+          "score": "111"
+        },
+        {
+          "name": "Milwaukee Bucks",
+          "score": "116"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          28
+        ],
+        [
+          25,
+          21
+        ],
+        [
+          27,
+          36
+        ],
+        [
+          31,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910039",
+      "kaynak_mac": "Toronto Raptors - Milwaukee Bucks",
+      "benzerlik": 1.0
+    }
+  ]
+}
