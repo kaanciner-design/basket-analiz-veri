@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-25T02:46:57Z",
+  "fetched_at_utc": "2026-11-25T18:38:07Z",
   "league": "basketball_euroleague",
   "endpoint": "/v4/sports/basketball_euroleague/odds",
   "params": {
@@ -7,967 +7,8 @@
     "markets": "h2h,totals,spreads",
     "oddsFormat": "decimal"
   },
-  "slot": "sabah",
+  "slot": "aksam",
   "response": [
-    {
-      "id": "40589eed5e6894d5b8598ee721b9d57b",
-      "sport_key": "basketball_euroleague",
-      "sport_title": "Basketball Euroleague",
-      "commence_time": "2026-11-25T16:00:00Z",
-      "home_team": "Dubai Basketball",
-      "away_team": "KK Partizan NIS",
-      "bookmakers": [
-        {
-          "key": "winamax_de",
-          "title": "Winamax (DE)",
-          "last_update": "2026-11-25T02:46:56Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:56Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.36
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.2
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet_fr",
-          "title": "Unibet (FR)",
-          "last_update": "2026-11-25T02:46:32Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.26
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 2.8
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "williamhill",
-          "title": "William Hill",
-          "last_update": "2026-11-25T02:46:10Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.33
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.3
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.91,
-                  "point": -6.5
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 1.91,
-                  "point": 6.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.91,
-                  "point": 164.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.91,
-                  "point": 164.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "sport888",
-          "title": "888sport",
-          "last_update": "2026-11-25T02:46:32Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.33
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.3
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.91,
-                  "point": -6.5
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 1.91,
-                  "point": 6.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.91,
-                  "point": 164.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.91,
-                  "point": 164.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "onexbet",
-          "title": "1xBet",
-          "last_update": "2026-11-25T02:46:11Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:11Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.39
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.15
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:11Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.93,
-                  "point": -6.5
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 1.93,
-                  "point": 6.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:11Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.94,
-                  "point": 164.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.92,
-                  "point": 164.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "winamax_fr",
-          "title": "Winamax (FR)",
-          "last_update": "2026-11-25T02:46:10Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.28
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 2.75
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betfair_ex_eu",
-          "title": "Betfair",
-          "last_update": "2026-11-25T02:46:55Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:55Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.38
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.4
-                }
-              ]
-            },
-            {
-              "key": "h2h_lay",
-              "last_update": "2026-11-25T02:46:55Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.41
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.65
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "nordicbet",
-          "title": "Nordic Bet",
-          "last_update": "2026-11-25T02:46:10Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.35
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.2
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.88,
-                  "point": -6.5
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 1.88,
-                  "point": 6.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.9,
-                  "point": 164.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.86,
-                  "point": 164.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betsson",
-          "title": "Betsson",
-          "last_update": "2026-11-25T02:45:23Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:45:23Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.35
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.2
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:45:23Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.88,
-                  "point": -6.5
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 1.88,
-                  "point": 6.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:45:23Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.9,
-                  "point": 164.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.86,
-                  "point": 164.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "marathonbet",
-          "title": "Marathon Bet",
-          "last_update": "2026-11-25T02:46:17Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:17Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.38
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.12
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:17Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.9,
-                  "point": -6.5
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 1.9,
-                  "point": 6.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:17Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.91,
-                  "point": 164.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.89,
-                  "point": 164.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "coolbet",
-          "title": "Coolbet",
-          "last_update": "2026-11-25T02:46:00Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:00Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.36
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.18
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:00Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.91,
-                  "point": -6.5
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 1.91,
-                  "point": 6.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:00Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.87,
-                  "point": 163.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.95,
-                  "point": 163.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "gtbets",
-          "title": "GTbets",
-          "last_update": "2026-11-25T02:46:12Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:12Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.34
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.15
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:12Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.88,
-                  "point": -6.5
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 1.88,
-                  "point": 6.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:12Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.88,
-                  "point": 164.0
-                },
-                {
-                  "name": "Under",
-                  "price": 1.88,
-                  "point": 164.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet_se",
-          "title": "Unibet (SE)",
-          "last_update": "2026-11-25T02:46:32Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.38
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.05
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.93,
-                  "point": -6.5
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 1.87,
-                  "point": 6.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet_nl",
-          "title": "Unibet (NL)",
-          "last_update": "2026-11-25T02:46:10Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.38
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.05
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.93,
-                  "point": -6.5
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 1.87,
-                  "point": 6.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.87,
-                  "point": 163.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.93,
-                  "point": 163.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "leovegas_se",
-          "title": "LeoVegas (SE)",
-          "last_update": "2026-11-25T02:46:32Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.38
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.05
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.92,
-                  "point": -6.5
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 1.85,
-                  "point": 6.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pmu_fr",
-          "title": "PMU (FR)",
-          "last_update": "2026-11-25T02:46:11Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:11Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.3
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 2.85
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:11Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.67,
-                  "point": 163.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.73,
-                  "point": 163.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "codere_it",
-          "title": "Codere (IT)",
-          "last_update": "2026-11-25T02:46:56Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:56Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.33
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.05
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:56Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.86,
-                  "point": 164.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.81,
-                  "point": 164.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-25T02:46:55Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:55Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.36
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.31
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:55Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 2.04,
-                  "point": -7.5
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 1.83,
-                  "point": 7.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:55Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 2.02,
-                  "point": 164.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.83,
-                  "point": 164.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "matchbook",
-          "title": "Matchbook",
-          "last_update": "2026-11-25T02:46:32Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.34
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.1
-                }
-              ]
-            },
-            {
-              "key": "h2h_lay",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.47
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.95
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.96,
-                  "point": -7.5
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 1.75,
-                  "point": 7.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.93,
-                  "point": 164.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.76,
-                  "point": 164.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betonlineag",
-          "title": "BetOnline.ag",
-          "last_update": "2026-11-25T02:46:12Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:12Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.38
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.18
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:12Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.9,
-                  "point": -6.5
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 1.92,
-                  "point": 6.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:12Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.95,
-                  "point": 163.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.87,
-                  "point": 163.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "mybookieag",
-          "title": "MyBookie.ag",
-          "last_update": "2026-11-25T02:45:48Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:45:48Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.33
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 3.04
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:45:48Z",
-              "outcomes": [
-                {
-                  "name": "Dubai Basketball",
-                  "price": 1.85,
-                  "point": -6.5
-                },
-                {
-                  "name": "KK Partizan NIS",
-                  "price": 1.85,
-                  "point": 6.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:45:48Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.84,
-                  "point": 164.0
-                },
-                {
-                  "name": "Under",
-                  "price": 1.87,
-                  "point": 164.0
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "a1ee21718811e522957cf904fb3ec31f",
       "sport_key": "basketball_euroleague",
@@ -979,51 +20,51 @@
         {
           "key": "sport888",
           "title": "888sport",
-          "last_update": "2026-11-25T02:46:32Z",
+          "last_update": "2026-11-25T18:37:41Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:37:41Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.5
+                  "price": 3.1
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.3
+                  "price": 1.36
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:37:41Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
                   "price": 1.8,
-                  "point": 7.5
+                  "point": 6.5
                 },
                 {
                   "name": "Olympiacos",
                   "price": 2.0,
-                  "point": -7.5
+                  "point": -6.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:37:41Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.91,
-                  "point": 170.5
+                  "price": 1.8,
+                  "point": 169.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.91,
-                  "point": 170.5
+                  "price": 2.0,
+                  "point": 169.5
                 }
               ]
             }
@@ -1032,51 +73,51 @@
         {
           "key": "williamhill",
           "title": "William Hill",
-          "last_update": "2026-11-25T02:46:10Z",
+          "last_update": "2026-11-25T18:38:05Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:05Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.5
+                  "price": 3.1
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.3
+                  "price": 1.36
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:05Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
                   "price": 1.8,
-                  "point": 7.5
+                  "point": 6.5
                 },
                 {
                   "name": "Olympiacos",
                   "price": 2.0,
-                  "point": -7.5
+                  "point": -6.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:05Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.91,
-                  "point": 170.5
+                  "price": 1.8,
+                  "point": 169.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.91,
-                  "point": 170.5
+                  "price": 2.0,
+                  "point": 169.5
                 }
               ]
             }
@@ -1085,51 +126,51 @@
         {
           "key": "onexbet",
           "title": "1xBet",
-          "last_update": "2026-11-25T02:46:11Z",
+          "last_update": "2026-11-25T18:38:05Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:11Z",
+              "last_update": "2026-11-25T18:38:05Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.32
+                  "price": 3.1
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.36
+                  "price": 1.4
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:11Z",
+              "last_update": "2026-11-25T18:38:05Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 1.98,
+                  "price": 1.91,
                   "point": 6.5
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.88,
+                  "price": 1.95,
                   "point": -6.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:11Z",
+              "last_update": "2026-11-25T18:38:05Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.95,
-                  "point": 171.5
+                  "price": 1.93,
+                  "point": 169.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.91,
-                  "point": 171.5
+                  "price": 1.93,
+                  "point": 169.5
                 }
               ]
             }
@@ -1138,19 +179,19 @@
         {
           "key": "unibet_fr",
           "title": "Unibet (FR)",
-          "last_update": "2026-11-25T02:46:32Z",
+          "last_update": "2026-11-25T18:37:16Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:37:16Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.0
+                  "price": 2.85
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.22
+                  "price": 1.26
                 }
               ]
             }
@@ -1159,19 +200,19 @@
         {
           "key": "winamax_fr",
           "title": "Winamax (FR)",
-          "last_update": "2026-11-25T02:46:10Z",
+          "last_update": "2026-11-25T18:37:42Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:37:42Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 2.95
+                  "price": 2.9
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.24
+                  "price": 1.32
                 }
               ]
             }
@@ -1180,19 +221,19 @@
         {
           "key": "winamax_de",
           "title": "Winamax (DE)",
-          "last_update": "2026-11-25T02:46:56Z",
+          "last_update": "2026-11-25T18:38:05Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:56Z",
+              "last_update": "2026-11-25T18:38:05Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.5
+                  "price": 3.2
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.31
+                  "price": 1.37
                 }
               ]
             }
@@ -1201,33 +242,33 @@
         {
           "key": "betfair_ex_eu",
           "title": "Betfair",
-          "last_update": "2026-11-25T02:46:55Z",
+          "last_update": "2026-11-25T18:38:03Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:55Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.65
+                  "price": 3.2
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.35
+                  "price": 1.44
                 }
               ]
             },
             {
               "key": "h2h_lay",
-              "last_update": "2026-11-25T02:46:55Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.85
+                  "price": 3.3
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.38
+                  "price": 1.46
                 }
               ]
             }
@@ -1236,51 +277,51 @@
         {
           "key": "betsson",
           "title": "Betsson",
-          "last_update": "2026-11-25T02:45:23Z",
+          "last_update": "2026-11-25T18:38:04Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:45:23Z",
+              "last_update": "2026-11-25T18:38:04Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.5
+                  "price": 2.95
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.3
+                  "price": 1.4
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:45:23Z",
+              "last_update": "2026-11-25T18:38:04Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 1.83,
-                  "point": 7.5
+                  "price": 1.93,
+                  "point": 5.5
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.93,
-                  "point": -7.5
+                  "price": 1.83,
+                  "point": -5.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:45:23Z",
+              "last_update": "2026-11-25T18:38:04Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.88,
-                  "point": 170.5
+                  "price": 1.86,
+                  "point": 169.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.88,
-                  "point": 170.5
+                  "price": 1.9,
+                  "point": 169.5
                 }
               ]
             }
@@ -1289,51 +330,51 @@
         {
           "key": "nordicbet",
           "title": "Nordic Bet",
-          "last_update": "2026-11-25T02:46:10Z",
+          "last_update": "2026-11-25T18:38:03Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.5
+                  "price": 2.95
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.3
+                  "price": 1.4
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 1.83,
-                  "point": 7.5
+                  "price": 1.93,
+                  "point": 5.5
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.93,
-                  "point": -7.5
+                  "price": 1.83,
+                  "point": -5.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.88,
-                  "point": 170.5
+                  "price": 1.86,
+                  "point": 169.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.88,
-                  "point": 170.5
+                  "price": 1.9,
+                  "point": 169.5
                 }
               ]
             }
@@ -1342,51 +383,51 @@
         {
           "key": "marathonbet",
           "title": "Marathon Bet",
-          "last_update": "2026-11-25T02:46:17Z",
+          "last_update": "2026-11-25T18:37:47Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:17Z",
+              "last_update": "2026-11-25T18:37:47Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.3
+                  "price": 3.08
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.35
+                  "price": 1.39
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:17Z",
+              "last_update": "2026-11-25T18:37:47Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 1.84,
-                  "point": 7.5
+                  "price": 1.88,
+                  "point": 6.5
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.96,
-                  "point": -7.5
+                  "price": 1.92,
+                  "point": -6.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:17Z",
+              "last_update": "2026-11-25T18:37:47Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.85,
-                  "point": 170.5
+                  "price": 1.9,
+                  "point": 169.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.95,
-                  "point": 170.5
+                  "price": 1.9,
+                  "point": 169.5
                 }
               ]
             }
@@ -1395,51 +436,51 @@
         {
           "key": "coolbet",
           "title": "Coolbet",
-          "last_update": "2026-11-25T02:46:00Z",
+          "last_update": "2026-11-25T18:36:30Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:00Z",
+              "last_update": "2026-11-25T18:36:30Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.42
+                  "price": 3.07
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.32
+                  "price": 1.38
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:00Z",
+              "last_update": "2026-11-25T18:36:30Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 1.85,
-                  "point": 7.5
+                  "price": 1.89,
+                  "point": 6.5
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.96,
-                  "point": -7.5
+                  "price": 1.92,
+                  "point": -6.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:00Z",
+              "last_update": "2026-11-25T18:36:30Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.89,
-                  "point": 170.5
+                  "price": 1.91,
+                  "point": 169.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.92,
-                  "point": 170.5
+                  "price": 1.91,
+                  "point": 169.5
                 }
               ]
             }
@@ -1448,51 +489,51 @@
         {
           "key": "gtbets",
           "title": "GTbets",
-          "last_update": "2026-11-25T02:46:12Z",
+          "last_update": "2026-11-25T18:37:42Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:12Z",
+              "last_update": "2026-11-25T18:37:42Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.33
+                  "price": 3.01
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.33
+                  "price": 1.38
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:12Z",
+              "last_update": "2026-11-25T18:37:42Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 1.88,
-                  "point": 7.0
+                  "price": 1.85,
+                  "point": 6.5
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.88,
-                  "point": -7.0
+                  "price": 1.92,
+                  "point": -6.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:12Z",
+              "last_update": "2026-11-25T18:37:42Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.91,
-                  "point": 170.5
+                  "price": 1.86,
+                  "point": 170.0
                 },
                 {
                   "name": "Under",
-                  "price": 1.85,
-                  "point": 170.5
+                  "price": 1.9,
+                  "point": 170.0
                 }
               ]
             }
@@ -1501,51 +542,51 @@
         {
           "key": "unibet_nl",
           "title": "Unibet (NL)",
-          "last_update": "2026-11-25T02:46:10Z",
+          "last_update": "2026-11-25T18:38:04Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:04Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.1
+                  "price": 3.0
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.36
+                  "price": 1.38
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:04Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 1.88,
+                  "price": 1.85,
                   "point": 6.5
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.91,
+                  "price": 1.93,
                   "point": -6.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:04Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.89,
-                  "point": 170.5
+                  "price": 1.87,
+                  "point": 168.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.89,
-                  "point": 170.5
+                  "price": 1.93,
+                  "point": 168.5
                 }
               ]
             }
@@ -1554,34 +595,34 @@
         {
           "key": "unibet_se",
           "title": "Unibet (SE)",
-          "last_update": "2026-11-25T02:46:32Z",
+          "last_update": "2026-11-25T18:37:41Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:37:41Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.1
+                  "price": 3.0
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.36
+                  "price": 1.38
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:37:41Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 1.88,
+                  "price": 1.85,
                   "point": 6.5
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.91,
+                  "price": 1.93,
                   "point": -6.5
                 }
               ]
@@ -1591,34 +632,34 @@
         {
           "key": "leovegas_se",
           "title": "LeoVegas (SE)",
-          "last_update": "2026-11-25T02:46:32Z",
+          "last_update": "2026-11-25T18:37:43Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:37:43Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.1
+                  "price": 3.0
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.36
+                  "price": 1.38
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:37:43Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 1.88,
+                  "price": 1.85,
                   "point": 6.5
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.89,
+                  "price": 1.93,
                   "point": -6.5
                 }
               ]
@@ -1628,35 +669,35 @@
         {
           "key": "pmu_fr",
           "title": "PMU (FR)",
-          "last_update": "2026-11-25T02:46:11Z",
+          "last_update": "2026-11-25T18:37:41Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:11Z",
+              "last_update": "2026-11-25T18:37:41Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 2.9
+                  "price": 2.8
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.28
+                  "price": 1.3
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:11Z",
+              "last_update": "2026-11-25T18:37:41Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.7,
-                  "point": 170.5
+                  "price": 1.67,
+                  "point": 168.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.7,
-                  "point": 170.5
+                  "price": 1.73,
+                  "point": 168.5
                 }
               ]
             }
@@ -1665,34 +706,34 @@
         {
           "key": "codere_it",
           "title": "Codere (IT)",
-          "last_update": "2026-11-25T02:46:56Z",
+          "last_update": "2026-11-25T18:37:40Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:56Z",
+              "last_update": "2026-11-25T18:37:40Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.3
+                  "price": 3.05
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.29
+                  "price": 1.33
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:56Z",
+              "last_update": "2026-11-25T18:37:40Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.83,
+                  "price": 1.88,
                   "point": 170.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.84,
+                  "price": 1.8,
                   "point": 170.5
                 }
               ]
@@ -1702,15 +743,68 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-11-25T02:46:55Z",
+          "last_update": "2026-11-25T18:38:03Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:55Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.52
+                  "price": 3.09
+                },
+                {
+                  "name": "Olympiacos",
+                  "price": 1.4
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-11-25T18:38:03Z",
+              "outcomes": [
+                {
+                  "name": "Hapoel Tel Aviv",
+                  "price": 1.89,
+                  "point": 6.5
+                },
+                {
+                  "name": "Olympiacos",
+                  "price": 1.95,
+                  "point": -6.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-25T18:38:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.93,
+                  "point": 169.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 169.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "last_update": "2026-11-25T18:37:16Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:37:16Z",
+              "outcomes": [
+                {
+                  "name": "Hapoel Tel Aviv",
+                  "price": 3.06
                 },
                 {
                   "name": "Olympiacos",
@@ -1720,86 +814,33 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:55Z",
+              "last_update": "2026-11-25T18:37:16Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
                   "price": 1.85,
-                  "point": 7.5
+                  "point": 6.5
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 2.01,
-                  "point": -7.5
+                  "price": 1.85,
+                  "point": -6.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:55Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.93,
-                  "point": 171.0
-                },
-                {
-                  "name": "Under",
-                  "price": 1.92,
-                  "point": 171.0
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "mybookieag",
-          "title": "MyBookie.ag",
-          "last_update": "2026-11-25T02:45:48Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:45:48Z",
-              "outcomes": [
-                {
-                  "name": "Hapoel Tel Aviv",
-                  "price": 3.3
-                },
-                {
-                  "name": "Olympiacos",
-                  "price": 1.29
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:45:48Z",
-              "outcomes": [
-                {
-                  "name": "Hapoel Tel Aviv",
-                  "price": 1.88,
-                  "point": 7.0
-                },
-                {
-                  "name": "Olympiacos",
-                  "price": 1.83,
-                  "point": -7.0
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:45:48Z",
+              "last_update": "2026-11-25T18:37:16Z",
               "outcomes": [
                 {
                   "name": "Over",
                   "price": 1.85,
-                  "point": 170.5
+                  "point": 170.0
                 },
                 {
                   "name": "Under",
                   "price": 1.85,
-                  "point": 170.5
+                  "point": 170.0
                 }
               ]
             }
@@ -1808,29 +849,15 @@
         {
           "key": "matchbook",
           "title": "Matchbook",
-          "last_update": "2026-11-25T02:46:32Z",
+          "last_update": "2026-11-25T18:38:03Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.35
-                },
-                {
-                  "name": "Olympiacos",
-                  "price": 1.31
-                }
-              ]
-            },
-            {
-              "key": "h2h_lay",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Hapoel Tel Aviv",
-                  "price": 4.2
+                  "price": 3.15
                 },
                 {
                   "name": "Olympiacos",
@@ -1839,34 +866,48 @@
               ]
             },
             {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:32Z",
+              "key": "h2h_lay",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 1.85,
-                  "point": 7.0
+                  "price": 3.35
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.84,
-                  "point": -7.0
+                  "price": 1.46
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-11-25T18:38:03Z",
+              "outcomes": [
+                {
+                  "name": "Hapoel Tel Aviv",
+                  "price": 1.89,
+                  "point": 6.5
+                },
+                {
+                  "name": "Olympiacos",
+                  "price": 2.0,
+                  "point": -6.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.92,
-                  "point": 171.5
+                  "price": 1.91,
+                  "point": 168.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.78,
-                  "point": 171.5
+                  "price": 1.92,
+                  "point": 168.5
                 }
               ]
             }
@@ -1875,51 +916,51 @@
         {
           "key": "betonlineag",
           "title": "BetOnline.ag",
-          "last_update": "2026-11-25T02:46:12Z",
+          "last_update": "2026-11-25T18:37:22Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:12Z",
+              "last_update": "2026-11-25T18:37:22Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 3.37
+                  "price": 3.0
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.34
+                  "price": 1.42
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:12Z",
+              "last_update": "2026-11-25T18:37:22Z",
               "outcomes": [
                 {
                   "name": "Hapoel Tel Aviv",
-                  "price": 1.91,
-                  "point": 7.0
+                  "price": 2.0,
+                  "point": 6.0
                 },
                 {
                   "name": "Olympiacos",
-                  "price": 1.91,
-                  "point": -7.0
+                  "price": 1.83,
+                  "point": -6.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:12Z",
+              "last_update": "2026-11-25T18:37:22Z",
               "outcomes": [
                 {
                   "name": "Over",
                   "price": 1.91,
-                  "point": 171.0
+                  "point": 169.5
                 },
                 {
                   "name": "Under",
                   "price": 1.91,
-                  "point": 171.0
+                  "point": 169.5
                 }
               ]
             }
@@ -1938,51 +979,51 @@
         {
           "key": "sport888",
           "title": "888sport",
-          "last_update": "2026-11-25T02:46:32Z",
+          "last_update": "2026-11-25T18:37:41Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:37:41Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.7
+                  "price": 1.8
                 },
                 {
                   "name": "Saski Baskonia",
-                  "price": 2.15
+                  "price": 2.0
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:37:41Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
                   "price": 1.91,
-                  "point": -2.5
+                  "point": -1.5
                 },
                 {
                   "name": "Saski Baskonia",
                   "price": 1.91,
-                  "point": 2.5
+                  "point": 1.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:37:41Z",
               "outcomes": [
                 {
                   "name": "Over",
                   "price": 1.91,
-                  "point": 175.5
+                  "point": 173.5
                 },
                 {
                   "name": "Under",
                   "price": 1.91,
-                  "point": 175.5
+                  "point": 173.5
                 }
               ]
             }
@@ -1991,15 +1032,131 @@
         {
           "key": "williamhill",
           "title": "William Hill",
-          "last_update": "2026-11-25T02:46:10Z",
+          "last_update": "2026-11-25T18:38:05Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:05Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.7
+                  "price": 1.8
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 2.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-11-25T18:38:05Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.91,
+                  "point": -1.5
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 1.91,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-25T18:38:05Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 173.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 173.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-11-25T18:37:16Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:37:16Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.63
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 1.91
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-11-25T18:37:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:37:42Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.64
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 2.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-11-25T18:38:05Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:38:05Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.74
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 2.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-25T18:38:05Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:38:05Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.75
                 },
                 {
                   "name": "Saski Baskonia",
@@ -2009,139 +1166,23 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:05Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.91,
-                  "point": -2.5
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 1.91,
-                  "point": 2.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.91,
-                  "point": 175.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.91,
-                  "point": 175.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet_fr",
-          "title": "Unibet (FR)",
-          "last_update": "2026-11-25T02:46:32Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.54
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 1.99
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "winamax_fr",
-          "title": "Winamax (FR)",
-          "last_update": "2026-11-25T02:46:10Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.56
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 1.98
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "winamax_de",
-          "title": "Winamax (DE)",
-          "last_update": "2026-11-25T02:46:56Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:56Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.7
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 2.2
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "onexbet",
-          "title": "1xBet",
-          "last_update": "2026-11-25T02:46:11Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:11Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.76
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 2.13
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:11Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.89,
+                  "price": 1.87,
                   "point": -1.5
                 },
                 {
                   "name": "Saski Baskonia",
-                  "price": 1.97,
+                  "price": 1.99,
                   "point": 1.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:11Z",
+              "last_update": "2026-11-25T18:38:05Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -2160,25 +1201,11 @@
         {
           "key": "betfair_ex_eu",
           "title": "Betfair",
-          "last_update": "2026-11-25T02:46:55Z",
+          "last_update": "2026-11-25T18:38:03Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:55Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.75
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 2.22
-                }
-              ]
-            },
-            {
-              "key": "h2h_lay",
-              "last_update": "2026-11-25T02:46:55Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
@@ -2186,7 +1213,21 @@
                 },
                 {
                   "name": "Saski Baskonia",
-                  "price": 2.34
+                  "price": 2.16
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-25T18:38:03Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.85
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 2.22
                 }
               ]
             }
@@ -2195,51 +1236,51 @@
         {
           "key": "betsson",
           "title": "Betsson",
-          "last_update": "2026-11-25T02:45:23Z",
+          "last_update": "2026-11-25T18:38:04Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:45:23Z",
+              "last_update": "2026-11-25T18:38:04Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.68
+                  "price": 1.78
                 },
                 {
                   "name": "Saski Baskonia",
-                  "price": 2.18
+                  "price": 2.04
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:45:23Z",
+              "last_update": "2026-11-25T18:38:04Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.88,
-                  "point": -2.5
+                  "price": 1.86,
+                  "point": -1.5
                 },
                 {
                   "name": "Saski Baskonia",
-                  "price": 1.88,
-                  "point": 2.5
+                  "price": 1.9,
+                  "point": 1.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:45:23Z",
+              "last_update": "2026-11-25T18:38:04Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.9,
-                  "point": 175.5
+                  "price": 1.83,
+                  "point": 173.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.86,
-                  "point": 175.5
+                  "price": 1.93,
+                  "point": 173.5
                 }
               ]
             }
@@ -2248,51 +1289,51 @@
         {
           "key": "nordicbet",
           "title": "Nordic Bet",
-          "last_update": "2026-11-25T02:46:10Z",
+          "last_update": "2026-11-25T18:38:03Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.68
+                  "price": 1.78
                 },
                 {
                   "name": "Saski Baskonia",
-                  "price": 2.18
+                  "price": 2.04
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.88,
-                  "point": -2.5
+                  "price": 1.86,
+                  "point": -1.5
                 },
                 {
                   "name": "Saski Baskonia",
-                  "price": 1.88,
-                  "point": 2.5
+                  "price": 1.9,
+                  "point": 1.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.9,
-                  "point": 175.5
+                  "price": 1.83,
+                  "point": 173.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.86,
-                  "point": 175.5
+                  "price": 1.93,
+                  "point": 173.5
                 }
               ]
             }
@@ -2301,15 +1342,375 @@
         {
           "key": "marathonbet",
           "title": "Marathon Bet",
-          "last_update": "2026-11-25T02:46:17Z",
+          "last_update": "2026-11-25T18:37:47Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:17Z",
+              "last_update": "2026-11-25T18:37:47Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.75
+                  "price": 1.74
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 2.13
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-11-25T18:37:47Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.98,
+                  "point": -2.5
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 1.83,
+                  "point": 2.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-25T18:37:47Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.86,
+                  "point": 173.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.94,
+                  "point": 173.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-11-25T18:36:30Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:36:30Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.76
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 2.08
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-11-25T18:36:30Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.89,
+                  "point": -1.5
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 1.92,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-25T18:36:30Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 173.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 173.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-11-25T18:37:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:37:42Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.68
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 2.08
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-11-25T18:37:42Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.85,
+                  "point": -2.0
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 1.9,
+                  "point": 2.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-25T18:37:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 173.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 173.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-11-25T18:37:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:37:41Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.68
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 1.88
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-25T18:37:41Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 173.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.7,
+                  "point": 173.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-11-25T18:38:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:38:04Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.8
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 2.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-11-25T18:38:04Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.92,
+                  "point": -1.5
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 1.88,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-25T18:38:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 173.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 173.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-11-25T18:37:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:37:41Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.8
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 2.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-11-25T18:37:41Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.92,
+                  "point": -1.5
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 1.88,
+                  "point": 1.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-11-25T18:37:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:37:43Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.8
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 2.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-11-25T18:37:43Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.91,
+                  "point": -1.5
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 1.87,
+                  "point": 1.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "codere_it",
+          "title": "Codere (IT)",
+          "last_update": "2026-11-25T18:37:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:37:40Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.74
+                },
+                {
+                  "name": "Saski Baskonia",
+                  "price": 1.98
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-25T18:37:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 173.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 173.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-11-25T18:38:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:38:03Z",
+              "outcomes": [
+                {
+                  "name": "Anadolu Efes",
+                  "price": 1.76
                 },
                 {
                   "name": "Saski Baskonia",
@@ -2319,393 +1720,33 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:17Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.86,
-                  "point": -1.5
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 1.94,
-                  "point": 1.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:17Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.92,
-                  "point": 174.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.88,
-                  "point": 174.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "coolbet",
-          "title": "Coolbet",
-          "last_update": "2026-11-25T02:46:00Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:00Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.7
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 2.17
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:00Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.91,
+                  "price": 2.02,
                   "point": -2.5
                 },
                 {
                   "name": "Saski Baskonia",
-                  "price": 1.91,
+                  "price": 1.84,
                   "point": 2.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:00Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.89,
-                  "point": 174.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.92,
-                  "point": 174.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "gtbets",
-          "title": "GTbets",
-          "last_update": "2026-11-25T02:46:12Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:12Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.68
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 2.15
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:12Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.88,
-                  "point": -2.5
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 1.88,
-                  "point": 2.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:12Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.88,
-                  "point": 174.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.88,
-                  "point": 174.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pmu_fr",
-          "title": "PMU (FR)",
-          "last_update": "2026-11-25T02:46:11Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:11Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.56
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 2.08
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:11Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.74,
-                  "point": 175.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.66,
-                  "point": 175.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet_nl",
-          "title": "Unibet (NL)",
-          "last_update": "2026-11-25T02:46:10Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.66
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 2.23
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.88,
-                  "point": -2.5
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 1.91,
-                  "point": 2.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Over",
                   "price": 1.93,
-                  "point": 175.5
+                  "point": 173.0
                 },
                 {
                   "name": "Under",
-                  "price": 1.85,
-                  "point": 175.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet_se",
-          "title": "Unibet (SE)",
-          "last_update": "2026-11-25T02:46:32Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.66
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 2.23
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.88,
-                  "point": -2.5
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 1.91,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "leovegas_se",
-          "title": "LeoVegas (SE)",
-          "last_update": "2026-11-25T02:46:32Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.65
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 2.2
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.88,
-                  "point": -2.5
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 1.89,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "codere_it",
-          "title": "Codere (IT)",
-          "last_update": "2026-11-25T02:46:56Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:56Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.65
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 2.1
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:56Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.87,
-                  "point": 175.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.8,
-                  "point": 175.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-11-25T02:46:55Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:55Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
-                  "price": 1.72
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 2.18
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:55Z",
-              "outcomes": [
-                {
-                  "name": "Anadolu Efes",
                   "price": 1.93,
-                  "point": -2.5
-                },
-                {
-                  "name": "Saski Baskonia",
-                  "price": 1.93,
-                  "point": 2.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:55Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.93,
-                  "point": 174.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.92,
-                  "point": 174.5
+                  "point": 173.0
                 }
               ]
             }
@@ -2714,65 +1755,65 @@
         {
           "key": "matchbook",
           "title": "Matchbook",
-          "last_update": "2026-11-25T02:46:32Z",
+          "last_update": "2026-11-25T18:38:03Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.64
+                  "price": 1.79
                 },
                 {
                   "name": "Saski Baskonia",
-                  "price": 2.08
+                  "price": 2.12
                 }
               ]
             },
             {
               "key": "h2h_lay",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.93
+                  "price": 1.89
                 },
                 {
                   "name": "Saski Baskonia",
-                  "price": 2.54
+                  "price": 2.28
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.92,
-                  "point": -3.0
+                  "price": 1.96,
+                  "point": -2.0
                 },
                 {
                   "name": "Saski Baskonia",
-                  "price": 1.76,
-                  "point": 3.0
+                  "price": 1.92,
+                  "point": 2.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.75,
-                  "point": 173.5
+                  "price": 1.91,
+                  "point": 172.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.91,
-                  "point": 173.5
+                  "price": 1.95,
+                  "point": 172.5
                 }
               ]
             }
@@ -2781,51 +1822,51 @@
         {
           "key": "mybookieag",
           "title": "MyBookie.ag",
-          "last_update": "2026-11-25T02:45:48Z",
+          "last_update": "2026-11-25T18:37:16Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:45:48Z",
+              "last_update": "2026-11-25T18:37:16Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.65
+                  "price": 1.74
                 },
                 {
                   "name": "Saski Baskonia",
-                  "price": 2.1
+                  "price": 1.98
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:45:48Z",
+              "last_update": "2026-11-25T18:37:16Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.85,
-                  "point": -2.5
+                  "price": 1.83,
+                  "point": -1.5
                 },
                 {
                   "name": "Saski Baskonia",
-                  "price": 1.85,
-                  "point": 2.5
+                  "price": 1.87,
+                  "point": 1.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:45:48Z",
+              "last_update": "2026-11-25T18:37:16Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.84,
-                  "point": 175.0
+                  "price": 1.86,
+                  "point": 174.0
                 },
                 {
                   "name": "Under",
-                  "price": 1.86,
-                  "point": 175.0
+                  "price": 1.85,
+                  "point": 174.0
                 }
               ]
             }
@@ -2834,51 +1875,51 @@
         {
           "key": "betonlineag",
           "title": "BetOnline.ag",
-          "last_update": "2026-11-25T02:46:12Z",
+          "last_update": "2026-11-25T18:37:22Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:12Z",
+              "last_update": "2026-11-25T18:37:22Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.71
+                  "price": 1.78
                 },
                 {
                   "name": "Saski Baskonia",
-                  "price": 2.2
+                  "price": 2.08
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:12Z",
+              "last_update": "2026-11-25T18:37:22Z",
               "outcomes": [
                 {
                   "name": "Anadolu Efes",
-                  "price": 1.91,
-                  "point": -2.5
+                  "price": 1.89,
+                  "point": -2.0
                 },
                 {
                   "name": "Saski Baskonia",
-                  "price": 1.91,
-                  "point": 2.5
+                  "price": 1.93,
+                  "point": 2.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:12Z",
+              "last_update": "2026-11-25T18:37:22Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.91,
-                  "point": 174.5
+                  "price": 1.87,
+                  "point": 173.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.91,
-                  "point": 174.5
+                  "price": 1.95,
+                  "point": 173.5
                 }
               ]
             }
@@ -2895,53 +1936,106 @@
       "away_team": "Žalgiris",
       "bookmakers": [
         {
-          "key": "onexbet",
-          "title": "1xBet",
-          "last_update": "2026-11-25T02:46:11Z",
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-11-25T18:37:41Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:11Z",
+              "last_update": "2026-11-25T18:37:41Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.37
+                  "price": 1.29
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 3.26
+                  "price": 3.25
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:11Z",
+              "last_update": "2026-11-25T18:37:41Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.91,
-                  "point": -6.5
+                  "price": 1.85,
+                  "point": -7.5
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 1.95,
-                  "point": 6.5
+                  "price": 1.8,
+                  "point": 7.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:11Z",
+              "last_update": "2026-11-25T18:37:41Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.95,
-                  "point": 180.5
+                  "price": 1.83,
+                  "point": 179.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.91,
-                  "point": 180.5
+                  "price": 1.83,
+                  "point": 179.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-11-25T18:38:05Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:38:05Z",
+              "outcomes": [
+                {
+                  "name": "Real Madrid",
+                  "price": 1.35
+                },
+                {
+                  "name": "Žalgiris",
+                  "price": 3.38
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-11-25T18:38:05Z",
+              "outcomes": [
+                {
+                  "name": "Real Madrid",
+                  "price": 1.96,
+                  "point": -7.5
+                },
+                {
+                  "name": "Žalgiris",
+                  "price": 1.9,
+                  "point": 7.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-25T18:38:05Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 179.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.94,
+                  "point": 179.5
                 }
               ]
             }
@@ -2950,11 +2044,11 @@
         {
           "key": "williamhill",
           "title": "William Hill",
-          "last_update": "2026-11-25T02:46:10Z",
+          "last_update": "2026-11-25T18:38:05Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:05Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
@@ -2968,23 +2062,23 @@
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:05Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.91,
-                  "point": -6.5
+                  "price": 2.0,
+                  "point": -7.5
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 1.91,
-                  "point": 6.5
+                  "price": 1.8,
+                  "point": 7.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:05Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -3003,11 +2097,11 @@
         {
           "key": "unibet_fr",
           "title": "Unibet (FR)",
-          "last_update": "2026-11-25T02:46:32Z",
+          "last_update": "2026-11-25T18:37:16Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:37:16Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
@@ -3015,7 +2109,7 @@
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 2.85
+                  "price": 2.95
                 }
               ]
             }
@@ -3024,11 +2118,11 @@
         {
           "key": "winamax_fr",
           "title": "Winamax (FR)",
-          "last_update": "2026-11-25T02:46:10Z",
+          "last_update": "2026-11-25T18:37:42Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:37:42Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
@@ -3036,7 +2130,7 @@
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 2.8
+                  "price": 3.15
                 }
               ]
             }
@@ -3045,19 +2139,19 @@
         {
           "key": "winamax_de",
           "title": "Winamax (DE)",
-          "last_update": "2026-11-25T02:46:56Z",
+          "last_update": "2026-11-25T18:38:05Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:56Z",
+              "last_update": "2026-11-25T18:38:05Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.35
+                  "price": 1.32
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 3.3
+                  "price": 3.5
                 }
               ]
             }
@@ -3066,25 +2160,11 @@
         {
           "key": "betfair_ex_eu",
           "title": "Betfair",
-          "last_update": "2026-11-25T02:46:55Z",
+          "last_update": "2026-11-25T18:38:03Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:55Z",
-              "outcomes": [
-                {
-                  "name": "Real Madrid",
-                  "price": 1.35
-                },
-                {
-                  "name": "Žalgiris",
-                  "price": 3.7
-                }
-              ]
-            },
-            {
-              "key": "h2h_lay",
-              "last_update": "2026-11-25T02:46:55Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
@@ -3092,7 +2172,21 @@
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 3.8
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-11-25T18:38:03Z",
+              "outcomes": [
+                {
+                  "name": "Real Madrid",
+                  "price": 1.4
+                },
+                {
+                  "name": "Žalgiris",
+                  "price": 3.6
                 }
               ]
             }
@@ -3101,11 +2195,11 @@
         {
           "key": "betsson",
           "title": "Betsson",
-          "last_update": "2026-11-25T02:45:23Z",
+          "last_update": "2026-11-25T18:38:04Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:45:23Z",
+              "last_update": "2026-11-25T18:38:04Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
@@ -3119,7 +2213,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:45:23Z",
+              "last_update": "2026-11-25T18:38:04Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -3138,11 +2232,11 @@
         {
           "key": "nordicbet",
           "title": "Nordic Bet",
-          "last_update": "2026-11-25T02:46:10Z",
+          "last_update": "2026-11-25T18:38:03Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
@@ -3156,7 +2250,7 @@
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:10Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -3175,51 +2269,51 @@
         {
           "key": "marathonbet",
           "title": "Marathon Bet",
-          "last_update": "2026-11-25T02:46:17Z",
+          "last_update": "2026-11-25T18:37:47Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:17Z",
+              "last_update": "2026-11-25T18:37:47Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.36
+                  "price": 1.34
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 3.24
+                  "price": 3.35
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:17Z",
+              "last_update": "2026-11-25T18:37:47Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.88,
+                  "price": 1.82,
                   "point": -6.5
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 1.92,
+                  "price": 1.99,
                   "point": 6.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:17Z",
+              "last_update": "2026-11-25T18:37:47Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.92,
-                  "point": 180.5
+                  "price": 1.81,
+                  "point": 178.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.88,
-                  "point": 180.5
+                  "price": 2.0,
+                  "point": 178.5
                 }
               ]
             }
@@ -3228,50 +2322,50 @@
         {
           "key": "coolbet",
           "title": "Coolbet",
-          "last_update": "2026-11-25T02:46:00Z",
+          "last_update": "2026-11-25T18:36:30Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:00Z",
+              "last_update": "2026-11-25T18:36:30Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.35
+                  "price": 1.33
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 3.25
+                  "price": 3.35
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:00Z",
+              "last_update": "2026-11-25T18:36:30Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.92,
-                  "point": -6.5
+                  "price": 1.96,
+                  "point": -7.5
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 1.89,
-                  "point": 6.5
+                  "price": 1.85,
+                  "point": 7.5
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:00Z",
+              "last_update": "2026-11-25T18:36:30Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.91,
+                  "price": 1.89,
                   "point": 179.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.91,
+                  "price": 1.92,
                   "point": 179.5
                 }
               ]
@@ -3281,11 +2375,11 @@
         {
           "key": "gtbets",
           "title": "GTbets",
-          "last_update": "2026-11-25T02:46:12Z",
+          "last_update": "2026-11-25T18:37:42Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:12Z",
+              "last_update": "2026-11-25T18:37:42Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
@@ -3293,33 +2387,160 @@
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 3.19
+                  "price": 3.2
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:12Z",
+              "last_update": "2026-11-25T18:37:42Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.87,
-                  "point": -6.5
+                  "price": 1.9,
+                  "point": -7.0
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 1.89,
-                  "point": 6.5
+                  "price": 1.86,
+                  "point": 7.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:12Z",
+              "last_update": "2026-11-25T18:37:42Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.85,
+                  "price": 1.89,
+                  "point": 179.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 179.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-11-25T18:37:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:37:41Z",
+              "outcomes": [
+                {
+                  "name": "Real Madrid",
+                  "price": 1.24
+                },
+                {
+                  "name": "Žalgiris",
+                  "price": 3.15
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-25T18:37:41Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.7,
+                  "point": 179.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.71,
+                  "point": 179.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-11-25T18:37:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:37:43Z",
+              "outcomes": [
+                {
+                  "name": "Real Madrid",
+                  "price": 1.32
+                },
+                {
+                  "name": "Žalgiris",
+                  "price": 3.35
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-11-25T18:37:43Z",
+              "outcomes": [
+                {
+                  "name": "Real Madrid",
+                  "price": 1.89,
+                  "point": -7.5
+                },
+                {
+                  "name": "Žalgiris",
+                  "price": 1.88,
+                  "point": 7.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-11-25T18:38:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-11-25T18:38:04Z",
+              "outcomes": [
+                {
+                  "name": "Real Madrid",
+                  "price": 1.32
+                },
+                {
+                  "name": "Žalgiris",
+                  "price": 3.35
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-11-25T18:38:04Z",
+              "outcomes": [
+                {
+                  "name": "Real Madrid",
+                  "price": 1.91,
+                  "point": -7.5
+                },
+                {
+                  "name": "Žalgiris",
+                  "price": 1.88,
+                  "point": 7.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-11-25T18:38:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
                   "point": 179.5
                 },
                 {
@@ -3332,164 +2553,37 @@
           ]
         },
         {
-          "key": "pmu_fr",
-          "title": "PMU (FR)",
-          "last_update": "2026-11-25T02:46:11Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:11Z",
-              "outcomes": [
-                {
-                  "name": "Real Madrid",
-                  "price": 1.3
-                },
-                {
-                  "name": "Žalgiris",
-                  "price": 2.8
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:11Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.73,
-                  "point": 179.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.67,
-                  "point": 179.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "leovegas_se",
-          "title": "LeoVegas (SE)",
-          "last_update": "2026-11-25T02:46:32Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Real Madrid",
-                  "price": 1.38
-                },
-                {
-                  "name": "Žalgiris",
-                  "price": 3.0
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:32Z",
-              "outcomes": [
-                {
-                  "name": "Real Madrid",
-                  "price": 1.93,
-                  "point": -6.5
-                },
-                {
-                  "name": "Žalgiris",
-                  "price": 1.85,
-                  "point": 6.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "unibet_nl",
-          "title": "Unibet (NL)",
-          "last_update": "2026-11-25T02:46:10Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Real Madrid",
-                  "price": 1.38
-                },
-                {
-                  "name": "Žalgiris",
-                  "price": 3.0
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Real Madrid",
-                  "price": 1.93,
-                  "point": -6.5
-                },
-                {
-                  "name": "Žalgiris",
-                  "price": 1.85,
-                  "point": 6.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "last_update": "2026-11-25T02:46:10Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.93,
-                  "point": 179.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.85,
-                  "point": 179.5
-                }
-              ]
-            }
-          ]
-        },
-        {
           "key": "unibet_se",
           "title": "Unibet (SE)",
-          "last_update": "2026-11-25T02:46:32Z",
+          "last_update": "2026-11-25T18:37:41Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:37:41Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.38
+                  "price": 1.32
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 3.0
+                  "price": 3.35
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:37:41Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.93,
-                  "point": -6.5
+                  "price": 1.91,
+                  "point": -7.5
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 1.85,
-                  "point": 6.5
+                  "price": 1.88,
+                  "point": 7.5
                 }
               ]
             }
@@ -3498,25 +2592,25 @@
         {
           "key": "codere_it",
           "title": "Codere (IT)",
-          "last_update": "2026-11-25T02:46:56Z",
+          "last_update": "2026-11-25T18:37:40Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:56Z",
+              "last_update": "2026-11-25T18:37:40Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.32
+                  "price": 1.31
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 3.1
+                  "price": 3.15
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:56Z",
+              "last_update": "2026-11-25T18:37:40Z",
               "outcomes": [
                 {
                   "name": "Over",
@@ -3535,50 +2629,50 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-11-25T02:46:55Z",
+          "last_update": "2026-11-25T18:38:03Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:55Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.32
+                  "price": 1.36
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 3.55
+                  "price": 3.32
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:55Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.88,
-                  "point": -6.5
+                  "price": 1.93,
+                  "point": -7.0
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 1.98,
-                  "point": 6.5
+                  "price": 1.92,
+                  "point": 7.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:55Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.93,
+                  "price": 1.9,
                   "point": 179.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.93,
+                  "price": 1.95,
                   "point": 179.5
                 }
               ]
@@ -3588,64 +2682,64 @@
         {
           "key": "matchbook",
           "title": "Matchbook",
-          "last_update": "2026-11-25T02:46:32Z",
+          "last_update": "2026-11-25T18:38:03Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.33
+                  "price": 1.38
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 3.35
+                  "price": 3.4
                 }
               ]
             },
             {
               "key": "h2h_lay",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.42
+                  "price": 1.41
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 4.1
+                  "price": 3.85
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.86,
+                  "price": 1.96,
                   "point": -7.0
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 1.84,
+                  "price": 1.92,
                   "point": 7.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:32Z",
+              "last_update": "2026-11-25T18:38:03Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.84,
+                  "price": 1.9,
                   "point": 179.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.83,
+                  "price": 1.97,
                   "point": 179.5
                 }
               ]
@@ -3655,50 +2749,50 @@
         {
           "key": "betonlineag",
           "title": "BetOnline.ag",
-          "last_update": "2026-11-25T02:46:12Z",
+          "last_update": "2026-11-25T18:37:22Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:46:12Z",
+              "last_update": "2026-11-25T18:37:22Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.36
+                  "price": 1.34
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 3.28
+                  "price": 3.41
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:46:12Z",
+              "last_update": "2026-11-25T18:37:22Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.91,
+                  "price": 1.87,
                   "point": -7.0
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 1.91,
+                  "price": 1.95,
                   "point": 7.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:46:12Z",
+              "last_update": "2026-11-25T18:37:22Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.9,
+                  "price": 1.85,
                   "point": 179.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.92,
+                  "price": 1.98,
                   "point": 179.5
                 }
               ]
@@ -3708,11 +2802,11 @@
         {
           "key": "mybookieag",
           "title": "MyBookie.ag",
-          "last_update": "2026-11-25T02:45:48Z",
+          "last_update": "2026-11-25T18:37:16Z",
           "markets": [
             {
               "key": "h2h",
-              "last_update": "2026-11-25T02:45:48Z",
+              "last_update": "2026-11-25T18:37:16Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
@@ -3720,29 +2814,29 @@
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 3.12
+                  "price": 3.14
                 }
               ]
             },
             {
               "key": "spreads",
-              "last_update": "2026-11-25T02:45:48Z",
+              "last_update": "2026-11-25T18:37:16Z",
               "outcomes": [
                 {
                   "name": "Real Madrid",
-                  "price": 1.83,
-                  "point": -6.5
+                  "price": 1.85,
+                  "point": -7.0
                 },
                 {
                   "name": "Žalgiris",
-                  "price": 1.87,
-                  "point": 6.5
+                  "price": 1.85,
+                  "point": 7.0
                 }
               ]
             },
             {
               "key": "totals",
-              "last_update": "2026-11-25T02:45:48Z",
+              "last_update": "2026-11-25T18:37:16Z",
               "outcomes": [
                 {
                   "name": "Over",
