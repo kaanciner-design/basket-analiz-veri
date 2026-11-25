@@ -1,0 +1,52 @@
+{
+  "fetched_at_utc": "2026-11-25T21:46:23Z",
+  "league": "basketball_euroleague",
+  "endpoint": "euroleague/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-25"
+    ]
+  },
+  "response": [
+    {
+      "id": "40589eed5e6894d5b8598ee721b9d57b",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-11-25T16:00:00Z",
+      "completed": true,
+      "home_team": "Dubai Basketball",
+      "away_team": "KK Partizan NIS",
+      "scores": [
+        {
+          "name": "Dubai Basketball",
+          "score": "71"
+        },
+        {
+          "name": "KK Partizan NIS",
+          "score": "84"
+        }
+      ],
+      "periyotlar": [
+        [
+          18,
+          17
+        ],
+        [
+          22,
+          20
+        ],
+        [
+          22,
+          21
+        ],
+        [
+          9,
+          26
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_137",
+      "kaynak_mac": "Dubai - Partizan",
+      "benzerlik": 1.0
+    }
+  ]
+}
