@@ -1,0 +1,93 @@
+{
+  "fetched_at_utc": "2026-11-25T05:28:59Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-24",
+      "2026-11-25"
+    ]
+  },
+  "response": [
+    {
+      "id": "42f48a4769eab3d1472d76aac0fd0fa7",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-25T00:11:00Z",
+      "completed": true,
+      "home_team": "Orlando Magic",
+      "away_team": "Detroit Pistons",
+      "scores": [
+        {
+          "name": "Orlando Magic",
+          "score": "86"
+        },
+        {
+          "name": "Detroit Pistons",
+          "score": "104"
+        }
+      ],
+      "periyotlar": [
+        [
+          22,
+          16
+        ],
+        [
+          14,
+          32
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          25,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909314",
+      "kaynak_mac": "Orlando Magic - Detroit Pistons",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "3167a4072c65c9314c71d0fe49be8e28",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-25T01:14:00Z",
+      "completed": true,
+      "home_team": "Washington Wizards",
+      "away_team": "Boston Celtics",
+      "scores": [
+        {
+          "name": "Washington Wizards",
+          "score": "116"
+        },
+        {
+          "name": "Boston Celtics",
+          "score": "131"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          34
+        ],
+        [
+          21,
+          46
+        ],
+        [
+          40,
+          24
+        ],
+        [
+          27,
+          27
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909315",
+      "kaynak_mac": "Washington Wizards - Boston Celtics",
+      "benzerlik": 1.0
+    }
+  ]
+}
