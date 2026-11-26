@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-26T01:56:42Z",
+  "fetched_at_utc": "2026-11-26T05:09:56Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -33,6 +33,10 @@
       }
     ],
     "Brooklyn Nets": [
+      {
+        "oyuncu": "Moritz Wagner",
+        "durum": "oynamayacak"
+      },
       {
         "oyuncu": "Nolan Traore",
         "durum": "oynamayacak"
@@ -119,10 +123,6 @@
     "Golden State Warriors": [
       {
         "oyuncu": "Stephen Curry",
-        "durum": "oynamayacak"
-      },
-      {
-        "oyuncu": "Brandon Williams",
         "durum": "oynamayacak"
       },
       {
@@ -321,6 +321,10 @@
       }
     ],
     "San Antonio Spurs": [
+      {
+        "oyuncu": "De'Aaron Fox",
+        "durum": "oynamayacak"
+      },
       {
         "oyuncu": "Dylan Harper",
         "durum": "oynamayacak"
