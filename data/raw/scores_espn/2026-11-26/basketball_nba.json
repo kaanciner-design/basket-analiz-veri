@@ -1,0 +1,52 @@
+{
+  "fetched_at_utc": "2026-11-26T01:56:42Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-25"
+    ]
+  },
+  "response": [
+    {
+      "id": "4f6d199bb67cf3a517a3880fd2f00b26",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-25T22:10:00Z",
+      "completed": true,
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Miami Heat",
+      "scores": [
+        {
+          "name": "Philadelphia 76ers",
+          "score": "111"
+        },
+        {
+          "name": "Miami Heat",
+          "score": "104"
+        }
+      ],
+      "periyotlar": [
+        [
+          29,
+          32
+        ],
+        [
+          33,
+          21
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          21,
+          23
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909317",
+      "kaynak_mac": "Philadelphia 76ers - Miami Heat",
+      "benzerlik": 1.0
+    }
+  ]
+}
