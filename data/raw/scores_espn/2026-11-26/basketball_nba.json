@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-26T05:09:56Z",
+  "fetched_at_utc": "2026-11-26T12:23:15Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -287,6 +287,86 @@
       "kaynak": "espn",
       "kaynak_id": "401909323",
       "kaynak_mac": "Houston Rockets - Phoenix Suns",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "e6df92326adb480e427bb7c10f445c60",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-26T03:10:00Z",
+      "completed": true,
+      "home_team": "Golden State Warriors",
+      "away_team": "Sacramento Kings",
+      "scores": [
+        {
+          "name": "Golden State Warriors",
+          "score": "129"
+        },
+        {
+          "name": "Sacramento Kings",
+          "score": "110"
+        }
+      ],
+      "periyotlar": [
+        [
+          44,
+          19
+        ],
+        [
+          28,
+          34
+        ],
+        [
+          29,
+          36
+        ],
+        [
+          28,
+          21
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909324",
+      "kaynak_mac": "Golden State Warriors - Sacramento Kings",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "9aa9f220709533d70d11f85fae886771",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-26T03:10:00Z",
+      "completed": true,
+      "home_team": "Portland Trail Blazers",
+      "away_team": "San Antonio Spurs",
+      "scores": [
+        {
+          "name": "Portland Trail Blazers",
+          "score": "116"
+        },
+        {
+          "name": "San Antonio Spurs",
+          "score": "111"
+        }
+      ],
+      "periyotlar": [
+        [
+          38,
+          35
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          24,
+          30
+        ],
+        [
+          32,
+          24
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909325",
+      "kaynak_mac": "Portland Trail Blazers - San Antonio Spurs",
       "benzerlik": 1.0
     }
   ]
