@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-28T16:49:28Z",
+  "fetched_at_utc": "2026-11-28T20:13:53Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -33,6 +33,10 @@
       }
     ],
     "Brooklyn Nets": [
+      {
+        "oyuncu": "Moritz Wagner",
+        "durum": "oynamayacak"
+      },
       {
         "oyuncu": "Nolan Traore",
         "durum": "oynamayacak"
@@ -130,14 +134,23 @@
         "durum": "oynamayacak"
       }
     ],
-    "Houston Rockets": [],
+    "Houston Rockets": [
+      {
+        "oyuncu": "Steven Adams",
+        "durum": "oynamayacak"
+      }
+    ],
     "Indiana Pacers": [
       {
-        "oyuncu": "Tyrese Haliburton",
+        "oyuncu": "Quenton Jackson",
         "durum": "oynamayacak"
       },
       {
         "oyuncu": "T.J. McConnell",
+        "durum": "oynamayacak"
+      },
+      {
+        "oyuncu": "Tyrese Haliburton",
         "durum": "oynamayacak"
       },
       {
@@ -177,7 +190,24 @@
         "durum": "oynamayacak"
       }
     ],
-    "Milwaukee Bucks": [],
+    "Milwaukee Bucks": [
+      {
+        "oyuncu": "Kasparas Jakucionis",
+        "durum": "oynamayacak"
+      },
+      {
+        "oyuncu": "Jaime Jaquez Jr.",
+        "durum": "oynamayacak"
+      },
+      {
+        "oyuncu": "Tyler Herro",
+        "durum": "oynamayacak"
+      },
+      {
+        "oyuncu": "Kyle Kuzma",
+        "durum": "oynamayacak"
+      }
+    ],
     "Minnesota Timberwolves": [
       {
         "oyuncu": "Donte DiVincenzo",
@@ -252,10 +282,6 @@
     ],
     "Orlando Magic": [
       {
-        "oyuncu": "Colin Castleton",
-        "durum": "oynamayacak"
-      },
-      {
         "oyuncu": "Kevin Porter Jr.",
         "durum": "oynamayacak"
       },
@@ -277,6 +303,14 @@
       }
     ],
     "Philadelphia 76ers": [
+      {
+        "oyuncu": "Dean Wade",
+        "durum": "oynamayacak"
+      },
+      {
+        "oyuncu": "Dominick Barlow",
+        "durum": "oynamayacak"
+      },
       {
         "oyuncu": "Joel Embiid",
         "durum": "oynamayacak"
