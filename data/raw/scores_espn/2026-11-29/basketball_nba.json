@@ -1,0 +1,92 @@
+{
+  "fetched_at_utc": "2026-11-29T03:47:24Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-11-28"
+    ]
+  },
+  "response": [
+    {
+      "id": "2f2c60fafdc3fd106d71517a9de4f2b1",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-28T22:11:00Z",
+      "completed": true,
+      "home_team": "Washington Wizards",
+      "away_team": "Orlando Magic",
+      "scores": [
+        {
+          "name": "Washington Wizards",
+          "score": "91"
+        },
+        {
+          "name": "Orlando Magic",
+          "score": "116"
+        }
+      ],
+      "periyotlar": [
+        [
+          21,
+          30
+        ],
+        [
+          17,
+          38
+        ],
+        [
+          30,
+          27
+        ],
+        [
+          23,
+          21
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910046",
+      "kaynak_mac": "Washington Wizards - Orlando Magic",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "a05c295062d5e2b8e9fa633c2797880e",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-28T23:10:00Z",
+      "completed": true,
+      "home_team": "Charlotte Hornets",
+      "away_team": "Brooklyn Nets",
+      "scores": [
+        {
+          "name": "Charlotte Hornets",
+          "score": "116"
+        },
+        {
+          "name": "Brooklyn Nets",
+          "score": "118"
+        }
+      ],
+      "periyotlar": [
+        [
+          21,
+          39
+        ],
+        [
+          29,
+          34
+        ],
+        [
+          38,
+          23
+        ],
+        [
+          28,
+          22
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910047",
+      "kaynak_mac": "Charlotte Hornets - Brooklyn Nets",
+      "benzerlik": 1.0
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-11-29T00:00:08Z",
+  "fetched_at_utc": "2026-11-29T03:47:24Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -101,6 +101,10 @@
     "Detroit Pistons": [
       {
         "oyuncu": "Duncan Robinson",
+        "durum": "oynamayacak"
+      },
+      {
+        "oyuncu": "Cade Cunningham",
         "durum": "oynamayacak"
       },
       {
@@ -210,6 +214,10 @@
     ],
     "Minnesota Timberwolves": [
       {
+        "oyuncu": "LaMelo Ball",
+        "durum": "oynamayacak"
+      },
+      {
         "oyuncu": "Donte DiVincenzo",
         "durum": "oynamayacak"
       },
@@ -282,14 +290,6 @@
     ],
     "Orlando Magic": [
       {
-        "oyuncu": "Anthony Black",
-        "durum": "oynamayacak"
-      },
-      {
-        "oyuncu": "Kevin Porter Jr.",
-        "durum": "oynamayacak"
-      },
-      {
         "oyuncu": "Jonathan Isaac",
         "durum": "oynamayacak"
       },
@@ -340,15 +340,23 @@
     ],
     "Portland Trail Blazers": [
       {
+        "oyuncu": "Ja Morant",
+        "durum": "oynamayacak"
+      },
+      {
+        "oyuncu": "Yang Hansen",
+        "durum": "oynamayacak"
+      },
+      {
+        "oyuncu": "Damian Lillard",
+        "durum": "oynamayacak"
+      },
+      {
         "oyuncu": "Chris Youngblood",
         "durum": "oynamayacak"
       },
       {
         "oyuncu": "Vit Krejci",
-        "durum": "oynamayacak"
-      },
-      {
-        "oyuncu": "Ja Morant",
         "durum": "oynamayacak"
       },
       {
@@ -397,10 +405,6 @@
       }
     ],
     "Washington Wizards": [
-      {
-        "oyuncu": "Anthony Davis",
-        "durum": "oynamayacak"
-      },
       {
         "oyuncu": "Tristan Vukcevic",
         "durum": "oynamayacak"
