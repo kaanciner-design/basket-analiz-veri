@@ -1,10 +1,11 @@
 {
-  "fetched_at_utc": "2026-11-29T03:47:24Z",
+  "fetched_at_utc": "2026-11-29T12:23:14Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ]
   },
   "response": [
@@ -86,6 +87,126 @@
       "kaynak": "espn",
       "kaynak_id": "401910047",
       "kaynak_mac": "Charlotte Hornets - Brooklyn Nets",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "1ef1f5b9c8c88c584772f64a0d9a9435",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-29T01:10:00Z",
+      "completed": true,
+      "home_team": "Chicago Bulls",
+      "away_team": "Indiana Pacers",
+      "scores": [
+        {
+          "name": "Chicago Bulls",
+          "score": "108"
+        },
+        {
+          "name": "Indiana Pacers",
+          "score": "107"
+        }
+      ],
+      "periyotlar": [
+        [
+          21,
+          32
+        ],
+        [
+          29,
+          26
+        ],
+        [
+          28,
+          26
+        ],
+        [
+          30,
+          23
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910048",
+      "kaynak_mac": "Chicago Bulls - Indiana Pacers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "638cefeed67cdd691e1686e024981563",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-29T01:10:00Z",
+      "completed": true,
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Oklahoma City Thunder",
+      "scores": [
+        {
+          "name": "Milwaukee Bucks",
+          "score": "119"
+        },
+        {
+          "name": "Oklahoma City Thunder",
+          "score": "111"
+        }
+      ],
+      "periyotlar": [
+        [
+          27,
+          26
+        ],
+        [
+          31,
+          38
+        ],
+        [
+          34,
+          18
+        ],
+        [
+          27,
+          29
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910049",
+      "kaynak_mac": "Milwaukee Bucks - Oklahoma City Thunder",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "c4b53c6aebbd7b81fd821526ad9503e8",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-29T01:40:00Z",
+      "completed": true,
+      "home_team": "Houston Rockets",
+      "away_team": "Philadelphia 76ers",
+      "scores": [
+        {
+          "name": "Houston Rockets",
+          "score": "131"
+        },
+        {
+          "name": "Philadelphia 76ers",
+          "score": "93"
+        }
+      ],
+      "periyotlar": [
+        [
+          36,
+          26
+        ],
+        [
+          26,
+          24
+        ],
+        [
+          31,
+          25
+        ],
+        [
+          38,
+          18
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910050",
+      "kaynak_mac": "Houston Rockets - Philadelphia 76ers",
       "benzerlik": 1.0
     }
   ]
