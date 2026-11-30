@@ -1,10 +1,11 @@
 {
-  "fetched_at_utc": "2026-11-30T04:18:12Z",
+  "fetched_at_utc": "2026-11-30T12:23:16Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2026-11-29"
+      "2026-11-29",
+      "2026-11-30"
     ]
   },
   "response": [
@@ -326,6 +327,86 @@
       "kaynak": "espn",
       "kaynak_id": "401910058",
       "kaynak_mac": "Portland Trail Blazers - New Orleans Pelicans",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "077041bb6b66ea722682979bcf86f66e",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-30T01:40:00Z",
+      "completed": true,
+      "home_team": "Golden State Warriors",
+      "away_team": "Los Angeles Clippers",
+      "scores": [
+        {
+          "name": "Golden State Warriors",
+          "score": "105"
+        },
+        {
+          "name": "Los Angeles Clippers",
+          "score": "103"
+        }
+      ],
+      "periyotlar": [
+        [
+          22,
+          31
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          30,
+          25
+        ],
+        [
+          25,
+          19
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910059",
+      "kaynak_mac": "Golden State Warriors - LA Clippers",
+      "benzerlik": 0.85
+    },
+    {
+      "id": "99e180a053ac5458a110ad902fa0dd6e",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-11-30T02:10:00Z",
+      "completed": true,
+      "home_team": "Sacramento Kings",
+      "away_team": "Minnesota Timberwolves",
+      "scores": [
+        {
+          "name": "Sacramento Kings",
+          "score": "98"
+        },
+        {
+          "name": "Minnesota Timberwolves",
+          "score": "116"
+        }
+      ],
+      "periyotlar": [
+        [
+          27,
+          25
+        ],
+        [
+          20,
+          36
+        ],
+        [
+          23,
+          26
+        ],
+        [
+          28,
+          29
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910060",
+      "kaynak_mac": "Sacramento Kings - Minnesota Timberwolves",
       "benzerlik": 1.0
     }
   ]
