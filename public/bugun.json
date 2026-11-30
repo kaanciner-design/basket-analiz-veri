@@ -1,399 +1,8 @@
 {
-  "guncelleme_utc": "2026-11-30T00:46:57Z",
+  "guncelleme_utc": "2026-11-30T04:18:12Z",
   "slot": "sabah",
-  "mac_sayisi": 11,
+  "mac_sayisi": 10,
   "maclar": [
-    {
-      "mac_id": "077041bb6b66ea722682979bcf86f66e",
-      "lig": "basketball_nba",
-      "ev_sahibi": "Golden State Warriors",
-      "deplasman": "Los Angeles Clippers",
-      "baslama_utc": "2026-11-30T01:40:00Z",
-      "gece": "2026-11-29",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.5779,
-        "2": 0.4221
-      },
-      "tahmin": "1",
-      "guven": 0.1558,
-      "sayi": {
-        "toplam": 215.5,
-        "toplam_kaynak": 18,
-        "fark": 3.5,
-        "fark_kaynak": 18,
-        "ev_sayi": 110,
-        "dep_sayi": 106
-      },
-      "dinlenme": {
-        "ev": {
-          "gun": 1,
-          "arka_arkaya": false
-        },
-        "dep": {
-          "gun": 1,
-          "arka_arkaya": false
-        }
-      },
-      "ai_metin": "Golden State Warriors, Los Angeles Clippers karşısında belirgin değil ama net bir üstünlükle önde görünüyor; ev sahibinin kazanma olasılığı %58. Beklenen toplam sayı 216 ve arşivimizdeki NBA ortalamasının (225) epey altında, bu da daha kontrollü, savunmanın öne çıktığı bir maç ihtimalini düşündürüyor. Clippers'ın son 4 maçta 0 galibiyet alması ve deplasmanda son 3 maçını da kaybetmesi kağıt üzerinde dikkat çekici, fakat Warriors'ın kadrosunda Stephen Curry, Kristaps Porzingis, Moses Moody ve Jimmy Butler III'ün oynamayacak görünmesi bu üstünlüğü sınırlıyor. Sürpriz ihtimali %42 olduğu için oldukça gerçekçi.",
-      "ai_metinler": {
-        "en": "Golden State Warriors appears clearly ahead of the Los Angeles Clippers, though not by a wide margin; the home team's probability of winning is 58%. The expected total points is 216, well below the NBA average of 225 in our archive, which suggests a more controlled game where defense is likely to stand out. The Clippers' 0 wins in their last 4 matches and their losses in their last 3 road games are notable on paper, but Stephen Curry, Kristaps Porzingis, Moses Moody and Jimmy Butler III appear unlikely to play, which limits the Warriors' advantage. With an upset probability of 42%, that outcome is quite realistic.",
-        "pt": "Golden State Warriors contra o Los Angeles Clippers aparece na frente com uma vantagem clara, embora não esmagadora; a probabilidade de vitória do time da casa é de 58%. O total de pontos esperado é 216, bem abaixo da média de 225 em nosso arquivo da NBA, o que sugere um jogo mais controlado, com a defesa em destaque. Os 0 triunfos do Clippers nos últimos 4 jogos e as derrotas nos últimos 3 jogos como visitante chamam a atenção no papel, mas a ausência provável de Stephen Curry, Kristaps Porzingis, Moses Moody e Jimmy Butler III limita essa vantagem. A probabilidade de uma surpresa é de 42%, o que a torna bastante realista."
-      },
-      "kilit_utc": "2026-11-29T16:55:06Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-28",
-              "lig": "basketball_nba",
-              "rakip": "Portland Trail Blazers",
-              "ic_saha": false,
-              "atilan": 94,
-              "yenilen": 116,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-26",
-              "lig": "basketball_nba",
-              "rakip": "Sacramento Kings",
-              "ic_saha": true,
-              "atilan": 129,
-              "yenilen": 110,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-23",
-              "lig": "basketball_nba",
-              "rakip": "Boston Celtics",
-              "ic_saha": true,
-              "atilan": 88,
-              "yenilen": 87,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 3,
-            "galibiyet": 2,
-            "maglubiyet": 1,
-            "atilan_ort": 103.7,
-            "yenilen_ort": 104.3
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 2,
-            "maglubiyet": 0,
-            "atilan_ort": 108.5,
-            "yenilen_ort": 98.5
-          },
-          "deplasman": {
-            "mac": 1,
-            "galibiyet": 0,
-            "maglubiyet": 1,
-            "atilan_ort": 94.0,
-            "yenilen_ort": 116.0
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-28",
-              "lig": "basketball_nba",
-              "rakip": "New Orleans Pelicans",
-              "ic_saha": true,
-              "atilan": 104,
-              "yenilen": 105,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-26",
-              "lig": "basketball_nba",
-              "rakip": "Memphis Grizzlies",
-              "ic_saha": false,
-              "atilan": 97,
-              "yenilen": 115,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "basketball_nba",
-              "rakip": "Houston Rockets",
-              "ic_saha": false,
-              "atilan": 104,
-              "yenilen": 116,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "basketball_nba",
-              "rakip": "Dallas Mavericks",
-              "ic_saha": false,
-              "atilan": 100,
-              "yenilen": 110,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 4,
-            "galibiyet": 0,
-            "maglubiyet": 4,
-            "atilan_ort": 101.2,
-            "yenilen_ort": 111.5
-          },
-          "ic_saha": {
-            "mac": 1,
-            "galibiyet": 0,
-            "maglubiyet": 1,
-            "atilan_ort": 104.0,
-            "yenilen_ort": 105.0
-          },
-          "deplasman": {
-            "mac": 3,
-            "galibiyet": 0,
-            "maglubiyet": 3,
-            "atilan_ort": 100.3,
-            "yenilen_ort": 113.7
-          }
-        }
-      },
-      "sakatlik": {
-        "ev_sahibi": [
-          {
-            "oyuncu": "Stephen Curry",
-            "durum": "oynamayacak"
-          },
-          {
-            "oyuncu": "Kristaps Porzingis",
-            "durum": "oynamayacak"
-          },
-          {
-            "oyuncu": "Moses Moody",
-            "durum": "oynamayacak"
-          },
-          {
-            "oyuncu": "Jimmy Butler III",
-            "durum": "oynamayacak"
-          }
-        ],
-        "deplasman": []
-      },
-      "hareket": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "99e180a053ac5458a110ad902fa0dd6e",
-      "lig": "basketball_nba",
-      "ev_sahibi": "Sacramento Kings",
-      "deplasman": "Minnesota Timberwolves",
-      "baslama_utc": "2026-11-30T02:10:00Z",
-      "gece": "2026-11-29",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.249,
-        "2": 0.751
-      },
-      "tahmin": "2",
-      "guven": 0.502,
-      "sayi": {
-        "toplam": 220.5,
-        "toplam_kaynak": 18,
-        "fark": -8.5,
-        "fark_kaynak": 18,
-        "ev_sayi": 106,
-        "dep_sayi": 114
-      },
-      "dinlenme": {
-        "ev": {
-          "gun": 3,
-          "arka_arkaya": false
-        },
-        "dep": {
-          "gun": 2,
-          "arka_arkaya": false
-        }
-      },
-      "ai_metin": "Minnesota Timberwolves, %75 kazanma olasılığıyla deplasmanda belirgin bir favori; beklenen yaklaşık 8 sayılık farkla rahat bir galibiyet senaryosuna işaret ediyor. Toplam sayının 220 civarında beklenmesi ve iki takımın son maçlarındaki ortalamaları (Sacramento'nun 104 sayı atıp 114 yediği, Minnesota'nın 117 sayı atıp 108 yediği) tempoda orta düzeyde, skor üretimi dengeli bir maça işaret ediyor. Sacramento'nun 3 gün dinlenmiş olması ve Timberwolves'ta LaMelo Ball, Donte DiVincenzo, Jaylen Clark ve Anthony Edwards'ın oynamayacak görünmesi bu tabloyu yorumlamak için önemli bağlam sunuyor. Sürpriz ihtimali yaklaşık %25 olduğundan, Sacramento'nun galibiyeti düşük ama yok sayılamayacak bir olasılık olarak kalıyor.",
-      "ai_metinler": {
-        "en": "Minnesota Timberwolves are clear favorites on the road, with a 75% probability of winning and an expected comfortable victory by a margin of about 8 points. A total points figure around 220 is expected, and the two teams' recent averages (Sacramento scoring 104 and conceding 114, Minnesota scoring 117 and conceding 108) point to a moderate-tempo game with balanced scoring. Sacramento's 3 days of rest and the apparent absence of LaMelo Ball, Donte DiVincenzo, Jaylen Clark and Anthony Edwards from the Timberwolves lineup provide important context for reading this picture. With an upset probability of about 25%, a Sacramento win remains a low-probability but not negligible outcome.",
-        "es": "Minnesota Timberwolves, un 75% de probabilidad de ganar, es claramente el favorito como visitante; el escenario esperado apunta a una victoria cómoda, con una diferencia aproximada de 8 puntos. Que se espere un total de puntos de alrededor de 220, y los promedios recientes de ambos equipos (Sacramento anotó 104 y recibió 114; Minnesota anotó 117 y recibió 108), apuntan a un partido de ritmo medio y producción de puntos equilibrada. El hecho de que Sacramento haya descansado 3 días y que LaMelo Ball, Donte DiVincenzo, Jaylen Clark y Anthony Edwards parezcan no estar disponibles para Minnesota aporta un contexto importante para interpretar este panorama. Como la probabilidad de una sorpresa ronda el 25%, la victoria de Sacramento sigue siendo una posibilidad baja, pero que no puede descartarse.",
-        "de": "Minnesota Timberwolves sind als Auswärtsteam mit einer Siegwahrscheinlichkeit von 75% klar favorisiert; das erwartete Ergebnis deutet auf einen komfortablen Sieg mit einem Vorsprung von etwa 8 Punkten hin. Dass die Gesamtpunktzahl bei etwa 220 Punkten liegt und beide Teams in ihren letzten Spielen im Schnitt ähnlich viele Punkte erzielt und kassiert haben (Sacramento erzielte 104 und kassierte 114, Minnesota erzielte 117 und kassierte 108), spricht für ein Spiel mit mittlerem Tempo und ausgeglichener Punkteproduktion. Wichtiger Kontext für die Einordnung: Sacramento hatte 3 Tage Pause, und bei den Timberwolves werden LaMelo Ball, Donte DiVincenzo, Jaylen Clark und Anthony Edwards voraussichtlich nicht spielen. Die Überraschungswahrscheinlichkeit liegt bei etwa 25%, sodass ein Sieg Sacramentos zwar unwahrscheinlich, aber keineswegs ausgeschlossen ist.",
-        "fr": "Minnesota Timberwolves sont nettement favoris en déplacement, avec une probabilité de victoire de 75 %; le scénario attendu est une victoire confortable, avec un écart prévu d'environ 8 points. Un total de points attendu autour de 220 et les moyennes récentes des deux équipes (Sacramento a marqué 104 points et en a encaissé 114, Minnesota a marqué 117 points et en a encaissé 108) suggèrent un match au rythme modéré et à la production de points équilibrée. Le fait que Sacramento ait eu 3 jours de repos et que LaMelo Ball, Donte DiVincenzo, Jaylen Clark et Anthony Edwards ne semblent pas devoir jouer chez Minnesota apporte un contexte important pour interpréter ce tableau. La probabilité de surprise étant d'environ 25 %, une victoire de Sacramento reste un scénario peu probable mais non négligeable.",
-        "it": "I Minnesota Timberwolves sono nettamente favoriti in trasferta, con una probabilità di vittoria del 75%; lo scenario previsto è una comoda vittoria con un margine atteso di circa 8 punti. Il totale dei punti previsto intorno a quota 220 e le medie delle ultime partite delle due squadre (Sacramento ha segnato 104 e subito 114, Minnesota ha segnato 117 e subito 108) indicano un ritmo medio e una produzione di punti equilibrata. Per interpretare questo quadro sono rilevanti due elementi di contesto: Sacramento ha riposato per 3 giorni, mentre per i Timberwolves non dovrebbero scendere in campo LaMelo Ball, Donte DiVincenzo, Jaylen Clark e Anthony Edwards. La probabilità di una sorpresa è di circa il 25%, quindi la vittoria di Sacramento resta un esito poco probabile ma non trascurabile.",
-        "pt": "Minnesota Timberwolves, 75% de probabilidade de vitória, é claramente o favorito como visitante; o cenário esperado aponta para uma vitória confortável, com uma diferença prevista de cerca de 8 pontos. Um total de pontos esperado por volta de 220, além das médias recentes das duas equipes (Sacramento marcou 104 e sofreu 114; Minnesota marcou 117 e sofreu 108), indica um jogo de ritmo médio e produção de placar equilibrada. O fato de o Sacramento ter 3 dias de descanso e de LaMelo Ball, Donte DiVincenzo, Jaylen Clark e Anthony Edwards aparentemente não estarem disponíveis para o Timberwolves oferece um contexto importante para interpretar esse quadro. Como a probabilidade de surpresa é de cerca de 25%, a vitória do Sacramento continua sendo uma possibilidade de baixa chance, mas que não pode ser descartada."
-      },
-      "kilit_utc": "2026-11-29T16:55:09Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-26",
-              "lig": "basketball_nba",
-              "rakip": "Golden State Warriors",
-              "ic_saha": false,
-              "atilan": 110,
-              "yenilen": 129,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "basketball_nba",
-              "rakip": "San Antonio Spurs",
-              "ic_saha": true,
-              "atilan": 107,
-              "yenilen": 123,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "basketball_nba",
-              "rakip": "Boston Celtics",
-              "ic_saha": true,
-              "atilan": 97,
-              "yenilen": 96,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "basketball_nba",
-              "rakip": "Los Angeles Lakers",
-              "ic_saha": false,
-              "atilan": 104,
-              "yenilen": 106,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 4,
-            "galibiyet": 1,
-            "maglubiyet": 3,
-            "atilan_ort": 104.5,
-            "yenilen_ort": 113.5
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 102.0,
-            "yenilen_ort": 109.5
-          },
-          "deplasman": {
-            "mac": 2,
-            "galibiyet": 0,
-            "maglubiyet": 2,
-            "atilan_ort": 107.0,
-            "yenilen_ort": 117.5
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-11-28",
-              "lig": "basketball_nba",
-              "rakip": "Memphis Grizzlies",
-              "ic_saha": true,
-              "atilan": 109,
-              "yenilen": 114,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-26",
-              "lig": "basketball_nba",
-              "rakip": "Oklahoma City Thunder",
-              "ic_saha": false,
-              "atilan": 113,
-              "yenilen": 106,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "basketball_nba",
-              "rakip": "Brooklyn Nets",
-              "ic_saha": true,
-              "atilan": 142,
-              "yenilen": 116,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "basketball_nba",
-              "rakip": "Memphis Grizzlies",
-              "ic_saha": true,
-              "atilan": 104,
-              "yenilen": 95,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 4,
-            "galibiyet": 3,
-            "maglubiyet": 1,
-            "atilan_ort": 117.0,
-            "yenilen_ort": 107.8
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 2,
-            "maglubiyet": 1,
-            "atilan_ort": 118.3,
-            "yenilen_ort": 108.3
-          },
-          "deplasman": {
-            "mac": 1,
-            "galibiyet": 1,
-            "maglubiyet": 0,
-            "atilan_ort": 113.0,
-            "yenilen_ort": 106.0
-          }
-        }
-      },
-      "sakatlik": {
-        "ev_sahibi": [
-          {
-            "oyuncu": "Zach LaVine",
-            "durum": "oynamayacak"
-          },
-          {
-            "oyuncu": "Maxime Raynaud",
-            "durum": "oynamayacak"
-          },
-          {
-            "oyuncu": "Ben Simmons",
-            "durum": "oynamayacak"
-          }
-        ],
-        "deplasman": [
-          {
-            "oyuncu": "Jaylen Clark",
-            "durum": "oynamayacak"
-          },
-          {
-            "oyuncu": "LaMelo Ball",
-            "durum": "oynamayacak"
-          },
-          {
-            "oyuncu": "Donte DiVincenzo",
-            "durum": "oynamayacak"
-          },
-          {
-            "oyuncu": "Anthony Edwards",
-            "durum": "oynamayacak"
-          }
-        ]
-      },
-      "hareket": {
-        "ilk_utc": "2026-11-29T16:54:46Z",
-        "son_utc": "2026-11-30T00:46:57Z",
-        "ilk": {
-          "1": 0.249,
-          "2": 0.751
-        },
-        "son": {
-          "1": 0.2328,
-          "2": 0.7672
-        }
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "120fc94554e50c8a69e40fc70338d29d",
       "lig": "basketball_euroleague",
@@ -1203,6 +812,96 @@
       "sakatlik": null,
       "hareket": null,
       "ucretsiz": false
+    },
+    {
+      "mac_id": "c806ad81afcad6c844a1b6f9e3da693d",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Olympiakos",
+      "deplasman": "ASVEL",
+      "baslama_utc": "2026-12-04T19:15:00Z",
+      "gece": "2026-12-04",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-04T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-25",
+              "lig": "basketball_euroleague",
+              "rakip": "Hapoel Tel Aviv",
+              "ic_saha": true,
+              "atilan": 104,
+              "yenilen": 79,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 1,
+            "maglubiyet": 0,
+            "atilan_ort": 104.0,
+            "yenilen_ort": 79.0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 1,
+            "maglubiyet": 0,
+            "atilan_ort": 104.0,
+            "yenilen_ort": 79.0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Olimpia Milano",
+              "ic_saha": true,
+              "atilan": 91,
+              "yenilen": 95,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 91.0,
+            "yenilen_ort": 95.0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 91.0,
+            "yenilen_ort": 95.0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          }
+        }
+      },
+      "sakatlik": null,
+      "hareket": null,
+      "ucretsiz": false
     }
   ],
   "en_guclu_3": {
@@ -1219,8 +918,8 @@
             "tahmin": "1",
             "olasilik": 0.7802,
             "guven": 0.5604,
-            "skor": null,
-            "tuttu": null
+            "skor": "112-109",
+            "tuttu": true
           },
           {
             "mac_id": "99e180a053ac5458a110ad902fa0dd6e",
@@ -1243,12 +942,12 @@
             "tahmin": "1",
             "olasilik": 0.6521,
             "guven": 0.3042,
-            "skor": null,
-            "tuttu": null
+            "skor": "108-132",
+            "tuttu": false
           }
         ],
-        "tutan": 0,
-        "sonuclanan": 0
+        "tutan": 1,
+        "sonuclanan": 2
       }
     ],
     "dun": {
