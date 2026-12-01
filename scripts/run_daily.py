@@ -29,6 +29,8 @@ from zoneinfo import ZoneInfo
 
 import requests
 
+import secim
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 RAW_ODDS = DATA / "raw" / "odds"
@@ -44,6 +46,7 @@ PUBLIC_HISTORY = ROOT / "public" / "gecmis.json"
 HEALTH_DIR = DATA / "health"
 FREE_PICKS = DATA / "ucretsiz_tahminler.json"
 TOP_PICKS = DATA / "gunun_en_guclu_3.json"
+SELECTION_LOG = DATA / "secim_kaydi.json"  # her maçın güçlü/net favori/eleme durumu (ölçüm için)
 TOP_PICKS_SIZE = 3
 LOCAL_TZ = ZoneInfo("Europe/Istanbul")
 # "Maç gecesi": NBA maçları TR saatiyle sabaha karşı oynanır. Gece 10:00'a kadar başlayan maç bir önceki geceye sayılır.
@@ -600,8 +603,43 @@ def fetch_free_scores(leagues: list[str], cfg: dict) -> None:
     HEALTH["sayilar"]["ucretsiz_sonuc"] = found
 
 
+ESPN_LEADERS_URL = ("https://sports.core.api.espn.com/v2/sports/basketball/leagues/{slug}/seasons/{season}/types/2/"
+                    "teams/{team}/leaders")
+STAR_TOP_N = 2        # takımın maç başı sayıda ilk 2 oyuncusu "yıldız" sayılır
+STAR_MIN_PPG = 15.0   # ... ve maç başı en az 15 sayı ortalaması varsa
+INJURY_STATUS = {"out": "oynamayacak", "doubtful": "şüpheli", "questionable": "belirsiz"}
+
+
+def _espn_athlete_id(entry: dict) -> str | None:
+    for link in (entry.get("athlete") or {}).get("links") or []:
+        m = re.search(r"/id/(\d+)", link.get("href") or "")
+        if m:
+            return m.group(1)
+    return None
+
+
+def team_scorers(slug: str, team_id: str) -> dict[str, float]:
+    """Takımın maç başı sayı liderleri: ESPN oyuncu kimliği -> sayı ortalaması (ücretsiz ESPN istatistik servisi)."""
+    season = NOW.year + 1 if NOW.month >= 8 else NOW.year
+    resp = requests.get(ESPN_LEADERS_URL.format(slug=slug, season=season, team=team_id), timeout=20)
+    if resp.status_code != 200:
+        return {}
+    out = {}
+    for cat in resp.json().get("categories") or []:
+        if cat.get("name") != "pointsPerGame":
+            continue
+        for ld in cat.get("leaders") or []:
+            m = re.search(r"/athletes/(\d+)", (ld.get("athlete") or {}).get("$ref") or "")
+            if m:
+                out[m.group(1)] = round(float(ld.get("value") or 0), 1)
+    return out
+
+
 def fetch_injuries(leagues: list[str]) -> None:
-    """NBA sakatlık listesi (ESPN, ücretsiz). Sadece "Out" (oynamayacak) olanlar uygulamaya ve AI'a gider."""
+    """NBA sakatlık listesi (ESPN, ücretsiz). Oynamayacak, şüpheli ve belirsiz (questionable) oyuncular kaydedilir;
+    uygulamada yalnız oynamayacak/şüpheli görünür. Her oyuncu için takımın sayı liderlerinden biri mi ("yildiz")
+    işaretlenir: seçim kuralı (secim.py) yıldızı eksik favoriyi güçlü tahminden çıkarır. Sayı liderleri günde bir
+    kez çekilir (aynı günün önceki dosyasından okunur)."""
     for lg in leagues:
         slug = ESPN_LEAGUES.get(lg)
         if lg != "basketball_nba" or not slug:
@@ -611,17 +649,30 @@ def fetch_injuries(leagues: list[str]) -> None:
             if resp.status_code != 200:
                 warn(f"ESPN sakatlık {lg}: HTTP {resp.status_code}")
                 continue
+            prev = read_json(RAW_INJURIES / TODAY_STR / f"{lg}.json") or {}
+            scorers: dict[str, dict] = dict(prev.get("sayi_liderleri") or {})
             teams = {}
             for t in resp.json().get("injuries") or []:
+                team, tid = t.get("displayName"), str(t.get("id") or "")
+                if tid and tid not in scorers:
+                    try:
+                        scorers[tid] = team_scorers(slug, tid)
+                    except (requests.RequestException, ValueError):
+                        scorers[tid] = {}
+                ppg = scorers.get(tid) or {}
+                stars = {a for a, v in sorted(ppg.items(), key=lambda x: -x[1])[:STAR_TOP_N] if v >= STAR_MIN_PPG}
                 out = []
                 for i in t.get("injuries") or []:
-                    status = (i.get("status") or "").strip()
+                    status = (i.get("status") or "").strip().lower()
                     name = ((i.get("athlete") or {}).get("displayName") or "").strip()
-                    if name and status.lower() in ("out", "doubtful"):
-                        out.append({"oyuncu": name, "durum": "oynamayacak" if status.lower() == "out" else "şüpheli"})
-                teams[t.get("displayName")] = out
-            save_raw(RAW_INJURIES, lg, f"espn/{slug}/injuries", {}, teams)
-            log(f"{lg}: {sum(len(v) for v in teams.values())} oyuncu sakatlık listesinde ({len(teams)} takım)")
+                    if name and status in INJURY_STATUS:
+                        aid = _espn_athlete_id(i)
+                        out.append({"oyuncu": name, "durum": INJURY_STATUS[status], "yildiz": aid in stars,
+                                    "sayi_ort": ppg.get(aid)})
+                teams[team] = out
+            save_raw(RAW_INJURIES, lg, f"espn/{slug}/injuries", {}, teams, extra={"sayi_liderleri": scorers})
+            log(f"{lg}: {sum(len(v) for v in teams.values())} oyuncu sakatlık listesinde ({len(teams)} takım), "
+                f"{sum(p['yildiz'] for v in teams.values() for p in v)} yıldız")
         except (requests.RequestException, ValueError) as e:
             warn(f"ESPN sakatlık {lg}: {type(e).__name__}")
 
@@ -1452,6 +1503,7 @@ def write_public(computed: list[dict], cfg: dict, slot: str) -> None:
     end = window_end(computed, cfg)
     saved = {p["mac_id"]: p for p in load_all_predictions()}
     history = list(saved.values())
+    sel_log = read_json(SELECTION_LOG, {})
     matches = []
     for m in computed:
         start = parse_time(m["baslama_utc"])
@@ -1479,8 +1531,15 @@ def write_public(computed: list[dict], cfg: dict, slot: str) -> None:
                         dinlenme=rest_info(m), ai_metin=None, ai_metinler=None, kilit_utc=None)
         item["form"] = {"ev_sahibi": public_form(m["ev_sahibi"]), "deplasman": public_form(m["deplasman"])}
         inj = current_injuries(m["lig"])
-        item["sakatlik"] = ({"ev_sahibi": inj.get(m["ev_sahibi"], []), "deplasman": inj.get(m["deplasman"], [])}
-                            if inj else None)
+        team_inj = {"ev_sahibi": inj.get(m["ev_sahibi"], []), "deplasman": inj.get(m["deplasman"], [])} if inj else None
+        # Uygulamada yalnız oynamayacak/şüpheli oyuncular görünür; "belirsiz" sadece seçim kuralında kullanılır.
+        item["sakatlik"] = ({k: [i for i in v if i["durum"] != "belirsiz"] for k, v in team_inj.items()}
+                            if team_inj else None)
+        item["secim"] = None
+        if item["durum"] == "ok":
+            dec = secim.decide(item, item.get("dinlenme") or rest_info(m), team_inj)
+            item["secim"] = {**dec, "secildi": False}
+            secim.record(item, dec, NOW, sel_log)
         matches.append(item)
     matches.sort(key=lambda x: x["baslama_utc"])
     try:
@@ -1491,10 +1550,15 @@ def write_public(computed: list[dict], cfg: dict, slot: str) -> None:
     for item in matches:
         item["hareket"] = movement.get(item["mac_id"])
 
+    write_json(SELECTION_LOG, dict(sorted(sel_log.items())))
     free = choose_free_picks(matches, cfg["premium"]["gunluk_ucretsiz_guclu"], slot)
+    top_ids = choose_top_picks(matches, slot)
+    chosen = free | {mid for ids in top_ids.values() for mid in ids}
     for item in matches:
         item["ucretsiz"] = item["mac_id"] in free
-    top = top_picks_public(choose_top_picks(matches, slot), saved, load_final_scores())
+        if item.get("secim"):
+            item["secim"]["secildi"] = item["mac_id"] in chosen
+    top = top_picks_public(top_ids, saved, load_final_scores())
     league_avgs = {}
     for lg in cfg["leagues"]:
         a = league_avg_total(history, lg)
@@ -1530,24 +1594,25 @@ def choose_free_picks(matches: list[dict], per_day: int, slot: str) -> set[str]:
     picks: dict[str, list[str]] = read_json(FREE_PICKS, {})
     day = tonight()
     if day not in picks and selection_due(slot):
-        strong = [m for m in selection_candidates(matches) if m["guven"] >= HIGH_CONFIDENCE]
+        strong = [m for m in selection_candidates(matches) if (m.get("secim") or {}).get("guclu")]
         picks[day] = [m["mac_id"] for m in sorted(strong, key=lambda x: x["guven"], reverse=True)[:per_day]]
     write_json(FREE_PICKS, dict(sorted(picks.items())))
     return {mid for ids in picks.values() for mid in ids}
 
 
 def choose_top_picks(matches: list[dict], slot: str) -> dict[str, list[str]]:
-    """Günün En Güçlü 3'ü: günde bir kez, akşam çalışmasında, henüz başlamamış kesinleşmiş tahminler arasından
-    güveni en yüksek 3'ü. Seçim günü anahtarıyla kaydedilir ve değişmez."""
+    """Günün En Güçlü 3'ü: günde bir kez, akşam çalışmasında, henüz başlamamış güçlü adaylar (secim.py) arasından
+    güveni en yüksek 3'ü. Seçim günü anahtarıyla kaydedilir ve değişmez. 3 güçlü aday yoksa o gün 3'lü olmaz."""
     picks: dict[str, list[str]] = read_json(TOP_PICKS, {})
     day = tonight()
     if day not in picks and selection_due(slot):
-        candidates = selection_candidates(matches)
+        # Aday: güçlü bantta (%70-85) ve hiçbir eleme kuralına takılmamış, henüz başlamamış tahmin (secim.py).
+        candidates = [m for m in selection_candidates(matches) if (m.get("secim") or {}).get("guclu")]
         if len(candidates) >= TOP_PICKS_SIZE:
             best = sorted(candidates, key=lambda x: x["guven"], reverse=True)[:TOP_PICKS_SIZE]
             picks[day] = [m["mac_id"] for m in best]
         else:
-            log(f"günün 3'lüsü seçilmedi: başlamamış kesinleşmiş tahmin sayısı {len(candidates)}")
+            log(f"günün 3'lüsü seçilmedi: başlamamış güçlü aday sayısı {len(candidates)}")
     write_json(TOP_PICKS, dict(sorted(picks.items())))
     return picks
 
