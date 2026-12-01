@@ -898,6 +898,11 @@ def ai_prompt(m: dict, facts: list[str]) -> str:
         f"Kazanma olasılıkları (uzatma dahil): {home} {_pct(p['1'])}, {away} {_pct(p['2'])}",
         f"Genel tablo: {favourite_label(m)}",
     ]
+    # Sürpriz seviyesi hazır verilir: ucuz model geride olanın olasılığını kendisi hesaplayıp yanlış yorumlayabiliyor.
+    under, up = (away, p["2"]) if p["1"] >= p["2"] else (home, p["1"])
+    level = ("düşük" if up < 0.20 else "orta" if up < 0.35
+             else "yüksek; maç dengeli, kimin kazanacağı açık değil")
+    lines.append(f"Sürpriz ihtimali ({under} kazanır): {_pct(up)}, {level}")
     s = m.get("sayi") or {}
     if s.get("toplam"):
         lines.append(f"Beklenen toplam sayı: yaklaşık {s['toplam']:.0f}")
@@ -916,7 +921,7 @@ def ai_prompt(m: dict, facts: list[str]) -> str:
         "işaret ettiğini anlat (ör. tempolu ve sayı bol bir maç, favorinin rahat galibiyeti, son çeyreğe kadar yakın bir maç).\n"
         + ("- Verilen bağlam bilgilerinden en az birini kullan (sakatlık, dinlenme, form ya da ortalamayla kıyas).\n"
            if facts else "")
-        + "- Son cümlede sürpriz ihtimalini olduğu gibi değerlendir: %20'nin altındaysa düşük bir ihtimal olduğunu söyle, abartma.\n"
+        + "- Son cümlede sürpriz ihtimalini yukarıdaki 'Sürpriz ihtimali' satırındaki seviyeye uygun değerlendir; seviyeyi değiştirme, abartma.\n"
         "- Kullanıcı sayıları ekranda zaten görüyor: en fazla 3-4 sayı kullan; yüzdeleri tam sayıya yuvarlayıp %64 biçiminde yaz.\n"
         "Kurallar:\n"
         "- Sadece yukarıdaki bilgileri kullan. Verilmeyen sakatlık, kadro, oyuncu istatistiği, puan durumu, geçmiş "
@@ -988,6 +993,11 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
         banned = BANNED_WORDS.search(normalized) or BANNED_FOREIGN.search(normalized)
         truncated = finish not in (None, "stop") or not text.rstrip().endswith((".", "!", "?", "…"))
         invented = unsupported_claim(text, facts_text) if text and not banned and not truncated else None
+        if text and not banned and not truncated and not invented:
+            # Ucuz model (Gemini Flash Lite) olasılığı/sayıyı kendisi uydurabiliyor: metindeki her sayı olgularda geçmeli.
+            extra = sorted(_numbers(text) - _numbers(facts_text), key=int)
+            if extra:
+                invented = ", ".join(extra)
         if invented:
             log(f"{m['mac_id']}: AI metni verilmeyen bilgi içeriyor ('{invented}'), deneme {attempt + 1}")
             messages = messages[:1] + [
