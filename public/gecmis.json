@@ -1,7 +1,61 @@
 {
-  "guncelleme_utc": "2026-12-01T02:24:36Z",
-  "mac_sayisi": 82,
+  "guncelleme_utc": "2026-12-01T08:11:15Z",
+  "mac_sayisi": 83,
   "maclar": [
+    {
+      "mac_id": "6f9f1ab05990653e8c9b6dc806d9ecae",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Sacramento Kings",
+      "deplasman": "New Orleans Pelicans",
+      "baslama_utc": "2026-12-01T03:10:00Z",
+      "gece": "2026-11-30",
+      "olasiliklar": {
+        "1": 0.4354,
+        "2": 0.5646
+      },
+      "tahmin": "2",
+      "guven": 0.1292,
+      "sayi": {
+        "toplam": 228.0,
+        "toplam_kaynak": 18,
+        "fark": -2.5,
+        "fark_kaynak": 18,
+        "ev_sayi": 113,
+        "dep_sayi": 115
+      },
+      "ai_metin": "New Orleans Pelicans, %56 ile hafif ama net bir üstünlük taşıyan bu maçta deplasmanda önde görünüyor; ancak fark dar, iki takım da arka arkaya ikinci gece çıkıyor ve son beş maçta ikisi de 4 mağlubiyet almış. Beklenen toplam sayı 228 ile lig ortalamasına yakın olduğundan tempolu ama dengeli bir senaryo öngörülüyor. Pelicans'ın maç başına 109 sayı ortalaması Kings'in 103'ünün üzerinde, bu yüzden 2 sayılık beklenen fark ağırlıklı olarak New Orleans'ın hücum üstünlüğüne dayanıyor. Sürpriz ihtimali %44 olduğu için göz ardı edilmeyecek kadar yüksek; Kings'in %44'lük kazanma olasılığı, son 5 maçta yedikleri 114 sayıyı da düşünürsek son çeyreğe kadar sürebilecek bir maç için yeterli bir ihtimal.",
+      "ai_metinler": {
+        "en": "New Orleans Pelicans hold a slight but clear edge in this away game at 56%; however, the margin is narrow, both teams are on the second night of back-to-back games, and each has suffered 4 losses in its last five matches. The expected total points is 228, close to the league average, so a fast-paced but balanced game is anticipated. The Pelicans' average of 109 points per game is above the Kings' 103, which means the expected 2-point margin rests mainly on New Orleans' offensive advantage. The chance of an upset is 44%, which is too high to ignore; Sacramento's 44% probability of winning, combined with the 114 points they have allowed over their last 5 games, makes it a sufficient likelihood for a game that could remain close into the final quarter.",
+        "it": "New Orleans Pelicans, questa partita in trasferta con un vantaggio leggero ma netto al 56%, appaiono in vantaggio; tuttavia il margine è stretto, entrambe le squadre giocano la seconda sera consecutiva e nelle ultime cinque partite hanno ciascuna collezionato 4 sconfitte. Il totale di punti atteso è di 228, vicino alla media del campionato, quindi si prevede uno scenario ritmato ma equilibrato. La media di 109 punti a partita dei Pelicans supera i 103 dei Kings, perciò il differenziale atteso di 2 punti si basa soprattutto sulla superiorità offensiva di New Orleans. La probabilità di sorpresa è del 44%, abbastanza alta da non poter essere ignorata; la probabilità di vittoria dei Kings, pari al 44%, considerando anche i 114 punti subiti nelle ultime 5 partite, è sufficiente per una gara che potrebbe restare in bilico fino all'ultimo quarto.",
+        "pt": "New Orleans Pelicans, deplasmanda oynadığı bu maçta %56 ile hafif ama net bir üstünlük taşıyarak öne çıkıyor; ancak fark dar, iki takım da arka arkaya ikinci gece çıkıyor ve son beş maçın ikisinde de 4 mağlubiyet almış durumda. Beklenen total points 228 ile lig ortalamasına yakın olduğundan tempolu ama dengeli bir senaryo öngörülüyor. Pelicans'ın maç başına 109 sayı ortalaması, Kings'in 103'ünün üzerinde; bu yüzden 2 sayılık beklenen fark ağırlıklı olarak New Orleans'ın hücum üstünlüğüne dayanıyor. Sürpriz ihtimali %44 olduğundan göz ardı edilmeyecek kadar yüksek; Kings'in %44'lük kazanma olasılığı, son 5 maçta yedikleri 114 sayıyı da düşünürsek son çeyreğe kadar sürebilecek bir maç için yeterli bir ihtimal.",
+        "fr": "Les Pelicans de La Nouvelle-Orléans affichent un avantage léger mais net dans ce match à l'extérieur, avec une probabilité de victoire de 56 %. L'écart reste toutefois serré, les deux équipes enchaînent leur deuxième match en deux soirs, et chacune a subi 4 défaites lors de ses 5 dernières rencontres. Avec un total de points attendu de 228, proche de la moyenne de la ligue, on prévoit un scénario rythmé mais équilibré. La moyenne de 109 points par match des Pelicans dépasse les 103 des Kings, de sorte que l'écart attendu de 2 points repose principalement sur la supériorité offensive de La Nouvelle-Orléans. La probabilité de surprise étant de 44 %, elle ne peut être ignorée : la probabilité de victoire des Kings, également de 44 %, reste suffisante pour un match qui pourrait se jouer jusqu'au dernier quart-temps, d'autant que les 114 points encaissés lors de leurs 5 derniers matchs sont à prendre en compte."
+      },
+      "gercek_sonuc": "2",
+      "skor": "105-113",
+      "toplam": 218,
+      "fark": -8,
+      "periyotlar": [
+        [
+          22,
+          30
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          28,
+          27
+        ],
+        [
+          34,
+          34
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
+      "ucretsiz": false
+    },
     {
       "mac_id": "31e81e4a50181633553a1cc4f91472de",
       "lig": "basketball_nba",
@@ -32,13 +86,30 @@
         "it": "Boston Celtics, Dallas Mavericks karşısında %56 olasılıkla hafif önde, ancak fark belirgin değil. Beklenen toplam sayı 220 ve lig ortalamasına yakın, yani sayılar dengeli bir maç beklentisi veriyor. Celtics'in arka arkaya ikinci gece oynaması ve son 4 deplasman maçında yalnızca 1 galibiyet alması dikkat çekici, ancak Mavericks'in son 4 maçta 4 galibiyeti de bu tabloyu dengeliyor. Sürpriz ihtimali %44 olduğundan düşük değil.",
         "pt": "O Boston Celtics tem uma probabilidade de 56% de estar levemente à frente contra o Dallas Mavericks, mas a diferença não é significativa. O total de pontos esperado é 220, próximo da média da liga, o que indica uma expectativa de jogo equilibrado. Chama a atenção que o Celtics esteja jogando pela segunda noite seguida e tenha vencido apenas 1 de seus últimos 4 jogos fora de casa, mas as 4 vitórias seguidas do Mavericks nos últimos 4 jogos equilibram esse quadro. A probabilidade de uma zebra é de 44%, o que não é baixa."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "101-125",
+      "toplam": 226,
+      "fark": -24,
+      "periyotlar": [
+        [
+          23,
+          26
+        ],
+        [
+          26,
+          33
+        ],
+        [
+          22,
+          36
+        ],
+        [
+          30,
+          30
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -71,13 +142,30 @@
         "it": "San Antonio Spurs, trasferta o no, è nettamente il favorito: la probabilità di vittoria è dell'84% e il margine atteso è di circa 14 punti, con la partita che dovrebbe avviarsi verso una vittoria comoda. Il totale punti atteso è di 228, un dato che indica un ritmo vicino alla media del campionato. Gli Spurs hanno segnato in media 115 punti nelle ultime 5 partite e, nonostante la seconda notte consecutiva di gioco, mostrano stabilità in attacco, elementi che sostengono questo scenario. Dal lato dei Milwaukee, colpisce l'assenza di Myles Turner, fermo per infortunio. La probabilità di una sorpresa, pari al 16%, è considerata bassa, ma va tenuta presente la possibilità che i Bucks, giocando in casa, riescano a tenere in partita il match.",
         "pt": "San Antonio Spurs, visitante, é o franco favorito: a probabilidade de vitória é de 84% e a diferença esperada é de cerca de 14 pontos, o que indica uma vitória tranquila. O total de pontos esperado é de 228, sinalizando um ritmo próximo à média da liga. A média de 115 pontos nos últimos 5 jogos e a consistência ofensiva da equipe, mesmo na segunda noite seguida de jogos, sustentam esse cenário. Do lado do Milwaukee, chama a atenção a ausência de Myles Turner por lesão. A probabilidade de surpresa, de 16%, é considerada baixa, mas vale lembrar que o Bucks, jogando em casa, pode manter a partida equilibrada."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "132-125",
+      "toplam": 257,
+      "fark": 7,
+      "periyotlar": [
+        [
+          43,
+          29
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          30,
+          23
+        ],
+        [
+          30,
+          43
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
       "ucretsiz": true
     },
     {
@@ -110,13 +198,30 @@
         "it": "OKC, 74% kazanma olasılığıyla maçın açık favorisi ve yaklaşık 9 sayılık farkla rahat bir galibiyete işaret ediyor. Son üç maçta deplasmanda galibiyet alamayan Thunder'ın karşılaşacağı bu maçta, beklenen total points 226 ile lig ortalamasına (224) yakın, dengeli tempolu bir maç akışı öngörülüyor. Brooklyn'in sakatlık listesindeki Moritz Wagner ve Nolan Traore ile OKC'nin Jaylin Williams, Aday Mara, Nikola Topic ve Jalen Williams'ın durumu bu tabloyu belirleyen önemli başlıklar. Sürpriz ihtimali 26% olup düşük değildir, ancak Brooklyn'in galibiyeti yine de olasılık dahilindedir.",
         "pt": "OKC, com 74% de probabilidade de vitória, é o claro favorito da partida e aponta para uma vitória tranquila, por cerca de 9 pontos de diferença. Neste confronto, em que o Thunder enfrenta o Brooklyn fora de casa após não vencer nas últimas três partidas, projeta-se um fluxo de jogo equilibrado, com ritmo parecido, e um total de pontos esperado de 226, próximo da média da liga (224). Os principais pontos que definem esse cenário são a situação no departamento médico do Brooklyn, com Moritz Wagner e Nolan Traore, e a de Jaylin Williams, Aday Mara, Nikola Topic e Jalen Williams, do OKC. A probabilidade de surpresa é de 26%, o que não é baixo, mas a vitória do Brooklyn continua dentro das possibilidades."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "101-109",
+      "toplam": 210,
+      "fark": -8,
+      "periyotlar": [
+        [
+          38,
+          26
+        ],
+        [
+          25,
+          23
+        ],
+        [
+          18,
+          37
+        ],
+        [
+          20,
+          23
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -149,13 +254,30 @@
         "it": "Gli Houston Rockets sono nettamente in vantaggio grazie al fattore campo: la probabilità di vittoria è del 68% e il margine atteso è di circa 8 punti. Il totale punti atteso è 222, quindi emerge uno scenario di partita equilibrata e ad alto ritmo, vicino alla media del campionato. Il fatto che i Lakers scendano in campo senza riposo dopo la partita precedente e che nelle ultime 4 gare abbiano segnato in media 104 punti a partita, a confronto con i 122 punti di media dei Rockets nelle ultime 4 gare, sostiene la squadra favorita. La probabilità di una sorpresa è del 32%, un'eventualità che non può essere ignorata.",
         "pt": "O Houston Rockets está claramente na frente com a vantagem de jogar em casa: probabilidade de vitória de 68% e diferença esperada de cerca de 8 pontos. O total de pontos esperado é 222, o que aponta para um jogo equilibrado e com ritmo próximo da média da liga. O fato de o Lakers entrar em quadra sem descanso após o jogo anterior e de ter marcado em média 104 pontos nos últimos 4 jogos, em comparação com a média de 122 pontos do Rockets nos últimos 4 jogos, reforça o lado favorito. A probabilidade de zebra é de 32%, o que é uma possibilidade que não pode ser ignorada."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "110-105",
+      "toplam": 215,
+      "fark": 5,
+      "periyotlar": [
+        [
+          26,
+          26
+        ],
+        [
+          25,
+          28
+        ],
+        [
+          27,
+          23
+        ],
+        [
+          32,
+          28
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -188,13 +310,30 @@
         "it": "Charlotte Hornets, %59 olasılıkla ev sahibi olarak hafif öne çıkıyor; yine de bu, dengeli bir karşılaşma. Beklenen total points 214, lig ortalamasının belirgin altında, yani daha temkinli ve az sayılı bir maç bekleniyor. Hornets'ın son 4 maçta yalnızca mağlubiyet alması ve iç sahadaki serisi, kesin bir üstünlük yerine yakın bir mücadeleyi işaret ediyor. Sayısal görünüm, son çeyreğe kadar sürebilecek sıkı bir senaryoya işaret ediyor. Wizards'ın %41'lik olasılığı, sürpriz ihtimalinin de göz ardı edilemeyeceğini gösteriyor.",
         "pt": "Charlotte Hornets, 59% de probabilidade, leva uma ligeira vantagem como time da casa; ainda assim, trata-se de um confronto equilibrado. O total de pontos esperado é 214, bem abaixo da média da liga, ou seja, espera-se um jogo mais cauteloso e com poucos pontos. A sequência do Hornets, com apenas derrotas nos últimos 4 jogos, e seu retrospecto em casa indicam uma disputa acirrada em vez de uma superioridade clara. O cenário numérico aponta para uma partida apertada, que pode seguir indefinida até o último quarto. A probabilidade de 41% do Wizards mostra que a possibilidade de uma surpresa não pode ser descartada."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "115-103",
+      "toplam": 218,
+      "fark": 12,
+      "periyotlar": [
+        [
+          35,
+          26
+        ],
+        [
+          29,
+          22
+        ],
+        [
+          27,
+          23
+        ],
+        [
+          24,
+          32
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -227,13 +366,30 @@
         "it": "I Detroit Pistons hanno una probabilità del 55% di essere leggermente in vantaggio; la partita appare equilibrata. Il totale punti atteso è 218, vicino alla media del campionato, e ci si può aspettare un incontro basato più sull'intensità difensiva che sul ritmo. La differenza tra la media di 122 punti di Denver nelle ultime 5 partite e quella di 103 di Detroit rende ancora più evidente il margine atteso di 2 punti a favore della squadra di casa. Entrambe le squadre giocano la seconda sera consecutiva, quindi è molto probabile una partita equilibrata fino all'ultimo quarto. La probabilità del 45% per Denver è un'ipotesi da non trascurare.",
         "pt": "O Detroit Pistons tem uma probabilidade de 55%, o que os coloca apenas levemente à frente; o confronto parece equilibrado. O total de pontos esperado é 218, próximo da média da liga, e pode-se esperar um jogo definido mais pela intensidade defensiva do que pelo ritmo. A diferença entre a média de 122 pontos do Denver nos últimos 5 jogos e a média de 103 do Detroit torna ainda mais evidente a vantagem esperada de 2 pontos do mandante. Como as duas equipes estão jogando a segunda noite seguida, é grande a chance de um jogo equilibrado até o último quarto. A probabilidade de 45% do Denver não deve ser ignorada."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "112-99",
+      "toplam": 211,
+      "fark": 13,
+      "periyotlar": [
+        [
+          29,
+          27
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          29,
+          26
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
