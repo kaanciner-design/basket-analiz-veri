@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-01T18:41:19Z",
+  "fetched_at_utc": "2026-12-01T23:17:18Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -565,7 +565,6 @@
         "sayi_ort": null
       }
     ],
-    "Boston Celtics": [],
     "Brooklyn Nets": [
       {
         "oyuncu": "Moritz Wagner",
@@ -610,6 +609,18 @@
     ],
     "Cleveland Cavaliers": [
       {
+        "oyuncu": "James Harden",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 19.1
+      },
+      {
+        "oyuncu": "Norchad Omier",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.3
+      },
+      {
         "oyuncu": "Nae'Qwan Tomlin",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -648,19 +659,26 @@
         "sayi_ort": null
       }
     ],
-    "Denver Nuggets": [],
-    "Detroit Pistons": [
+    "Denver Nuggets": [
       {
-        "oyuncu": "Jalen Duren",
+        "oyuncu": "Spencer Jones",
         "durum": "oynamayacak",
         "yildiz": false,
-        "sayi_ort": 13.0
-      },
+        "sayi_ort": 3.5
+      }
+    ],
+    "Detroit Pistons": [
       {
         "oyuncu": "Cade Cunningham",
         "durum": "oynamayacak",
         "yildiz": true,
         "sayi_ort": 24.2
+      },
+      {
+        "oyuncu": "Jalen Duren",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 13.0
       },
       {
         "oyuncu": "Ebuka Okorie",
@@ -701,14 +719,21 @@
         "sayi_ort": null
       }
     ],
-    "Houston Rockets": [],
-    "Indiana Pacers": [
+    "Houston Rockets": [
       {
-        "oyuncu": "Tyrese Haliburton",
+        "oyuncu": "Isaiah Crawford",
         "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 21.8
+        "yildiz": false,
+        "sayi_ort": 2.4
       },
+      {
+        "oyuncu": "Fred VanVleet",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 13.8
+      }
+    ],
+    "Indiana Pacers": [
       {
         "oyuncu": "Johnny Furphy",
         "durum": "oynamayacak",
@@ -723,6 +748,12 @@
       }
     ],
     "LA Clippers": [
+      {
+        "oyuncu": "Yanic Konan Niederhauser",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.2
+      },
       {
         "oyuncu": "Bradley Beal",
         "durum": "oynamayacak",
@@ -774,7 +805,6 @@
         "sayi_ort": null
       }
     ],
-    "Miami Heat": [],
     "Milwaukee Bucks": [
       {
         "oyuncu": "Kasparas Jakucionis",
@@ -825,16 +855,16 @@
     ],
     "New York Knicks": [
       {
-        "oyuncu": "Jordan Clarkson",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 4.9
-      },
-      {
         "oyuncu": "Josh Hart",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 7.1
+      },
+      {
+        "oyuncu": "Jordan Clarkson",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 4.9
       },
       {
         "oyuncu": "Andre Drummond",
@@ -942,6 +972,12 @@
       }
     ],
     "Portland Trail Blazers": [
+      {
+        "oyuncu": "Robert Williams III",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 6.5
+      },
       {
         "oyuncu": "Chris Youngblood",
         "durum": "oynamayacak",
