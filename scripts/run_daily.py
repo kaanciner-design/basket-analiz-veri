@@ -29,6 +29,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 
+import analiz_uclu
 import secim
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -1617,13 +1618,19 @@ def write_public(computed: list[dict], cfg: dict, slot: str) -> None:
         if item.get("secim"):
             item["secim"]["secildi"] = item["mac_id"] in chosen
     top = top_picks_public(top_ids, saved, load_final_scores())
+    try:
+        uclu = analysis_trio(matches, slot, cfg)
+    except Exception as e:
+        warn(f"analiz üçlüsü hesaplanamadı: {type(e).__name__}: {e}")
+        uclu = None
     league_avgs = {}
     for lg in cfg["leagues"]:
         a = league_avg_total(history, lg)
         if a:
             league_avgs[lg] = {"ortalama_toplam": round(a[0], 1), "mac": a[1]}
     write_json(PUBLIC_TODAY, {"guncelleme_utc": iso(NOW), "slot": slot, "mac_sayisi": len(matches),
-                              "maclar": matches, "en_guclu_3": top, "lig_ortalamalari": league_avgs})
+                              "maclar": matches, "en_guclu_3": top, "analiz_uclu": uclu,
+                              "lig_ortalamalari": league_avgs})
     log(f"public/bugun.json: {len(matches)} maç")
     HEALTH["sayilar"]["bugun_mac"] = len(matches)
 
@@ -1645,6 +1652,63 @@ def selection_candidates(matches: list[dict]) -> list[dict]:
     Başlamış ya da bitmiş maç asla seçilmez (seçim sonucu bilinmeden yapılmalı)."""
     horizon = NOW + timedelta(hours=SELECTION_WINDOW_H)
     return [m for m in matches if m["durum"] == "ok" and NOW < parse_time(m["baslama_utc"]) <= horizon]
+
+
+def trio_context(m: dict) -> list[str]:
+    """Analiz üçlüsü için kendi verimizden olgular: form, dinlenme, sakatlık (yıldız işaretli), seçim notu."""
+    lines = form_facts(m, current_forms())
+    for key, team in (("ev_sahibi", m["ev_sahibi"]), ("deplasman", m["deplasman"])):
+        inj = ((m.get("sakatlik") or {}).get(key) or []) + [
+            x for x in current_injuries(m["lig"]).get(team, []) if x["durum"] == "belirsiz"]
+        if inj:
+            lines.append(f"{team} sakatlık listesi: " + ", ".join(
+                f"{x['oyuncu']} ({x['durum']}{', sayı lideri' if x.get('yildiz') else ''})" for x in inj[:6]))
+    sel = m.get("secim") or {}
+    if sel.get("net_favori"):
+        lines.append("Favori çok belirgin (%85 ve üzeri).")
+    why = secim.reason_text_tr(m, sel) if sel.get("elenme") else None
+    if why:
+        lines.append(f"Seçim notumuz: {why}.")
+    return lines
+
+
+def analysis_trio(matches: list[dict], slot: str, cfg: dict) -> dict | None:
+    """Günün Analiz Üçlüsü: günün seçimiyle aynı anda (akşam, NBA kilidinden sonra) bir kez seçilir, değişmez.
+    Adaylar: kilitli, henüz başlamamış, önümüzdeki 24 saatte başlayacak maçlar."""
+    ac = cfg.get("analiz_uclu") or {}
+    store = read_json(analiz_uclu.STORE, {})
+    day = tonight()
+    if ac.get("acik") and OPENROUTER_API_KEY:
+        if day not in store and selection_due(slot) and ai_budget_ok(cfg):
+            rec = analiz_uclu.choose_day(day, selection_candidates(matches), trio_context, ac["model"],
+                                         OPENROUTER_API_KEY, log, today=NOW.astimezone(LOCAL_TZ).date().isoformat())
+            if rec:
+                store[day] = rec
+                HEALTH["sayilar"]["ai_maliyet_usd"] = round(HEALTH["sayilar"].get("ai_maliyet_usd", 0)
+                                                            + rec["maliyet_usd"], 5)
+                write_json(analiz_uclu.STORE, dict(sorted(store.items())))
+        # Gerekçe çevirileri (uygulama kullanıcının dilinde gösterir; çeviri yoksa gerekçeyi göstermez).
+        langs = [l for l in cfg["openrouter"].get("ceviri_dilleri", []) if l in TRANSLATION_LANGS]
+        changed = False
+        for d, rec in store.items():
+            if d < day:
+                continue
+            for item in rec["secimler"] + rec.get("elenenler", []):
+                field = "gerekce" if "gerekce" in item else "neden"
+                tr = item.setdefault(field + "_ceviri", {})
+                for lang in langs:
+                    if lang in tr or not ai_budget_ok(cfg):
+                        continue
+                    t = translate_ai(item[field], lang, cfg, item["mac_id"])
+                    if t:
+                        tr[lang] = t
+                        changed = True
+        if changed:
+            write_json(analiz_uclu.STORE, dict(sorted(store.items())))
+    if not store:
+        return None
+    yesterday = (date.fromisoformat(day) - timedelta(days=1)).isoformat()
+    return analiz_uclu.public(store, load_final_scores(), day, yesterday)
 
 
 def choose_free_picks(matches: list[dict], per_day: int, slot: str) -> set[str]:

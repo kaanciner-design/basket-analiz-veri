@@ -63,5 +63,10 @@
   },
   "premium": {
     "gunluk_ucretsiz_guclu": 1
+  },
+  "analiz_uclu": {
+    "acik": true,
+    "model": "google/gemini-2.5-flash-lite",
+    "_not": "Günün Analiz Üçlüsü: tercih olasılıkları bizim hesabımız, seçim ve gerekçe yapay zeka (scripts/analiz_uclu.py). Kaan: Gemini'nin en ucuz modeli."
   }
 }
