@@ -819,10 +819,17 @@ def ai_context(m: dict, history: list[dict], record: dict | None) -> list[str]:
         facts.append(f"Beklenen toplam sayı {s['toplam']:.0f}; {league} için arşivimizdeki {avg[1]} maçın ortalaması "
                      f"{avg[0]:.0f}, yani {tempo}.")
     for team, key in ((m["ev_sahibi"], "ev"), (m["deplasman"], "dep")):
-        out = [x for x in current_injuries(m["lig"]).get(team, []) if x["durum"] == "oynamayacak"]
+        inj = current_injuries(m["lig"]).get(team, [])
+        out = [x for x in inj if x["durum"] == "oynamayacak"]
         if out:
-            names = ", ".join(x["oyuncu"] for x in out[:4])
+            names = ", ".join(x["oyuncu"] + (f" (takımın sayı liderlerinden, maç başı {x['sayi_ort']:.1f} sayı)"
+                                             if x.get("yildiz") and x.get("sayi_ort") else "") for x in out[:4])
             facts.append(f"{display_name(team)} için sakatlık listesinde oynamayacak görünen oyuncular: {names}.")
+        unsure = [x for x in inj if x["durum"] in ("şüpheli", "belirsiz") and x.get("yildiz")]
+        if unsure:
+            names = ", ".join(x["oyuncu"] for x in unsure)
+            facts.append(f"{display_name(team)} için sakatlık listesinde takımın sayı liderlerinden {names} şüpheli; "
+                         "oynayıp oynamayacağı maç saatine yakın netleşecek.")
     spread = m.get("kaynak_sapma")
     if spread is not None and m.get("gecerli_kaynak_sayisi", 0) >= 5:
         if spread <= SPREAD_LOW:
@@ -840,6 +847,45 @@ def ai_context(m: dict, history: list[dict], record: dict | None) -> list[str]:
             facts.append(f"{scope} geçmiş tahminlerimiz {stats['toplam_tahmin']} maçta {_pct(stats['isabet_orani'])} "
                          f"isabet etti (olasılıklara göre beklenen {_pct(stats['beklenen_isabet'])}).")
     return facts
+
+
+# Yorum yalnız verilen olgulara dayanmalı: konu geçiyorsa olgularda karşılığı (iğnelerden biri) bulunmalı.
+# İğnesi boş konular (puan durumu, play-off, geçmiş sezon) hiç verilmediği için her zaman uydurma sayılır.
+CLAIM_TOPICS = (
+    (re.compile(r"sakat|eksik|forma giyem|oynamayacak|oynayamayacak|kadro|şüpheli", re.I), ("sakatlık listesinde",)),
+    (re.compile(r"dinlen|yorgun|üst üste|arka arkaya|back-to-back", re.I), ("dinlen", "arka arkaya", "üst üste")),
+    (re.compile(r"puan durum|sıralama|play-?off|play-?in|konferans|zirve|şampiyon|geçen sezon|kupa", re.I), ()),
+    (re.compile(r"\blider", re.I), ("sayı liderlerinden",)),
+    (re.compile(r"galibiyet serisi|mağlubiyet serisi|üst üste (?:galibiyet|mağlubiyet|kazan|kaybet)", re.I), ("maçında",)),
+)
+INJURY_WORDS = re.compile(r"sakat|eksik|forma giyem|oynayam|oynamayacak|şüpheli", re.I)
+NAME_TOKEN = re.compile(r"\b[A-ZÇĞİÖŞÜÁÉÍÓÚÑÃÕÂÊÔÄËÏČĆŠŽ][\wçğıöşüáéíóúñãõâêôäëïüčćšž\-]+")
+NAME_STOP = {"ancak", "bu", "ayrıca", "öte", "ev", "deplasman", "maç", "maçta", "her", "iki", "üstelik", "bununla",
+             "dolayısıyla", "yine", "buna", "özellikle", "rakip", "favori", "toplam", "kadroda", "kadrosunda",
+             "olasılık", "sonuç", "üç", "eksik", "eksikler", "önemli", "nba", "euroleague", "son", "sakatlık", "bu nedenle"}
+
+
+def _fold_tr(x: str) -> str:
+    return x.replace("İ", "i").replace("I", "ı").lower()
+
+
+def unsupported_claim(text: str, facts_text: str) -> str | None:
+    """Yorumda olgularda bulunmayan bir konu ya da isim varsa onu döndürür (yeniden yazdırılır)."""
+    for pattern, needles in CLAIM_TOPICS:
+        hit = pattern.search(text)
+        if hit and not any(n in facts_text for n in needles):
+            return hit.group(0)
+    ft = _fold_tr(facts_text)
+    for sentence in re.split(r"(?<=[.!?])\s+", text):
+        if not INJURY_WORDS.search(sentence):
+            continue
+        for tok in NAME_TOKEN.findall(sentence):
+            base = _fold_tr(re.split(r"['’]", tok)[0])
+            if len(base) < 3 or base in NAME_STOP:
+                continue
+            if base not in ft:
+                return tok
+    return None
 
 
 def ai_prompt(m: dict, facts: list[str]) -> str:
@@ -924,7 +970,9 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
     if not ai_budget_ok(cfg):
         return None
     oc = cfg["openrouter"]
-    messages = [{"role": "user", "content": ai_prompt(m, ai_context(m, history or [], record))}]
+    prompt = ai_prompt(m, ai_context(m, history or [], record))
+    facts_text = prompt.split("\n\nSen deneyimli")[0]  # talimatlar hariç: maç bilgisi + olgular
+    messages = [{"role": "user", "content": prompt}]
     for attempt in range(3):
         try:
             got = _openrouter(messages, cfg, oc["model"], oc["temperature"])
@@ -938,6 +986,16 @@ def ai_analysis(m: dict, cfg: dict, history: list[dict] | None = None, record: d
         normalized = re.sub(r"isabet oran", lambda x: "x" * len(x.group(0)), normalized, flags=re.IGNORECASE)
         banned = BANNED_WORDS.search(normalized) or BANNED_FOREIGN.search(normalized)
         truncated = finish not in (None, "stop") or not text.rstrip().endswith((".", "!", "?", "…"))
+        invented = unsupported_claim(text, facts_text) if text and not banned and not truncated else None
+        if invented:
+            log(f"{m['mac_id']}: AI metni verilmeyen bilgi içeriyor ('{invented}'), deneme {attempt + 1}")
+            messages = messages[:1] + [
+                {"role": "assistant", "content": text},
+                {"role": "user", "content": (
+                    f"Yanıtında verilmeyen bir bilgi var ('{invented}'). Sadece yukarıdaki bilgileri kullanarak "
+                    "aynı değerlendirmeyi yeniden yaz. Sadece yeni metni yaz.")},
+            ]
+            continue
         if not text or banned or truncated:
             reason = f"yasak kelime '{banned.group(0)}'" if banned else ("boş yanıt" if not text else "yarım yanıt")
             log(f"{m['mac_id']}: AI metni kurallara uymadı: {reason} (deneme {attempt + 1})")
@@ -1312,7 +1370,7 @@ def form_facts(m: dict, forms: dict[str, dict]) -> list[str]:
                              f"{v['maglubiyet']} mağlubiyet aldı.")
         r = (rest_info(m) or {}).get(key)
         if r and r["arka_arkaya"]:
-            facts.append(f"{name} bu maça arka arkaya ikinci gece çıkıyor (önceki maçından sonra dinlenme günü yok).")
+            facts.append(f"{name} bu maça arka arkaya ikinci gün çıkıyor (önceki maçından sonra dinlenme günü yok).")
         elif r and r["gun"] >= 3:
             facts.append(f"{name} önceki maçından bu yana {r['gun']} gün dinlendi.")
     return facts
