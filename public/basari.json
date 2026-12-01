@@ -1,10 +1,10 @@
 {
-  "guncelleme_utc": "2026-12-01T12:23:18Z",
+  "guncelleme_utc": "2026-12-01T18:41:18Z",
   "toplam_tahmin": 83,
   "tutan": 51,
   "isabet_orani": 0.6145,
   "beklenen_isabet": 0.6621,
-  "sonuc_bekleyen": 0,
+  "sonuc_bekleyen": 8,
   "lig_bazinda": {
     "basketball_euroleague": {
       "toplam_tahmin": 10,
@@ -18,7 +18,7 @@
       "tutan": 47,
       "isabet_orani": 0.6438,
       "beklenen_isabet": 0.6682,
-      "sonuc_bekleyen": 0
+      "sonuc_bekleyen": 8
     }
   },
   "guven_araligi_bazinda": {
@@ -27,21 +27,21 @@
       "tutan": 17,
       "isabet_orani": 0.5484,
       "beklenen_isabet": 0.5514,
-      "sonuc_bekleyen": 0
+      "sonuc_bekleyen": 3
     },
     "0.20-0.40": {
       "toplam_tahmin": 22,
       "tutan": 13,
       "isabet_orani": 0.5909,
       "beklenen_isabet": 0.6499,
-      "sonuc_bekleyen": 0
+      "sonuc_bekleyen": 4
     },
     "0.40+": {
       "toplam_tahmin": 30,
       "tutan": 21,
       "isabet_orani": 0.7,
       "beklenen_isabet": 0.7854,
-      "sonuc_bekleyen": 0
+      "sonuc_bekleyen": 1
     }
   },
   "lig_guven_bazinda": {
@@ -74,25 +74,55 @@
         "tutan": 16,
         "isabet_orani": 0.5926,
         "beklenen_isabet": 0.5556,
-        "sonuc_bekleyen": 0
+        "sonuc_bekleyen": 3
       },
       "0.20-0.40": {
         "toplam_tahmin": 18,
         "tutan": 11,
         "isabet_orani": 0.6111,
         "beklenen_isabet": 0.6493,
-        "sonuc_bekleyen": 0
+        "sonuc_bekleyen": 4
       },
       "0.40+": {
         "toplam_tahmin": 28,
         "tutan": 20,
         "isabet_orani": 0.7143,
         "beklenen_isabet": 0.789,
-        "sonuc_bekleyen": 0
+        "sonuc_bekleyen": 1
       }
     }
   },
   "aylik": {
+    "2026-12": {
+      "genel": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 8
+      },
+      "0-0.20": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 3
+      },
+      "0.20-0.40": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 4
+      },
+      "0.40+": {
+        "toplam_tahmin": 0,
+        "tutan": 0,
+        "isabet_orani": null,
+        "beklenen_isabet": null,
+        "sonuc_bekleyen": 1
+      }
+    },
     "2026-11": {
       "genel": {
         "toplam_tahmin": 83,

@@ -1,7 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-01T12:23:18Z",
-  "slot": "sabah",
-  "mac_sayisi": 8,
+  "guncelleme_utc": "2026-12-01T18:41:18Z",
+  "slot": "aksam",
+  "mac_sayisi": 10,
   "maclar": [
     {
       "mac_id": "968478b41b6e76e76d67c222a52b2506",
@@ -10,11 +10,21 @@
       "deplasman": "Indiana Pacers",
       "baslama_utc": "2026-12-02T00:10:00Z",
       "gece": "2026-12-01",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5883,
+        "2": 0.4117
+      },
+      "tahmin": "1",
+      "guven": 0.1766,
+      "sayi": {
+        "toplam": 238.5,
+        "toplam_kaynak": 18,
+        "fark": 3.5,
+        "fark_kaynak": 18,
+        "ev_sayi": 121,
+        "dep_sayi": 118
+      },
       "dinlenme": {
         "ev": {
           "gun": 2,
@@ -25,9 +35,16 @@
           "arka_arkaya": false
         }
       },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-01T18:45:00Z",
+      "ai_metin": "Cleveland Cavaliers, %59 kazanma olasılığıyla hafif favori görünüyor. Beklenen 238 sayılık toplam ve 4 sayılık fark, tempolu ve sayı bol bir maç senaryosuna işaret ediyor. Pacers'ın önemli oyuncusu Tyrese Haliburton'ın yokluğu, deplasmanda aldıkları son 3 mağlubiyetle birleşince sürpriz ihtimalini %41 seviyesinde tutuyor.",
+      "ai_metinler": {
+        "en": "Cleveland Cavaliers are slight favorites with a 59% probability of winning. The projected total points of 238 and a 4-point difference suggest a fast-paced, high-scoring game. The absence of key Pacers player Tyrese Haliburton, combined with their recent 3 road losses, keeps the probability of an upset at 41%.",
+        "es": "Los Cleveland Cavaliers parecen ser los ligeros favoritos con una probabilidad de ganar del 59%. El total de puntos esperado de 238 y una diferencia de 4 puntos sugieren un escenario de partido rápido y con muchos puntos. La ausencia del jugador clave de los Pacers, Tyrese Haliburton, combinada con sus últimas 3 derrotas fuera de casa, mantiene la probabilidad de una sorpresa en un 41%.",
+        "de": "Die Cleveland Cavaliers scheinen mit einer Gewinnwahrscheinlichkeit von 59% leichte Favoriten zu sein. Die erwartete Gesamtpunktzahl von 238 und eine Differenz von 4 Punkten deuten auf ein schnelles Spiel mit vielen Punkten hin. Das Fehlen des wichtigen Pacers-Spielers Tyrese Haliburton, kombiniert mit ihren letzten 3 Auswärtsniederlagen, hält die Überraschungswahrscheinlichkeit bei 41%.",
+        "fr": "Les Cleveland Cavaliers semblent être les légers favoris avec une probabilité de victoire de 59 %. Le total de points attendu de 238 et une différence de 4 points suggèrent un scénario de match rapide et riche en points. L'absence de Tyrese Haliburton, joueur clé des Pacers, combinée à leurs 3 dernières défaites à l'extérieur, maintient la probabilité d'une surprise à 41 %.",
+        "it": "I Cleveland Cavaliers appaiono leggermente favoriti con una probabilità di vittoria del 59%. Il totale di punti previsto di 238 e uno scarto di 4 punti suggeriscono uno scenario di partita ad alto ritmo e con molti punti. L'assenza del giocatore chiave dei Pacers, Tyrese Haliburton, unita alle loro ultime 3 sconfitte in trasferta, mantiene la probabilità di una sorpresa al 41%.",
+        "pt": "O Cleveland Cavaliers parece ser o leve favorito, com uma probabilidade de vitória de 59%. O total de pontos esperado de 238 e uma diferença de 4 pontos indicam um cenário de jogo rápido e com muitos pontos. A ausência do jogador chave dos Pacers, Tyrese Haliburton, combinada com suas últimas 3 derrotas fora de casa, mantém a probabilidade de uma surpresa em 41%."
+      },
+      "kilit_utc": "2026-12-01T18:41:20Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -197,8 +214,25 @@
           }
         ]
       },
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-01T08:11:18Z",
+        "son_utc": "2026-12-01T18:41:19Z",
+        "ilk": {
+          "1": 0.5795,
+          "2": 0.4205
+        },
+        "son": {
+          "1": 0.5883,
+          "2": 0.4117
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -208,11 +242,21 @@
       "deplasman": "Memphis Grizzlies",
       "baslama_utc": "2026-12-02T00:10:00Z",
       "gece": "2026-12-01",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6104,
+        "2": 0.3896
+      },
+      "tahmin": "1",
+      "guven": 0.2208,
+      "sayi": {
+        "toplam": 226.5,
+        "toplam_kaynak": 18,
+        "fark": 4.0,
+        "fark_kaynak": 16,
+        "ev_sayi": 115,
+        "dep_sayi": 111
+      },
       "dinlenme": {
         "ev": {
           "gun": 2,
@@ -223,9 +267,16 @@
           "arka_arkaya": false
         }
       },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-01T18:45:00Z",
+      "ai_metin": "Philadelphia 76ers, %61 kazanma olasılığıyla maça favori olarak çıkıyor. Yaklaşık 226 sayı beklenen maçta, favorinin 4 sayı farkla kazanması öngörülüyor, bu da tempolu bir mücadeleye işaret ediyor. 76ers'ın sayı liderlerinden Jaylen Brown'ın yokluğu, Memphis Grizzlies'in %39'luk sürpriz yapma şansını dengeli bir maç senaryosuna taşıyor.",
+      "ai_metinler": {
+        "en": "The Philadelphia 76ers are favored to win with a 61% probability. With an estimated total of 226 points expected, the favorite is projected to win by 4 points, indicating a fast-paced game. The absence of Jaylen Brown, one of the 76ers' leading scorers, brings the Memphis Grizzlies' 39% probability of an upset into play, leading to a more balanced game scenario.",
+        "es": "Los Philadelphia 76ers entran al partido como favoritos con una probabilidad de ganar del 61%. Se espera un total de aproximadamente 226 puntos en el partido, y se prevé que los favoritos ganen por 4 puntos, lo que indica un encuentro de ritmo rápido. La ausencia de Jaylen Brown, uno de los líderes anotadores de los 76ers, equilibra las posibilidades de sorpresa de los Memphis Grizzlies, que se sitúan en un 39%, llevando el escenario a un partido más igualado.",
+        "de": "Die Philadelphia 76ers gehen als Favorit ins Spiel mit einer Gewinnwahrscheinlichkeit von 61%. Bei einer erwarteten Gesamtpunktzahl von etwa 226 Punkten wird prognostiziert, dass der Favorit mit 4 Punkten Vorsprung gewinnt, was auf ein temporeiches Spiel hindeutet. Die Abwesenheit von Jaylen Brown, einem der Topscorer der 76ers, erhöht die Überraschungschance der Memphis Grizzlies auf 39% und führt zu einem ausgeglichenen Spielverlauf.",
+        "fr": "Les Philadelphia 76ers abordent le match en tant que favoris avec une probabilité de victoire de 61 %. Avec un total de points attendu d'environ 226, le favori devrait gagner par 4 points d'écart, ce qui suggère une rencontre rythmée. L'absence de Jaylen Brown, l'un des meilleurs marqueurs des 76ers, ramène les Memphis Grizzlies à une probabilité de 39 % de créer la surprise, équilibrant ainsi le scénario du match.",
+        "it": "I Philadelphia 76ers partono favoriti con una probabilità di vittoria del 61%. Ci si aspetta una partita con circa 226 punti totali, e si prevede che i favoriti vincano con un margine di 4 punti, il che suggerisce una partita ad alto ritmo. L'assenza di Jaylen Brown, uno dei leader di punti dei 76ers, porta la probabilità di una sorpresa da parte dei Memphis Grizzlies al 39%, spostando l'equilibrio verso uno scenario di partita più equilibrato.",
+        "pt": "Philadelphia 76ers entra na partida como favorito, com uma probabilidade de vitória de 61%. Espera-se que a partida tenha aproximadamente 226 pontos, com o favorito vencendo por 4 pontos, o que indica uma disputa acirrada. A ausência de Jaylen Brown, um dos líderes de pontuação dos 76ers, eleva a chance de surpresa do Memphis Grizzlies para 39%, levando a um cenário de jogo mais equilibrado."
+      },
+      "kilit_utc": "2026-12-01T18:41:21Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -428,8 +479,25 @@
           }
         ]
       },
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-01T08:11:18Z",
+        "son_utc": "2026-12-01T18:41:19Z",
+        "ilk": {
+          "1": 0.6519,
+          "2": 0.3481
+        },
+        "son": {
+          "1": 0.6104,
+          "2": 0.3896
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -439,11 +507,21 @@
       "deplasman": "Atlanta Hawks",
       "baslama_utc": "2026-12-02T00:40:00Z",
       "gece": "2026-12-01",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5955,
+        "2": 0.4045
+      },
+      "tahmin": "1",
+      "guven": 0.191,
+      "sayi": {
+        "toplam": 235.0,
+        "toplam_kaynak": 18,
+        "fark": 3.5,
+        "fark_kaynak": 16,
+        "ev_sayi": 119,
+        "dep_sayi": 116
+      },
       "dinlenme": {
         "ev": {
           "gun": 2,
@@ -454,9 +532,16 @@
           "arka_arkaya": false
         }
       },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-01T18:45:00Z",
+      "ai_metin": "Miami Heat, evinde hafif favori olsa da, Atlanta Hawks'ın son 4 maçlık galibiyet serisiyle dengeli bir mücadele bekleniyor. Yaklaşık 235 sayılık toplam ve 4 sayılık fark, tempolu ve yakın geçecek bir maça işaret ediyor. CJ McCollum gibi önemli eksiklere rağmen Hawks'ın sürpriz yapma ihtimali %40 seviyesinde.",
+      "ai_metinler": {
+        "en": "Miami Heat is a slight favorite at home, but a balanced game is expected with the Atlanta Hawks on a 4-game winning streak. A total of approximately 235 points and a 4-point difference suggest a fast-paced and close game. Despite significant absences like CJ McCollum, the Hawks have a 40% probability of causing an upset.",
+        "es": "Miami Heat es el ligero favorito en casa, pero se espera un partido igualado con Atlanta Hawks en una racha de 4 victorias consecutivas. Un total de puntos de aproximadamente 235 y una diferencia de 4 puntos sugieren un partido rápido y reñido. A pesar de ausencias importantes como CJ McCollum, la probabilidad de que los Hawks den la sorpresa es del 40%.",
+        "de": "Miami Heat ist zu Hause leichter Favorit, aber mit der Siegesserie von Atlanta Hawks von 4 Spielen wird ein ausgeglichenes Spiel erwartet. Eine Gesamtzahl von etwa 235 Punkten und ein Unterschied von 4 Punkten deuten auf ein schnelles und enges Spiel hin. Trotz wichtiger Ausfälle wie CJ McCollum liegt die Wahrscheinlichkeit für eine Überraschung der Hawks bei 40%.",
+        "fr": "Bien que le Miami Heat soit légèrement favori à domicile, une rencontre équilibrée est attendue avec la série de 4 victoires consécutives des Atlanta Hawks. Un total d'environ 235 points et un écart de 4 points suggèrent un match au rythme soutenu et serré. Malgré des absences notables comme celle de CJ McCollum, la probabilité que les Hawks créent la surprise est de 40 %.",
+        "it": "I Miami Heat sono leggermente favoriti in casa, ma ci si aspetta una partita equilibrata con gli Atlanta Hawks reduci da una serie di 4 vittorie consecutive. Un totale di circa 235 punti e uno scarto di 4 punti suggeriscono una partita veloce e combattuta. Nonostante assenze importanti come CJ McCollum, la probabilità che gli Hawks sorprendano è del 40%.",
+        "pt": "O Miami Heat é o leve favorito em casa, mas uma partida equilibrada é esperada, com o Atlanta Hawks vindo de uma sequência de 4 vitórias. Um total de aproximadamente 235 pontos e uma diferença de 4 pontos indicam um jogo rápido e disputado. Apesar de desfalques importantes como CJ McCollum, a probabilidade de os Hawks surpreenderem é de 40%."
+      },
+      "kilit_utc": "2026-12-01T18:41:22Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -616,8 +701,25 @@
           }
         ]
       },
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-01T08:11:18Z",
+        "son_utc": "2026-12-01T18:41:19Z",
+        "ilk": {
+          "1": 0.5509,
+          "2": 0.4491
+        },
+        "son": {
+          "1": 0.5955,
+          "2": 0.4045
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -627,11 +729,21 @@
       "deplasman": "New York Knicks",
       "baslama_utc": "2026-12-02T01:10:00Z",
       "gece": "2026-12-01",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.2747,
+        "2": 0.7253
+      },
+      "tahmin": "2",
+      "guven": 0.4506,
+      "sayi": {
+        "toplam": 221.5,
+        "toplam_kaynak": 18,
+        "fark": -8.0,
+        "fark_kaynak": 18,
+        "ev_sayi": 107,
+        "dep_sayi": 115
+      },
       "dinlenme": {
         "ev": {
           "gun": 3,
@@ -642,9 +754,16 @@
           "arka_arkaya": false
         }
       },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-01T18:45:00Z",
+      "ai_metin": "New York Knicks, %73'lük kazanma olasılığıyla deplasmanda net favori görünüyor. Beklenen 222 toplam sayı ve 8 sayı farkı, Knicks'in maçı kontrol edeceği tempolu bir mücadeleye işaret ediyor. Bulls'un sayı liderlerinden Norman Powell ve Caleb Wilson'ın yokluğu, bu senaryoyu güçlendiriyor. Bulls'un kazanma ihtimali %27 seviyesinde, bu da orta düzeyde bir sürpriz beklentisi yaratıyor.",
+      "ai_metinler": {
+        "en": "The New York Knicks are clear favorites on the road with a 73% probability of winning. The projected 222 total points and an 8-point difference suggest a fast-paced game where the Knicks will control the action. The absence of key Bulls scorers Norman Powell and Caleb Wilson further supports this scenario. The Bulls have a 27% probability of winning, indicating a moderate upset potential.",
+        "es": "Los New York Knicks se perfilan como claros favoritos fuera de casa, con una probabilidad de victoria del 73%. Se esperan 222 puntos en total y una diferencia de 8 puntos, lo que sugiere un partido de ritmo rápido donde los Knicks controlarán el encuentro. La ausencia de los máximos anotadores de los Bulls, Norman Powell y Caleb Wilson, refuerza este escenario. La probabilidad de que los Bulls ganen es del 27%, lo que indica una expectativa de sorpresa moderada.",
+        "de": "Die New York Knicks sind mit einer Gewinnwahrscheinlichkeit von 73% der klare Favorit in diesem Auswärtsspiel. Die erwarteten 222 Gesamtpunkte und ein Vorsprung von 8 Punkten deuten auf ein temporeiches Spiel hin, bei dem die Knicks die Kontrolle behalten werden. Das Fehlen der Topscorer der Bulls, Norman Powell und Caleb Wilson, stärkt dieses Szenario. Die Gewinnwahrscheinlichkeit der Bulls liegt bei 27%, was auf eine mittelschwere Überraschung hindeutet.",
+        "fr": "Les New York Knicks apparaissent comme les grands favoris à l'extérieur, avec une probabilité de victoire de 73 %. Les 222 points totaux attendus et une différence de 8 points suggèrent un match au rythme soutenu où les Knicks contrôleront la rencontre. L'absence de Norman Powell et Caleb Wilson, deux des meilleurs marqueurs des Bulls, renforce ce scénario. La probabilité de victoire des Bulls est de 27 %, ce qui laisse présager une surprise d'ampleur moyenne.",
+        "it": "I New York Knicks sembrano i chiari favoriti in trasferta, con una probabilità di vittoria del 73%. I 222 punti totali previsti e uno scarto di 8 punti suggeriscono una partita ad alto ritmo in cui i Knicks controlleranno il gioco. L'assenza di Norman Powell e Caleb Wilson, tra i leader di punti dei Bulls, rafforza questo scenario. La probabilità di vittoria dei Bulls è del 27%, il che indica una probabilità moderata di una sorpresa.",
+        "pt": "O New York Knicks parece ser o claro favorito fora de casa, com uma probabilidade de vitória de 73%. A expectativa de 222 pontos totais e uma diferença de 8 pontos sugerem uma partida movimentada onde os Knicks controlarão o jogo. A ausência de jogadores importantes para os Bulls, como Norman Powell e Caleb Wilson, reforça esse cenário. A probabilidade de vitória dos Bulls é de 27%, o que indica uma expectativa de surpresa moderada."
+      },
+      "kilit_utc": "2026-12-01T18:41:23Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -804,6 +923,18 @@
         ],
         "deplasman": [
           {
+            "oyuncu": "Jordan Clarkson",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 4.9
+          },
+          {
+            "oyuncu": "Josh Hart",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 7.1
+          },
+          {
             "oyuncu": "Andre Drummond",
             "durum": "oynamayacak",
             "yildiz": false,
@@ -811,9 +942,26 @@
           }
         ]
       },
-      "secim": null,
-      "hareket": null,
-      "ucretsiz": false
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": true
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-01T08:11:18Z",
+        "son_utc": "2026-12-01T18:41:19Z",
+        "ilk": {
+          "1": 0.2664,
+          "2": 0.7336
+        },
+        "son": {
+          "1": 0.2747,
+          "2": 0.7253
+        }
+      },
+      "ucretsiz": true
     },
     {
       "mac_id": "53f52d3ce935c2d20ea97b9fa1ee197d",
@@ -822,11 +970,21 @@
       "deplasman": "Toronto Raptors",
       "baslama_utc": "2026-12-02T01:40:00Z",
       "gece": "2026-12-01",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6579,
+        "2": 0.3421
+      },
+      "tahmin": "1",
+      "guven": 0.3158,
+      "sayi": {
+        "toplam": 213.5,
+        "toplam_kaynak": 18,
+        "fark": 6.0,
+        "fark_kaynak": 16,
+        "ev_sayi": 110,
+        "dep_sayi": 104
+      },
       "dinlenme": {
         "ev": {
           "gun": 1,
@@ -837,9 +995,16 @@
           "arka_arkaya": false
         }
       },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-01T18:45:00Z",
+      "ai_metin": "Houston Rockets, %66 kazanma olasılığıyla evinde favori. Yaklaşık 6 sayı fark ve 214 toplam sayıyla, maçın favorinin kontrolünde ancak çok yüksek skorlu olmayacağını söyleyebiliriz. Toronto Raptors'ın sayı liderlerinden RJ Barrett'ın yokluğu sürpriz ihtimalini orta seviyede tutuyor.",
+      "ai_metinler": {
+        "en": "Houston Rockets are favored at home with a 66% probability of winning. With an approximate 6-point difference and 214 total points, we can say the game is likely to be controlled by the favorite but not be very high-scoring. The continued absence of Toronto Raptors' leading scorer, RJ Barrett, keeps the probability of an upset at a moderate level.",
+        "es": "Houston Rockets es el favorito en casa con una probabilidad de ganar del 66%. Con una diferencia de aproximadamente 6 puntos y un total de 214 puntos, podemos decir que el partido estará controlado por el favorito, pero no será de muy alta puntuación. La ausencia del líder anotador de los Toronto Raptors, RJ Barrett, mantiene la probabilidad de una sorpresa en un nivel moderado.",
+        "de": "Die Houston Rockets sind mit einer Gewinnwahrscheinlichkeit von 66% zu Hause der Favorit. Mit einem erwarteten Vorsprung von etwa 6 Punkten und insgesamt 214 Punkten können wir sagen, dass das Spiel vom Favoriten dominiert wird, aber nicht sehr punktreich sein wird. Das Fehlen von RJ Barrett, einem der Topscorer der Toronto Raptors, hält die Überraschungschance auf einem mittleren Niveau.",
+        "fr": "Les Houston Rockets sont favoris à domicile avec une probabilité de victoire de 66 %. Avec un écart d'environ 6 points et un total de 214 points, on peut dire que le match sera contrôlé par le favori, mais qu'il ne sera pas très spectaculaire en termes de score. L'absence de RJ Barrett, l'un des meilleurs marqueurs des Toronto Raptors, maintient une probabilité de surprise de niveau moyen.",
+        "it": "Houston Rockets, con una probabilità di vittoria del 66%, è favorita in casa. Con un margine di circa 6 punti e un totale di 214 punti, possiamo dire che la partita sarà controllata dalla favorita ma non sarà ad altissimo punteggio. L'assenza di RJ Barrett, uno dei leader realizzativi dei Toronto Raptors, mantiene a livello medio la probabilità di una sorpresa.",
+        "pt": "Houston Rockets é o favorito em casa, com 66% de probabilidade de vitória. Com uma diferença de aproximadamente 6 pontos e um total de 214 pontos, podemos dizer que a partida é controlada pelo favorito, mas não será de pontuação muito alta. A ausência de RJ Barrett, um dos líderes em pontuação do Toronto Raptors, mantém a probabilidade de surpresa em um nível moderado."
+      },
+      "kilit_utc": "2026-12-01T18:41:23Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -990,8 +1155,30 @@
           }
         ]
       },
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [
+          {
+            "kod": "yorgunluk_riski",
+            "takim": "ev_sahibi"
+          }
+        ],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-01T08:11:18Z",
+        "son_utc": "2026-12-01T18:41:19Z",
+        "ilk": {
+          "1": 0.6734,
+          "2": 0.3266
+        },
+        "son": {
+          "1": 0.6579,
+          "2": 0.3421
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -1001,11 +1188,21 @@
       "deplasman": "Los Angeles Clippers",
       "baslama_utc": "2026-12-02T02:10:00Z",
       "gece": "2026-12-01",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6862,
+        "2": 0.3138
+      },
+      "tahmin": "1",
+      "guven": 0.3724,
+      "sayi": {
+        "toplam": 222.5,
+        "toplam_kaynak": 18,
+        "fark": 6.5,
+        "fark_kaynak": 16,
+        "ev_sayi": 114,
+        "dep_sayi": 108
+      },
       "dinlenme": {
         "ev": {
           "gun": 2,
@@ -1016,9 +1213,16 @@
           "arka_arkaya": false
         }
       },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-01T18:45:00Z",
+      "ai_metin": "Phoenix Suns, %69 kazanma olasılığıyla evinde favori görünüyor. Yaklaşık 222 sayılık beklenen toplam ve 6 sayılık fark, tempolu bir maç yerine favorinin kontrolünde bir mücadeleye işaret ediyor. Clippers'ın son 5 maçındaki 5 mağlubiyeti ve deplasmanlardaki kötü gidişatı göz önüne alındığında, %31'lik sürpriz ihtimali orta düzeyde bir olasılık olarak değerlendirilebilir.",
+      "ai_metinler": {
+        "en": "Phoenix Suns are favored at home with a 69% probability of winning. The projected total points of approximately 222 and a 6-point difference suggest a game controlled by the favorite rather than a fast-paced matchup. Considering the Clippers' 5 losses in their last 5 games and their poor road performance, the 31% probability of an upset can be considered a moderate likelihood.",
+        "es": "Los Phoenix Suns son los favoritos en casa con una probabilidad de ganar del 69%. El total de puntos esperado de aproximadamente 222 y una diferencia de 6 puntos sugieren un partido controlado por el favorito en lugar de un encuentro de ritmo rápido. Dada la racha de 5 derrotas de los Clippers en sus últimos 5 partidos y su mal desempeño como visitantes, la probabilidad de una sorpresa del 31% puede considerarse moderada.",
+        "de": "Die Phoenix Suns sind zu Hause mit einer Gewinnwahrscheinlichkeit von 69% der Favorit. Die erwartete Gesamtpunktzahl von etwa 222 Punkten und eine Differenz von 6 Punkten deuten auf ein Spiel hin, das vom Favoriten kontrolliert wird, anstatt auf ein schnelles Spiel. Angesichts der 5 Niederlagen der Clippers in ihren letzten 5 Spielen und ihrer schlechten Auswärtsbilanz kann die Überraschungswahrscheinlichkeit von 31% als moderate Möglichkeit betrachtet werden.",
+        "fr": "Les Phoenix Suns semblent être les favoris à domicile avec une probabilité de victoire de 69 %. Le total de points attendu d'environ 222 et une différence de 6 points suggèrent un match contrôlé par le favori plutôt qu'un match au rythme effréné. Compte tenu des 5 défaites des Clippers lors de leurs 5 derniers matchs et de leur mauvaise forme à l'extérieur, la probabilité d'une surprise de 31 % peut être considérée comme une probabilité modérée.",
+        "it": "I Phoenix Suns sembrano i favoriti in casa, con una probabilità di vittoria del 69%. Il totale punti atteso di circa 222 e uno scarto di 6 punti suggeriscono una partita controllata dai favoriti piuttosto che un match ad alto ritmo. Considerando le 5 sconfitte nelle ultime 5 partite dei Clippers e il loro rendimento negativo in trasferta, la probabilità di una sorpresa del 31% può essere considerata moderata.",
+        "pt": "O Phoenix Suns parece ser o favorito jogando em casa, com uma probabilidade de vitória de 69%. O total de pontos esperado de aproximadamente 222 e uma diferença de 6 pontos sugerem uma partida controlada pelo favorito, em vez de um jogo de ritmo acelerado. Considerando as 5 derrotas dos Clippers nos últimos 5 jogos e seu desempenho ruim fora de casa, a probabilidade de uma surpresa de 31% pode ser considerada uma probabilidade moderada."
+      },
+      "kilit_utc": "2026-12-01T18:41:25Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1172,7 +1376,13 @@
         ],
         "deplasman": []
       },
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -1183,11 +1393,21 @@
       "deplasman": "Utah Jazz",
       "baslama_utc": "2026-12-02T03:10:00Z",
       "gece": "2026-12-01",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6188,
+        "2": 0.3812
+      },
+      "tahmin": "1",
+      "guven": 0.2376,
+      "sayi": {
+        "toplam": 215.5,
+        "toplam_kaynak": 18,
+        "fark": 4.0,
+        "fark_kaynak": 16,
+        "ev_sayi": 110,
+        "dep_sayi": 106
+      },
       "dinlenme": {
         "ev": {
           "gun": 2,
@@ -1198,9 +1418,16 @@
           "arka_arkaya": false
         }
       },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-01T18:45:00Z",
+      "ai_metin": "Golden State Warriors, Utah Jazz karşısında %62 galibiyet olasılığıyla ev sahibi favori olarak öne çıkıyor. Yaklaşık 216 sayılık beklenen toplam ve 4 sayılık fark, tempolu ama yakın geçebilecek bir mücadeleye işaret ediyor. Curry ve Markkanen gibi önemli eksiklikler, maçın gidişatını etkileyebilir. Jazz'ın %38'lik sürpriz kazanma ihtimali, maçın dengeli olabileceğini gösteriyor.",
+      "ai_metinler": {
+        "en": "Golden State Warriors are the home favorites with a 62% probability of winning against the Utah Jazz. An expected total of approximately 216 points and a 4-point difference suggest a fast-paced but potentially close game. Significant absences like Curry and Markkanen could impact the game's flow. The Jazz's 38% probability of an upset indicates the game could be balanced.",
+        "es": "Los Golden State Warriors son los favoritos en casa contra los Utah Jazz, con una probabilidad de victoria del 62%. Se espera un total de puntos de aproximadamente 216 y una diferencia de 4 puntos, lo que sugiere un partido de ritmo rápido pero reñido. Ausencias importantes como las de Curry y Markkanen podrían afectar el desarrollo del partido. La probabilidad de que los Jazz den la sorpresa y ganen es del 38%, lo que indica que el partido podría estar equilibrado.",
+        "de": "Die Golden State Warriors sind mit einer Gewinnwahrscheinlichkeit von 62% der Favorit im Heimspiel gegen die Utah Jazz. Eine erwartete Gesamtpunktzahl von etwa 216 Punkten und ein Unterschied von 4 Punkten deuten auf ein schnelles, aber enges Spiel hin. Wichtige Ausfälle wie Curry und Markkanen könnten den Spielverlauf beeinflussen. Die Überraschungschance der Jazz, mit 38% zu gewinnen, deutet darauf hin, dass das Spiel ausgeglichen sein könnte.",
+        "fr": "Les Golden State Warriors sont les favoris à domicile avec une probabilité de victoire de 62 % contre le Utah Jazz. Le total de points attendu d'environ 216 et une différence de 4 points suggèrent un match au rythme soutenu mais potentiellement serré. Des absences notables comme celles de Curry et Markkanen pourraient influencer le déroulement du match. La probabilité de surprise pour le Jazz, s'élevant à 38 %, indique que le match pourrait être équilibré.",
+        "it": "I Golden State Warriors sono i favoriti in casa contro gli Utah Jazz, con una probabilità di vittoria del 62%. Un totale di circa 216 punti e uno scarto di 4 punti suggeriscono una partita intensa ma potenzialmente equilibrata. Assenze significative come quelle di Curry e Markkanen potrebbero influenzare l'andamento della partita. La probabilità del 38% che i Jazz vincano a sorpresa indica che la partita potrebbe essere combattuta.",
+        "pt": "Golden State Warriors, Utah Jazz contra eles, com uma probabilidade de vitória de 62%, é o favorito em casa. Um total de pontos esperado de aproximadamente 216 e uma diferença de 4 pontos indicam uma partida de ritmo acelerado, mas que pode ser disputada. Ausências importantes como Curry e Markkanen podem influenciar o andamento do jogo. A probabilidade de surpresa do Jazz em vencer é de 38%, sugerindo que a partida pode ser equilibrada."
+      },
+      "kilit_utc": "2026-12-01T18:41:25Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1382,8 +1609,25 @@
           }
         ]
       },
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-01T08:11:18Z",
+        "son_utc": "2026-12-01T18:41:19Z",
+        "ilk": {
+          "1": 0.6034,
+          "2": 0.3966
+        },
+        "son": {
+          "1": 0.6188,
+          "2": 0.3812
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -1393,11 +1637,21 @@
       "deplasman": "Minnesota Timberwolves",
       "baslama_utc": "2026-12-02T04:10:00Z",
       "gece": "2026-12-01",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5549,
+        "2": 0.4451
+      },
+      "tahmin": "1",
+      "guven": 0.1098,
+      "sayi": {
+        "toplam": 216.5,
+        "toplam_kaynak": 18,
+        "fark": 2.5,
+        "fark_kaynak": 16,
+        "ev_sayi": 110,
+        "dep_sayi": 107
+      },
       "dinlenme": {
         "ev": {
           "gun": 2,
@@ -1410,7 +1664,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-01T18:45:00Z",
+      "kilit_utc": "2026-12-01T18:41:27Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1613,6 +1867,205 @@
           }
         ]
       },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-01T08:11:18Z",
+        "son_utc": "2026-12-01T18:41:19Z",
+        "ilk": {
+          "1": 0.5712,
+          "2": 0.4288
+        },
+        "son": {
+          "1": 0.5549,
+          "2": 0.4451
+        }
+      },
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "120fc94554e50c8a69e40fc70338d29d",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Anadolu Efes",
+      "deplasman": "Valencia",
+      "baslama_utc": "2026-12-03T17:30:00Z",
+      "gece": "2026-12-03",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-03T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-25",
+              "lig": "basketball_euroleague",
+              "rakip": "Baskonia",
+              "ic_saha": false,
+              "atilan": 81,
+              "yenilen": 86,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 81.0,
+            "yenilen_ort": 86.0
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 81.0,
+            "yenilen_ort": 86.0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Panathinaikos",
+              "ic_saha": true,
+              "atilan": 83,
+              "yenilen": 86,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 83.0,
+            "yenilen_ort": 86.0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 83.0,
+            "yenilen_ort": 86.0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          }
+        }
+      },
+      "sakatlik": null,
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "00b8c7596dd7b18c072df1738fde833d",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Kızılyıldız",
+      "baslama_utc": "2026-12-03T17:45:00Z",
+      "gece": "2026-12-03",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-03T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Barcelona",
+              "ic_saha": false,
+              "atilan": 83,
+              "yenilen": 77,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 1,
+            "maglubiyet": 0,
+            "atilan_ort": 83.0,
+            "yenilen_ort": 77.0
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 1,
+            "maglubiyet": 0,
+            "atilan_ort": 83.0,
+            "yenilen_ort": 77.0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Virtus Bologna",
+              "ic_saha": true,
+              "atilan": 84,
+              "yenilen": 108,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 84.0,
+            "yenilen_ort": 108.0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 84.0,
+            "yenilen_ort": 108.0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          }
+        }
+      },
+      "sakatlik": null,
       "secim": null,
       "hareket": null,
       "ucretsiz": false
@@ -1674,7 +2127,7 @@
   "lig_ortalamalari": {
     "basketball_nba": {
       "ortalama_toplam": 224.2,
-      "mac": 73
+      "mac": 81
     }
   }
 }
