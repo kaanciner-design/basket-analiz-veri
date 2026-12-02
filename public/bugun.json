@@ -1,7 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-02T15:18:50Z",
+  "guncelleme_utc": "2026-12-02T18:18:56Z",
   "slot": "aksam",
-  "mac_sayisi": 18,
+  "mac_sayisi": 20,
   "maclar": [
     {
       "mac_id": "553f927b33101f213f02080af0b0aa8f",
@@ -189,6 +189,12 @@
       },
       "sakatlik": {
         "ev_sahibi": [
+          {
+            "oyuncu": "Joel Embiid",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 20.0
+          },
           {
             "oyuncu": "Dean Wade",
             "durum": "oynamayacak",
@@ -425,16 +431,16 @@
       "sakatlik": {
         "ev_sahibi": [
           {
-            "oyuncu": "Jalen Duren",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 13.0
-          },
-          {
             "oyuncu": "Cade Cunningham",
             "durum": "oynamayacak",
             "yildiz": true,
             "sayi_ort": 24.2
+          },
+          {
+            "oyuncu": "Jalen Duren",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 13.0
           },
           {
             "oyuncu": "Ebuka Okorie",
@@ -933,16 +939,16 @@
         ],
         "deplasman": [
           {
-            "oyuncu": "Tyrese Haliburton",
-            "durum": "oynamayacak",
-            "yildiz": true,
-            "sayi_ort": 21.8
-          },
-          {
             "oyuncu": "Johnny Furphy",
             "durum": "oynamayacak",
             "yildiz": false,
             "sayi_ort": null
+          },
+          {
+            "oyuncu": "Tyrese Haliburton",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 21.8
           },
           {
             "oyuncu": "Ben Sheppard",
@@ -1875,12 +1881,6 @@
       },
       "sakatlik": {
         "ev_sahibi": [
-          {
-            "oyuncu": "Kasparas Jakucionis",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 8.2
-          },
           {
             "oyuncu": "Myles Turner",
             "durum": "oynamayacak",
@@ -3261,6 +3261,188 @@
             "maglubiyet": 0,
             "atilan_ort": 87.0,
             "yenilen_ort": 79.0
+          }
+        }
+      },
+      "sakatlik": null,
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "019d35864041ace9e783a4c6afa43b22",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Panathinaikos",
+      "baslama_utc": "2026-12-04T17:00:00Z",
+      "gece": "2026-12-04",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-04T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Paris",
+              "ic_saha": true,
+              "atilan": 76,
+              "yenilen": 88,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 76.0,
+            "yenilen_ort": 88.0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 76.0,
+            "yenilen_ort": 88.0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Valencia",
+              "ic_saha": false,
+              "atilan": 86,
+              "yenilen": 83,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 1,
+            "maglubiyet": 0,
+            "atilan_ort": 86.0,
+            "yenilen_ort": 83.0
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 1,
+            "maglubiyet": 0,
+            "atilan_ort": 86.0,
+            "yenilen_ort": 83.0
+          }
+        }
+      },
+      "sakatlik": null,
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "0a61deda5ba5cf557f9e60fcb2241c6c",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Žalgiris",
+      "deplasman": "Dubai",
+      "baslama_utc": "2026-12-04T18:00:00Z",
+      "gece": "2026-12-04",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-04T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-25",
+              "lig": "basketball_euroleague",
+              "rakip": "Real Madrid",
+              "ic_saha": false,
+              "atilan": 93,
+              "yenilen": 108,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 93.0,
+            "yenilen_ort": 108.0
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 93.0,
+            "yenilen_ort": 108.0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-25",
+              "lig": "basketball_euroleague",
+              "rakip": "Partizan",
+              "ic_saha": true,
+              "atilan": 71,
+              "yenilen": 84,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 71.0,
+            "yenilen_ort": 84.0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 71.0,
+            "yenilen_ort": 84.0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
           }
         }
       },
