@@ -1,7 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-02T18:19:47Z",
+  "guncelleme_utc": "2026-12-02T23:17:16Z",
   "slot": "aksam",
-  "mac_sayisi": 20,
+  "mac_sayisi": 21,
   "maclar": [
     {
       "mac_id": "553f927b33101f213f02080af0b0aa8f",
@@ -189,6 +189,12 @@
       },
       "sakatlik": {
         "ev_sahibi": [
+          {
+            "oyuncu": "LeBron James",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 17.4
+          },
           {
             "oyuncu": "Dominick Barlow",
             "durum": "oynamayacak",
@@ -913,12 +919,6 @@
       "sakatlik": {
         "ev_sahibi": [
           {
-            "oyuncu": "Jock Landale",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 6.8
-          },
-          {
             "oyuncu": "Asa Newell",
             "durum": "oynamayacak",
             "yildiz": false,
@@ -945,16 +945,22 @@
         ],
         "deplasman": [
           {
-            "oyuncu": "Johnny Furphy",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": null
-          },
-          {
             "oyuncu": "Tyrese Haliburton",
             "durum": "oynamayacak",
             "yildiz": true,
             "sayi_ort": 21.8
+          },
+          {
+            "oyuncu": "T.J. McConnell",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 7.1
+          },
+          {
+            "oyuncu": "Johnny Furphy",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
           },
           {
             "oyuncu": "Ben Sheppard",
@@ -1690,6 +1696,18 @@
       "sakatlik": {
         "ev_sahibi": [
           {
+            "oyuncu": "Bennedict Mathurin",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 5.1
+          },
+          {
+            "oyuncu": "Herbert Jones",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 6.4
+          },
+          {
             "oyuncu": "Dejounte Murray",
             "durum": "oynamayacak",
             "yildiz": false,
@@ -1895,6 +1913,12 @@
       "sakatlik": {
         "ev_sahibi": [
           {
+            "oyuncu": "Kasparas Jakucionis",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 8.2
+          },
+          {
             "oyuncu": "Myles Turner",
             "durum": "oynamayacak",
             "yildiz": false,
@@ -1902,6 +1926,12 @@
           }
         ],
         "deplasman": [
+          {
+            "oyuncu": "Jordan Clarkson",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 4.9
+          },
           {
             "oyuncu": "Andre Drummond",
             "durum": "oynamayacak",
@@ -2142,6 +2172,18 @@
           }
         ],
         "deplasman": [
+          {
+            "oyuncu": "Collin Murray-Boyles",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 10.2
+          },
+          {
+            "oyuncu": "Immanuel Quickley",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 17.9
+          },
           {
             "oyuncu": "Kawhi Leonard",
             "durum": "oynamayacak",
@@ -3449,6 +3491,97 @@
             "maglubiyet": 1,
             "atilan_ort": 71.0,
             "yenilen_ort": 84.0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          }
+        }
+      },
+      "sakatlik": null,
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "c806ad81afcad6c844a1b6f9e3da693d",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Olympiakos",
+      "deplasman": "ASVEL",
+      "baslama_utc": "2026-12-04T19:15:00Z",
+      "gece": "2026-12-04",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-04T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-25",
+              "lig": "basketball_euroleague",
+              "rakip": "Hapoel Tel Aviv",
+              "ic_saha": true,
+              "atilan": 104,
+              "yenilen": 79,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 1,
+            "maglubiyet": 0,
+            "atilan_ort": 104.0,
+            "yenilen_ort": 79.0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 1,
+            "maglubiyet": 0,
+            "atilan_ort": 104.0,
+            "yenilen_ort": 79.0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Olimpia Milano",
+              "ic_saha": true,
+              "atilan": 91,
+              "yenilen": 95,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 91.0,
+            "yenilen_ort": 95.0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 91.0,
+            "yenilen_ort": 95.0
           },
           "deplasman": {
             "mac": 0,
