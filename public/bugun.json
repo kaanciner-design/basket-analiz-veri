@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2026-12-02T05:43:55Z",
+  "guncelleme_utc": "2026-12-02T10:58:13Z",
   "slot": "sabah",
   "mac_sayisi": 18,
   "maclar": [
@@ -2194,6 +2194,15 @@
         "deplasman": {
           "son_maclar": [
             {
+              "tarih": "2026-12-02",
+              "lig": "basketball_nba",
+              "rakip": "Portland Trail Blazers",
+              "ic_saha": false,
+              "atilan": 113,
+              "yenilen": 104,
+              "sonuc": "G"
+            },
+            {
               "tarih": "2026-11-30",
               "lig": "basketball_nba",
               "rakip": "Sacramento Kings",
@@ -2228,23 +2237,14 @@
               "atilan": 142,
               "yenilen": 116,
               "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "basketball_nba",
-              "rakip": "Memphis Grizzlies",
-              "ic_saha": true,
-              "atilan": 104,
-              "yenilen": 95,
-              "sonuc": "G"
             }
           ],
           "son": {
             "mac": 5,
             "galibiyet": 4,
             "maglubiyet": 1,
-            "atilan_ort": 116.8,
-            "yenilen_ort": 105.8
+            "atilan_ort": 118.6,
+            "yenilen_ort": 107.6
           },
           "ic_saha": {
             "mac": 3,
@@ -2254,11 +2254,11 @@
             "yenilen_ort": 108.3
           },
           "deplasman": {
-            "mac": 2,
-            "galibiyet": 2,
+            "mac": 3,
+            "galibiyet": 3,
             "maglubiyet": 0,
-            "atilan_ort": 114.5,
-            "yenilen_ort": 102.0
+            "atilan_ort": 114.0,
+            "yenilen_ort": 102.7
           }
         }
       },
@@ -2935,49 +2935,7 @@
   ],
   "en_guclu_3": {
     "gunler": [],
-    "dun": {
-      "tarih": "2026-11-30",
-      "maclar": [
-        {
-          "mac_id": "8d7d3f1801bfae92801ef12a01683623",
-          "lig": "basketball_nba",
-          "ev_sahibi": "Milwaukee Bucks",
-          "deplasman": "San Antonio Spurs",
-          "baslama_utc": "2026-12-01T01:10:00Z",
-          "tahmin": "2",
-          "olasilik": 0.8376,
-          "guven": 0.6752,
-          "skor": "132-125",
-          "tuttu": false
-        },
-        {
-          "mac_id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
-          "lig": "basketball_nba",
-          "ev_sahibi": "Brooklyn Nets",
-          "deplasman": "Oklahoma City Thunder",
-          "baslama_utc": "2026-12-01T00:40:00Z",
-          "tahmin": "2",
-          "olasilik": 0.7419,
-          "guven": 0.4838,
-          "skor": "101-109",
-          "tuttu": true
-        },
-        {
-          "mac_id": "d9f21ab3a43255f67dd938ca8cb7fed9",
-          "lig": "basketball_nba",
-          "ev_sahibi": "Houston Rockets",
-          "deplasman": "Los Angeles Lakers",
-          "baslama_utc": "2026-12-01T00:40:00Z",
-          "tahmin": "1",
-          "olasilik": 0.6828,
-          "guven": 0.3656,
-          "skor": "110-105",
-          "tuttu": true
-        }
-      ],
-      "tutan": 2,
-      "sonuclanan": 3
-    },
+    "dun": null,
     "genel": {
       "gun": 9,
       "tam_isabet_gun": 3,

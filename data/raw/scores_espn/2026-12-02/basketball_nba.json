@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-02T05:43:57Z",
+  "fetched_at_utc": "2026-12-02T10:58:13Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -248,6 +248,86 @@
       "kaynak_id": "401910073",
       "kaynak_mac": "Phoenix Suns - LA Clippers",
       "benzerlik": 0.85
+    },
+    {
+      "id": "91ed2dba95756398ec7febd3bf857aab",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-02T03:11:00Z",
+      "completed": true,
+      "home_team": "Golden State Warriors",
+      "away_team": "Utah Jazz",
+      "scores": [
+        {
+          "name": "Golden State Warriors",
+          "score": "110"
+        },
+        {
+          "name": "Utah Jazz",
+          "score": "114"
+        }
+      ],
+      "periyotlar": [
+        [
+          34,
+          18
+        ],
+        [
+          26,
+          29
+        ],
+        [
+          14,
+          27
+        ],
+        [
+          36,
+          40
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910075",
+      "kaynak_mac": "Golden State Warriors - Utah Jazz",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "88fb69b40d4a7179985fb13ef4952d2e",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-02T04:14:00Z",
+      "completed": true,
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Minnesota Timberwolves",
+      "scores": [
+        {
+          "name": "Portland Trail Blazers",
+          "score": "104"
+        },
+        {
+          "name": "Minnesota Timberwolves",
+          "score": "113"
+        }
+      ],
+      "periyotlar": [
+        [
+          29,
+          21
+        ],
+        [
+          30,
+          38
+        ],
+        [
+          27,
+          28
+        ],
+        [
+          18,
+          26
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910074",
+      "kaynak_mac": "Portland Trail Blazers - Minnesota Timberwolves",
+      "benzerlik": 1.0
     }
   ]
 }

@@ -1,0 +1,253 @@
+{
+  "fetched_at_utc": "2026-12-02T05:43:57Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-01",
+      "2026-12-02"
+    ]
+  },
+  "response": [
+    {
+      "id": "968478b41b6e76e76d67c222a52b2506",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-02T00:10:00Z",
+      "completed": true,
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "Indiana Pacers",
+      "scores": [
+        {
+          "name": "Cleveland Cavaliers",
+          "score": "107"
+        },
+        {
+          "name": "Indiana Pacers",
+          "score": "124"
+        }
+      ],
+      "periyotlar": [
+        [
+          31,
+          20
+        ],
+        [
+          32,
+          35
+        ],
+        [
+          28,
+          38
+        ],
+        [
+          16,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910068",
+      "kaynak_mac": "Cleveland Cavaliers - Indiana Pacers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "3247d10b995acdf0f33dcc9a9a41b199",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-02T00:10:00Z",
+      "completed": true,
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Memphis Grizzlies",
+      "scores": [
+        {
+          "name": "Philadelphia 76ers",
+          "score": "103"
+        },
+        {
+          "name": "Memphis Grizzlies",
+          "score": "97"
+        }
+      ],
+      "periyotlar": [
+        [
+          30,
+          25
+        ],
+        [
+          22,
+          33
+        ],
+        [
+          28,
+          27
+        ],
+        [
+          23,
+          12
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910069",
+      "kaynak_mac": "Philadelphia 76ers - Memphis Grizzlies",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "9624072633d6831ccec878409de3e7f8",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-02T00:40:00Z",
+      "completed": true,
+      "home_team": "Miami Heat",
+      "away_team": "Atlanta Hawks",
+      "scores": [
+        {
+          "name": "Miami Heat",
+          "score": "105"
+        },
+        {
+          "name": "Atlanta Hawks",
+          "score": "100"
+        }
+      ],
+      "periyotlar": [
+        [
+          31,
+          21
+        ],
+        [
+          24,
+          34
+        ],
+        [
+          25,
+          21
+        ],
+        [
+          25,
+          24
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910070",
+      "kaynak_mac": "Miami Heat - Atlanta Hawks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "0afc051c7af2551d2155356da71536b6",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-02T01:10:00Z",
+      "completed": true,
+      "home_team": "Chicago Bulls",
+      "away_team": "New York Knicks",
+      "scores": [
+        {
+          "name": "Chicago Bulls",
+          "score": "123"
+        },
+        {
+          "name": "New York Knicks",
+          "score": "117"
+        }
+      ],
+      "periyotlar": [
+        [
+          36,
+          31
+        ],
+        [
+          26,
+          37
+        ],
+        [
+          24,
+          22
+        ],
+        [
+          37,
+          27
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910071",
+      "kaynak_mac": "Chicago Bulls - New York Knicks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "53f52d3ce935c2d20ea97b9fa1ee197d",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-02T01:40:00Z",
+      "completed": true,
+      "home_team": "Houston Rockets",
+      "away_team": "Toronto Raptors",
+      "scores": [
+        {
+          "name": "Houston Rockets",
+          "score": "119"
+        },
+        {
+          "name": "Toronto Raptors",
+          "score": "114"
+        }
+      ],
+      "periyotlar": [
+        [
+          32,
+          33
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          32,
+          23
+        ],
+        [
+          29,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910072",
+      "kaynak_mac": "Houston Rockets - Toronto Raptors",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-02T02:10:00Z",
+      "completed": true,
+      "home_team": "Phoenix Suns",
+      "away_team": "Los Angeles Clippers",
+      "scores": [
+        {
+          "name": "Phoenix Suns",
+          "score": "94"
+        },
+        {
+          "name": "Los Angeles Clippers",
+          "score": "104"
+        }
+      ],
+      "periyotlar": [
+        [
+          22,
+          33
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          22,
+          21
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910073",
+      "kaynak_mac": "Phoenix Suns - LA Clippers",
+      "benzerlik": 0.85
+    }
+  ]
+}
