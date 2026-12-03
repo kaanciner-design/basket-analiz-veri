@@ -1,0 +1,172 @@
+{
+  "fetched_at_utc": "2026-12-03T22:09:38Z",
+  "league": "basketball_euroleague",
+  "endpoint": "euroleague/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-03"
+    ]
+  },
+  "response": [
+    {
+      "id": "120fc94554e50c8a69e40fc70338d29d",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-03T17:30:00Z",
+      "completed": true,
+      "home_team": "Anadolu Efes",
+      "away_team": "Valencia Basket",
+      "scores": [
+        {
+          "name": "Anadolu Efes",
+          "score": "78"
+        },
+        {
+          "name": "Valencia Basket",
+          "score": "79"
+        }
+      ],
+      "periyotlar": [
+        [
+          22,
+          22
+        ],
+        [
+          20,
+          17
+        ],
+        [
+          20,
+          24
+        ],
+        [
+          16,
+          16
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_142",
+      "kaynak_mac": "Efes - Valencia",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "00b8c7596dd7b18c072df1738fde833d",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-03T17:45:00Z",
+      "completed": true,
+      "home_team": "Fenerbahce SK",
+      "away_team": "KK Crvena zvezda",
+      "scores": [
+        {
+          "name": "Fenerbahce SK",
+          "score": "95"
+        },
+        {
+          "name": "KK Crvena zvezda",
+          "score": "85"
+        }
+      ],
+      "periyotlar": [
+        [
+          24,
+          18
+        ],
+        [
+          20,
+          24
+        ],
+        [
+          27,
+          19
+        ],
+        [
+          24,
+          24
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_144",
+      "kaynak_mac": "Fenerbahce - Crvena",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "cf4c707a81b0eb33eadb7432a6dea13c",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-03T18:45:00Z",
+      "completed": true,
+      "home_team": "Hapoel Tel Aviv",
+      "away_team": "Pallacanestro Olimpia Milano",
+      "scores": [
+        {
+          "name": "Hapoel Tel Aviv",
+          "score": "74"
+        },
+        {
+          "name": "Pallacanestro Olimpia Milano",
+          "score": "83"
+        }
+      ],
+      "periyotlar": [
+        [
+          17,
+          19
+        ],
+        [
+          23,
+          21
+        ],
+        [
+          16,
+          21
+        ],
+        [
+          18,
+          22
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_141",
+      "kaynak_mac": "Hapoel - Milan",
+      "benzerlik": 0.5
+    },
+    {
+      "id": "d896b28c29cd81f60519041d67cd1361",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-03T19:00:00Z",
+      "completed": true,
+      "home_team": "FC Bayern München",
+      "away_team": "Paris Basketball",
+      "scores": [
+        {
+          "name": "FC Bayern München",
+          "score": "77"
+        },
+        {
+          "name": "Paris Basketball",
+          "score": "87"
+        }
+      ],
+      "periyotlar": [
+        [
+          20,
+          26
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          15,
+          18
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_143",
+      "kaynak_mac": "Bayern - Paris",
+      "benzerlik": 1.0
+    }
+  ]
+}
