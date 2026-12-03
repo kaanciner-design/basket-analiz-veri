@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-03T22:09:38Z",
+  "fetched_at_utc": "2026-12-03T23:17:20Z",
   "league": "basketball_euroleague",
   "endpoint": "euroleague/scoreboard",
   "params": {
@@ -166,6 +166,126 @@
       "kaynak": "euroleague",
       "kaynak_id": "E2026_143",
       "kaynak_mac": "Bayern - Paris",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "9fdd609365f95acc1e8ef70d8826f910",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-03T19:45:00Z",
+      "completed": true,
+      "home_team": "Real Madrid",
+      "away_team": "FC Barcelona Bàsquet",
+      "scores": [
+        {
+          "name": "Real Madrid",
+          "score": "89"
+        },
+        {
+          "name": "FC Barcelona Bàsquet",
+          "score": "77"
+        }
+      ],
+      "periyotlar": [
+        [
+          30,
+          20
+        ],
+        [
+          19,
+          12
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          20,
+          24
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_145",
+      "kaynak_mac": "Real - Barca",
+      "benzerlik": 0.86
+    },
+    {
+      "id": "1541d25fb5afda8a9ce685cb59af2ac6",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-03T20:00:00Z",
+      "completed": true,
+      "home_team": "Virtus Segafredo Bologna",
+      "away_team": "KK Partizan NIS",
+      "scores": [
+        {
+          "name": "Virtus Segafredo Bologna",
+          "score": "83"
+        },
+        {
+          "name": "KK Partizan NIS",
+          "score": "89"
+        }
+      ],
+      "periyotlar": [
+        [
+          22,
+          27
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          25,
+          15
+        ],
+        [
+          26,
+          27
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_149",
+      "kaynak_mac": "Virtus - Partizan",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "7a79498f7d917143e130d512d0521bbe",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-03T20:00:00Z",
+      "completed": true,
+      "home_team": "Saski Baskonia",
+      "away_team": "Maccabi Tel Aviv",
+      "scores": [
+        {
+          "name": "Saski Baskonia",
+          "score": "89"
+        },
+        {
+          "name": "Maccabi Tel Aviv",
+          "score": "64"
+        }
+      ],
+      "periyotlar": [
+        [
+          15,
+          10
+        ],
+        [
+          24,
+          19
+        ],
+        [
+          27,
+          19
+        ],
+        [
+          23,
+          16
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_148",
+      "kaynak_mac": "Baskonia - Maccabi",
       "benzerlik": 1.0
     }
   ]
