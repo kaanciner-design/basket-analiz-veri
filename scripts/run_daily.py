@@ -1666,7 +1666,22 @@ def selection_candidates(matches: list[dict]) -> list[dict]:
 
 def trio_context(m: dict) -> list[str]:
     """Analiz üçlüsü için kendi verimizden olgular: form, dinlenme, sakatlık (yıldız işaretli), seçim notu."""
-    lines = form_facts(m, current_forms())
+    forms = current_forms()
+    lines = form_facts(m, forms)
+    # Futboldaki gibi maç maç son sonuçlar (kendi skoru önce) ve arşivdeki karşılaşmalar.
+    for team in (m["ev_sahibi"], m["deplasman"]):
+        last = (forms.get(team) or {}).get("son_maclar") or []
+        if last:
+            lines.append(f"{display_name(team)} son maçları (kendi skoru önce): " + "; ".join(
+                f"{g['tarih'][5:]} {'ev' if g['ic_saha'] else 'deplasman'} {g['rakip']} {g['atilan']}-{g['yenilen']}"
+                for g in last[:5]))
+    h2h = sorted((x for x in load_finished_matches().values()
+                  if {x["ev_sahibi"], x["deplasman"]} == {m["ev_sahibi"], m["deplasman"]}),
+                 key=lambda x: x["baslama_utc"], reverse=True)[:3]
+    if h2h:
+        lines.append("Aralarındaki son maçlar: " + "; ".join(
+            f"{x['baslama_utc'][:10]} {display_name(x['ev_sahibi'])} {x['ev_sayi']}-{x['dep_sayi']} "
+            f"{display_name(x['deplasman'])}" for x in h2h))
     for key, team in (("ev_sahibi", m["ev_sahibi"]), ("deplasman", m["deplasman"])):
         inj = ((m.get("sakatlik") or {}).get(key) or []) + [
             x for x in current_injuries(m["lig"]).get(team, []) if x["durum"] == "belirsiz"]

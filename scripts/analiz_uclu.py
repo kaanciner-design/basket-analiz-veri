@@ -102,8 +102,11 @@ def scenario(code: str) -> str:
             "toplam_en_fazla": f" [maç {n} sayının üstünde, çok yüksek skorlu geçmedikçe gerçekleşir]"}.get(kind, "")
 # Gerekçe tercihle çelişirse (yüksek skor tercihine "düşük skorlu geçer" demek gibi) seçim reddedilir.
 CONTRADICTS = {
-    "toplam_en_az": re.compile(r"düşük skor|düşük tempo|az sayı|savunma ağırlıklı|skoru düşük", re.I),
-    "toplam_en_fazla": re.compile(r"yüksek skor|skorlu geç|sayı bol|bol sayı|yüksek tempo|skoru yüksek", re.I),
+    "toplam_en_az": re.compile(r"düşük skor|düşük tempo|az sayı|savunma ağırlıklı|skoru düşük|altında (kal|geç|bit)"
+                               r"|altında kalma|geçemez|aşamaz|aşması zor", re.I),
+    "toplam_en_fazla": re.compile(r"yüksek skor|skorlu geç|sayı bol|bol sayı|yüksek tempo|skoru yüksek"
+                                  r"|(üstünde|üzerinde) (geç|bit|kal|olma)|üstüne çık|aşar|aşacak|aşma olasılığı"
+                                  r"|aşmasını|geçme olasılığını artır", re.I),
 }
 
 
@@ -132,13 +135,13 @@ def research(m: dict, today: str, model: str, key: str) -> tuple[str | None, flo
          f"{league} basketbol maçı için internette GÜNCEL bilgileri araştır (son 7 güne ait kaynaklar). Kısa maddelerle "
          "yaz: 1) sakat, oynamayacak ya da durumu belirsiz (questionable/doubtful) oyuncular ve dakika kısıtlamaları, "
          "2) üst üste maç (back-to-back), seyahat ve dinlenme durumu, 3) iki takımın son 5 maç formu, tempo ve hücum "
-         "verimi, 4) motivasyon (sıralama yarışı, dinlendirme ihtimali). Bulamadığın maddeye 'bulunamadı' yaz; tahmin "
-         "yürütme, uydurma. En fazla 150 kelime, Türkçe.")
+         "verimi, 4) motivasyon (sıralama yarışı, dinlendirme ihtimali), 5) iki takımın bu sezonki ve son karşılaşmaları "
+         "(tarih ve skor). Bulamadığın maddeye 'bulunamadı' yaz; tahmin yürütme, uydurma. En fazla 180 kelime, Türkçe.")
     for _ in range(2):
         try:
             r = requests.post(OPENROUTER_URL, headers={"Authorization": f"Bearer {key}"},
                               json={"model": model, "messages": [{"role": "user", "content": q}], "temperature": 0.1,
-                                    "max_tokens": 500, "plugins": [{"id": "web"}], "usage": {"include": True}},
+                                    "max_tokens": 650, "plugins": [{"id": "web"}], "usage": {"include": True}},
                               timeout=120)
             if r.status_code != 200:
                 continue
@@ -187,6 +190,9 @@ def prompt(cands: list[dict], contexts: dict[str, list[str]], notes: dict[str, s
           "- Toplam bir hedef gözetme; sadece gerçekleşme ihtimali en yüksek 3 seçeneği seç.",
           "- Yalnız yukarıda verilen seçenek kodlarını kullan; yeni seçenek ya da olasılık uydurma.",
           "- Gerekçede yalnız verilen bilgileri kullan; verilmeyen oyuncu, sakatlık ya da istatistik yazma.",
+          "- Gerekçe somut olmalı: araştırmadan ya da bizim verimizden en az bir belirli bilgi yaz (oyuncu adı ve durumu, "
+          "son maç skorları, dinlenme günü, iki takımın son karşılaşması, sayı ortalaması gibi). 'Önemli eksikleri var', "
+          "'formda' gibi genel ifadeler tek başına yetmez.",
           "- Gerekçede seçenek kodlarını (ev_fark, toplam_en_az gibi) ASLA yazma; tercihi kelimelerle anlat.",
           "- Toplam sayı tercihlerinde gerekçe, maçın neden o eşiği geçeceğini ('en az') ya da geçmeyeceğini "
           "('en fazla') anlatmalı. 'En az' tercihi için 'düşük skorlu maç', 'en fazla' tercihi için 'yüksek skorlu maç' "
@@ -223,6 +229,20 @@ def plain(text: str, m: dict) -> str:
     return re.sub(r"['\"]?\b(?:M\d+:)?((?:ev_fark|dep_fark|toplam_en_az|toplam_en_fazla):\d+)\b['\"]?", sub, text)
 
 
+def specific(text: str, m: dict) -> bool:
+    """Gerekçede somut bilgi var mı: bir sayı ya da takım adı dışında büyük harfle başlayan bir ad (oyuncu)."""
+    if re.search(r"\d", text):
+        return True
+    team_words = {w.lower() for t in (m["ev_sahibi"], m["deplasman"]) for w in re.findall(r"\w+", t)}
+    for sent in re.split(r"[.!?]\s+", text):
+        words = re.findall(r"\w+(?:'\w+)?", sent)
+        for w in words[1:]:  # cümle başı hariç
+            base = w.split("'")[0]
+            if base[:1].isupper() and base.lower() not in team_words:
+                return True
+    return False
+
+
 def validate(j: dict, cands: list[dict], issues: list[str] | None = None) -> tuple[list[dict], list[dict]] | None:
     issues = [] if issues is None else issues
     picks, used = [], set()
@@ -240,6 +260,8 @@ def validate(j: dict, cands: list[dict], issues: list[str] | None = None) -> tup
         if bad and bad.search(why):
             issues.append(f"M{i + 1}:{code} seçimin gerekçesi tercihle çelişiyor ('{bad.search(why).group(0)}')")
             continue
+        if not specific(why, cands[i]["m"]):
+            issues.append(f"M{i + 1}:{code} gerekçesi genel, somut bilgi yok (oyuncu adı, skor, gün sayısı gibi)")
         used.add(i)
         picks.append({"i": i, "kod": code, "gerekce": why})
     if len(picks) < PICKS:
@@ -267,17 +289,26 @@ def choose_day(day: str, day_matches: list[dict], context_fn, model: str, key: s
     notes = {c["m"]["mac_id"]: t for c, (t, _) in zip(cands, found) if t}
     cost = sum(c_ for _, c_ in found)
     text = prompt(cands, contexts, notes)
-    res = None
-    for _ in range(2):  # gerekçesi tercihle çelişen seçim varsa bir kez düzelttirilir
+    res, best, best_n = None, None, 99
+    for _ in range(3):  # çelişen ya da genel gerekçe varsa düzelttirilir
         issues: list[str] = []
         j, c_ = ask_model(text, model, key)
         cost += c_
         res = validate(j or {}, cands, issues)
-        if res or not issues:
+        generic = sum("genel" in x for x in issues)
+        if res and generic < best_n:
+            best, best_n = res, generic
+        if (res and not generic) or not issues:
             break
+        # Gerekçesi kendi tercihine ters düşen seçenek yanlış seçilmiştir: sonraki denemede listeden çıkar.
+        for x in issues:
+            mt = re.match(r"M(\d+):(\S+) seçimin gerekçesi tercihle çelişiyor", x)
+            if mt and 0 < int(mt.group(1)) <= len(cands):
+                cands[int(mt.group(1)) - 1]["good"].pop(mt.group(2), None)
         log(f"analiz üçlüsü {day}: " + "; ".join(issues) + " — yeniden soruluyor")
         text = prompt(cands, contexts, notes) + "\n\nÖnceki yanıtında hata vardı: " + "; ".join(issues) + \
-            ". Gerekçe, seçtiğin tercihin senaryosuyla aynı yönde olmalı. JSON'u yeniden yaz."
+            ". Çelişen tercih listeden çıkarıldı. Gerekçeler seçtiğin tercihle aynı yönde ve somut olmalı. JSON'u yeniden yaz."
+    res = best
     if not res:
         log(f"analiz üçlüsü {day}: model yanıtı geçersiz, sonraki çalışmada tekrar denenecek (${cost:.4f})")
         return None
