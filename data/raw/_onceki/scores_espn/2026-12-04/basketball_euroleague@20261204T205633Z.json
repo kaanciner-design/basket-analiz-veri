@@ -1,0 +1,52 @@
+{
+  "fetched_at_utc": "2026-12-04T20:56:33Z",
+  "league": "basketball_euroleague",
+  "endpoint": "euroleague/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-04"
+    ]
+  },
+  "response": [
+    {
+      "id": "019d35864041ace9e783a4c6afa43b22",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-04T17:00:00Z",
+      "completed": true,
+      "home_team": "Beşiktaş J.K.",
+      "away_team": "Panathinaikos",
+      "scores": [
+        {
+          "name": "Beşiktaş J.K.",
+          "score": "72"
+        },
+        {
+          "name": "Panathinaikos",
+          "score": "84"
+        }
+      ],
+      "periyotlar": [
+        [
+          18,
+          20
+        ],
+        [
+          23,
+          15
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          20,
+          26
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_146",
+      "kaynak_mac": "Besiktas - Panathinaikos",
+      "benzerlik": 1.0
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-04T20:56:33Z",
+  "fetched_at_utc": "2026-12-04T23:17:16Z",
   "league": "basketball_euroleague",
   "endpoint": "euroleague/scoreboard",
   "params": {
@@ -46,6 +46,86 @@
       "kaynak": "euroleague",
       "kaynak_id": "E2026_146",
       "kaynak_mac": "Besiktas - Panathinaikos",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "0a61deda5ba5cf557f9e60fcb2241c6c",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-04T18:00:00Z",
+      "completed": true,
+      "home_team": "Žalgiris",
+      "away_team": "Dubai Basketball",
+      "scores": [
+        {
+          "name": "Žalgiris",
+          "score": "90"
+        },
+        {
+          "name": "Dubai Basketball",
+          "score": "109"
+        }
+      ],
+      "periyotlar": [
+        [
+          17,
+          31
+        ],
+        [
+          15,
+          26
+        ],
+        [
+          32,
+          34
+        ],
+        [
+          26,
+          18
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_147",
+      "kaynak_mac": "Zalgiris - Dubai",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "c806ad81afcad6c844a1b6f9e3da693d",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-04T19:15:00Z",
+      "completed": true,
+      "home_team": "Olympiacos",
+      "away_team": "ASVEL Lyon Villeurbanne",
+      "scores": [
+        {
+          "name": "Olympiacos",
+          "score": "97"
+        },
+        {
+          "name": "ASVEL Lyon Villeurbanne",
+          "score": "81"
+        }
+      ],
+      "periyotlar": [
+        [
+          25,
+          12
+        ],
+        [
+          18,
+          24
+        ],
+        [
+          35,
+          16
+        ],
+        [
+          19,
+          29
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_150",
+      "kaynak_mac": "Olympiacos - ASVEL",
       "benzerlik": 1.0
     }
   ]
