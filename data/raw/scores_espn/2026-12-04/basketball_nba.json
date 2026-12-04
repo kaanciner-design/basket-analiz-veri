@@ -1,0 +1,133 @@
+{
+  "fetched_at_utc": "2026-12-04T08:11:20Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-03",
+      "2026-12-04"
+    ]
+  },
+  "response": [
+    {
+      "id": "8710b631f69438db26a552b01d05929e",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-04T00:40:00Z",
+      "completed": true,
+      "home_team": "Miami Heat",
+      "away_team": "Washington Wizards",
+      "scores": [
+        {
+          "name": "Miami Heat",
+          "score": "125"
+        },
+        {
+          "name": "Washington Wizards",
+          "score": "121"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          25
+        ],
+        [
+          23,
+          37
+        ],
+        [
+          32,
+          26
+        ],
+        [
+          42,
+          33
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910086",
+      "kaynak_mac": "Miami Heat - Washington Wizards",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "3501807d08043d51846c1b0560635af4",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-04T01:10:00Z",
+      "completed": true,
+      "home_team": "Chicago Bulls",
+      "away_team": "Cleveland Cavaliers",
+      "scores": [
+        {
+          "name": "Chicago Bulls",
+          "score": "104"
+        },
+        {
+          "name": "Cleveland Cavaliers",
+          "score": "116"
+        }
+      ],
+      "periyotlar": [
+        [
+          23,
+          26
+        ],
+        [
+          31,
+          32
+        ],
+        [
+          24,
+          27
+        ],
+        [
+          26,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910087",
+      "kaynak_mac": "Chicago Bulls - Cleveland Cavaliers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "c2d0bca6e7481862bbe33b6af92850ed",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-04T03:10:00Z",
+      "completed": true,
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Utah Jazz",
+      "scores": [
+        {
+          "name": "Portland Trail Blazers",
+          "score": "118"
+        },
+        {
+          "name": "Utah Jazz",
+          "score": "109"
+        }
+      ],
+      "periyotlar": [
+        [
+          13,
+          23
+        ],
+        [
+          40,
+          29
+        ],
+        [
+          33,
+          24
+        ],
+        [
+          32,
+          33
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910089",
+      "kaynak_mac": "Portland Trail Blazers - Utah Jazz",
+      "benzerlik": 1.0
+    }
+  ]
+}
