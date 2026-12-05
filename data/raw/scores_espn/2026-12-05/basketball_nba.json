@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-05T04:27:15Z",
+  "fetched_at_utc": "2026-12-05T12:23:17Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -47,6 +47,46 @@
       "kaynak": "espn",
       "kaynak_id": "401909450",
       "kaynak_mac": "Atlanta Hawks - Philadelphia 76ers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-05T02:40:00Z",
+      "completed": true,
+      "home_team": "Dallas Mavericks",
+      "away_team": "San Antonio Spurs",
+      "scores": [
+        {
+          "name": "Dallas Mavericks",
+          "score": "122"
+        },
+        {
+          "name": "San Antonio Spurs",
+          "score": "129"
+        }
+      ],
+      "periyotlar": [
+        [
+          33,
+          34
+        ],
+        [
+          15,
+          29
+        ],
+        [
+          38,
+          37
+        ],
+        [
+          36,
+          29
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909451",
+      "kaynak_mac": "Dallas Mavericks - San Antonio Spurs",
       "benzerlik": 1.0
     }
   ]
