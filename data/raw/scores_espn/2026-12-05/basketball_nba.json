@@ -1,0 +1,53 @@
+{
+  "fetched_at_utc": "2026-12-05T04:27:15Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-04",
+      "2026-12-05"
+    ]
+  },
+  "response": [
+    {
+      "id": "9a5909940102f54ed4492ad19236373b",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-05T00:13:00Z",
+      "completed": true,
+      "home_team": "Atlanta Hawks",
+      "away_team": "Philadelphia 76ers",
+      "scores": [
+        {
+          "name": "Atlanta Hawks",
+          "score": "107"
+        },
+        {
+          "name": "Philadelphia 76ers",
+          "score": "98"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          28
+        ],
+        [
+          23,
+          31
+        ],
+        [
+          26,
+          23
+        ],
+        [
+          30,
+          16
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909450",
+      "kaynak_mac": "Atlanta Hawks - Philadelphia 76ers",
+      "benzerlik": 1.0
+    }
+  ]
+}

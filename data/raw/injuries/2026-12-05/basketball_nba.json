@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-05T01:21:34Z",
+  "fetched_at_utc": "2026-12-05T04:27:15Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -526,6 +526,12 @@
   "response": {
     "Atlanta Hawks": [
       {
+        "oyuncu": "Luguentz Dort",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 10.1
+      },
+      {
         "oyuncu": "Asa Newell",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -614,10 +620,16 @@
     ],
     "Dallas Mavericks": [
       {
-        "oyuncu": "Tobi Lawal",
+        "oyuncu": "Marcus Sasser",
         "durum": "oynamayacak",
         "yildiz": false,
-        "sayi_ort": 1.4
+        "sayi_ort": 4.7
+      },
+      {
+        "oyuncu": "Caleb Martin",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 6.5
       },
       {
         "oyuncu": "Tarik Biberovic",
