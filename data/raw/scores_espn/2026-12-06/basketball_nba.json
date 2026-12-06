@@ -1,0 +1,53 @@
+{
+  "fetched_at_utc": "2026-12-06T04:00:12Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-05",
+      "2026-12-06"
+    ]
+  },
+  "response": [
+    {
+      "id": "660e53501179ad96e6e960f9b259529e",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-06T00:40:00Z",
+      "completed": true,
+      "home_team": "Detroit Pistons",
+      "away_team": "Boston Celtics",
+      "scores": [
+        {
+          "name": "Detroit Pistons",
+          "score": "103"
+        },
+        {
+          "name": "Boston Celtics",
+          "score": "117"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          25
+        ],
+        [
+          31,
+          26
+        ],
+        [
+          23,
+          38
+        ],
+        [
+          21,
+          28
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909452",
+      "kaynak_mac": "Detroit Pistons - Boston Celtics",
+      "benzerlik": 1.0
+    }
+  ]
+}
