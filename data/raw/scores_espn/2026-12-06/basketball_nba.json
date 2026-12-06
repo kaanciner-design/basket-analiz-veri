@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-06T04:00:12Z",
+  "fetched_at_utc": "2026-12-06T12:23:19Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -47,6 +47,46 @@
       "kaynak": "espn",
       "kaynak_id": "401909452",
       "kaynak_mac": "Detroit Pistons - Boston Celtics",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "c831f17ecf92e2899770e70dd077daad",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-06T03:10:00Z",
+      "completed": true,
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Memphis Grizzlies",
+      "scores": [
+        {
+          "name": "Portland Trail Blazers",
+          "score": "88"
+        },
+        {
+          "name": "Memphis Grizzlies",
+          "score": "102"
+        }
+      ],
+      "periyotlar": [
+        [
+          23,
+          19
+        ],
+        [
+          19,
+          32
+        ],
+        [
+          18,
+          23
+        ],
+        [
+          28,
+          28
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909453",
+      "kaynak_mac": "Portland Trail Blazers - Memphis Grizzlies",
       "benzerlik": 1.0
     }
   ]
