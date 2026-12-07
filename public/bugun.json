@@ -1,488 +1,8 @@
 {
-  "guncelleme_utc": "2026-12-06T23:17:18Z",
-  "slot": "aksam",
-  "mac_sayisi": 5,
+  "guncelleme_utc": "2026-12-07T00:38:24Z",
+  "slot": "sabah",
+  "mac_sayisi": 10,
   "maclar": [
-    {
-      "mac_id": "2f5dbee524f4b57f556d1f8f755f9fb5",
-      "lig": "basketball_nba",
-      "ev_sahibi": "Minnesota Timberwolves",
-      "deplasman": "Los Angeles Clippers",
-      "baslama_utc": "2026-12-07T00:10:00Z",
-      "gece": "2026-12-06",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.7518,
-        "2": 0.2482
-      },
-      "tahmin": "1",
-      "guven": 0.5036,
-      "sayi": {
-        "toplam": 216.5,
-        "toplam_kaynak": 18,
-        "fark": 8.5,
-        "fark_kaynak": 18,
-        "ev_sayi": 112,
-        "dep_sayi": 104
-      },
-      "dinlenme": {
-        "ev": {
-          "gun": 3,
-          "arka_arkaya": false
-        },
-        "dep": {
-          "gun": 3,
-          "arka_arkaya": false
-        }
-      },
-      "ai_metin": "Minnesota Timberwolves, %75 kazanma olasılığıyla net favori görünüyor. Beklenen 216 toplam sayı ve 8 sayı farkı, Timberwolves'un kontrolünde, orta tempolu bir maç senaryosuna işaret ediyor. Ancak, Anthony Edwards gibi önemli bir eksiklik Clippers'a %25'lik orta düzeyde bir sürpriz şansı tanıyor.",
-      "ai_metinler": {
-        "en": "Minnesota Timberwolves are the clear favorites with a 75% probability of winning. The projected 216 total points and an 8-point difference suggest a moderate-paced game with the Timberwolves in control. However, a significant absence like Anthony Edwards gives the Clippers a 25% chance for a moderate upset.",
-        "es": "Los Minnesota Timberwolves parecen ser los claros favoritos con una probabilidad de ganar del 75%. Los 216 puntos totales esperados y una diferencia de 8 puntos sugieren un escenario de partido de ritmo moderado, con los Timberwolves bajo control. Sin embargo, una ausencia importante como la de Anthony Edwards otorga a los Clippers una probabilidad moderada de sorpresa del 25%.",
-        "de": "Die Minnesota Timberwolves scheinen mit einer Gewinnwahrscheinlichkeit von 75% der klare Favorit zu sein. Die erwarteten 216 Gesamtpunkte und ein Vorsprung von 8 Punkten deuten auf ein Spiel mit mittlerem Tempo hin, das von den Timberwolves kontrolliert wird. Allerdings gibt ein wichtiger Ausfall wie der von Anthony Edwards den Clippers eine 25%ige Chance auf eine mittelschwere Überraschung.",
-        "fr": "Les Minnesota Timberwolves apparaissent comme les favoris clairs avec une probabilité de victoire de 75 %. Les 216 points totaux attendus et une différence de 8 points suggèrent un scénario de match à rythme modéré sous le contrôle des Timberwolves. Cependant, une absence notable comme celle d'Anthony Edwards donne aux Clippers une chance de surprise modérée de 25 %.",
-        "it": "I Minnesota Timberwolves appaiono i chiari favoriti con una probabilità di vittoria del 75%. I 216 punti totali previsti e uno scarto di 8 punti suggeriscono uno scenario di partita a ritmo moderato, sotto il controllo dei Timberwolves. Tuttavia, un'assenza significativa come quella di Anthony Edwards concede ai Clippers una probabilità del 25% di una sorpresa di livello medio.",
-        "pt": "Minnesota Timberwolves, com 75% de probabilidade de vitória, aparece como o claro favorito. O total de pontos esperado de 216 e uma diferença de 8 pontos indicam um cenário de jogo de ritmo moderado, com os Timberwolves no controle. No entanto, uma ausência significativa como a de Anthony Edwards concede aos Clippers uma chance moderada de surpresa de 25%."
-      },
-      "kilit_utc": "2026-12-06T17:03:24Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-03",
-              "lig": "basketball_nba",
-              "rakip": "Los Angeles Clippers",
-              "ic_saha": false,
-              "atilan": 124,
-              "yenilen": 122,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-02",
-              "lig": "basketball_nba",
-              "rakip": "Portland Trail Blazers",
-              "ic_saha": false,
-              "atilan": 113,
-              "yenilen": 104,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-30",
-              "lig": "basketball_nba",
-              "rakip": "Sacramento Kings",
-              "ic_saha": false,
-              "atilan": 116,
-              "yenilen": 98,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "basketball_nba",
-              "rakip": "Memphis Grizzlies",
-              "ic_saha": true,
-              "atilan": 109,
-              "yenilen": 114,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-26",
-              "lig": "basketball_nba",
-              "rakip": "Oklahoma City Thunder",
-              "ic_saha": false,
-              "atilan": 113,
-              "yenilen": 106,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 4,
-            "maglubiyet": 1,
-            "atilan_ort": 115.0,
-            "yenilen_ort": 108.8
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 2,
-            "maglubiyet": 1,
-            "atilan_ort": 118.3,
-            "yenilen_ort": 108.3
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 4,
-            "maglubiyet": 0,
-            "atilan_ort": 116.5,
-            "yenilen_ort": 107.5
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-03",
-              "lig": "basketball_nba",
-              "rakip": "Minnesota Timberwolves",
-              "ic_saha": true,
-              "atilan": 122,
-              "yenilen": 124,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-02",
-              "lig": "basketball_nba",
-              "rakip": "Phoenix Suns",
-              "ic_saha": false,
-              "atilan": 104,
-              "yenilen": 94,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-30",
-              "lig": "basketball_nba",
-              "rakip": "Golden State Warriors",
-              "ic_saha": false,
-              "atilan": 103,
-              "yenilen": 105,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "basketball_nba",
-              "rakip": "New Orleans Pelicans",
-              "ic_saha": true,
-              "atilan": 104,
-              "yenilen": 105,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-26",
-              "lig": "basketball_nba",
-              "rakip": "Memphis Grizzlies",
-              "ic_saha": false,
-              "atilan": 97,
-              "yenilen": 115,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "maglubiyet": 4,
-            "atilan_ort": 106.0,
-            "yenilen_ort": 108.6
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 0,
-            "maglubiyet": 2,
-            "atilan_ort": 113.0,
-            "yenilen_ort": 114.5
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 1,
-            "maglubiyet": 4,
-            "atilan_ort": 101.6,
-            "yenilen_ort": 108.0
-          }
-        }
-      },
-      "sakatlik": {
-        "ev_sahibi": [
-          {
-            "oyuncu": "Jaden McDaniels",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 17.9
-          },
-          {
-            "oyuncu": "LaMelo Ball",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 17.3
-          },
-          {
-            "oyuncu": "Jaylen Clark",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 4.5
-          },
-          {
-            "oyuncu": "Donte DiVincenzo",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": null
-          },
-          {
-            "oyuncu": "Anthony Edwards",
-            "durum": "oynamayacak",
-            "yildiz": true,
-            "sayi_ort": 33.2
-          }
-        ],
-        "deplasman": []
-      },
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "elenme": [],
-        "surpriz_ihtimali": false,
-        "secildi": true
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-05T17:08:50Z",
-        "son_utc": "2026-12-06T17:03:19Z",
-        "ilk": {
-          "1": 0.7076,
-          "2": 0.2924
-        },
-        "son": {
-          "1": 0.7518,
-          "2": 0.2482
-        }
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "4e4abcf8e47129e452d8e536f709a7bb",
-      "lig": "basketball_nba",
-      "ev_sahibi": "Oklahoma City Thunder",
-      "deplasman": "Los Angeles Lakers",
-      "baslama_utc": "2026-12-07T00:10:00Z",
-      "gece": "2026-12-06",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.5177,
-        "2": 0.4823
-      },
-      "tahmin": "1",
-      "guven": 0.0354,
-      "sayi": {
-        "toplam": 223.5,
-        "toplam_kaynak": 18,
-        "fark": 1.5,
-        "fark_kaynak": 18,
-        "ev_sayi": 112,
-        "dep_sayi": 111
-      },
-      "dinlenme": {
-        "ev": {
-          "gun": 3,
-          "arka_arkaya": false
-        },
-        "dep": {
-          "gun": 3,
-          "arka_arkaya": false
-        }
-      },
-      "ai_metin": "Oklahoma City Thunder, evinde Los Angeles Lakers'a karşı hafif bir favori olarak çıkıyor. Yaklaşık 224 sayılık bir toplam sayı ve 2 sayılık bir fark beklenirken, maçın son çeyreğe kadar yakın geçmesi muhtemel. Oklahoma City'nin önemli oyuncularının yokluğu, Lakers'ın sürpriz yapma ihtimalini %48'e taşıyor.",
-      "ai_metinler": {
-        "en": "Oklahoma City Thunder enters their home game against the Los Angeles Lakers as a slight favorite. With an expected total points of approximately 224 and a point difference of 2, the game is likely to be close until the final quarter. The absence of key Oklahoma City players raises the probability of a Lakers upset to 48%.",
-        "es": "Oklahoma City Thunder se presenta como un ligero favorito en casa contra Los Angeles Lakers. Se espera un total de puntos de aproximadamente 224 y una diferencia de 2 puntos, con una alta probabilidad de que el partido se mantenga reñido hasta el último cuarto. La ausencia de jugadores clave para Oklahoma City eleva la probabilidad de que los Lakers den la sorpresa al 48%.",
-        "de": "Oklahoma City Thunder tritt zu Hause als leichter Favorit gegen die Los Angeles Lakers an. Es wird eine Gesamtpunktzahl von etwa 224 Punkten und eine Differenz von 2 Punkten erwartet, wobei das Spiel wahrscheinlich bis ins letzte Viertel spannend bleibt. Das Fehlen wichtiger Spieler bei Oklahoma City erhöht die Wahrscheinlichkeit eines Überraschungssiegs der Lakers auf 48%.",
-        "fr": "Oklahoma City Thunder affronte les Los Angeles Lakers à domicile en tant que léger favori. Un total d'environ 224 points est attendu, avec une différence de 2 points anticipée, et le match devrait rester serré jusqu'au dernier quart-temps. L'absence de joueurs clés pour Oklahoma City augmente la probabilité d'une surprise de la part des Lakers à 48 %.",
-        "it": "Oklahoma City Thunder si presenta come leggero favorito in casa contro i Los Angeles Lakers. Si prevede un totale di circa 224 punti e uno scarto di 2 punti, con la partita che probabilmente rimarrà equilibrata fino all'ultimo quarto. L'assenza di giocatori chiave per Oklahoma City aumenta la probabilità di una sorpresa da parte dei Lakers al 48%.",
-        "pt": "Oklahoma City Thunder entra em quadra como um leve favorito contra o Los Angeles Lakers em casa. Espera-se um total de aproximadamente 224 pontos e uma diferença de 2 pontos, com a partida provavelmente permanecendo acirrada até o último quarto. A ausência de jogadores importantes do Oklahoma City eleva a probabilidade de uma surpresa do Lakers para 48%."
-      },
-      "kilit_utc": "2026-12-06T17:03:24Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-03",
-              "lig": "basketball_nba",
-              "rakip": "Brooklyn Nets",
-              "ic_saha": true,
-              "atilan": 111,
-              "yenilen": 119,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-01",
-              "lig": "basketball_nba",
-              "rakip": "Brooklyn Nets",
-              "ic_saha": false,
-              "atilan": 109,
-              "yenilen": 101,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "basketball_nba",
-              "rakip": "Milwaukee Bucks",
-              "ic_saha": false,
-              "atilan": 111,
-              "yenilen": 119,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-26",
-              "lig": "basketball_nba",
-              "rakip": "Minnesota Timberwolves",
-              "ic_saha": true,
-              "atilan": 106,
-              "yenilen": 113,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "basketball_nba",
-              "rakip": "Indiana Pacers",
-              "ic_saha": false,
-              "atilan": 120,
-              "yenilen": 125,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "maglubiyet": 4,
-            "atilan_ort": 111.4,
-            "yenilen_ort": 115.4
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 1,
-            "maglubiyet": 2,
-            "atilan_ort": 114.3,
-            "yenilen_ort": 117.3
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 1,
-            "maglubiyet": 3,
-            "atilan_ort": 113.2,
-            "yenilen_ort": 117.0
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-03",
-              "lig": "basketball_nba",
-              "rakip": "New Orleans Pelicans",
-              "ic_saha": false,
-              "atilan": 129,
-              "yenilen": 123,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-01",
-              "lig": "basketball_nba",
-              "rakip": "Houston Rockets",
-              "ic_saha": false,
-              "atilan": 105,
-              "yenilen": 110,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "basketball_nba",
-              "rakip": "Memphis Grizzlies",
-              "ic_saha": false,
-              "atilan": 103,
-              "yenilen": 95,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "basketball_nba",
-              "rakip": "San Antonio Spurs",
-              "ic_saha": false,
-              "atilan": 96,
-              "yenilen": 99,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "basketball_nba",
-              "rakip": "Utah Jazz",
-              "ic_saha": true,
-              "atilan": 109,
-              "yenilen": 94,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 3,
-            "maglubiyet": 2,
-            "atilan_ort": 108.4,
-            "yenilen_ort": 104.2
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 2,
-            "maglubiyet": 0,
-            "atilan_ort": 107.5,
-            "yenilen_ort": 99.0
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 2,
-            "maglubiyet": 2,
-            "atilan_ort": 108.2,
-            "yenilen_ort": 106.8
-          }
-        }
-      },
-      "sakatlik": {
-        "ev_sahibi": [
-          {
-            "oyuncu": "Jaylin Williams",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 2.9
-          },
-          {
-            "oyuncu": "Jalen Williams",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 13.7
-          },
-          {
-            "oyuncu": "Thomas Sorber",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": null
-          },
-          {
-            "oyuncu": "Cason Wallace",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 6.3
-          },
-          {
-            "oyuncu": "Chet Holmgren",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 12.0
-          }
-        ],
-        "deplasman": []
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "elenme": [],
-        "surpriz_ihtimali": false,
-        "secildi": false
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-05T01:21:35Z",
-        "son_utc": "2026-12-06T17:03:19Z",
-        "ilk": {
-          "1": 0.4491,
-          "2": 0.5509
-        },
-        "son": {
-          "1": 0.5177,
-          "2": 0.4823
-        }
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "c7bd9abc529347daa96b4268f0fa8c77",
       "lig": "basketball_nba",
@@ -700,14 +220,14 @@
       },
       "hareket": {
         "ilk_utc": "2026-12-05T17:08:50Z",
-        "son_utc": "2026-12-06T17:03:19Z",
+        "son_utc": "2026-12-07T00:38:27Z",
         "ilk": {
           "1": 0.8377,
           "2": 0.1623
         },
         "son": {
-          "1": 0.8564,
-          "2": 0.1436
+          "1": 0.8604,
+          "2": 0.1396
         }
       },
       "ucretsiz": false
@@ -1130,6 +650,779 @@
       "secim": null,
       "hareket": null,
       "ucretsiz": false
+    },
+    {
+      "mac_id": "14507e7f008c4d7cab952aec7dc9d90c",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Anadolu Efes",
+      "baslama_utc": "2026-12-10T17:45:00Z",
+      "gece": "2026-12-10",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-10T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Kızılyıldız",
+              "ic_saha": true,
+              "atilan": 95,
+              "yenilen": 85,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Barcelona",
+              "ic_saha": false,
+              "atilan": 83,
+              "yenilen": 77,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 2,
+            "maglubiyet": 0,
+            "atilan_ort": 89.0,
+            "yenilen_ort": 81.0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 1,
+            "maglubiyet": 0,
+            "atilan_ort": 95.0,
+            "yenilen_ort": 85.0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 1,
+            "maglubiyet": 0,
+            "atilan_ort": 83.0,
+            "yenilen_ort": 77.0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Valencia",
+              "ic_saha": true,
+              "atilan": 78,
+              "yenilen": 79,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-25",
+              "lig": "basketball_euroleague",
+              "rakip": "Baskonia",
+              "ic_saha": false,
+              "atilan": 81,
+              "yenilen": 86,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 0,
+            "maglubiyet": 2,
+            "atilan_ort": 79.5,
+            "yenilen_ort": 82.5
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 78.0,
+            "yenilen_ort": 79.0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 81.0,
+            "yenilen_ort": 86.0
+          }
+        }
+      },
+      "sakatlik": null,
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "3ab90ad5d7e19cb05ef9bbe7e4e095f3",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Žalgiris",
+      "deplasman": "Baskonia",
+      "baslama_utc": "2026-12-10T18:00:00Z",
+      "gece": "2026-12-10",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 6,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-10T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-04",
+              "lig": "basketball_euroleague",
+              "rakip": "Dubai",
+              "ic_saha": true,
+              "atilan": 90,
+              "yenilen": 109,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-25",
+              "lig": "basketball_euroleague",
+              "rakip": "Real Madrid",
+              "ic_saha": false,
+              "atilan": 93,
+              "yenilen": 108,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 0,
+            "maglubiyet": 2,
+            "atilan_ort": 91.5,
+            "yenilen_ort": 108.5
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 90.0,
+            "yenilen_ort": 109.0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 93.0,
+            "yenilen_ort": 108.0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Maccabi Tel Aviv",
+              "ic_saha": true,
+              "atilan": 89,
+              "yenilen": 64,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-25",
+              "lig": "basketball_euroleague",
+              "rakip": "Anadolu Efes",
+              "ic_saha": true,
+              "atilan": 86,
+              "yenilen": 81,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 2,
+            "maglubiyet": 0,
+            "atilan_ort": 87.5,
+            "yenilen_ort": 72.5
+          },
+          "ic_saha": {
+            "mac": 2,
+            "galibiyet": 2,
+            "maglubiyet": 0,
+            "atilan_ort": 87.5,
+            "yenilen_ort": 72.5
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          }
+        }
+      },
+      "sakatlik": null,
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "0da8e11a74487a1863922177eb2253dd",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Hapoel Tel Aviv",
+      "deplasman": "ASVEL",
+      "baslama_utc": "2026-12-10T18:45:00Z",
+      "gece": "2026-12-10",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "dep": {
+          "gun": 5,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-10T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Olimpia Milano",
+              "ic_saha": true,
+              "atilan": 74,
+              "yenilen": 83,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-25",
+              "lig": "basketball_euroleague",
+              "rakip": "Olympiakos",
+              "ic_saha": false,
+              "atilan": 79,
+              "yenilen": 104,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 0,
+            "maglubiyet": 2,
+            "atilan_ort": 76.5,
+            "yenilen_ort": 93.5
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 74.0,
+            "yenilen_ort": 83.0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 79.0,
+            "yenilen_ort": 104.0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-04",
+              "lig": "basketball_euroleague",
+              "rakip": "Olympiakos",
+              "ic_saha": false,
+              "atilan": 81,
+              "yenilen": 97,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Olimpia Milano",
+              "ic_saha": true,
+              "atilan": 91,
+              "yenilen": 95,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 0,
+            "maglubiyet": 2,
+            "atilan_ort": 86.0,
+            "yenilen_ort": 96.0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 91.0,
+            "yenilen_ort": 95.0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 81.0,
+            "yenilen_ort": 97.0
+          }
+        }
+      },
+      "sakatlik": null,
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "e45866f913af7b16fe532f2605b0cc00",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Olimpia Milano",
+      "deplasman": "Bayern Münih",
+      "baslama_utc": "2026-12-10T19:30:00Z",
+      "gece": "2026-12-10",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-10T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Hapoel Tel Aviv",
+              "ic_saha": false,
+              "atilan": 83,
+              "yenilen": 74,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "ASVEL",
+              "ic_saha": false,
+              "atilan": 95,
+              "yenilen": 91,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 2,
+            "maglubiyet": 0,
+            "atilan_ort": 89.0,
+            "yenilen_ort": 82.5
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          },
+          "deplasman": {
+            "mac": 2,
+            "galibiyet": 2,
+            "maglubiyet": 0,
+            "atilan_ort": 89.0,
+            "yenilen_ort": 82.5
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Paris",
+              "ic_saha": true,
+              "atilan": 77,
+              "yenilen": 87,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Maccabi Tel Aviv",
+              "ic_saha": true,
+              "atilan": 79,
+              "yenilen": 87,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 0,
+            "maglubiyet": 2,
+            "atilan_ort": 78.0,
+            "yenilen_ort": 87.0
+          },
+          "ic_saha": {
+            "mac": 2,
+            "galibiyet": 0,
+            "maglubiyet": 2,
+            "atilan_ort": 78.0,
+            "yenilen_ort": 87.0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          }
+        }
+      },
+      "sakatlik": null,
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "cc6df016593afc509d9caad02982ca59",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Valencia",
+      "deplasman": "Kızılyıldız",
+      "baslama_utc": "2026-12-10T19:30:00Z",
+      "gece": "2026-12-10",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-10T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Anadolu Efes",
+              "ic_saha": false,
+              "atilan": 79,
+              "yenilen": 78,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Panathinaikos",
+              "ic_saha": true,
+              "atilan": 83,
+              "yenilen": 86,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 1,
+            "maglubiyet": 1,
+            "atilan_ort": 81.0,
+            "yenilen_ort": 82.0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 83.0,
+            "yenilen_ort": 86.0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 1,
+            "maglubiyet": 0,
+            "atilan_ort": 79.0,
+            "yenilen_ort": 78.0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Fenerbahçe",
+              "ic_saha": false,
+              "atilan": 85,
+              "yenilen": 95,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Virtus Bologna",
+              "ic_saha": true,
+              "atilan": 84,
+              "yenilen": 108,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 0,
+            "maglubiyet": 2,
+            "atilan_ort": 84.5,
+            "yenilen_ort": 101.5
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 84.0,
+            "yenilen_ort": 108.0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 85.0,
+            "yenilen_ort": 95.0
+          }
+        }
+      },
+      "sakatlik": null,
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "6cb1e16fb43986d2b718c04cfc34a865",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Paris",
+      "deplasman": "Real Madrid",
+      "baslama_utc": "2026-12-10T19:45:00Z",
+      "gece": "2026-12-10",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-10T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Bayern Münih",
+              "ic_saha": false,
+              "atilan": 87,
+              "yenilen": 77,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Beşiktaş",
+              "ic_saha": false,
+              "atilan": 88,
+              "yenilen": 76,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 2,
+            "maglubiyet": 0,
+            "atilan_ort": 87.5,
+            "yenilen_ort": 76.5
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          },
+          "deplasman": {
+            "mac": 2,
+            "galibiyet": 2,
+            "maglubiyet": 0,
+            "atilan_ort": 87.5,
+            "yenilen_ort": 76.5
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Barcelona",
+              "ic_saha": true,
+              "atilan": 89,
+              "yenilen": 77,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-25",
+              "lig": "basketball_euroleague",
+              "rakip": "Žalgiris",
+              "ic_saha": true,
+              "atilan": 108,
+              "yenilen": 93,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 2,
+            "maglubiyet": 0,
+            "atilan_ort": 98.5,
+            "yenilen_ort": 85.0
+          },
+          "ic_saha": {
+            "mac": 2,
+            "galibiyet": 2,
+            "maglubiyet": 0,
+            "atilan_ort": 98.5,
+            "yenilen_ort": 85.0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          }
+        }
+      },
+      "sakatlik": null,
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "1af300143fbee13bca5263988e896a0a",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Dubai",
+      "deplasman": "Beşiktaş",
+      "baslama_utc": "2026-12-11T16:00:00Z",
+      "gece": "2026-12-11",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-11T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-04",
+              "lig": "basketball_euroleague",
+              "rakip": "Žalgiris",
+              "ic_saha": false,
+              "atilan": 109,
+              "yenilen": 90,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-25",
+              "lig": "basketball_euroleague",
+              "rakip": "Partizan",
+              "ic_saha": true,
+              "atilan": 71,
+              "yenilen": 84,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 1,
+            "maglubiyet": 1,
+            "atilan_ort": 90.0,
+            "yenilen_ort": 87.0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 71.0,
+            "yenilen_ort": 84.0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 1,
+            "maglubiyet": 0,
+            "atilan_ort": 109.0,
+            "yenilen_ort": 90.0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-04",
+              "lig": "basketball_euroleague",
+              "rakip": "Panathinaikos",
+              "ic_saha": true,
+              "atilan": 72,
+              "yenilen": 84,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Paris",
+              "ic_saha": true,
+              "atilan": 76,
+              "yenilen": 88,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 0,
+            "maglubiyet": 2,
+            "atilan_ort": 74.0,
+            "yenilen_ort": 86.0
+          },
+          "ic_saha": {
+            "mac": 2,
+            "galibiyet": 0,
+            "maglubiyet": 2,
+            "atilan_ort": 74.0,
+            "yenilen_ort": 86.0
+          },
+          "deplasman": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          }
+        }
+      },
+      "sakatlik": null,
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
     }
   ],
   "en_guclu_3": {
@@ -1158,8 +1451,8 @@
             "tahmin": "1",
             "olasilik": 0.7776,
             "guven": 0.5552,
-            "skor": null,
-            "tuttu": null
+            "skor": "121-110",
+            "tuttu": true
           },
           {
             "mac_id": "2f5dbee524f4b57f556d1f8f755f9fb5",
@@ -1174,8 +1467,8 @@
             "tuttu": null
           }
         ],
-        "tutan": 0,
-        "sonuclanan": 0
+        "tutan": 1,
+        "sonuclanan": 1
       }
     ],
     "dun": null,
@@ -1208,8 +1501,8 @@
               "it": "Gli Houston Rockets hanno vinto le loro ultime 5 partite, mentre i Phoenix Suns hanno ottenuto solo 1 vittoria nelle loro ultime 5 partite. I Rockets hanno un record di 12-1 in casa.",
               "pt": "O Houston Rockets venceu seus últimos 5 jogos, enquanto o Phoenix Suns conquistou apenas 1 vitória em seus últimos 5 jogos. Os Rockets têm um recorde de 12-1 em casa."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "121-110",
+            "tuttu": true
           },
           {
             "mac_id": "c7bd9abc529347daa96b4268f0fa8c77",
@@ -1286,8 +1579,8 @@
             }
           }
         ],
-        "tutan": 0,
-        "sonuclanan": 0
+        "tutan": 1,
+        "sonuclanan": 1
       }
     ],
     "dun": null,
