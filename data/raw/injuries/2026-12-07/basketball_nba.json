@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-07T18:41:17Z",
+  "fetched_at_utc": "2026-12-07T23:17:16Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -750,7 +750,14 @@
         "sayi_ort": null
       }
     ],
-    "Miami Heat": [],
+    "Miami Heat": [
+      {
+        "oyuncu": "Giannis Antetokounmpo",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 28.5
+      }
+    ],
     "Milwaukee Bucks": [
       {
         "oyuncu": "Myles Turner",
@@ -761,16 +768,16 @@
     ],
     "Minnesota Timberwolves": [
       {
-        "oyuncu": "Jaylen Clark",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 4.5
-      },
-      {
         "oyuncu": "Donte DiVincenzo",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": null
+      },
+      {
+        "oyuncu": "Jaylen Clark",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 4.5
       },
       {
         "oyuncu": "LaMelo Ball",
@@ -955,16 +962,16 @@
     ],
     "Toronto Raptors": [
       {
-        "oyuncu": "Trayce Jackson-Davis",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 3.3
-      },
-      {
         "oyuncu": "RJ Barrett",
         "durum": "oynamayacak",
         "yildiz": true,
         "sayi_ort": 20.9
+      },
+      {
+        "oyuncu": "Trayce Jackson-Davis",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.3
       },
       {
         "oyuncu": "Kawhi Leonard",
