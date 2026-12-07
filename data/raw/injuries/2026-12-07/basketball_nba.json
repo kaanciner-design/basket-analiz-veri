@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-07T12:23:19Z",
+  "fetched_at_utc": "2026-12-07T18:41:17Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -506,6 +506,12 @@
   "response": {
     "Atlanta Hawks": [
       {
+        "oyuncu": "Luguentz Dort",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 9.8
+      },
+      {
         "oyuncu": "Asa Newell",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -588,6 +594,12 @@
     ],
     "Dallas Mavericks": [
       {
+        "oyuncu": "Dereck Lively II",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
         "oyuncu": "Caleb Martin",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -595,12 +607,6 @@
       },
       {
         "oyuncu": "Tarik Biberovic",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": null
-      },
-      {
-        "oyuncu": "Dereck Lively II",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": null
@@ -641,6 +647,12 @@
       }
     ],
     "Golden State Warriors": [
+      {
+        "oyuncu": "Gary Payton II",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 5.1
+      },
       {
         "oyuncu": "Stephen Curry",
         "durum": "oynamayacak",
@@ -749,12 +761,6 @@
     ],
     "Minnesota Timberwolves": [
       {
-        "oyuncu": "LaMelo Ball",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 17.3
-      },
-      {
         "oyuncu": "Jaylen Clark",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -767,13 +773,32 @@
         "sayi_ort": null
       },
       {
+        "oyuncu": "LaMelo Ball",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 17.3
+      },
+      {
         "oyuncu": "Anthony Edwards",
         "durum": "oynamayacak",
         "yildiz": true,
         "sayi_ort": 33.2
       }
     ],
-    "New Orleans Pelicans": [],
+    "New Orleans Pelicans": [
+      {
+        "oyuncu": "Karlo Matkovic",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 5.6
+      },
+      {
+        "oyuncu": "Bennedict Mathurin",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 5.1
+      }
+    ],
     "New York Knicks": [
       {
         "oyuncu": "Jordan Clarkson",
