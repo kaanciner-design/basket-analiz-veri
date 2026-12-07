@@ -1,0 +1,52 @@
+{
+  "fetched_at_utc": "2026-12-07T00:38:27Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-06"
+    ]
+  },
+  "response": [
+    {
+      "id": "028e5ee425462599c489905e1781f155",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-06T20:40:00Z",
+      "completed": true,
+      "home_team": "Houston Rockets",
+      "away_team": "Phoenix Suns",
+      "scores": [
+        {
+          "name": "Houston Rockets",
+          "score": "121"
+        },
+        {
+          "name": "Phoenix Suns",
+          "score": "110"
+        }
+      ],
+      "periyotlar": [
+        [
+          31,
+          25
+        ],
+        [
+          41,
+          26
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          27,
+          33
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401937096",
+      "kaynak_mac": "Houston Rockets - Phoenix Suns",
+      "benzerlik": 1.0
+    }
+  ]
+}

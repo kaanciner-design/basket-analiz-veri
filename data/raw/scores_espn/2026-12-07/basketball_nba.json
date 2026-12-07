@@ -1,10 +1,11 @@
 {
-  "fetched_at_utc": "2026-12-07T00:38:27Z",
+  "fetched_at_utc": "2026-12-07T04:19:45Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-07"
     ]
   },
   "response": [
@@ -47,6 +48,206 @@
       "kaynak_id": "401937096",
       "kaynak_mac": "Houston Rockets - Phoenix Suns",
       "benzerlik": 1.0
+    },
+    {
+      "id": "4e4abcf8e47129e452d8e536f709a7bb",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-07T00:11:00Z",
+      "completed": true,
+      "home_team": "Oklahoma City Thunder",
+      "away_team": "Los Angeles Lakers",
+      "scores": [
+        {
+          "name": "Oklahoma City Thunder",
+          "score": "113"
+        },
+        {
+          "name": "Los Angeles Lakers",
+          "score": "117"
+        }
+      ],
+      "periyotlar": [
+        [
+          38,
+          34
+        ],
+        [
+          20,
+          27
+        ],
+        [
+          28,
+          23
+        ],
+        [
+          27,
+          33
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401937101",
+      "kaynak_mac": "Oklahoma City Thunder - Los Angeles Lakers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "98ce6561f79a35dda6053e2004aa78fc",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-06T22:12:00Z",
+      "completed": true,
+      "home_team": "Utah Jazz",
+      "away_team": "Milwaukee Bucks",
+      "scores": [
+        {
+          "name": "Utah Jazz",
+          "score": "136"
+        },
+        {
+          "name": "Milwaukee Bucks",
+          "score": "109"
+        }
+      ],
+      "periyotlar": [
+        [
+          30,
+          32
+        ],
+        [
+          32,
+          27
+        ],
+        [
+          30,
+          24
+        ],
+        [
+          44,
+          26
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401937097",
+      "kaynak_mac": "Utah Jazz - Milwaukee Bucks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "a0f9e8fe2bf16915a30b5f5033b2a519",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-06T23:11:00Z",
+      "completed": true,
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "Orlando Magic",
+      "scores": [
+        {
+          "name": "Cleveland Cavaliers",
+          "score": "105"
+        },
+        {
+          "name": "Orlando Magic",
+          "score": "118"
+        }
+      ],
+      "periyotlar": [
+        [
+          21,
+          18
+        ],
+        [
+          22,
+          29
+        ],
+        [
+          29,
+          31
+        ],
+        [
+          33,
+          40
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401937098",
+      "kaynak_mac": "Cleveland Cavaliers - Orlando Magic",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "882987ed4060bb57d0b0e2304d93d5fd",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-06T23:12:00Z",
+      "completed": true,
+      "home_team": "New York Knicks",
+      "away_team": "Washington Wizards",
+      "scores": [
+        {
+          "name": "New York Knicks",
+          "score": "112"
+        },
+        {
+          "name": "Washington Wizards",
+          "score": "115"
+        }
+      ],
+      "periyotlar": [
+        [
+          25,
+          29
+        ],
+        [
+          31,
+          26
+        ],
+        [
+          27,
+          32
+        ],
+        [
+          29,
+          28
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401937099",
+      "kaynak_mac": "New York Knicks - Washington Wizards",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "2f5dbee524f4b57f556d1f8f755f9fb5",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-07T00:12:00Z",
+      "completed": true,
+      "home_team": "Minnesota Timberwolves",
+      "away_team": "Los Angeles Clippers",
+      "scores": [
+        {
+          "name": "Minnesota Timberwolves",
+          "score": "105"
+        },
+        {
+          "name": "Los Angeles Clippers",
+          "score": "104"
+        }
+      ],
+      "periyotlar": [
+        [
+          25,
+          21
+        ],
+        [
+          25,
+          23
+        ],
+        [
+          30,
+          33
+        ],
+        [
+          25,
+          27
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401937100",
+      "kaynak_mac": "Minnesota Timberwolves - LA Clippers",
+      "benzerlik": 0.85
     }
   ]
 }
