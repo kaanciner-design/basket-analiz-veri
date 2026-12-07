@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-07T04:19:45Z",
+  "fetched_at_utc": "2026-12-07T12:23:19Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -248,6 +248,46 @@
       "kaynak_id": "401937100",
       "kaynak_mac": "Minnesota Timberwolves - LA Clippers",
       "benzerlik": 0.85
+    },
+    {
+      "id": "c7bd9abc529347daa96b4268f0fa8c77",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-07T02:10:00Z",
+      "completed": true,
+      "home_team": "Denver Nuggets",
+      "away_team": "Sacramento Kings",
+      "scores": [
+        {
+          "name": "Denver Nuggets",
+          "score": "115"
+        },
+        {
+          "name": "Sacramento Kings",
+          "score": "102"
+        }
+      ],
+      "periyotlar": [
+        [
+          34,
+          21
+        ],
+        [
+          24,
+          17
+        ],
+        [
+          27,
+          35
+        ],
+        [
+          30,
+          29
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401937102",
+      "kaynak_mac": "Denver Nuggets - Sacramento Kings",
+      "benzerlik": 1.0
     }
   ]
 }

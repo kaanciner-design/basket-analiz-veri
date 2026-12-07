@@ -1,0 +1,998 @@
+{
+  "fetched_at_utc": "2026-12-07T04:19:45Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/nba/injuries",
+  "params": {},
+  "sayi_liderleri": {
+    "1": {
+      "4701230": 20.8,
+      "4278039": 20.4,
+      "2490149": 14.5,
+      "4397183": 14.0,
+      "4431680": 13.5,
+      "4397020": 9.8,
+      "4869342": 9.7,
+      "4280151": 9.0,
+      "5149077": 7.0,
+      "5106262": 4.9,
+      "3146557": 6.3,
+      "4431941": 4.2,
+      "4873201": 3.6,
+      "2578185": 0.8
+    },
+    "17": {
+      "3064514": 21.9,
+      "4278104": 20.2,
+      "5279130": 12.9,
+      "5101761": 12.8,
+      "5175643": 10.7,
+      "4432194": 9.6,
+      "3150844": 9.5,
+      "5107173": 8.8,
+      "4712896": 8.0,
+      "4702177": 4.6,
+      "5174655": 4.1,
+      "5242502": 3.0,
+      "4687718": 2.8,
+      "5037873": 2.0,
+      "4702670": 1.8,
+      "3907823": 1.1,
+      "4870564": 0.0
+    },
+    "30": {
+      "4433287": 19.6,
+      "4396971": 17.6,
+      "4395651": 17.4,
+      "3135045": 14.4,
+      "4433249": 9.8,
+      "5060701": 6.7,
+      "4602025": 5.3,
+      "2583632": 4.9,
+      "5211176": 4.8,
+      "4576060": 4.7,
+      "3032979": 10.2,
+      "4066218": 9.0,
+      "5281370": 3.8,
+      "5061575": 3.0,
+      "5239590": 2.8,
+      "4701225": 0.0
+    },
+    "4": {
+      "2595516": 20.8,
+      "4711294": 16.4,
+      "4397189": 14.4,
+      "4395626": 11.8,
+      "2990984": 10.8,
+      "4871145": 10.3,
+      "4432822": 7.3,
+      "4431687": 6.7,
+      "4683750": 6.7,
+      "5242496": 5.8,
+      "5044385": 5.3,
+      "4066650": 3.4,
+      "5095151": 18.9,
+      "4278067": 7.9,
+      "4898010": 5.0,
+      "4848625": 2.3,
+      "5105555": 2.0
+    },
+    "5": {
+      "3908809": 25.0,
+      "3992": 19.1,
+      "4066328": 13.4,
+      "5041951": 12.3,
+      "4576087": 11.4,
+      "4066757": 8.5,
+      "5023693": 8.1,
+      "2995706": 8.0,
+      "3934723": 7.6,
+      "4701233": 1.8,
+      "4432158": 16.9,
+      "4683747": 7.7,
+      "4702134": 3.3,
+      "4702099": 3.0,
+      "5177362": 3.0,
+      "4431734": 2.3,
+      "4997530": 0.0
+    },
+    "6": {
+      "5041939": 25.2,
+      "6442": 20.3,
+      "4278078": 13.9,
+      "4278594": 10.0,
+      "4278049": 9.5,
+      "5211175": 8.6,
+      "4896372": 6.8,
+      "3138160": 6.5,
+      "4432582": 6.5,
+      "4873153": 6.5,
+      "4593125": 6.2,
+      "5279129": 5.2,
+      "4432107": 4.7,
+      "5105806": 1.9,
+      "5106040": 1.4,
+      "4701208": 1.1
+    },
+    "7": {
+      "3936299": 26.6,
+      "3112335": 24.0,
+      "4431767": 13.6,
+      "3138196": 12.9,
+      "3064290": 10.8,
+      "3978": 9.4,
+      "4277848": 5.7,
+      "4698719": 5.6,
+      "3135046": 2.1,
+      "4432181": 9.2,
+      "5105592": 6.0,
+      "4565698": 4.4,
+      "4433629": 3.7,
+      "4592427": 3.5,
+      "4431690": 2.0,
+      "4065813": 1.4,
+      "4433607": 0.5
+    },
+    "8": {
+      "4432166": 24.2,
+      "3157465": 15.8,
+      "5107199": 14.2,
+      "3908845": 11.9,
+      "4278562": 11.3,
+      "4684742": 11.1,
+      "4066372": 9.9,
+      "2596112": 7.0,
+      "4683771": 5.9,
+      "4395702": 15.1,
+      "4433621": 13.0,
+      "4397449": 3.8,
+      "4700852": 3.7,
+      "5258459": 2.2,
+      "2990962": 2.0,
+      "4397882": 1.9,
+      "5107818": 0.3
+    },
+    "9": {
+      "5175737": 19.4,
+      "4709138": 16.5,
+      "4397040": 10.6,
+      "4066436": 9.8,
+      "4397886": 9.3,
+      "4997536": 7.5,
+      "2990969": 6.8,
+      "4897262": 6.2,
+      "4433149": 6.1,
+      "3134903": 5.1,
+      "4703396": 4.5,
+      "3213": 4.0,
+      "6589": 4.0,
+      "3975": 27.8,
+      "4897449": 0.9
+    },
+    "11": {
+      "3149673": 22.7,
+      "4395712": 14.7,
+      "3133603": 12.8,
+      "4278355": 11.1,
+      "4396909": 10.9,
+      "4017837": 10.5,
+      "4592829": 9.1,
+      "4065731": 7.4,
+      "5106060": 5.6,
+      "5105854": 4.6,
+      "4398207": 4.6,
+      "2580365": 4.5,
+      "4396993": 19.8,
+      "2530530": 7.9,
+      "4431752": 3.6,
+      "4433076": 3.0
+    },
+    "12": {
+      "4396907": 19.9,
+      "4066648": 14.7,
+      "3448": 14.7,
+      "5254165": 11.3,
+      "3936099": 11.1,
+      "4065778": 7.8,
+      "4432170": 7.8,
+      "2991139": 6.9,
+      "4702352": 6.6,
+      "5106258": 6.5,
+      "5075626": 3.5,
+      "3913176": 15.0,
+      "5108024": 3.2,
+      "5105832": 2.8,
+      "4398390": 1.7,
+      "4845363": 1.4,
+      "4683935": 1.0
+    },
+    "29": {
+      "4065733": 21.9,
+      "5041935": 16.6,
+      "4903027": 15.6,
+      "4433083": 12.8,
+      "5112087": 11.0,
+      "2991070": 10.6,
+      "4432810": 10.6,
+      "4600663": 8.6,
+      "4684806": 8.6,
+      "4781746": 8.2,
+      "4595400": 5.2,
+      "4594326": 4.1,
+      "4593016": 3.8,
+      "5105550": 6.7,
+      "4431785": 6.4,
+      "4596528": 1.4,
+      "5231919": 1.3,
+      "4683934": 1.0,
+      "5105817": 1.0
+    },
+    "14": {
+      "3032977": 28.5,
+      "4066261": 19.0,
+      "4278053": 16.7,
+      "6475": 14.9,
+      "4601025": 10.8,
+      "3059319": 8.8,
+      "5107157": 7.5,
+      "3064482": 7.3,
+      "2528210": 4.1,
+      "4431772": 3.4,
+      "3899664": 3.6,
+      "4997528": 3.2,
+      "4066993": 2.1,
+      "4278076": 1.0,
+      "4837356": 0.7,
+      "4431786": 0.0
+    },
+    "15": {
+      "4395725": 21.9,
+      "4432848": 14.0,
+      "3134907": 13.3,
+      "5082206": 11.7,
+      "4591725": 11.5,
+      "5105623": 10.7,
+      "5214640": 8.2,
+      "3133628": 7.9,
+      "5164559": 6.3,
+      "4397475": 6.0,
+      "4997526": 5.8,
+      "4397233": 5.7,
+      "4277843": 4.1,
+      "2991043": 3.0,
+      "4277922": 1.0,
+      "5214989": 0.7
+    },
+    "16": {
+      "4397002": 18.3,
+      "4431671": 17.9,
+      "4432816": 17.3,
+      "4433247": 13.8,
+      "4432847": 13.4,
+      "4592492": 11.4,
+      "3032976": 8.5,
+      "3136196": 6.7,
+      "5279133": 5.4,
+      "4594268": 33.2,
+      "4432247": 4.5,
+      "4592979": 3.5,
+      "5061585": 0.5,
+      "4433569": 0.0,
+      "4895758": 0.0,
+      "5157587": 0.0
+    },
+    "3": {
+      "4395628": 22.5,
+      "4397688": 17.3,
+      "5144091": 16.1,
+      "4397136": 15.4,
+      "4277956": 12.9,
+      "4869780": 12.2,
+      "4277813": 6.4,
+      "4997538": 5.6,
+      "3907497": 13.4,
+      "4576086": 6.5,
+      "4431675": 6.2,
+      "4703115": 6.1,
+      "4683634": 5.1,
+      "5061589": 5.0,
+      "3442": 4.1,
+      "4712862": 2.0,
+      "4683742": 1.0,
+      "5170947": 1.0
+    },
+    "18": {
+      "3934672": 25.3,
+      "3136195": 21.5,
+      "3934719": 16.2,
+      "3914044": 11.1,
+      "3147657": 9.6,
+      "3062679": 7.6,
+      "4431823": 6.9,
+      "4277869": 4.7,
+      "6585": 3.7,
+      "4433225": 3.5,
+      "2528426": 4.9,
+      "5211983": 4.1,
+      "4432808": 3.6,
+      "4897943": 3.2,
+      "5289900": 3.2,
+      "4838721": 2.5,
+      "4683730": 0.0
+    },
+    "25": {
+      "4278073": 32.0,
+      "4900671": 17.2,
+      "4683778": 13.9,
+      "5174983": 10.1,
+      "2991350": 9.2,
+      "3133626": 8.5,
+      "5241364": 8.0,
+      "4222252": 7.7,
+      "4432185": 3.6,
+      "4684208": 1.9,
+      "4593803": 13.7,
+      "4433255": 12.0,
+      "4683692": 6.3,
+      "4702384": 4.4,
+      "5105800": 2.9,
+      "4432823": 2.9,
+      "5159925": 2.7,
+      "4433159": 1.0
+    },
+    "19": {
+      "4566434": 24.6,
+      "4066320": 18.7,
+      "4702382": 14.8,
+      "4712849": 14.5,
+      "4277847": 12.4,
+      "4432165": 8.7,
+      "3133635": 5.5,
+      "5239561": 4.8,
+      "4278572": 4.6,
+      "4348700": 4.6,
+      "6478": 4.5,
+      "4432573": 24.5,
+      "4397204": 2.2,
+      "4593034": 1.5,
+      "4397140": 0.0
+    },
+    "20": {
+      "4431678": 24.7,
+      "3917376": 21.4,
+      "3059318": 19.9,
+      "1966": 18.1,
+      "5124612": 14.1,
+      "4351851": 10.0,
+      "4432446": 6.4,
+      "2581018": 6.2,
+      "3912848": 4.7,
+      "4873090": 3.0,
+      "5105637": 2.8,
+      "4870562": 10.5,
+      "4711297": 2.9,
+      "5099752": 2.4,
+      "3904625": 2.0,
+      "4433144": 1.0
+    },
+    "21": {
+      "3136193": 24.5,
+      "3155526": 15.5,
+      "4066383": 14.1,
+      "4437244": 13.1,
+      "4278585": 10.2,
+      "4278402": 8.1,
+      "5203685": 7.8,
+      "3913174": 7.7,
+      "4601023": 6.4,
+      "4888725": 4.5,
+      "4066268": 2.7,
+      "5041953": 2.5,
+      "4280245": 2.4,
+      "5105977": 1.2,
+      "4592714": 1.0
+    },
+    "22": {
+      "4683021": 23.9,
+      "6606": 20.9,
+      "3995": 13.8,
+      "4431736": 12.3,
+      "4683678": 11.7,
+      "5105565": 11.6,
+      "5081727": 7.8,
+      "4066211": 6.1,
+      "4066399": 2.9,
+      "4592435": 2.0,
+      "4279888": 17.4,
+      "4706557": 5.1,
+      "4703889": 3.3,
+      "5217746": 2.9,
+      "4578893": 2.7,
+      "4593043": 2.3
+    },
+    "23": {
+      "5142620": 25.0,
+      "3064440": 20.3,
+      "3155942": 15.0,
+      "4065732": 13.9,
+      "4594327": 10.8,
+      "4431679": 9.6,
+      "4066262": 8.2,
+      "5106058": 5.6,
+      "4395650": 4.1,
+      "4433174": 3.7,
+      "4279318": 3.0,
+      "4898371": 6.0,
+      "3137259": 5.2,
+      "5107897": 3.0,
+      "4702384": 1.6,
+      "2488653": 1.0,
+      "4917149": 0.8
+    },
+    "24": {
+      "5104157": 31.4,
+      "5037871": 19.6,
+      "4845367": 17.5,
+      "4066259": 12.7,
+      "4395630": 11.7,
+      "4592479": 11.0,
+      "4395723": 8.4,
+      "6578": 5.0,
+      "5061568": 4.0,
+      "3064560": 3.9,
+      "3134916": 2.6,
+      "5105809": 1.9,
+      "5107968": 1.6,
+      "4713010": 1.0,
+      "5105337": 0.0
+    },
+    "28": {
+      "4433134": 27.5,
+      "4395625": 20.9,
+      "4395724": 17.7,
+      "4684272": 11.6,
+      "5093267": 9.9,
+      "3134908": 9.5,
+      "4431893": 8.8,
+      "4432241": 8.3,
+      "5149115": 7.1,
+      "4702656": 4.8,
+      "4431684": 3.3,
+      "6450": 19.5,
+      "4397784": 2.4,
+      "4432737": 1.8,
+      "2993874": 1.5,
+      "4432586": 0.0
+    },
+    "26": {
+      "4433627": 21.0,
+      "5041955": 16.7,
+      "4873138": 13.8,
+      "5105839": 11.0,
+      "4397077": 9.1,
+      "4277919": 8.1,
+      "3133602": 7.2,
+      "4683766": 6.4,
+      "4432811": 4.4,
+      "4684793": 4.2,
+      "4065663": 4.1,
+      "4066336": 18.0,
+      "4277961": 16.2,
+      "4432174": 11.0,
+      "3102530": 7.2,
+      "4065673": 2.0,
+      "4433618": 0.0,
+      "4683736": 0.0,
+      "4684682": 0.0
+    },
+    "27": {
+      "6583": 24.9,
+      "5174563": 18.1,
+      "4277905": 17.3,
+      "5142718": 17.2,
+      "5160992": 10.5,
+      "5238230": 8.6,
+      "5104155": 6.8,
+      "4845374": 4.1,
+      "6609": 3.9,
+      "4278129": 3.5,
+      "5144126": 3.1,
+      "4432907": 7.2,
+      "2581184": 1.0,
+      "4432819": 1.0,
+      "5105841": 1.0,
+      "4432187": 0.0
+    }
+  },
+  "response": {
+    "Atlanta Hawks": [
+      {
+        "oyuncu": "Asa Newell",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.6
+      },
+      {
+        "oyuncu": "CJ McCollum",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 14.5
+      },
+      {
+        "oyuncu": "Mouhamed Gueye",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Henri Veesaar",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      }
+    ],
+    "Brooklyn Nets": [
+      {
+        "oyuncu": "Moritz Wagner",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 9.5
+      },
+      {
+        "oyuncu": "Nolan Traore",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 12.9
+      }
+    ],
+    "Charlotte Hornets": [
+      {
+        "oyuncu": "Kon Knueppel",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.0
+      }
+    ],
+    "Chicago Bulls": [
+      {
+        "oyuncu": "Norman Powell",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 20.8
+      },
+      {
+        "oyuncu": "Caleb Wilson",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 18.9
+      }
+    ],
+    "Cleveland Cavaliers": [
+      {
+        "oyuncu": "Norchad Omier",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.3
+      },
+      {
+        "oyuncu": "Nae'Qwan Tomlin",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Evan Mobley",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 16.9
+      }
+    ],
+    "Dallas Mavericks": [
+      {
+        "oyuncu": "Caleb Martin",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 6.5
+      },
+      {
+        "oyuncu": "Tarik Biberovic",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Dereck Lively II",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Sergio de Larrea",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 5.2
+      }
+    ],
+    "Denver Nuggets": [
+      {
+        "oyuncu": "Spencer Jones",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.5
+      }
+    ],
+    "Detroit Pistons": [
+      {
+        "oyuncu": "Cade Cunningham",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 24.2
+      },
+      {
+        "oyuncu": "Jalen Duren",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 13.0
+      },
+      {
+        "oyuncu": "Taurean Prince",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 2.0
+      }
+    ],
+    "Golden State Warriors": [
+      {
+        "oyuncu": "Stephen Curry",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 27.8
+      },
+      {
+        "oyuncu": "Kristaps Porzingis",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Moses Moody",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Jimmy Butler III",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      }
+    ],
+    "Indiana Pacers": [
+      {
+        "oyuncu": "Johnny Furphy",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Quenton Jackson",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 9.1
+      },
+      {
+        "oyuncu": "Ben Sheppard",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.0
+      }
+    ],
+    "LA Clippers": [
+      {
+        "oyuncu": "Yanic Konan Niederhauser",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.2
+      },
+      {
+        "oyuncu": "Bradley Beal",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Jordan Miller",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      }
+    ],
+    "Memphis Grizzlies": [
+      {
+        "oyuncu": "Scotty Pippen Jr.",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 6.4
+      },
+      {
+        "oyuncu": "Cameron Boozer",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 16.6
+      },
+      {
+        "oyuncu": "Jerami Grant",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 10.6
+      },
+      {
+        "oyuncu": "GG Jackson",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 6.7
+      },
+      {
+        "oyuncu": "Richie Saunders",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      }
+    ],
+    "Miami Heat": [],
+    "Milwaukee Bucks": [
+      {
+        "oyuncu": "Myles Turner",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 7.9
+      }
+    ],
+    "Minnesota Timberwolves": [
+      {
+        "oyuncu": "LaMelo Ball",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 17.3
+      },
+      {
+        "oyuncu": "Jaylen Clark",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 4.5
+      },
+      {
+        "oyuncu": "Donte DiVincenzo",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Anthony Edwards",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 33.2
+      }
+    ],
+    "New Orleans Pelicans": [],
+    "New York Knicks": [
+      {
+        "oyuncu": "Jordan Clarkson",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 4.9
+      }
+    ],
+    "Oklahoma City Thunder": [
+      {
+        "oyuncu": "Jaylin Williams",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 2.9
+      },
+      {
+        "oyuncu": "Jalen Williams",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 13.7
+      },
+      {
+        "oyuncu": "Thomas Sorber",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Cason Wallace",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 6.3
+      },
+      {
+        "oyuncu": "Chet Holmgren",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 12.0
+      }
+    ],
+    "Orlando Magic": [
+      {
+        "oyuncu": "Izaiyah Nelson",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Noah Penda",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Jonathan Isaac",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Paolo Banchero",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 24.5
+      }
+    ],
+    "Philadelphia 76ers": [
+      {
+        "oyuncu": "Dean Wade",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 4.7
+      },
+      {
+        "oyuncu": "Jaylen Brown",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 21.4
+      },
+      {
+        "oyuncu": "Ariel Hukporti",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      }
+    ],
+    "Phoenix Suns": [
+      {
+        "oyuncu": "Dejounte Murray",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Mark Williams",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      }
+    ],
+    "Portland Trail Blazers": [
+      {
+        "oyuncu": "Yang Hansen",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 2.9
+      },
+      {
+        "oyuncu": "Damian Lillard",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 20.9
+      },
+      {
+        "oyuncu": "Vit Krejci",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 2.7
+      },
+      {
+        "oyuncu": "Shaedon Sharpe",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      }
+    ],
+    "Sacramento Kings": [
+      {
+        "oyuncu": "Zach LaVine",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 20.3
+      },
+      {
+        "oyuncu": "Ben Simmons",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      }
+    ],
+    "San Antonio Spurs": [
+      {
+        "oyuncu": "Tobias Harris",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Jayden Quaintance",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      }
+    ],
+    "Toronto Raptors": [
+      {
+        "oyuncu": "Trayce Jackson-Davis",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.3
+      },
+      {
+        "oyuncu": "RJ Barrett",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 20.9
+      },
+      {
+        "oyuncu": "Kawhi Leonard",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 19.5
+      }
+    ],
+    "Utah Jazz": [
+      {
+        "oyuncu": "Svi Mykhailiuk",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 7.2
+      },
+      {
+        "oyuncu": "Josh Green",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 4.4
+      },
+      {
+        "oyuncu": "Lauri Markkanen",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 18.0
+      },
+      {
+        "oyuncu": "Jaren Jackson Jr.",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 16.2
+      }
+    ],
+    "Washington Wizards": [
+      {
+        "oyuncu": "Tristan Vukcevic",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Justin Champagnie",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 7.2
+      },
+      {
+        "oyuncu": "Jamir Watkins",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      }
+    ]
+  }
+}
