@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-08T18:41:16Z",
+  "fetched_at_utc": "2026-12-08T23:17:16Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -502,6 +502,26 @@
       "4432819": 1.0,
       "5105841": 1.0,
       "4432187": 0.0
+    },
+    "13": {
+      "3945274": 35.9,
+      "4066457": 23.9,
+      "4433136": 13.0,
+      "4397014": 11.9,
+      "4277811": 10.0,
+      "4433137": 9.3,
+      "4278580": 8.7,
+      "3907498": 7.1,
+      "4592691": 6.4,
+      "4278077": 1.5,
+      "5113969": 2.6,
+      "5105817": 2.5,
+      "3155535": 1.7,
+      "4868423": 1.4,
+      "5060631": 1.2,
+      "4683774": 1.1,
+      "4702972": 1.0,
+      "4596528": 0.0
     }
   },
   "response": {
@@ -707,6 +727,7 @@
         "sayi_ort": null
       }
     ],
+    "Los Angeles Lakers": [],
     "Memphis Grizzlies": [
       {
         "oyuncu": "Ty Jerome",
@@ -963,18 +984,6 @@
     ],
     "Utah Jazz": [
       {
-        "oyuncu": "Svi Mykhailiuk",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 7.2
-      },
-      {
-        "oyuncu": "Josh Green",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 4.4
-      },
-      {
         "oyuncu": "Lauri Markkanen",
         "durum": "oynamayacak",
         "yildiz": true,
@@ -985,6 +994,18 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 16.2
+      },
+      {
+        "oyuncu": "Svi Mykhailiuk",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 7.2
+      },
+      {
+        "oyuncu": "Josh Green",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 4.4
       }
     ],
     "Washington Wizards": [
