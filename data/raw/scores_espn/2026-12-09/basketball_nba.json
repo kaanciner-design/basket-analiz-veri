@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-09T03:56:43Z",
+  "fetched_at_utc": "2026-12-09T07:44:04Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -47,6 +47,46 @@
       "kaynak": "espn",
       "kaynak_id": "401937079",
       "kaynak_mac": "Atlanta Hawks - Boston Celtics",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "c3b57d1696c9a70238a581ec77f73205",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-09T02:48:15Z",
+      "completed": true,
+      "home_team": "Memphis Grizzlies",
+      "away_team": "San Antonio Spurs",
+      "scores": [
+        {
+          "name": "Memphis Grizzlies",
+          "score": "91"
+        },
+        {
+          "name": "San Antonio Spurs",
+          "score": "109"
+        }
+      ],
+      "periyotlar": [
+        [
+          19,
+          28
+        ],
+        [
+          30,
+          34
+        ],
+        [
+          21,
+          26
+        ],
+        [
+          21,
+          21
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401937080",
+      "kaynak_mac": "Memphis Grizzlies - San Antonio Spurs",
       "benzerlik": 1.0
     }
   ]

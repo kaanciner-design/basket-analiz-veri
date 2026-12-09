@@ -1,0 +1,53 @@
+{
+  "fetched_at_utc": "2026-12-09T03:56:43Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-08",
+      "2026-12-09"
+    ]
+  },
+  "response": [
+    {
+      "id": "d227a4aed470de9d15141e0e5fd3191e",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-09T00:10:00Z",
+      "completed": true,
+      "home_team": "Atlanta Hawks",
+      "away_team": "Boston Celtics",
+      "scores": [
+        {
+          "name": "Atlanta Hawks",
+          "score": "97"
+        },
+        {
+          "name": "Boston Celtics",
+          "score": "111"
+        }
+      ],
+      "periyotlar": [
+        [
+          23,
+          32
+        ],
+        [
+          22,
+          30
+        ],
+        [
+          38,
+          27
+        ],
+        [
+          14,
+          22
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401937079",
+      "kaynak_mac": "Atlanta Hawks - Boston Celtics",
+      "benzerlik": 1.0
+    }
+  ]
+}
