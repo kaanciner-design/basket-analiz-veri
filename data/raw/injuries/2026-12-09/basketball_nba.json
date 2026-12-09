@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-09T18:41:16Z",
+  "fetched_at_utc": "2026-12-09T23:17:17Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -583,12 +583,6 @@
     ],
     "Chicago Bulls": [
       {
-        "oyuncu": "Norman Powell",
-        "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 20.8
-      },
-      {
         "oyuncu": "Caleb Wilson",
         "durum": "oynamayacak",
         "yildiz": true,
@@ -596,6 +590,18 @@
       }
     ],
     "Cleveland Cavaliers": [
+      {
+        "oyuncu": "Craig Porter Jr.",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 1.7
+      },
+      {
+        "oyuncu": "Evan Mobley",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 16.9
+      },
       {
         "oyuncu": "Norchad Omier",
         "durum": "oynamayacak",
@@ -607,12 +613,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": null
-      },
-      {
-        "oyuncu": "Evan Mobley",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 16.9
       }
     ],
     "Dallas Mavericks": [
@@ -621,12 +621,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": null
-      },
-      {
-        "oyuncu": "Caleb Martin",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 6.5
       },
       {
         "oyuncu": "Tarik Biberovic",
@@ -651,16 +645,28 @@
     ],
     "Detroit Pistons": [
       {
-        "oyuncu": "Cade Cunningham",
-        "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 24.2
-      },
-      {
         "oyuncu": "Jalen Duren",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 13.0
+      },
+      {
+        "oyuncu": "Javonte Green",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 7.0
+      },
+      {
+        "oyuncu": "Paul Reed",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 11.3
+      },
+      {
+        "oyuncu": "Cade Cunningham",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 24.2
       },
       {
         "oyuncu": "Taurean Prince",
@@ -860,16 +866,16 @@
     ],
     "Philadelphia 76ers": [
       {
-        "oyuncu": "Jaylen Brown",
-        "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 21.4
-      },
-      {
         "oyuncu": "Dean Wade",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 4.7
+      },
+      {
+        "oyuncu": "Jaylen Brown",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 21.4
       },
       {
         "oyuncu": "Ariel Hukporti",
@@ -880,12 +886,6 @@
     ],
     "Phoenix Suns": [
       {
-        "oyuncu": "Dejounte Murray",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": null
-      },
-      {
         "oyuncu": "Mark Williams",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -894,16 +894,22 @@
     ],
     "Portland Trail Blazers": [
       {
-        "oyuncu": "Yang Hansen",
+        "oyuncu": "Jrue Holiday",
         "durum": "oynamayacak",
         "yildiz": false,
-        "sayi_ort": 2.9
+        "sayi_ort": 13.8
       },
       {
         "oyuncu": "Damian Lillard",
         "durum": "oynamayacak",
         "yildiz": true,
         "sayi_ort": 20.9
+      },
+      {
+        "oyuncu": "Yang Hansen",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 2.9
       },
       {
         "oyuncu": "Vit Krejci",
@@ -954,16 +960,16 @@
         "sayi_ort": 20.9
       },
       {
-        "oyuncu": "Trayce Jackson-Davis",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 3.3
-      },
-      {
         "oyuncu": "Kawhi Leonard",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 19.5
+      },
+      {
+        "oyuncu": "Trayce Jackson-Davis",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.3
       }
     ],
     "Utah Jazz": [
