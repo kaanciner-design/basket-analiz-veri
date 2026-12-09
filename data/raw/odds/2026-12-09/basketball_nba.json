@@ -1,0 +1,730 @@
+{
+  "fetched_at_utc": "2026-12-09T03:56:43Z",
+  "league": "basketball_nba",
+  "endpoint": "/v4/sports/basketball_nba/odds",
+  "params": {
+    "regions": "eu",
+    "markets": "h2h,totals,spreads",
+    "oddsFormat": "decimal"
+  },
+  "slot": "sabah",
+  "response": [
+    {
+      "id": "c3b57d1696c9a70238a581ec77f73205",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-09T02:48:15Z",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "San Antonio Spurs",
+      "bookmakers": [
+        {
+          "key": "pmu_fr",
+          "title": "PMU (FR)",
+          "last_update": "2026-12-09T03:56:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:56:40Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 7.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.02
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-09T03:56:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.72,
+                  "point": 219.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.72,
+                  "point": 219.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-09T03:56:41Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:56:41Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 8.0
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.07
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-09T03:56:41Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.83,
+                  "point": 14.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.88,
+                  "point": -14.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-09T03:56:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:56:03Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 6.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.08
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-09T03:56:03Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.81,
+                  "point": 12.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.8,
+                  "point": -12.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-09T03:56:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:56:42Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 8.0
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.07
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-09T03:56:42Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.83,
+                  "point": 14.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.88,
+                  "point": -14.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-09T03:56:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 219.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 219.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-09T03:56:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:56:03Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 7.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.08
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-09T03:56:03Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.91,
+                  "point": 12.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.8,
+                  "point": -12.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-09T03:56:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 219.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 219.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-09T03:56:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:56:04Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 9.0
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.06
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-09T03:56:04Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.85,
+                  "point": 15.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.85,
+                  "point": -15.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-09T03:56:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 221.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 221.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betclic_fr",
+          "title": "Betclic (FR)",
+          "last_update": "2026-12-09T03:56:01Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:56:01Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 5.75
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.07
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-12-09T03:56:30Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:56:30Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 7.48
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.08
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-09T03:56:30Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.88,
+                  "point": 13.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.88,
+                  "point": -13.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-09T03:56:30Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 218.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 218.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "tipico_de",
+          "title": "Tipico",
+          "last_update": "2026-12-09T03:56:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:56:03Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 6.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.08
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-09T03:56:03Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.85,
+                  "point": 12.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.8,
+                  "point": -12.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-09T03:56:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 219.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 219.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-12-09T03:55:56Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:55:56Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 7.3
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.07
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-09T03:55:56Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.88,
+                  "point": 12.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.86,
+                  "point": -12.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-09T03:55:56Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 220.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 220.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2026-12-09T03:56:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:56:04Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 7.0
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.08
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2026-12-09T03:56:30Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:56:30Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 7.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.04
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-12-09T03:56:03Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:56:03Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 7.0
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.07
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-09T03:56:03Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.16,
+                  "point": 209.5
+                },
+                {
+                  "name": "Under",
+                  "price": 4.0,
+                  "point": 209.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-09T03:56:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:56:18Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 7.0
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.07
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-09T03:56:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.16,
+                  "point": 209.5
+                },
+                {
+                  "name": "Under",
+                  "price": 4.0,
+                  "point": 209.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-09T03:56:29Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:56:29Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 11.0
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.09
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-09T03:56:29Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 12.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "last_update": "2026-12-09T03:55:19Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:55:19Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 8.25
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.07
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-09T03:55:19Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.85,
+                  "point": 15.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.9,
+                  "point": -15.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-09T03:55:19Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.9,
+                  "point": 218.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.9,
+                  "point": 218.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-09T03:56:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-09T03:56:40Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 7.75
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.09
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-09T03:56:40Z",
+              "outcomes": [
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.91,
+                  "point": 15.5
+                },
+                {
+                  "name": "San Antonio Spurs",
+                  "price": 1.88,
+                  "point": -15.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-09T03:56:40Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.9,
+                  "point": 211.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 211.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
