@@ -1,0 +1,172 @@
+{
+  "fetched_at_utc": "2026-12-11T23:17:16Z",
+  "league": "basketball_euroleague",
+  "endpoint": "euroleague/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-11"
+    ]
+  },
+  "response": [
+    {
+      "id": "1af300143fbee13bca5263988e896a0a",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-11T16:00:00Z",
+      "completed": true,
+      "home_team": "Dubai Basketball",
+      "away_team": "Beşiktaş J.K.",
+      "scores": [
+        {
+          "name": "Dubai Basketball",
+          "score": "103"
+        },
+        {
+          "name": "Beşiktaş J.K.",
+          "score": "82"
+        }
+      ],
+      "periyotlar": [
+        [
+          25,
+          16
+        ],
+        [
+          25,
+          19
+        ],
+        [
+          27,
+          23
+        ],
+        [
+          26,
+          24
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_156",
+      "kaynak_mac": "Dubai - Besiktas",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "b60dd9f33901146263a76930d4ba6f92",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-11T19:15:00Z",
+      "completed": true,
+      "home_team": "Panathinaikos",
+      "away_team": "Olympiacos",
+      "scores": [
+        {
+          "name": "Panathinaikos",
+          "score": "83"
+        },
+        {
+          "name": "Olympiacos",
+          "score": "76"
+        }
+      ],
+      "periyotlar": [
+        [
+          22,
+          21
+        ],
+        [
+          21,
+          23
+        ],
+        [
+          21,
+          13
+        ],
+        [
+          19,
+          19
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_160",
+      "kaynak_mac": "Panathinaikos - Olympiacos",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "70acad8bcc786172093f1a1b865bd80a",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-11T19:30:00Z",
+      "completed": true,
+      "home_team": "Virtus Segafredo Bologna",
+      "away_team": "Maccabi Tel Aviv",
+      "scores": [
+        {
+          "name": "Virtus Segafredo Bologna",
+          "score": "100"
+        },
+        {
+          "name": "Maccabi Tel Aviv",
+          "score": "87"
+        }
+      ],
+      "periyotlar": [
+        [
+          21,
+          26
+        ],
+        [
+          25,
+          22
+        ],
+        [
+          29,
+          17
+        ],
+        [
+          25,
+          22
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_158",
+      "kaynak_mac": "Virtus - Maccabi",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "e550e0b7b0826a1e9635c986954bf4f8",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-11T19:45:00Z",
+      "completed": true,
+      "home_team": "KK Partizan NIS",
+      "away_team": "FC Barcelona Bàsquet",
+      "scores": [
+        {
+          "name": "KK Partizan NIS",
+          "score": "83"
+        },
+        {
+          "name": "FC Barcelona Bàsquet",
+          "score": "76"
+        }
+      ],
+      "periyotlar": [
+        [
+          24,
+          26
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          22,
+          13
+        ],
+        [
+          16,
+          15
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_159",
+      "kaynak_mac": "Partizan - Barca",
+      "benzerlik": 0.86
+    }
+  ]
+}

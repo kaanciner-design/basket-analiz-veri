@@ -1,437 +1,8 @@
 {
-  "guncelleme_utc": "2026-12-11T18:41:15Z",
+  "guncelleme_utc": "2026-12-11T23:17:16Z",
   "slot": "aksam",
-  "mac_sayisi": 5,
+  "mac_sayisi": 7,
   "maclar": [
-    {
-      "mac_id": "b60dd9f33901146263a76930d4ba6f92",
-      "lig": "basketball_euroleague",
-      "ev_sahibi": "Panathinaikos",
-      "deplasman": "Olympiakos",
-      "baslama_utc": "2026-12-11T19:15:00Z",
-      "gece": "2026-12-11",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.6902,
-        "2": 0.3098
-      },
-      "tahmin": "1",
-      "guven": 0.3804,
-      "sayi": {
-        "toplam": 161.5,
-        "toplam_kaynak": 15,
-        "fark": 6.0,
-        "fark_kaynak": 14,
-        "ev_sayi": 84,
-        "dep_sayi": 78
-      },
-      "dinlenme": null,
-      "ai_metin": "Panathinaikos, Olympiakos karşısında %69'luk galibiyet olasılığıyla net favori. Beklenen 162 sayılık toplam ve yaklaşık 6 sayılık fark, maçın tempolu geçmeyeceğini ve favorinin kontrollü bir galibiyet alabileceğini gösteriyor. EuroLeague ortalamasının altında kalan bu sayı beklentisi, maçın daha az skorlu geçebileceğine işaret ediyor. Olympiakos'un kazanma ihtimali %31 olarak orta düzeyde bir sürpriz olarak değerlendirilebilir.",
-      "ai_metinler": {
-        "en": "Panathinaikos is the clear favorite against Olympiakos with a 69% probability of winning. The projected total points of 162 and an approximate 6-point difference suggest the game will not be fast-paced and the favorite can secure a controlled victory. This projected point total, which is below the EuroLeague average, indicates the game may be lower scoring. Olympiakos's 31% probability of winning can be considered a moderate upset.",
-        "es": "Panathinaikos es el claro favorito contra Olympiakos, con una probabilidad de victoria del 69%. El total de puntos esperado de 162 y una diferencia de aproximadamente 6 puntos sugieren que el partido no será de ritmo rápido y que el favorito podría conseguir una victoria controlada. Esta expectativa de puntos, por debajo de la media de la Euroliga, indica que el partido podría tener una puntuación más baja. La probabilidad de que Olympiakos gane, del 31%, puede considerarse una sorpresa moderada.",
-        "de": "Panathinaikos ist mit einer Gewinnwahrscheinlichkeit von 69% der klare Favorit gegen Olympiakos. Die erwarteten 162 Gesamtpunkte und eine Differenz von etwa 6 Punkten deuten darauf hin, dass das Spiel nicht sehr schnell sein wird und der Favorit einen kontrollierten Sieg einfahren könnte. Diese Erwartung unter dem EuroLeague-Durchschnitt deutet auf ein Spiel mit weniger Punkten hin. Die Gewinnwahrscheinlichkeit von Olympiakos von 31% kann als mittelschwere Überraschung eingestuft werden.",
-        "fr": "Panathinaikos est le favori clair avec une probabilité de victoire de 69 % contre Olympiakos. Le total de points attendu de 162 et une différence d'environ 6 points suggèrent que le match ne sera pas rapide et que le favori pourrait remporter une victoire contrôlée. Cette attente de points, inférieure à la moyenne de l'EuroLeague, indique que le match pourrait être moins spectaculaire. La probabilité de victoire d'Olympiakos, évaluée à 31 %, peut être considérée comme une surprise modérée.",
-        "it": "Panathinaikos è il netto favorito contro Olympiakos, con una probabilità di vittoria del 69%. Il totale di punti atteso di 162 e uno scarto di circa 6 punti suggeriscono che la partita non sarà ad alto ritmo e che il favorito potrebbe ottenere una vittoria controllata. Questa aspettativa di punteggio, inferiore alla media di EuroLeague, indica che la partita potrebbe avere un punteggio più basso. La probabilità di vittoria di Olympiakos, valutata al 31%, può essere considerata una sorpresa di livello medio.",
-        "pt": "Panathinaikos é o claro favorito contra o Olympiakos, com uma probabilidade de vitória de 69%. O total de pontos esperado de 162 e uma diferença de aproximadamente 6 pontos indicam que o jogo não será rápido e que o favorito pode conseguir uma vitória controlada. Essa expectativa de pontuação, abaixo da média da EuroLeague, sugere que o jogo pode ter menos pontos. A probabilidade de vitória do Olympiakos, de 31%, pode ser considerada uma surpresa moderada."
-      },
-      "kilit_utc": "2026-12-11T18:41:18Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-04",
-              "lig": "basketball_euroleague",
-              "rakip": "Beşiktaş",
-              "ic_saha": false,
-              "atilan": 84,
-              "yenilen": 72,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "basketball_euroleague",
-              "rakip": "Valencia",
-              "ic_saha": false,
-              "atilan": 86,
-              "yenilen": 83,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 2,
-            "galibiyet": 2,
-            "maglubiyet": 0,
-            "atilan_ort": 85.0,
-            "yenilen_ort": 77.5
-          },
-          "ic_saha": {
-            "mac": 0,
-            "galibiyet": 0,
-            "maglubiyet": 0,
-            "atilan_ort": null,
-            "yenilen_ort": null
-          },
-          "deplasman": {
-            "mac": 2,
-            "galibiyet": 2,
-            "maglubiyet": 0,
-            "atilan_ort": 85.0,
-            "yenilen_ort": 77.5
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-04",
-              "lig": "basketball_euroleague",
-              "rakip": "ASVEL",
-              "ic_saha": true,
-              "atilan": 97,
-              "yenilen": 81,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-25",
-              "lig": "basketball_euroleague",
-              "rakip": "Hapoel Tel Aviv",
-              "ic_saha": true,
-              "atilan": 104,
-              "yenilen": 79,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 2,
-            "galibiyet": 2,
-            "maglubiyet": 0,
-            "atilan_ort": 100.5,
-            "yenilen_ort": 80.0
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 2,
-            "maglubiyet": 0,
-            "atilan_ort": 100.5,
-            "yenilen_ort": 80.0
-          },
-          "deplasman": {
-            "mac": 0,
-            "galibiyet": 0,
-            "maglubiyet": 0,
-            "atilan_ort": null,
-            "yenilen_ort": null
-          }
-        }
-      },
-      "sakatlik": null,
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "elenme": [],
-        "surpriz_ihtimali": false,
-        "secildi": false
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-07T00:38:27Z",
-        "son_utc": "2026-12-11T18:41:16Z",
-        "ilk": {
-          "1": 0.6014,
-          "2": 0.3986
-        },
-        "son": {
-          "1": 0.6902,
-          "2": 0.3098
-        }
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "70acad8bcc786172093f1a1b865bd80a",
-      "lig": "basketball_euroleague",
-      "ev_sahibi": "Virtus Bologna",
-      "deplasman": "Maccabi Tel Aviv",
-      "baslama_utc": "2026-12-11T19:30:00Z",
-      "gece": "2026-12-11",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.6169,
-        "2": 0.3831
-      },
-      "tahmin": "1",
-      "guven": 0.2338,
-      "sayi": {
-        "toplam": 177.5,
-        "toplam_kaynak": 15,
-        "fark": 4.0,
-        "fark_kaynak": 15,
-        "ev_sayi": 91,
-        "dep_sayi": 87
-      },
-      "dinlenme": null,
-      "ai_metin": "Virtus Bologna, %62 kazanma olasılığıyla maçın net favorisi olarak öne çıkıyor. Yaklaşık 178 sayı beklenen bu mücadelede, 4 sayılık bir fark öngörüsüyle tempolu bir karşılaşma yaşanması muhtemel. EuroLeague ortalamasına yakın bu toplam sayı beklentisi, ligin genel dinamikleriyle uyumlu. Ancak %38'lik sürpriz ihtimali, Maccabi Tel Aviv'in de maça ortak olabileceğini ve dengeli bir mücadele sergilenebileceğini gösteriyor.",
-      "ai_metinler": {
-        "en": "Virtus Bologna is the clear favorite with a 62% probability of winning. A fast-paced game is expected with an estimated total of 178 points and a projected 4-point difference. This total point expectation, close to the EuroLeague average, aligns with the league's general dynamics. However, a 38% probability of an upset suggests Maccabi Tel Aviv could also be a contender, leading to a balanced matchup.",
-        "es": "Virtus Bologna se perfila como el claro favorito del partido con una probabilidad de victoria del 62%. Se espera un partido de ritmo rápido con una diferencia de 4 puntos anticipada en un encuentro donde se esperan aproximadamente 178 puntos totales. Esta expectativa de puntos totales, cercana al promedio de la Euroliga, está en línea con la dinámica general de la liga. Sin embargo, la probabilidad de sorpresa del 38% indica que Maccabi Tel Aviv también podría ser un contendiente en el partido, lo que podría resultar en una competición equilibrada.",
-        "de": "Virtus Bologna geht mit einer Gewinnwahrscheinlichkeit von 62% als klarer Favorit in die Partie. In diesem Spiel, in dem rund 178 Gesamtpunkte erwartet werden, ist ein temporeiches Spiel mit einer erwarteten Punktedifferenz von 4 Punkten wahrscheinlich. Diese Erwartung der Gesamtpunktzahl, die nahe am EuroLeague-Durchschnitt liegt, steht im Einklang mit der allgemeinen Dynamik der Liga. Die Überraschungswahrscheinlichkeit von 38% deutet jedoch darauf hin, dass Maccabi Tel Aviv ebenfalls ein Wörtchen mitreden und ein ausgeglichenes Spiel geboten werden könnte.",
-        "fr": "Virtus Bologna est le favori clair du match avec une probabilité de victoire de 62 %. Dans ce match où environ 178 points sont attendus, une rencontre rythmée est probable avec un écart de 4 points anticipé. Cette attente de points totaux, proche de la moyenne de l'EuroLeague, est cohérente avec la dynamique générale de la ligue. Cependant, une probabilité de surprise de 38 % indique que Maccabi Tel Aviv pourrait également être un acteur du match et qu'une confrontation équilibrée pourrait être proposée.",
-        "it": "Virtus Bologna è la chiara favorita con una probabilità di vittoria del 62%. Ci si aspetta una partita con un punteggio totale di circa 178 punti, con un margine di 4 punti previsto, suggerendo un incontro ad alto ritmo. Questa aspettativa di punteggio totale, vicina alla media di EuroLeague, è in linea con le dinamiche generali del campionato. Tuttavia, una probabilità di sorpresa del 38% indica che anche Maccabi Tel Aviv potrebbe essere in grado di competere nella partita, offrendo un incontro equilibrato.",
-        "pt": "Virtus Bologna se destaca como o claro favorito da partida, com uma probabilidade de vitória de 62%. Nesta partida, onde se esperam aproximadamente 178 pontos totais, é provável que haja um jogo de ritmo acelerado com uma previsão de diferença de 4 pontos. Essa expectativa de total de pontos, próxima da média da EuroLeague, está alinhada com as dinâmicas gerais da liga. No entanto, a probabilidade de surpresa de 38% indica que Maccabi Tel Aviv também pode participar da partida e que um confronto equilibrado pode ser exibido."
-      },
-      "kilit_utc": "2026-12-11T18:41:19Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-03",
-              "lig": "basketball_euroleague",
-              "rakip": "Partizan",
-              "ic_saha": true,
-              "atilan": 83,
-              "yenilen": 89,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "basketball_euroleague",
-              "rakip": "Kızılyıldız",
-              "ic_saha": false,
-              "atilan": 108,
-              "yenilen": 84,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 95.5,
-            "yenilen_ort": 86.5
-          },
-          "ic_saha": {
-            "mac": 1,
-            "galibiyet": 0,
-            "maglubiyet": 1,
-            "atilan_ort": 83.0,
-            "yenilen_ort": 89.0
-          },
-          "deplasman": {
-            "mac": 1,
-            "galibiyet": 1,
-            "maglubiyet": 0,
-            "atilan_ort": 108.0,
-            "yenilen_ort": 84.0
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-03",
-              "lig": "basketball_euroleague",
-              "rakip": "Baskonia",
-              "ic_saha": false,
-              "atilan": 64,
-              "yenilen": 89,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "basketball_euroleague",
-              "rakip": "Bayern Münih",
-              "ic_saha": false,
-              "atilan": 87,
-              "yenilen": 79,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 75.5,
-            "yenilen_ort": 84.0
-          },
-          "ic_saha": {
-            "mac": 0,
-            "galibiyet": 0,
-            "maglubiyet": 0,
-            "atilan_ort": null,
-            "yenilen_ort": null
-          },
-          "deplasman": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 75.5,
-            "yenilen_ort": 84.0
-          }
-        }
-      },
-      "sakatlik": null,
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "elenme": [],
-        "surpriz_ihtimali": false,
-        "secildi": false
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-07T00:38:27Z",
-        "son_utc": "2026-12-11T18:41:16Z",
-        "ilk": {
-          "1": 0.5991,
-          "2": 0.4009
-        },
-        "son": {
-          "1": 0.6169,
-          "2": 0.3831
-        }
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "e550e0b7b0826a1e9635c986954bf4f8",
-      "lig": "basketball_euroleague",
-      "ev_sahibi": "Partizan",
-      "deplasman": "Barcelona",
-      "baslama_utc": "2026-12-11T19:45:00Z",
-      "gece": "2026-12-11",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.6811,
-        "2": 0.3189
-      },
-      "tahmin": "1",
-      "guven": 0.3622,
-      "sayi": {
-        "toplam": 163.5,
-        "toplam_kaynak": 14,
-        "fark": 5.5,
-        "fark_kaynak": 15,
-        "ev_sayi": 84,
-        "dep_sayi": 79
-      },
-      "dinlenme": null,
-      "ai_metin": "Partizan, %68 kazanma olasılığıyla evinde Barcelona karşısında belirgin favori. Beklenen 164 toplam sayı ve yaklaşık 6 sayılık fark, lig ortalamasının altında, daha kontrollü bir maç senaryosuna işaret ediyor. Geçmiş tahminlerimizin isabet oranı %57 iken, bu maçta sürpriz ihtimali orta düzeyde.",
-      "ai_metinler": {
-        "en": "Partizan is the clear favorite at home against Barcelona with a 68% probability of winning. The projected 164 total points and an approximate 6-point difference suggest a more controlled game, below the league average. Our historical prediction accuracy is 57%, and the probability of an upset in this game is moderate.",
-        "es": "Partizan es el claro favorito en casa contra Barcelona, con una probabilidad de ganar del 68%. Se esperan 164 puntos totales y una diferencia de aproximadamente 6 puntos, lo que sugiere un escenario de partido más controlado, por debajo de la media de la liga. Nuestra tasa de acierto en predicciones pasadas es del 57%, y la probabilidad de una sorpresa en este partido es moderada.",
-        "de": "Partizan ist mit einer Gewinnwahrscheinlichkeit von 68% der klare Favorit zu Hause gegen Barcelona. Die erwarteten 164 Gesamtpunkte und eine Differenz von etwa 6 Punkten deuten auf ein kontrollierteres Spiel hin, das unter dem Ligadurchschnitt liegt. Während unsere bisherigen Vorhersagen eine Trefferquote von 57% hatten, ist die Wahrscheinlichkeit für eine Überraschung bei diesem Spiel moderat.",
-        "fr": "Partizan est le favori net à domicile contre Barcelone, avec une probabilité de victoire de 68 %. Le total de points attendu est de 164 et une différence d'environ 6 points suggère un scénario de match plus contrôlé, inférieur à la moyenne de la ligue. Le taux de réussite de nos prédictions passées est de 57 %, et la probabilité d'une surprise dans ce match est moyenne.",
-        "it": "Partizan è nettamente favorito in casa contro Barcellona, con una probabilità di vittoria del 68%. I 164 punti totali previsti e uno scarto di circa 6 punti suggeriscono uno scenario di partita più controllato, al di sotto della media del campionato. Mentre il nostro tasso di accuratezza delle previsioni passate è del 57%, la probabilità di una sorpresa in questa partita è moderata.",
-        "pt": "Partizan é o claro favorito em casa contra o Barcelona, com 68% de probabilidade de vitória. O total de pontos esperado é de 164, e a diferença esperada de aproximadamente 6 pontos sugere um jogo mais controlado, abaixo da média da liga. Nossa taxa de acerto em previsões passadas é de 57%, e a probabilidade de uma surpresa nesta partida é moderada."
-      },
-      "kilit_utc": "2026-12-11T18:41:20Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-03",
-              "lig": "basketball_euroleague",
-              "rakip": "Virtus Bologna",
-              "ic_saha": false,
-              "atilan": 89,
-              "yenilen": 83,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-25",
-              "lig": "basketball_euroleague",
-              "rakip": "Dubai",
-              "ic_saha": false,
-              "atilan": 84,
-              "yenilen": 71,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 2,
-            "galibiyet": 2,
-            "maglubiyet": 0,
-            "atilan_ort": 86.5,
-            "yenilen_ort": 77.0
-          },
-          "ic_saha": {
-            "mac": 0,
-            "galibiyet": 0,
-            "maglubiyet": 0,
-            "atilan_ort": null,
-            "yenilen_ort": null
-          },
-          "deplasman": {
-            "mac": 2,
-            "galibiyet": 2,
-            "maglubiyet": 0,
-            "atilan_ort": 86.5,
-            "yenilen_ort": 77.0
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-03",
-              "lig": "basketball_euroleague",
-              "rakip": "Real Madrid",
-              "ic_saha": false,
-              "atilan": 77,
-              "yenilen": 89,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-24",
-              "lig": "basketball_euroleague",
-              "rakip": "Fenerbahçe",
-              "ic_saha": true,
-              "atilan": 77,
-              "yenilen": 83,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 2,
-            "galibiyet": 0,
-            "maglubiyet": 2,
-            "atilan_ort": 77.0,
-            "yenilen_ort": 86.0
-          },
-          "ic_saha": {
-            "mac": 1,
-            "galibiyet": 0,
-            "maglubiyet": 1,
-            "atilan_ort": 77.0,
-            "yenilen_ort": 83.0
-          },
-          "deplasman": {
-            "mac": 1,
-            "galibiyet": 0,
-            "maglubiyet": 1,
-            "atilan_ort": 77.0,
-            "yenilen_ort": 89.0
-          }
-        }
-      },
-      "sakatlik": null,
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "elenme": [],
-        "surpriz_ihtimali": false,
-        "secildi": false
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-07T00:38:27Z",
-        "son_utc": "2026-12-11T18:41:16Z",
-        "ilk": {
-          "1": 0.5554,
-          "2": 0.4446
-        },
-        "son": {
-          "1": 0.6811,
-          "2": 0.3189
-        }
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
       "lig": "basketball_nba",
@@ -842,12 +413,6 @@
             "sayi_ort": 21.9
           },
           {
-            "oyuncu": "Jerami Grant",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 10.6
-          },
-          {
             "oyuncu": "Cameron Boozer",
             "durum": "oynamayacak",
             "yildiz": true,
@@ -868,6 +433,12 @@
         ],
         "deplasman": [
           {
+            "oyuncu": "Kyle Kuzma",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 12.9
+          },
+          {
             "oyuncu": "Myles Turner",
             "durum": "oynamayacak",
             "yildiz": false,
@@ -875,6 +446,686 @@
           }
         ]
       },
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "94d39d4c968144a88232f953b7e944b5",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Maccabi Tel Aviv",
+      "deplasman": "Žalgiris",
+      "baslama_utc": "2026-12-15T17:00:00Z",
+      "gece": "2026-12-15",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 3,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 4,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-15T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-11",
+              "lig": "basketball_euroleague",
+              "rakip": "Virtus Bologna",
+              "ic_saha": false,
+              "atilan": 87,
+              "yenilen": 100,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Baskonia",
+              "ic_saha": false,
+              "atilan": 64,
+              "yenilen": 89,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Bayern Münih",
+              "ic_saha": false,
+              "atilan": 87,
+              "yenilen": 79,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 3,
+            "galibiyet": 1,
+            "maglubiyet": 2,
+            "atilan_ort": 79.3,
+            "yenilen_ort": 89.3
+          },
+          "ic_saha": {
+            "mac": 0,
+            "galibiyet": 0,
+            "maglubiyet": 0,
+            "atilan_ort": null,
+            "yenilen_ort": null
+          },
+          "deplasman": {
+            "mac": 3,
+            "galibiyet": 1,
+            "maglubiyet": 2,
+            "atilan_ort": 79.3,
+            "yenilen_ort": 89.3
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-10",
+              "lig": "basketball_euroleague",
+              "rakip": "Baskonia",
+              "ic_saha": true,
+              "atilan": 93,
+              "yenilen": 107,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-04",
+              "lig": "basketball_euroleague",
+              "rakip": "Dubai",
+              "ic_saha": true,
+              "atilan": 90,
+              "yenilen": 109,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-25",
+              "lig": "basketball_euroleague",
+              "rakip": "Real Madrid",
+              "ic_saha": false,
+              "atilan": 93,
+              "yenilen": 108,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 3,
+            "galibiyet": 0,
+            "maglubiyet": 3,
+            "atilan_ort": 92.0,
+            "yenilen_ort": 108.0
+          },
+          "ic_saha": {
+            "mac": 2,
+            "galibiyet": 0,
+            "maglubiyet": 2,
+            "atilan_ort": 91.5,
+            "yenilen_ort": 108.0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 93.0,
+            "yenilen_ort": 108.0
+          }
+        }
+      },
+      "sakatlik": null,
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "ebc186acd22154e206004cc1b367deeb",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Fenerbahçe",
+      "deplasman": "Hapoel Tel Aviv",
+      "baslama_utc": "2026-12-15T19:15:00Z",
+      "gece": "2026-12-15",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 5,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 5,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-15T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-10",
+              "lig": "basketball_euroleague",
+              "rakip": "Anadolu Efes",
+              "ic_saha": true,
+              "atilan": 86,
+              "yenilen": 79,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Kızılyıldız",
+              "ic_saha": true,
+              "atilan": 95,
+              "yenilen": 85,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Barcelona",
+              "ic_saha": false,
+              "atilan": 83,
+              "yenilen": 77,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 3,
+            "galibiyet": 3,
+            "maglubiyet": 0,
+            "atilan_ort": 88.0,
+            "yenilen_ort": 80.3
+          },
+          "ic_saha": {
+            "mac": 2,
+            "galibiyet": 2,
+            "maglubiyet": 0,
+            "atilan_ort": 90.5,
+            "yenilen_ort": 82.0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 1,
+            "maglubiyet": 0,
+            "atilan_ort": 83.0,
+            "yenilen_ort": 77.0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-10",
+              "lig": "basketball_euroleague",
+              "rakip": "ASVEL",
+              "ic_saha": true,
+              "atilan": 110,
+              "yenilen": 81,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Olimpia Milano",
+              "ic_saha": true,
+              "atilan": 74,
+              "yenilen": 83,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-25",
+              "lig": "basketball_euroleague",
+              "rakip": "Olympiakos",
+              "ic_saha": false,
+              "atilan": 79,
+              "yenilen": 104,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 3,
+            "galibiyet": 1,
+            "maglubiyet": 2,
+            "atilan_ort": 87.7,
+            "yenilen_ort": 89.3
+          },
+          "ic_saha": {
+            "mac": 2,
+            "galibiyet": 1,
+            "maglubiyet": 1,
+            "atilan_ort": 92.0,
+            "yenilen_ort": 82.0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 79.0,
+            "yenilen_ort": 104.0
+          }
+        }
+      },
+      "sakatlik": null,
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "d6a86610efeabb40fe5526e9e42fd9ab",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Real Madrid",
+      "deplasman": "Bayern Münih",
+      "baslama_utc": "2026-12-15T19:45:00Z",
+      "gece": "2026-12-15",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 5,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 5,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-15T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-10",
+              "lig": "basketball_euroleague",
+              "rakip": "Paris",
+              "ic_saha": false,
+              "atilan": 75,
+              "yenilen": 80,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Barcelona",
+              "ic_saha": true,
+              "atilan": 89,
+              "yenilen": 77,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-25",
+              "lig": "basketball_euroleague",
+              "rakip": "Žalgiris",
+              "ic_saha": true,
+              "atilan": 108,
+              "yenilen": 93,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 3,
+            "galibiyet": 2,
+            "maglubiyet": 1,
+            "atilan_ort": 90.7,
+            "yenilen_ort": 83.3
+          },
+          "ic_saha": {
+            "mac": 2,
+            "galibiyet": 2,
+            "maglubiyet": 0,
+            "atilan_ort": 98.5,
+            "yenilen_ort": 85.0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 75.0,
+            "yenilen_ort": 80.0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-10",
+              "lig": "basketball_euroleague",
+              "rakip": "Olimpia Milano",
+              "ic_saha": false,
+              "atilan": 66,
+              "yenilen": 81,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Paris",
+              "ic_saha": true,
+              "atilan": 77,
+              "yenilen": 87,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Maccabi Tel Aviv",
+              "ic_saha": true,
+              "atilan": 79,
+              "yenilen": 87,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 3,
+            "galibiyet": 0,
+            "maglubiyet": 3,
+            "atilan_ort": 74.0,
+            "yenilen_ort": 85.0
+          },
+          "ic_saha": {
+            "mac": 2,
+            "galibiyet": 0,
+            "maglubiyet": 2,
+            "atilan_ort": 78.0,
+            "yenilen_ort": 87.0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 66.0,
+            "yenilen_ort": 81.0
+          }
+        }
+      },
+      "sakatlik": null,
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "79ee9be57ec601b5ef8fba76f9f3a9e2",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Paris",
+      "deplasman": "Olympiakos",
+      "baslama_utc": "2026-12-15T19:45:00Z",
+      "gece": "2026-12-15",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 5,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 4,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-15T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-10",
+              "lig": "basketball_euroleague",
+              "rakip": "Real Madrid",
+              "ic_saha": true,
+              "atilan": 80,
+              "yenilen": 75,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Bayern Münih",
+              "ic_saha": false,
+              "atilan": 87,
+              "yenilen": 77,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Beşiktaş",
+              "ic_saha": false,
+              "atilan": 88,
+              "yenilen": 76,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 3,
+            "galibiyet": 3,
+            "maglubiyet": 0,
+            "atilan_ort": 85.0,
+            "yenilen_ort": 76.0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 1,
+            "maglubiyet": 0,
+            "atilan_ort": 80.0,
+            "yenilen_ort": 75.0
+          },
+          "deplasman": {
+            "mac": 2,
+            "galibiyet": 2,
+            "maglubiyet": 0,
+            "atilan_ort": 87.5,
+            "yenilen_ort": 76.5
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-11",
+              "lig": "basketball_euroleague",
+              "rakip": "Panathinaikos",
+              "ic_saha": false,
+              "atilan": 76,
+              "yenilen": 83,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-04",
+              "lig": "basketball_euroleague",
+              "rakip": "ASVEL",
+              "ic_saha": true,
+              "atilan": 97,
+              "yenilen": 81,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-25",
+              "lig": "basketball_euroleague",
+              "rakip": "Hapoel Tel Aviv",
+              "ic_saha": true,
+              "atilan": 104,
+              "yenilen": 79,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 3,
+            "galibiyet": 2,
+            "maglubiyet": 1,
+            "atilan_ort": 92.3,
+            "yenilen_ort": 81.0
+          },
+          "ic_saha": {
+            "mac": 2,
+            "galibiyet": 2,
+            "maglubiyet": 0,
+            "atilan_ort": 100.5,
+            "yenilen_ort": 80.0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 76.0,
+            "yenilen_ort": 83.0
+          }
+        }
+      },
+      "sakatlik": null,
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "61ab2a53e8386c37837505912b9e93c7",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Olimpia Milano",
+      "baslama_utc": "2026-12-16T17:00:00Z",
+      "gece": "2026-12-16",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 5,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 5,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-16T08:15:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-11",
+              "lig": "basketball_euroleague",
+              "rakip": "Dubai",
+              "ic_saha": false,
+              "atilan": 82,
+              "yenilen": 103,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-04",
+              "lig": "basketball_euroleague",
+              "rakip": "Panathinaikos",
+              "ic_saha": true,
+              "atilan": 72,
+              "yenilen": 84,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "Paris",
+              "ic_saha": true,
+              "atilan": 76,
+              "yenilen": 88,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 3,
+            "galibiyet": 0,
+            "maglubiyet": 3,
+            "atilan_ort": 76.7,
+            "yenilen_ort": 91.7
+          },
+          "ic_saha": {
+            "mac": 2,
+            "galibiyet": 0,
+            "maglubiyet": 2,
+            "atilan_ort": 74.0,
+            "yenilen_ort": 86.0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "maglubiyet": 1,
+            "atilan_ort": 82.0,
+            "yenilen_ort": 103.0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-10",
+              "lig": "basketball_euroleague",
+              "rakip": "Bayern Münih",
+              "ic_saha": true,
+              "atilan": 81,
+              "yenilen": 66,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_euroleague",
+              "rakip": "Hapoel Tel Aviv",
+              "ic_saha": false,
+              "atilan": 83,
+              "yenilen": 74,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-11-24",
+              "lig": "basketball_euroleague",
+              "rakip": "ASVEL",
+              "ic_saha": false,
+              "atilan": 95,
+              "yenilen": 91,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 3,
+            "galibiyet": 3,
+            "maglubiyet": 0,
+            "atilan_ort": 86.3,
+            "yenilen_ort": 77.0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 1,
+            "maglubiyet": 0,
+            "atilan_ort": 81.0,
+            "yenilen_ort": 66.0
+          },
+          "deplasman": {
+            "mac": 2,
+            "galibiyet": 2,
+            "maglubiyet": 0,
+            "atilan_ort": 89.0,
+            "yenilen_ort": 82.5
+          }
+        }
+      },
+      "sakatlik": null,
       "secim": null,
       "hareket": null,
       "ucretsiz": false
@@ -954,8 +1205,8 @@
               "it": "L'assenza dei giocatori chiave dell'Olympiakos, Vezenkov e Montero, aumenta la probabilità di vittoria del Panathinaikos. Il Panathinaikos gioca in casa.",
               "pt": "A ausência dos jogadores importantes do Olympiakos, Vezenkov e Montero, aumenta a probabilidade de vitória do Panathinaikos. O Panathinaikos joga em casa."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "83-76",
+            "tuttu": true
           },
           {
             "mac_id": "e550e0b7b0826a1e9635c986954bf4f8",
@@ -974,8 +1225,8 @@
               "it": "A Barcellona mancano giocatori importanti come Punter, Brizuela e Nebo. Il Partizan ha una serie di 3 vittorie consecutive in casa.",
               "pt": "O Barcelona tem desfalques importantes como Punter, Brizuela e Nebo. O Partizan tem uma sequência de 3 vitórias em casa."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "83-76",
+            "tuttu": true
           },
           {
             "mac_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
@@ -1016,8 +1267,8 @@
             }
           }
         ],
-        "tutan": 0,
-        "sonuclanan": 0
+        "tutan": 2,
+        "sonuclanan": 2
       }
     ],
     "dun": {
@@ -1142,6 +1393,7 @@
       "tutan": 9
     }
   },
+  "kombinasyonlar": null,
   "lig_ortalamalari": {
     "basketball_nba": {
       "ortalama_toplam": 223.6,
@@ -1151,5 +1403,6 @@
       "ortalama_toplam": 173.9,
       "mac": 30
     }
-  }
+  },
+  "min_surum": "1.0.0"
 }

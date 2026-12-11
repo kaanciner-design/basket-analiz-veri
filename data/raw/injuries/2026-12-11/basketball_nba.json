@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-11T18:41:16Z",
+  "fetched_at_utc": "2026-12-11T23:17:16Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -506,10 +506,34 @@
       "4432819": 1.0,
       "5105841": 1.0,
       "4432187": 0.0
+    },
+    "14": {
+      "3032977": 28.1,
+      "4066261": 19.1,
+      "4278053": 16.0,
+      "6475": 14.4,
+      "4601025": 10.9,
+      "3059319": 9.0,
+      "5107157": 8.0,
+      "3064482": 7.6,
+      "4997528": 4.2,
+      "4431772": 3.4,
+      "3899664": 4.3,
+      "2528210": 4.1,
+      "4066993": 2.3,
+      "4278076": 1.9,
+      "4837356": 0.7,
+      "4431786": 0.0
     }
   },
   "response": {
     "Atlanta Hawks": [
+      {
+        "oyuncu": "Mouhamed Gueye",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
       {
         "oyuncu": "Luguentz Dort",
         "durum": "oynamayacak",
@@ -527,12 +551,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 14.5
-      },
-      {
-        "oyuncu": "Mouhamed Gueye",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": null
       },
       {
         "oyuncu": "Henri Veesaar",
@@ -615,16 +633,16 @@
     ],
     "Detroit Pistons": [
       {
-        "oyuncu": "Cade Cunningham",
-        "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 24.2
-      },
-      {
         "oyuncu": "Jalen Duren",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 13.0
+      },
+      {
+        "oyuncu": "Cade Cunningham",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 24.2
       },
       {
         "oyuncu": "Taurean Prince",
@@ -696,12 +714,6 @@
         "sayi_ort": 21.9
       },
       {
-        "oyuncu": "Jerami Grant",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 10.6
-      },
-      {
         "oyuncu": "Cameron Boozer",
         "durum": "oynamayacak",
         "yildiz": true,
@@ -720,7 +732,14 @@
         "sayi_ort": null
       }
     ],
+    "Miami Heat": [],
     "Milwaukee Bucks": [
+      {
+        "oyuncu": "Kyle Kuzma",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 12.9
+      },
       {
         "oyuncu": "Myles Turner",
         "durum": "oynamayacak",
@@ -769,6 +788,12 @@
       }
     ],
     "New York Knicks": [
+      {
+        "oyuncu": "Miles McBride",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 6.8
+      },
       {
         "oyuncu": "Jordan Clarkson",
         "durum": "oynamayacak",
