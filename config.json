@@ -17,6 +17,7 @@
       "kilit_penceresi_saat": 16
     },
     "basketball_nbl": {
+      "ai_yorum": false,
       "kilit_slotu": "aksam",
       "tazeleme_slotlari": [],
       "kilit_penceresi_saat": 16,
@@ -24,6 +25,7 @@
       "_not": "Avustralya; maçlar TR sabah-öğle, önceki akşam kilitlenir. 2026-12-12 eklendi; isabet ölçülene kadar günün seçimlerine (ücretsiz, 3'lü, üçlü, kombinasyon) girmez."
     },
     "basketball_ncaab": {
+      "ai_yorum": false,
       "kilit_slotu": "aksam",
       "tazeleme_slotlari": [],
       "kilit_penceresi_saat": 16,
@@ -89,6 +91,7 @@
     "acik": true,
     "model": "google/gemini-2.5-flash-lite",
     "kombinasyon_model": "google/gemini-2.5-flash-lite",
+    "_not_maliyet": "Kaan 2026-12-12: OpenRouter anahtarında haftalık 1 $ sınır kalır; hedef ayda ~1 $. Yeni ligler yorumsuz (ai_yorum=false). Geliştirme/mağaza çevirisi için canlı anahtar kullanılmaz.",
     "_not_kombinasyon": "Günün Kombinasyonları: günde tek çağrı. Kaan'ın varsayılanı en ucuz model; futbolda Flash Lite paket kuralına uymadığı için 3.8 Flash kullanılıyor, değiştirmeden önce Kaan'a sor.",
     "_not": "Günün Analiz Üçlüsü: tercih olasılıkları bizim hesabımız, seçim ve gerekçe yapay zeka (scripts/analiz_uclu.py). Kaan: Gemini'nin en ucuz modeli."
   }

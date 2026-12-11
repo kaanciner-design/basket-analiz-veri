@@ -1105,6 +1105,11 @@ def fill_ai_translations(cfg: dict) -> None:
         warn(f"{failed} AI çevirisi yapılamadı")
 
 
+def ai_comment_on(lig: str, cfg: dict) -> bool:
+    """Maç yorumu yazılan ligler (maliyet: Kaan'ın hedefi ayda ~1 $). Yeni ligler (config ai_yorum=false) yorumsuz."""
+    return cfg["lig_ayarlari"].get(lig, {}).get("ai_yorum", True)
+
+
 def fill_missing_ai(cfg: dict) -> None:
     if not OPENROUTER_API_KEY:  # anahtarsız çalışma deneme hakkını harcamasın
         log("OPENROUTER_API_KEY yok, eksik AI yorumları sonraki çalışmaya kaldı")
@@ -1116,7 +1121,8 @@ def fill_missing_ai(cfg: dict) -> None:
         preds = read_json(path, [])
         changed = False
         for p in preds:
-            if p.get("ai_metin") or parse_time(p["baslama_utc"]) <= NOW or p.get("ai_deneme", 0) >= AI_MAX_ATTEMPTS:
+            if (p.get("ai_metin") or parse_time(p["baslama_utc"]) <= NOW or p.get("ai_deneme", 0) >= AI_MAX_ATTEMPTS
+                    or not ai_comment_on(p["lig"], cfg)):
                 continue
             if not ai_budget_ok(cfg):
                 break
@@ -1224,7 +1230,7 @@ def save_new_predictions(computed: list[dict], cfg: dict, slot: str) -> None:
         if m["durum"] != "ok" or m["mac_id"] in existing_ids or not lock_due(m, cfg, slot):
             continue
         try:
-            text = ai_analysis(m, cfg, history, record)
+            text = ai_analysis(m, cfg, history, record) if ai_comment_on(m["lig"], cfg) else None
         except Exception as e:
             log(f"AI hatası {m['mac_id']}: {redact(str(e))}")
             text = None
@@ -1249,7 +1255,7 @@ def save_new_predictions(computed: list[dict], cfg: dict, slot: str) -> None:
         })
         existing_ids.add(m["mac_id"])
         added += 1
-        no_ai += text is None
+        no_ai += text is None and ai_comment_on(m["lig"], cfg)
         write_json(path, todays)
     log(f"{added} yeni tahmin kilitlendi ({slot})")
     HEALTH["sayilar"]["yeni_tahmin"] = added
