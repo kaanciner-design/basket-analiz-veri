@@ -67,6 +67,8 @@
   "analiz_uclu": {
     "acik": true,
     "model": "google/gemini-2.5-flash-lite",
+    "kombinasyon_model": "google/gemini-2.5-flash-lite",
+    "_not_kombinasyon": "Günün Kombinasyonları: günde tek çağrı. Kaan'ın varsayılanı en ucuz model; futbolda Flash Lite paket kuralına uymadığı için 3.8 Flash kullanılıyor, değiştirmeden önce Kaan'a sor.",
     "_not": "Günün Analiz Üçlüsü: tercih olasılıkları bizim hesabımız, seçim ve gerekçe yapay zeka (scripts/analiz_uclu.py). Kaan: Gemini'nin en ucuz modeli."
   }
 }

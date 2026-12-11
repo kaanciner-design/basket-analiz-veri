@@ -91,8 +91,8 @@ def label(code: str, m: dict) -> str:
     return {"1": f"{m['ev_sahibi']} kazanır", "2": f"{m['deplasman']} kazanır",
             "ev_fark": f"{m['ev_sahibi']} en az {n} sayı farkla kazanır",
             "dep_fark": f"{m['deplasman']} en az {n} sayı farkla kazanır",
-            "toplam_en_az": f"Maçta toplam en az {n} sayı atılır",
-            "toplam_en_fazla": f"Maçta toplam en fazla {n} sayı atılır"}[kind]
+            "toplam_en_az": f"Maçta toplam {n} veya daha fazla sayı olur",
+            "toplam_en_fazla": f"Maçta toplam en fazla {n} sayı olur"}[kind]
 
 
 # Modele senaryo yönü açıkça söylenir (Flash Lite toplam sayı tercihlerinde yönü karıştırabiliyor).
@@ -222,7 +222,7 @@ def ask_model(text: str, model: str, key: str) -> tuple[dict | None, float]:
 
 
 def plain(text: str, m: dict) -> str:
-    """Modelin kaçırdığı seçenek kodlarını düz metne çevirir ('toplam_en_az:212' -> 'Maçta toplam en az 212 sayı atılır')."""
+    """Modelin kaçırdığı seçenek kodlarını düz metne çevirir ('toplam_en_az:212' -> 'Maçta toplam 212 veya daha fazla sayı olur')."""
     def sub(x):
         code = x.group(1)
         return label(code, m).lower() if ":" in code else x.group(0)
