@@ -1647,7 +1647,9 @@ def write_public(computed: list[dict], cfg: dict, slot: str) -> None:
             league_avgs[lg] = {"ortalama_toplam": round(a[0], 1), "mac": a[1]}
     write_json(PUBLIC_TODAY, {"guncelleme_utc": iso(NOW), "slot": slot, "mac_sayisi": len(matches),
                               "maclar": matches, "en_guclu_3": top, "analiz_uclu": uclu,
-                              "kombinasyonlar": kombo, "lig_ortalamalari": league_avgs})
+                              "kombinasyonlar": kombo, "lig_ortalamalari": league_avgs,
+                              # Zorunlu güncelleme: bu sürümün altındaki uygulamalar (1.2 ve sonrası) güncelleme ister.
+                              "min_surum": (cfg.get("uygulama") or {}).get("min_surum")})
     log(f"public/bugun.json: {len(matches)} maç")
     HEALTH["sayilar"]["bugun_mac"] = len(matches)
 
