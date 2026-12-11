@@ -1,7 +1,9 @@
 {
   "leagues": [
     "basketball_nba",
-    "basketball_euroleague"
+    "basketball_euroleague",
+    "basketball_nbl",
+    "basketball_ncaab"
   ],
   "lig_ayarlari": {
     "basketball_nba": {
@@ -13,6 +15,21 @@
       "kilit_slotu": "sabah",
       "tazeleme_slotlari": [],
       "kilit_penceresi_saat": 16
+    },
+    "basketball_nbl": {
+      "kilit_slotu": "aksam",
+      "tazeleme_slotlari": [],
+      "kilit_penceresi_saat": 16,
+      "secime_uygun": false,
+      "_not": "Avustralya; maçlar TR sabah-öğle, önceki akşam kilitlenir. 2026-12-12 eklendi; isabet ölçülene kadar günün seçimlerine (ücretsiz, 3'lü, üçlü, kombinasyon) girmez."
+    },
+    "basketball_ncaab": {
+      "kilit_slotu": "aksam",
+      "tazeleme_slotlari": [],
+      "kilit_penceresi_saat": 16,
+      "secime_uygun": false,
+      "yetersiz_gizle": true,
+      "_not": "ABD üniversite; günde ~30 maç, yalnız en az 3 kaynaklı olanlar (~14) yayınlanır. 2026-12-12 eklendi; isabet ölçülene kadar günün seçimlerine girmez."
     }
   },
   "slotlar": {

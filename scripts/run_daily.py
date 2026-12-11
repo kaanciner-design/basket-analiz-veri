@@ -83,7 +83,8 @@ SPONSOR_WORDS = re.compile(r"\b(mozzart|meridianbet|meridian|bet\w*|tarfin|fuzul
                            r"armani|segafredo|nis|beko|pinnacle|stoiximan|novibet|bwin|superbet|admiral\w*)\b",
                            re.IGNORECASE)
 
-LEAGUE_NAMES = {"basketball_nba": "NBA", "basketball_euroleague": "EuroLeague", "basketball_nbl": "NBL"}
+LEAGUE_NAMES = {"basketball_nba": "NBA", "basketball_euroleague": "EuroLeague", "basketball_nbl": "NBL (Avustralya)",
+                "basketball_ncaab": "NCAA (ABD üniversite)"}
 
 # The Odds API adı -> uygulamada görünen kısa ad (EuroLeague; NBA adları zaten sade).
 DISPLAY_NAMES = {
@@ -461,7 +462,10 @@ def _team_similarity(a: str, b: str) -> float:
 def _espn_finished(slug: str, day: date) -> list[dict] | None:
     for attempt in range(2):
         try:
-            resp = requests.get(ESPN_URL.format(slug=slug), params={"dates": day.strftime("%Y%m%d")}, timeout=20)
+            params = {"dates": day.strftime("%Y%m%d")}
+            if slug == "mens-college-basketball":
+                params.update(groups="50", limit="500")  # varsayılan yalnız öne çıkan maçları verir; 50 = Division I
+            resp = requests.get(ESPN_URL.format(slug=slug), params=params, timeout=20)
             if resp.status_code != 200:
                 log(f"ESPN {slug} {day}: HTTP {resp.status_code} (deneme {attempt + 1})")
                 continue
@@ -582,7 +586,8 @@ def fetch_free_scores(leagues: list[str], cfg: dict) -> None:
                 sim = (_team_similarity(ev["home_team"], g["home"]) + _team_similarity(ev["away_team"], g["away"])) / 2
                 if sim > best_sim:
                     best, best_sim = g, sim
-            if best is None or best_sim < MIN_SIMILARITY:
+            # Üniversite ligi: aynı saatte çok maç ve benzer adlar (Tennessee / Tennessee St) → daha sıkı eşik.
+            if best is None or best_sim < (0.6 if lg == "basketball_ncaab" else MIN_SIMILARITY):
                 continue
             records.append({
                 "id": ev["id"], "sport_key": lg, "commence_time": ev["commence_time"], "completed": True,
@@ -1597,6 +1602,8 @@ def write_public(computed: list[dict], cfg: dict, slot: str) -> None:
             # Henüz kilitlenmedi: olasılık gösterilmez (sonradan değişebilecek bir tahmin yayınlamıyoruz).
             item.update(durum="kilit_bekliyor", olasiliklar=None, tahmin=None, guven=None, sayi=None,
                         dinlenme=rest_info(m), ai_metin=None, ai_metinler=None, kilit_utc=lock_time_text(m, cfg))
+        elif cfg["lig_ayarlari"].get(m["lig"], {}).get("yetersiz_gizle"):
+            continue  # çok maçlı ligde (NCAAB) yetersiz verili maçlar listeyi doldurmasın
         else:
             item.update(durum="yetersiz_veri", olasiliklar=None, tahmin=None, guven=None, sayi=None,
                         dinlenme=rest_info(m), ai_metin=None, ai_metinler=None, kilit_utc=None)
@@ -1670,7 +1677,10 @@ def selection_candidates(matches: list[dict]) -> list[dict]:
     """Seçime girebilecek tahminler: kesinleşmiş, henüz BAŞLAMAMIŞ ve önümüzdeki 24 saatte başlayacak maçlar.
     Başlamış ya da bitmiş maç asla seçilmez (seçim sonucu bilinmeden yapılmalı)."""
     horizon = NOW + timedelta(hours=SELECTION_WINDOW_H)
-    return [m for m in matches if m["durum"] == "ok" and NOW < parse_time(m["baslama_utc"]) <= horizon]
+    # Yeni eklenen ligler isabetleri ölçülene kadar günün seçimlerine girmez (config: secime_uygun=false).
+    la = load_config()["lig_ayarlari"]
+    return [m for m in matches if m["durum"] == "ok" and NOW < parse_time(m["baslama_utc"]) <= horizon
+            and la.get(m["lig"], {}).get("secime_uygun", True)]
 
 
 def trio_context(m: dict) -> list[str]:

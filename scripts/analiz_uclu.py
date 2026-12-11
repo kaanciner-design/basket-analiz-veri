@@ -34,11 +34,15 @@ EXTRA_N = 4
 PICKS = 3
 # Beklenen değer etrafındaki sapma (sayı): kendi arşivimiz (NBA toplam ~20, fark ~12; EuroLeague toplam ~14,
 # fark ~14, örneklem küçük) ve literatür (NBA toplam ~18, fark ~12-13) harmanı.
-SIGMA = {"basketball_nba": {"toplam": 18.5, "fark": 12.5}, "basketball_euroleague": {"toplam": 15.0, "fark": 12.5}}
+SIGMA = {"basketball_nba": {"toplam": 18.5, "fark": 12.5}, "basketball_euroleague": {"toplam": 15.0, "fark": 12.5},
+         # NBL ve NCAAB başlangıç değerleri (40 dk, düşük tempo); kendi arşivimiz biriktikçe ölçülecek.
+         "basketball_nbl": {"toplam": 16.0, "fark": 12.0}, "basketball_ncaab": {"toplam": 15.0, "fark": 11.0}}
 TOTAL_OFFSETS = (4, 7, 10)    # beklenen toplamdan bu kadar uzak alternatif çizgiler
 MARGIN_OFFSETS = (3, 5, 8)    # favorinin beklenen farkından bu kadar aşağıdaki "en az N fark" eşikleri
 # Takip önceliği (popülerlik vekili): Türk takımının maçı (ana pazar) > EuroLeague > NBA.
-LEAGUE_PRIORITY = {"basketball_euroleague": 8, "basketball_nba": 7}
+LEAGUE_LABEL = {"basketball_nba": "NBA", "basketball_euroleague": "EuroLeague", "basketball_nbl": "NBL",
+                "basketball_ncaab": "NCAA"}
+LEAGUE_PRIORITY = {"basketball_euroleague": 8, "basketball_nba": 7, "basketball_nbl": 5, "basketball_ncaab": 4}
 TURKISH = ("efes", "fenerbah", "beşiktaş", "besiktas", "galatasaray", "türk telekom", "turk telekom")
 BANNED = re.compile(r"\b(kupon|banko|iddaa|iddia|bahis|oran|handikap|tüyo)", re.I)
 
@@ -130,7 +134,7 @@ def candidates(day_matches: list[dict]) -> list[dict]:
 
 def research(m: dict, today: str, model: str, key: str) -> tuple[str | None, float]:
     """Maç için internetten güncel durum. Tarih açıkça verilir; eski bilgi istenmez."""
-    league = "NBA" if m["lig"] == "basketball_nba" else "EuroLeague"
+    league = LEAGUE_LABEL.get(m["lig"], m["lig"])
     q = (f"Bugünün tarihi {today}. {m['baslama_utc'][:10]} tarihinde oynanacak {m['ev_sahibi']} - {m['deplasman']} "
          f"{league} basketbol maçı için internette GÜNCEL bilgileri araştır (son 7 güne ait kaynaklar). Kısa maddelerle "
          "yaz: 1) sakat, oynamayacak ya da durumu belirsiz (questionable/doubtful) oyuncular ve dakika kısıtlamaları, "
@@ -160,7 +164,7 @@ def prompt(cands: list[dict], contexts: dict[str, list[str]], notes: dict[str, s
     for i, c in enumerate(cands, 1):
         m = c["m"]
         s = m.get("sayi") or {}
-        head = f"[M{i}] {m['ev_sahibi']} - {m['deplasman']} ({'NBA' if m['lig'] == 'basketball_nba' else 'EuroLeague'}"
+        head = f"[M{i}] {m['ev_sahibi']} - {m['deplasman']} ({LEAGUE_LABEL.get(m['lig'], m['lig'])}"
         head += f", {m['baslama_utc'][11:16]} UTC)"
         if s.get("toplam"):
             head += f", beklenen toplam {s['toplam']:.0f} sayı"

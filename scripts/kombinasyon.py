@@ -225,7 +225,7 @@ def prompt(cands, contexts, notes, feedback) -> str:
         m = c["m"]
         mu_t, mu_d = c["ham"]["_mu"]
         lead = m["ev_sahibi"] if mu_d >= 0 else m["deplasman"]
-        L.append(f"[M{i}] {m['ev_sahibi']} - {m['deplasman']} ({'NBA' if m['lig'] == 'basketball_nba' else 'EuroLeague'}, "
+        L.append(f"[M{i}] {m['ev_sahibi']} - {m['deplasman']} ({au.LEAGUE_LABEL.get(m['lig'], m['lig'])}, "
                  f"{m['baslama_utc'][11:16]} UTC), beklenen toplam {mu_t:.0f} sayı, beklenen fark {lead} lehine "
                  f"{abs(mu_d):.0f}")
         for key, pkg in PACKAGES.items():
