@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-12T01:28:05Z",
+  "fetched_at_utc": "2026-12-12T05:55:49Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -890,16 +890,16 @@
     ],
     "Portland Trail Blazers": [
       {
-        "oyuncu": "Damian Lillard",
-        "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 20.9
-      },
-      {
         "oyuncu": "Jrue Holiday",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 13.8
+      },
+      {
+        "oyuncu": "Damian Lillard",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 20.9
       },
       {
         "oyuncu": "Vit Krejci",
@@ -929,6 +929,12 @@
       }
     ],
     "San Antonio Spurs": [
+      {
+        "oyuncu": "De'Aaron Fox",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 12.7
+      },
       {
         "oyuncu": "Luke Kornet",
         "durum": "oynamayacak",

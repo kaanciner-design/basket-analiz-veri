@@ -1,0 +1,53 @@
+{
+  "fetched_at_utc": "2026-12-12T05:55:48Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-11",
+      "2026-12-12"
+    ]
+  },
+  "response": [
+    {
+      "id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-12T01:15:00Z",
+      "completed": true,
+      "home_team": "Boston Celtics",
+      "away_team": "San Antonio Spurs",
+      "scores": [
+        {
+          "name": "Boston Celtics",
+          "score": "94"
+        },
+        {
+          "name": "San Antonio Spurs",
+          "score": "84"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          21
+        ],
+        [
+          25,
+          19
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          23,
+          25
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909456",
+      "kaynak_mac": "Boston Celtics - San Antonio Spurs",
+      "benzerlik": 1.0
+    }
+  ]
+}

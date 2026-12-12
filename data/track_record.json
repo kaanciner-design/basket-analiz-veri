@@ -1,10 +1,10 @@
 {
-  "guncelleme_utc": "2026-12-12T01:28:03Z",
-  "toplam_tahmin": 155,
-  "tutan": 92,
-  "isabet_orani": 0.5935,
-  "beklenen_isabet": 0.6636,
-  "sonuc_bekleyen": 23,
+  "guncelleme_utc": "2026-12-12T05:55:48Z",
+  "toplam_tahmin": 159,
+  "tutan": 94,
+  "isabet_orani": 0.5912,
+  "beklenen_isabet": 0.6662,
+  "sonuc_bekleyen": 19,
   "lig_bazinda": {
     "basketball_euroleague": {
       "toplam_tahmin": 30,
@@ -14,11 +14,11 @@
       "sonuc_bekleyen": 0
     },
     "basketball_nba": {
-      "toplam_tahmin": 125,
+      "toplam_tahmin": 126,
       "tutan": 76,
-      "isabet_orani": 0.608,
-      "beklenen_isabet": 0.6658,
-      "sonuc_bekleyen": 1
+      "isabet_orani": 0.6032,
+      "beklenen_isabet": 0.665,
+      "sonuc_bekleyen": 0
     },
     "basketball_nbl": {
       "toplam_tahmin": 0,
@@ -28,20 +28,20 @@
       "sonuc_bekleyen": 2
     },
     "basketball_ncaab": {
-      "toplam_tahmin": 0,
-      "tutan": 0,
-      "isabet_orani": null,
-      "beklenen_isabet": null,
-      "sonuc_bekleyen": 20
+      "toplam_tahmin": 3,
+      "tutan": 2,
+      "isabet_orani": 0.6667,
+      "beklenen_isabet": 0.8406,
+      "sonuc_bekleyen": 17
     }
   },
   "guven_araligi_bazinda": {
     "0-0.20": {
-      "toplam_tahmin": 54,
+      "toplam_tahmin": 55,
       "tutan": 26,
-      "isabet_orani": 0.4815,
-      "beklenen_isabet": 0.5503,
-      "sonuc_bekleyen": 6
+      "isabet_orani": 0.4727,
+      "beklenen_isabet": 0.5504,
+      "sonuc_bekleyen": 5
     },
     "0.20-0.40": {
       "toplam_tahmin": 45,
@@ -51,11 +51,11 @@
       "sonuc_bekleyen": 7
     },
     "0.40+": {
-      "toplam_tahmin": 56,
-      "tutan": 39,
-      "isabet_orani": 0.6964,
-      "beklenen_isabet": 0.78,
-      "sonuc_bekleyen": 10
+      "toplam_tahmin": 59,
+      "tutan": 41,
+      "isabet_orani": 0.6949,
+      "beklenen_isabet": 0.7831,
+      "sonuc_bekleyen": 7
     }
   },
   "lig_guven_bazinda": {
@@ -84,11 +84,11 @@
     },
     "basketball_nba": {
       "0-0.20": {
-        "toplam_tahmin": 44,
+        "toplam_tahmin": 45,
         "tutan": 24,
-        "isabet_orani": 0.5455,
+        "isabet_orani": 0.5333,
         "beklenen_isabet": 0.5538,
-        "sonuc_bekleyen": 1
+        "sonuc_bekleyen": 0
       },
       "0.20-0.40": {
         "toplam_tahmin": 35,
@@ -144,29 +144,29 @@
         "sonuc_bekleyen": 5
       },
       "0.40+": {
-        "toplam_tahmin": 0,
-        "tutan": 0,
-        "isabet_orani": null,
-        "beklenen_isabet": null,
-        "sonuc_bekleyen": 10
+        "toplam_tahmin": 3,
+        "tutan": 2,
+        "isabet_orani": 0.6667,
+        "beklenen_isabet": 0.8406,
+        "sonuc_bekleyen": 7
       }
     }
   },
   "aylik": {
     "2026-12": {
       "genel": {
-        "toplam_tahmin": 72,
-        "tutan": 41,
-        "isabet_orani": 0.5694,
-        "beklenen_isabet": 0.6653,
-        "sonuc_bekleyen": 23
+        "toplam_tahmin": 76,
+        "tutan": 43,
+        "isabet_orani": 0.5658,
+        "beklenen_isabet": 0.6708,
+        "sonuc_bekleyen": 19
       },
       "0-0.20": {
-        "toplam_tahmin": 23,
+        "toplam_tahmin": 24,
         "tutan": 9,
-        "isabet_orani": 0.3913,
-        "beklenen_isabet": 0.5487,
-        "sonuc_bekleyen": 6
+        "isabet_orani": 0.375,
+        "beklenen_isabet": 0.549,
+        "sonuc_bekleyen": 5
       },
       "0.20-0.40": {
         "toplam_tahmin": 23,
@@ -176,11 +176,11 @@
         "sonuc_bekleyen": 7
       },
       "0.40+": {
-        "toplam_tahmin": 26,
-        "tutan": 18,
-        "isabet_orani": 0.6923,
-        "beklenen_isabet": 0.7739,
-        "sonuc_bekleyen": 10
+        "toplam_tahmin": 29,
+        "tutan": 20,
+        "isabet_orani": 0.6897,
+        "beklenen_isabet": 0.7808,
+        "sonuc_bekleyen": 7
       }
     },
     "2026-11": {
@@ -218,9 +218,9 @@
     {
       "alt": 0.5,
       "ust": 0.6,
-      "mac": 54,
-      "soylenen": 0.5503,
-      "gerceklesen": 0.4815
+      "mac": 55,
+      "soylenen": 0.5504,
+      "gerceklesen": 0.4727
     },
     {
       "alt": 0.6,
@@ -232,30 +232,30 @@
     {
       "alt": 0.7,
       "ust": 0.8,
-      "mac": 41,
-      "soylenen": 0.7588,
-      "gerceklesen": 0.6829
+      "mac": 42,
+      "soylenen": 0.7575,
+      "gerceklesen": 0.6667
     },
     {
       "alt": 0.8,
       "ust": 0.9,
-      "mac": 15,
-      "soylenen": 0.8381,
-      "gerceklesen": 0.7333
+      "mac": 16,
+      "soylenen": 0.8413,
+      "gerceklesen": 0.75
     },
     {
       "alt": 0.9,
       "ust": 1.0,
-      "mac": 0,
-      "soylenen": null,
-      "gerceklesen": null
+      "mac": 1,
+      "soylenen": 0.9269,
+      "gerceklesen": 1.0
     }
   ],
   "sayi_isabeti": {
-    "toplam_mac": 155,
-    "toplam_ort_sapma": 15.2,
-    "toplam_10_icinde": 0.4194,
-    "fark_mac": 155,
-    "fark_ort_sapma": 10.4
+    "toplam_mac": 159,
+    "toplam_ort_sapma": 15.4,
+    "toplam_10_icinde": 0.4088,
+    "fark_mac": 159,
+    "fark_ort_sapma": 10.3
   }
 }
