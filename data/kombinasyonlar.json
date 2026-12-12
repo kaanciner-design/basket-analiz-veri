@@ -1,0 +1,167 @@
+{
+  "2026-12-12": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "60f59ebe9a78cc2431a8f7222a5c2c4b",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Washington Wizards",
+            "deplasman": "Charlotte Hornets",
+            "baslama_utc": "2026-12-13T00:10:00Z",
+            "kod": "ev_sayi:95",
+            "etiket": "Washington Wizards en az 95 sayı atar",
+            "olasilik": 0.8774,
+            "olasilik_ham": 0.8774
+          },
+          {
+            "mac_id": "35922eac8c75252400466bad9209f15b",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Utah Jazz",
+            "deplasman": "Denver Nuggets",
+            "baslama_utc": "2026-12-13T02:40:00Z",
+            "kod": "dep_sayi:108",
+            "etiket": "Denver Nuggets en az 108 sayı atar",
+            "olasilik": 0.877,
+            "olasilik_ham": 0.877
+          },
+          {
+            "mac_id": "85fb474afed9c2bc86f25ee774cce375",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Cleveland Cavaliers",
+            "deplasman": "Golden State Warriors",
+            "baslama_utc": "2026-12-13T01:10:00Z",
+            "kod": "ev_sayi:106",
+            "etiket": "Cleveland Cavaliers en az 106 sayı atar",
+            "olasilik": 0.8685,
+            "olasilik_ham": 0.8685
+          }
+        ],
+        "olasilik": 0.6683,
+        "mantik": null,
+        "kaynak": "kural"
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "60f59ebe9a78cc2431a8f7222a5c2c4b",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Washington Wizards",
+            "deplasman": "Charlotte Hornets",
+            "baslama_utc": "2026-12-13T00:10:00Z",
+            "kod": "dep_sayi:99",
+            "etiket": "Charlotte Hornets en az 99 sayı atar",
+            "olasilik": 0.7775,
+            "olasilik_ham": 0.7775
+          },
+          {
+            "mac_id": "85fb474afed9c2bc86f25ee774cce375",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Cleveland Cavaliers",
+            "deplasman": "Golden State Warriors",
+            "baslama_utc": "2026-12-13T01:10:00Z",
+            "kod": "ev_sayi:110",
+            "etiket": "Cleveland Cavaliers en az 110 sayı atar",
+            "olasilik": 0.7766,
+            "olasilik_ham": 0.7766
+          },
+          {
+            "mac_id": "8a13fda6e93d0296138ec932e27ce4c7",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Phoenix Suns",
+            "deplasman": "Minnesota Timberwolves",
+            "baslama_utc": "2026-12-13T02:10:00Z",
+            "kod": "ev_sayi:100",
+            "etiket": "Phoenix Suns en az 100 sayı atar",
+            "olasilik": 0.7752,
+            "olasilik_ham": 0.7752
+          },
+          {
+            "mac_id": "eb651a48ccd86464f3eb0a41dd67d465",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Portland Trail Blazers",
+            "deplasman": "Atlanta Hawks",
+            "baslama_utc": "2026-12-13T03:10:00Z",
+            "kod": "ev_sayi:106",
+            "etiket": "Portland Trail Blazers en az 106 sayı atar",
+            "olasilik": 0.7745,
+            "olasilik_ham": 0.7745
+          }
+        ],
+        "olasilik": 0.3626,
+        "mantik": null,
+        "kaynak": "kural"
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "35922eac8c75252400466bad9209f15b",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Utah Jazz",
+            "deplasman": "Denver Nuggets",
+            "baslama_utc": "2026-12-13T02:40:00Z",
+            "kod": "toplam_en_az:232",
+            "etiket": "Maçta toplam 232 veya daha fazla sayı olur",
+            "olasilik": 0.5961,
+            "olasilik_ham": 0.5961
+          },
+          {
+            "mac_id": "eb651a48ccd86464f3eb0a41dd67d465",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Portland Trail Blazers",
+            "deplasman": "Atlanta Hawks",
+            "baslama_utc": "2026-12-13T03:10:00Z",
+            "kod": "toplam_en_fazla:230",
+            "etiket": "Maçta toplam en fazla 230 sayı olur",
+            "olasilik": 0.5856,
+            "olasilik_ham": 0.5856
+          },
+          {
+            "mac_id": "8a13fda6e93d0296138ec932e27ce4c7",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Phoenix Suns",
+            "deplasman": "Minnesota Timberwolves",
+            "baslama_utc": "2026-12-13T02:10:00Z",
+            "kod": "toplam_en_fazla:220",
+            "etiket": "Maçta toplam en fazla 220 sayı olur",
+            "olasilik": 0.5856,
+            "olasilik_ham": 0.5856
+          },
+          {
+            "mac_id": "107805571c077145074f4d64f1f3fc7d",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Miami Heat",
+            "deplasman": "New York Knicks",
+            "baslama_utc": "2026-12-13T01:40:00Z",
+            "kod": "toplam_en_az:218",
+            "etiket": "Maçta toplam 218 veya daha fazla sayı olur",
+            "olasilik": 0.5856,
+            "olasilik_ham": 0.5856
+          },
+          {
+            "mac_id": "85fb474afed9c2bc86f25ee774cce375",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Cleveland Cavaliers",
+            "deplasman": "Golden State Warriors",
+            "baslama_utc": "2026-12-13T01:10:00Z",
+            "kod": "toplam_en_az:230",
+            "etiket": "Maçta toplam 230 veya daha fazla sayı olur",
+            "olasilik": 0.5856,
+            "olasilik_ham": 0.5856
+          }
+        ],
+        "olasilik": 0.0701,
+        "mantik": null,
+        "kaynak": "kural"
+      }
+    },
+    "aday_mac": 8,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.0,
+    "ogrenme": {},
+    "kayit_utc": "2026-12-12T18:41:20Z"
+  }
+}

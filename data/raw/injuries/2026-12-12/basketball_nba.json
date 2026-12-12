@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-12T12:23:16Z",
+  "fetched_at_utc": "2026-12-12T18:41:15Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -654,6 +654,12 @@
     ],
     "Golden State Warriors": [
       {
+        "oyuncu": "Draymond Green",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 4.1
+      },
+      {
         "oyuncu": "Moses Moody",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -733,7 +739,14 @@
         "sayi_ort": null
       }
     ],
-    "Miami Heat": [],
+    "Miami Heat": [
+      {
+        "oyuncu": "Pelle Larsson",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 10.9
+      }
+    ],
     "Milwaukee Bucks": [
       {
         "oyuncu": "Kyle Kuzma",
