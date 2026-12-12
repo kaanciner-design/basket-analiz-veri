@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-12T18:41:15Z",
+  "fetched_at_utc": "2026-12-12T23:17:14Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -525,6 +525,24 @@
       "4432819": 1.0,
       "5105841": 1.0,
       "4432187": 0.0
+    },
+    "2": {
+      "4065648": 26.3,
+      "4251": 18.6,
+      "4066354": 13.7,
+      "3078576": 12.8,
+      "4397424": 10.5,
+      "4065804": 7.6,
+      "4593841": 5.8,
+      "4277951": 5.1,
+      "4683689": 5.1,
+      "4351852": 5.0,
+      "5175647": 4.1,
+      "3195": 5.7,
+      "5142621": 2.6,
+      "4397251": 2.5,
+      "4433188": 0.0,
+      "5106283": 0.0
     }
   },
   "response": {
@@ -560,7 +578,14 @@
         "sayi_ort": null
       }
     ],
+    "Boston Celtics": [],
     "Brooklyn Nets": [
+      {
+        "oyuncu": "Grant Nelson",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 2.4
+      },
       {
         "oyuncu": "Moritz Wagner",
         "durum": "oynamayacak",
@@ -583,6 +608,12 @@
       }
     ],
     "Chicago Bulls": [
+      {
+        "oyuncu": "Norman Powell",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 20.4
+      },
       {
         "oyuncu": "Caleb Wilson",
         "durum": "oynamayacak",
@@ -633,6 +664,18 @@
       }
     ],
     "Detroit Pistons": [
+      {
+        "oyuncu": "Paul Reed",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 11.3
+      },
+      {
+        "oyuncu": "Javonte Green",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 7.0
+      },
       {
         "oyuncu": "Jalen Duren",
         "durum": "oynamayacak",
@@ -749,6 +792,12 @@
     ],
     "Milwaukee Bucks": [
       {
+        "oyuncu": "Gary Trent Jr.",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 4.1
+      },
+      {
         "oyuncu": "Kyle Kuzma",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -849,6 +898,12 @@
     ],
     "Orlando Magic": [
       {
+        "oyuncu": "Alex Morales",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 1.5
+      },
+      {
         "oyuncu": "Izaiyah Nelson",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -947,12 +1002,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 3.9
-      },
-      {
-        "oyuncu": "Tobias Harris",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": null
       },
       {
         "oyuncu": "Keldon Johnson",
