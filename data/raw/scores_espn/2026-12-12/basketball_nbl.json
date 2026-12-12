@@ -1,0 +1,93 @@
+{
+  "fetched_at_utc": "2026-12-12T12:21:43Z",
+  "league": "basketball_nbl",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-11",
+      "2026-12-12"
+    ]
+  },
+  "response": [
+    {
+      "id": "c1a9102f88e8abaeea5f47e9acf2b095",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-12T06:36:00Z",
+      "completed": true,
+      "home_team": "Cairns Taipans",
+      "away_team": "Brisbane Bullets",
+      "scores": [
+        {
+          "name": "Cairns Taipans",
+          "score": "104"
+        },
+        {
+          "name": "Brisbane Bullets",
+          "score": "107"
+        }
+      ],
+      "periyotlar": [
+        [
+          23,
+          24
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          23,
+          24
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875322",
+      "kaynak_mac": "Cairns Taipans - Brisbane Bullets",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "dadc7d3de80edf6f25e0cf73beeb0f71",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-12T08:36:00Z",
+      "completed": true,
+      "home_team": "Melbourne United",
+      "away_team": "Tasmania JackJumpers",
+      "scores": [
+        {
+          "name": "Melbourne United",
+          "score": "109"
+        },
+        {
+          "name": "Tasmania JackJumpers",
+          "score": "86"
+        }
+      ],
+      "periyotlar": [
+        [
+          30,
+          13
+        ],
+        [
+          27,
+          30
+        ],
+        [
+          31,
+          20
+        ],
+        [
+          21,
+          23
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875316",
+      "kaynak_mac": "Melbourne United - Tasmania JackJumpers",
+      "benzerlik": 1.0
+    }
+  ]
+}

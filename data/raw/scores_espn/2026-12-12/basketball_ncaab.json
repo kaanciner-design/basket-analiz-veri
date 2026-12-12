@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-12T05:55:49Z",
+  "fetched_at_utc": "2026-12-12T12:21:43Z",
   "league": "basketball_ncaab",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -376,6 +376,70 @@
       "kaynak_id": "401917566",
       "kaynak_mac": "San Diego Toreros - Prairie View A&M Panthers",
       "benzerlik": 0.96
+    },
+    {
+      "id": "58fc8471afe11898959b6534f15cb1c2",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-12T03:00:00Z",
+      "completed": true,
+      "home_team": "San Diego St Aztecs",
+      "away_team": "Montana St Bobcats",
+      "scores": [
+        {
+          "name": "San Diego St Aztecs",
+          "score": "81"
+        },
+        {
+          "name": "Montana St Bobcats",
+          "score": "60"
+        }
+      ],
+      "periyotlar": [
+        [
+          44,
+          28
+        ],
+        [
+          37,
+          32
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401925883",
+      "kaynak_mac": "San Diego State Aztecs - Montana State Bobcats",
+      "benzerlik": 0.92
+    },
+    {
+      "id": "b464ae57f9535d0f7ebd67c98340d571",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-12T03:00:00Z",
+      "completed": true,
+      "home_team": "UC Irvine Anteaters",
+      "away_team": "Northern Iowa Panthers",
+      "scores": [
+        {
+          "name": "UC Irvine Anteaters",
+          "score": "89"
+        },
+        {
+          "name": "Northern Iowa Panthers",
+          "score": "79"
+        }
+      ],
+      "periyotlar": [
+        [
+          41,
+          39
+        ],
+        [
+          48,
+          40
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401927391",
+      "kaynak_mac": "UC Irvine Anteaters - Northern Iowa Panthers",
+      "benzerlik": 1.0
     }
   ]
 }

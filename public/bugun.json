@@ -1,90 +1,8 @@
 {
-  "guncelleme_utc": "2026-12-12T05:55:48Z",
+  "guncelleme_utc": "2026-12-12T12:21:43Z",
   "slot": "sabah",
-  "mac_sayisi": 40,
+  "mac_sayisi": 38,
   "maclar": [
-    {
-      "mac_id": "c1a9102f88e8abaeea5f47e9acf2b095",
-      "lig": "basketball_nbl",
-      "ev_sahibi": "Cairns Taipans",
-      "deplasman": "Brisbane Bullets",
-      "baslama_utc": "2026-12-12T06:36:00Z",
-      "gece": "2026-12-11",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.6588,
-        "2": 0.3412
-      },
-      "tahmin": "1",
-      "guven": 0.3176,
-      "sayi": {
-        "toplam": 194.0,
-        "toplam_kaynak": 3,
-        "fark": 5.0,
-        "fark_kaynak": 4,
-        "ev_sayi": 100,
-        "dep_sayi": 94
-      },
-      "dinlenme": null,
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-12T01:28:05Z",
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": null
-      },
-      "sakatlik": null,
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "elenme": [],
-        "surpriz_ihtimali": false,
-        "secildi": false
-      },
-      "hareket": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "dadc7d3de80edf6f25e0cf73beeb0f71",
-      "lig": "basketball_nbl",
-      "ev_sahibi": "Melbourne United",
-      "deplasman": "Tasmania JackJumpers",
-      "baslama_utc": "2026-12-12T08:36:00Z",
-      "gece": "2026-12-12",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.6677,
-        "2": 0.3323
-      },
-      "tahmin": "1",
-      "guven": 0.3354,
-      "sayi": {
-        "toplam": 185.5,
-        "toplam_kaynak": 3,
-        "fark": 5.5,
-        "fark_kaynak": 4,
-        "ev_sayi": 96,
-        "dep_sayi": 90
-      },
-      "dinlenme": null,
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-12T01:28:05Z",
-      "form": {
-        "ev_sahibi": null,
-        "deplasman": null
-      },
-      "sakatlik": null,
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "elenme": [],
-        "surpriz_ihtimali": false,
-        "secildi": false
-      },
-      "hareket": null,
-      "ucretsiz": false
-    },
     {
       "mac_id": "646dfb0e2d396b103e3cbf9ad3303151",
       "lig": "basketball_ncaab",
@@ -2745,49 +2663,7 @@
   ],
   "en_guclu_3": {
     "gunler": [],
-    "dun": {
-      "tarih": "2026-12-10",
-      "maclar": [
-        {
-          "mac_id": "0da8e11a74487a1863922177eb2253dd",
-          "lig": "basketball_euroleague",
-          "ev_sahibi": "Hapoel Tel Aviv",
-          "deplasman": "ASVEL",
-          "baslama_utc": "2026-12-10T18:45:00Z",
-          "tahmin": "1",
-          "olasilik": 0.7783,
-          "guven": 0.5566,
-          "skor": "110-81",
-          "tuttu": true
-        },
-        {
-          "mac_id": "ab300cf206757206cdec046fb0c4c002",
-          "lig": "basketball_nba",
-          "ev_sahibi": "Sacramento Kings",
-          "deplasman": "Minnesota Timberwolves",
-          "baslama_utc": "2026-12-11T03:10:00Z",
-          "tahmin": "2",
-          "olasilik": 0.7701,
-          "guven": 0.5402,
-          "skor": "109-106",
-          "tuttu": false
-        },
-        {
-          "mac_id": "34ff61dda661c447d568b9cfa765c26d",
-          "lig": "basketball_nba",
-          "ev_sahibi": "Los Angeles Clippers",
-          "deplasman": "Houston Rockets",
-          "baslama_utc": "2026-12-11T03:40:00Z",
-          "tahmin": "2",
-          "olasilik": 0.7679,
-          "guven": 0.5358,
-          "skor": "113-127",
-          "tuttu": true
-        }
-      ],
-      "tutan": 2,
-      "sonuclanan": 3
-    },
+    "dun": null,
     "genel": {
       "gun": 13,
       "tam_isabet_gun": 4,
@@ -2796,213 +2672,97 @@
     }
   },
   "analiz_uclu": {
-    "gunler": [
-      {
-        "tarih": "2026-12-11",
-        "secimler": [
-          {
-            "mac_id": "b60dd9f33901146263a76930d4ba6f92",
-            "lig": "basketball_euroleague",
-            "ev_sahibi": "Panathinaikos",
-            "deplasman": "Olympiakos",
-            "baslama_utc": "2026-12-11T19:15:00Z",
-            "kod": "1",
-            "olasilik": 0.6902,
-            "gerekce": "Olympiakos'un önemli oyuncuları Vezenkov ve Montero'nun yokluğu, Panathinaikos'un galibiyet olasılığını artırıyor. Panathinaikos evinde oynuyor.",
-            "gerekce_ceviri": {
-              "en": "The absence of Olympiakos's key players Vezenkov and Montero increases Panathinaikos's probability of winning. Panathinaikos is playing at home.",
-              "es": "La ausencia de jugadores clave del Olympiakos, Vezenkov y Montero, aumenta la probabilidad de victoria del Panathinaikos. El Panathinaikos juega en casa.",
-              "de": "Die Abwesenheit der Schlüsselspieler Vezenkov und Montero von Olympiakos erhöht die Gewinnwahrscheinlichkeit von Panathinaikos. Panathinaikos spielt zu Hause.",
-              "fr": "L'absence des joueurs clés d'Olympiakos, Vezenkov et Montero, augmente la probabilité de victoire de Panathinaikos. Panathinaikos joue à domicile.",
-              "it": "L'assenza dei giocatori chiave dell'Olympiakos, Vezenkov e Montero, aumenta la probabilità di vittoria del Panathinaikos. Il Panathinaikos gioca in casa.",
-              "pt": "A ausência dos jogadores importantes do Olympiakos, Vezenkov e Montero, aumenta a probabilidade de vitória do Panathinaikos. O Panathinaikos joga em casa."
-            },
-            "skor": "83-76",
-            "tuttu": true
-          },
-          {
-            "mac_id": "e550e0b7b0826a1e9635c986954bf4f8",
-            "lig": "basketball_euroleague",
-            "ev_sahibi": "Partizan",
-            "deplasman": "Barcelona",
-            "baslama_utc": "2026-12-11T19:45:00Z",
-            "kod": "1",
-            "olasilik": 0.6811,
-            "gerekce": "Barcelona'da Punter, Brizuela, Nebo gibi önemli eksikler var. Partizan'ın evinde 3 maçlık galibiyet serisi bulunuyor.",
-            "gerekce_ceviri": {
-              "en": "Barcelona is missing key players like Punter, Brizuela, and Nebo. Partizan has a 3-game winning streak at home.",
-              "es": "Barcelona tiene ausencias importantes como Punter, Brizuela y Nebo. Partizan tiene una racha de 3 victorias consecutivas en casa.",
-              "de": "Barcelona hat wichtige Ausfälle wie Punter, Brizuela und Nebo. Partizan hat eine Siegesserie von 3 Heimspielen.",
-              "fr": "À Barcelone, des joueurs clés comme Punter, Brizuela et Nebo sont absents. Le Partizan a une série de 3 victoires à domicile.",
-              "it": "A Barcellona mancano giocatori importanti come Punter, Brizuela e Nebo. Il Partizan ha una serie di 3 vittorie consecutive in casa.",
-              "pt": "O Barcelona tem desfalques importantes como Punter, Brizuela e Nebo. O Partizan tem uma sequência de 3 vitórias em casa."
-            },
-            "skor": "83-76",
-            "tuttu": true
-          },
-          {
-            "mac_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
-            "lig": "basketball_nba",
-            "ev_sahibi": "Boston Celtics",
-            "deplasman": "San Antonio Spurs",
-            "baslama_utc": "2026-12-12T01:10:00Z",
-            "kod": "toplam_en_az:204",
-            "olasilik": 0.7239,
-            "gerekce": "Spurs'un son 5 maç ortalaması 122 sayı, Celtics'in ise 113 sayı. İki takımın da yüksek skorlu maçları var.",
-            "gerekce_ceviri": {
-              "en": "Spurs' average in their last 5 games is 122 points, while Celtics' is 113 points. Both teams have had high-scoring games.",
-              "es": "El promedio de los Spurs en sus últimos 5 partidos es de 122 puntos, mientras que el de los Celtics es de 113 puntos. Ambos equipos tienen un historial de partidos con alta puntuación.",
-              "de": "Die Spurs erzielen im Durchschnitt 122 Punkte in ihren letzten 5 Spielen, die Celtics 113 Punkte. Beide Teams haben eine Tendenz zu hochpunktreichen Spielen.",
-              "fr": "La moyenne des 5 derniers matchs des Spurs est de 122 points, tandis que celle des Celtics est de 113 points. Les deux équipes ont des matchs à haut score.",
-              "it": "La media degli ultimi 5 incontri degli Spurs è di 122 punti, mentre quella dei Celtics è di 113 punti. Entrambe le squadre hanno disputato partite con punteggi elevati.",
-              "pt": "A média dos Spurs nos últimos 5 jogos é de 122 pontos, enquanto a dos Celtics é de 113 pontos. Ambas as equipes têm um histórico de jogos com pontuações altas."
-            },
-            "skor": "94-84",
-            "tuttu": false
-          }
-        ],
-        "elenenler": [
-          {
-            "mac_id": "70acad8bcc786172093f1a1b865bd80a",
-            "lig": "basketball_euroleague",
-            "ev_sahibi": "Virtus Bologna",
-            "deplasman": "Maccabi Tel Aviv",
-            "baslama_utc": "2026-12-11T19:30:00Z",
-            "neden": "Maccabi'nin önemli oyuncularının durumunun belirsiz olması ve Virtus Bologna'nın yeni salonunda galibiyet motivasyonu, maçın sonucunu tahmin etmeyi zorlaştırıyor.",
-            "neden_ceviri": {
-              "en": "The uncertainty surrounding Maccabi's key players' status and Virtus Bologna's motivation to win in their new arena make predicting the game's outcome challenging.",
-              "es": "La incertidumbre sobre el estado de los jugadores clave del Maccabi y la motivación del Virtus Bologna por ganar en su nueva cancha hacen que predecir el resultado del partido sea difícil.",
-              "de": "Die ungewisse Situation wichtiger Spieler von Maccabi und die Siegesmotivation von Virtus Bologna in ihrer neuen Halle erschweren die Vorhersage des Spielausgangs.",
-              "fr": "L'incertitude concernant l'état de forme des joueurs clés du Maccabi et la motivation de Virtus Bologna pour gagner dans sa nouvelle salle rendent la prédiction du résultat du match difficile.",
-              "it": "L'incertezza sulle condizioni dei giocatori chiave del Maccabi e la motivazione della Virtus Bologna a vincere nella loro nuova arena rendono difficile prevedere l'esito della partita.",
-              "pt": "A incerteza sobre a situação dos jogadores importantes do Maccabi e a motivação do Virtus Bologna para vencer em sua nova casa tornam difícil prever o resultado da partida."
-            }
-          }
-        ],
-        "tutan": 2,
-        "sonuclanan": 3
-      }
-    ],
+    "gunler": [],
     "dun": {
-      "tarih": "2026-12-10",
+      "tarih": "2026-12-11",
       "secimler": [
         {
-          "mac_id": "cc6df016593afc509d9caad02982ca59",
+          "mac_id": "b60dd9f33901146263a76930d4ba6f92",
           "lig": "basketball_euroleague",
-          "ev_sahibi": "Valencia",
-          "deplasman": "Kızılyıldız",
-          "baslama_utc": "2026-12-10T19:30:00Z",
+          "ev_sahibi": "Panathinaikos",
+          "deplasman": "Olympiakos",
+          "baslama_utc": "2026-12-11T19:15:00Z",
           "kod": "1",
-          "olasilik": 0.7323,
-          "gerekce": "Valencia, Kızılyıldız'ın önemli eksiklerine rağmen evinde daha dinlenmiş ve formda. Kızılyıldız'da 4 oyuncu belirsiz/sakat.",
+          "olasilik": 0.6902,
+          "gerekce": "Olympiakos'un önemli oyuncuları Vezenkov ve Montero'nun yokluğu, Panathinaikos'un galibiyet olasılığını artırıyor. Panathinaikos evinde oynuyor.",
           "gerekce_ceviri": {
-            "es": "Valencia, a pesar de las importantes ausencias del Estrella Roja, está más descansado y en mejor forma en casa. 4 jugadores del Estrella Roja son duda/están lesionados.",
-            "de": "Valencia ist zu Hause ausgeruhter und in besserer Form, trotz der wichtigen Ausfälle von Kızılyıldız. Bei Kızılyıldız sind 4 Spieler fraglich/verletzt.",
-            "fr": "Valencia, malgré les absences importantes de Kızılyıldız, est plus reposé et en forme à domicile. 4 joueurs de Kızılyıldız sont incertains/blessés.",
-            "it": "Valencia, nonostante le importanti assenze del Kızılyıldız, gioca in casa più riposato e in forma. Nel Kızılyıldız, 4 giocatori sono in dubbio/infortunati.",
-            "pt": "Valencia, apesar das ausências importantes do Kızılyıldız, está em casa, mais descansado e em melhor forma. No Kızılyıldız, 4 jogadores são dúvida/estão lesionados."
+            "en": "The absence of Olympiakos's key players Vezenkov and Montero increases Panathinaikos's probability of winning. Panathinaikos is playing at home.",
+            "es": "La ausencia de jugadores clave del Olympiakos, Vezenkov y Montero, aumenta la probabilidad de victoria del Panathinaikos. El Panathinaikos juega en casa.",
+            "de": "Die Abwesenheit der Schlüsselspieler Vezenkov und Montero von Olympiakos erhöht die Gewinnwahrscheinlichkeit von Panathinaikos. Panathinaikos spielt zu Hause.",
+            "fr": "L'absence des joueurs clés d'Olympiakos, Vezenkov et Montero, augmente la probabilité de victoire de Panathinaikos. Panathinaikos joue à domicile.",
+            "it": "L'assenza dei giocatori chiave dell'Olympiakos, Vezenkov e Montero, aumenta la probabilità di vittoria del Panathinaikos. Il Panathinaikos gioca in casa.",
+            "pt": "A ausência dos jogadores importantes do Olympiakos, Vezenkov e Montero, aumenta a probabilidade de vitória do Panathinaikos. O Panathinaikos joga em casa."
           },
-          "skor": "104-117",
-          "tuttu": false
+          "skor": "83-76",
+          "tuttu": true
         },
         {
-          "mac_id": "08522dc3db2b639b91f104d6bfb17fc4",
-          "lig": "basketball_nba",
-          "ev_sahibi": "Orlando Magic",
-          "deplasman": "Chicago Bulls",
-          "baslama_utc": "2026-12-11T00:10:00Z",
+          "mac_id": "e550e0b7b0826a1e9635c986954bf4f8",
+          "lig": "basketball_euroleague",
+          "ev_sahibi": "Partizan",
+          "deplasman": "Barcelona",
+          "baslama_utc": "2026-12-11T19:45:00Z",
           "kod": "1",
-          "olasilik": 0.7435,
-          "gerekce": "Orlando Magic, evinde galibiyet serisini sürdürmek istiyor. Chicago Bulls'un sayı lideri Paolo Banchero'nun yokluğu önemli.",
+          "olasilik": 0.6811,
+          "gerekce": "Barcelona'da Punter, Brizuela, Nebo gibi önemli eksikler var. Partizan'ın evinde 3 maçlık galibiyet serisi bulunuyor.",
           "gerekce_ceviri": {
-            "en": "Orlando Magic wants to continue their winning streak at home. The absence of Chicago Bulls' leading scorer, Paolo Banchero, is significant.",
-            "es": "Orlando Magic quiere continuar su racha de victorias en casa. La ausencia de Paolo Banchero, máximo anotador de Chicago Bulls, es significativa.",
-            "de": "Orlando Magic möchte seine Siegesserie zu Hause fortsetzen. Das Fehlen von Paolo Banchero, dem Topscorer der Chicago Bulls, ist bedeutsam.",
-            "fr": "Orlando Magic souhaite prolonger sa série de victoires à domicile. L'absence de Paolo Banchero, meilleur marqueur des Chicago Bulls, est significative.",
-            "it": "Orlando Magic vuole continuare la sua striscia di vittorie in casa. L'assenza del capocannoniere dei Chicago Bulls, Paolo Banchero, è significativa.",
-            "pt": "O Orlando Magic quer manter sua sequência de vitórias em casa. A ausência do artilheiro do Chicago Bulls, Paolo Banchero, é significativa."
+            "en": "Barcelona is missing key players like Punter, Brizuela, and Nebo. Partizan has a 3-game winning streak at home.",
+            "es": "Barcelona tiene ausencias importantes como Punter, Brizuela y Nebo. Partizan tiene una racha de 3 victorias consecutivas en casa.",
+            "de": "Barcelona hat wichtige Ausfälle wie Punter, Brizuela und Nebo. Partizan hat eine Siegesserie von 3 Heimspielen.",
+            "fr": "À Barcelone, des joueurs clés comme Punter, Brizuela et Nebo sont absents. Le Partizan a une série de 3 victoires à domicile.",
+            "it": "A Barcellona mancano giocatori importanti come Punter, Brizuela e Nebo. Il Partizan ha una serie di 3 vittorie consecutive in casa.",
+            "pt": "O Barcelona tem desfalques importantes como Punter, Brizuela e Nebo. O Partizan tem uma sequência de 3 vitórias em casa."
           },
-          "skor": "101-106",
-          "tuttu": false
+          "skor": "83-76",
+          "tuttu": true
         },
         {
-          "mac_id": "97c753cd144d320869fe16855811442c",
+          "mac_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
           "lig": "basketball_nba",
-          "ev_sahibi": "Washington Wizards",
-          "deplasman": "Indiana Pacers",
-          "baslama_utc": "2026-12-11T00:10:00Z",
-          "kod": "2",
-          "olasilik": 0.644,
-          "gerekce": "Indiana Pacers, son 3 maçını kazandı ve hücumları ligin en iyilerinden. Wizards ise koç değişikliği sonrası toparlanmaya çalışıyor.",
+          "ev_sahibi": "Boston Celtics",
+          "deplasman": "San Antonio Spurs",
+          "baslama_utc": "2026-12-12T01:10:00Z",
+          "kod": "toplam_en_az:204",
+          "olasilik": 0.7239,
+          "gerekce": "Spurs'un son 5 maç ortalaması 122 sayı, Celtics'in ise 113 sayı. İki takımın da yüksek skorlu maçları var.",
           "gerekce_ceviri": {
-            "en": "Indiana Pacers have won their last 3 games and their offense is among the league's best. The Wizards are trying to recover after a coaching change.",
-            "es": "Indiana Pacers ha ganado 3 de sus últimos 3 partidos y su ataque es uno de los mejores de la liga. Los Wizards intentan recuperarse tras un cambio de entrenador.",
-            "de": "Indiana Pacers hat die letzten 3 Spiele gewonnen und ihre Offensive gehört zu den besten der Liga. Die Wizards versuchen, sich nach dem Trainerwechsel zu erholen.",
-            "it": "Gli Indiana Pacers hanno vinto le ultime 3 partite e il loro attacco è tra i migliori della lega. I Wizards stanno cercando di riprendersi dopo il cambio di allenatore.",
-            "pt": "Indiana Pacers venceu seus últimos 3 jogos e seu ataque está entre os melhores da liga. Os Wizards estão tentando se recuperar após uma mudança de técnico."
+            "en": "Spurs' average in their last 5 games is 122 points, while Celtics' is 113 points. Both teams have had high-scoring games.",
+            "es": "El promedio de los Spurs en sus últimos 5 partidos es de 122 puntos, mientras que el de los Celtics es de 113 puntos. Ambos equipos tienen un historial de partidos con alta puntuación.",
+            "de": "Die Spurs erzielen im Durchschnitt 122 Punkte in ihren letzten 5 Spielen, die Celtics 113 Punkte. Beide Teams haben eine Tendenz zu hochpunktreichen Spielen.",
+            "fr": "La moyenne des 5 derniers matchs des Spurs est de 122 points, tandis que celle des Celtics est de 113 points. Les deux équipes ont des matchs à haut score.",
+            "it": "La media degli ultimi 5 incontri degli Spurs è di 122 punti, mentre quella dei Celtics è di 113 punti. Entrambe le squadre hanno disputato partite con punteggi elevati.",
+            "pt": "A média dos Spurs nos últimos 5 jogos é de 122 pontos, enquanto a dos Celtics é de 113 pontos. Ambas as equipes têm um histórico de jogos com pontuações altas."
           },
-          "skor": "106-105",
+          "skor": "94-84",
           "tuttu": false
         }
       ],
       "elenenler": [
         {
-          "mac_id": "0da8e11a74487a1863922177eb2253dd",
+          "mac_id": "70acad8bcc786172093f1a1b865bd80a",
           "lig": "basketball_euroleague",
-          "ev_sahibi": "Hapoel Tel Aviv",
-          "deplasman": "ASVEL",
-          "baslama_utc": "2026-12-10T18:45:00Z",
-          "neden": "Her iki takımın da önemli sakatlıkları ve belirsiz oyuncuları var, bu da maçın skorunu ve sonucunu tahmin etmeyi zorlaştırıyor.",
+          "ev_sahibi": "Virtus Bologna",
+          "deplasman": "Maccabi Tel Aviv",
+          "baslama_utc": "2026-12-11T19:30:00Z",
+          "neden": "Maccabi'nin önemli oyuncularının durumunun belirsiz olması ve Virtus Bologna'nın yeni salonunda galibiyet motivasyonu, maçın sonucunu tahmin etmeyi zorlaştırıyor.",
           "neden_ceviri": {
-            "en": "Both teams have significant injuries and questionable players, making it difficult to predict the game's total points and outcome.",
-            "es": "Ambos equipos tienen lesiones importantes y jugadores inciertos, lo que dificulta predecir la puntuación total y el resultado del partido.",
-            "de": "Beide Teams haben wichtige Verletzungen und unsichere Spieler, was die Vorhersage des Spielstands und des Ergebnisses erschwert.",
-            "fr": "Les deux équipes ont des blessures importantes et des joueurs incertains, ce qui rend difficile la prédiction du score total et du résultat du match.",
-            "it": "Entrambe le squadre hanno infortuni significativi e giocatori in dubbio, il che rende difficile prevedere il punteggio totale e l'esito della partita.",
-            "pt": "Ambos os times têm desfalques importantes e jogadores com status incerto, o que torna difícil prever a pontuação total e o resultado da partida."
-          }
-        },
-        {
-          "mac_id": "e45866f913af7b16fe532f2605b0cc00",
-          "lig": "basketball_euroleague",
-          "ev_sahibi": "Olimpia Milano",
-          "deplasman": "Bayern Münih",
-          "baslama_utc": "2026-12-10T19:30:00Z",
-          "neden": "Bayern Münih, Olimpia Milano'ya karşı son dört maçı kazandı. Milano'nun önemli eksikleri var.",
-          "neden_ceviri": {
-            "en": "Bayern Munich has won the last four games against Olimpia Milano. Milano has significant absences.",
-            "es": "El Bayern de Múnich ha ganado los últimos cuatro partidos contra el Olimpia Milano. El Milano tiene ausencias importantes.",
-            "de": "Bayern München hat die letzten vier Spiele gegen Olimpia Milano gewonnen. Milano hat wichtige Ausfälle zu verzeichnen.",
-            "fr": "Le Bayern Munich a remporté les quatre derniers matchs contre l'Olimpia Milano. Milano a des absences importantes.",
-            "it": "Il Bayern Monaco ha vinto le ultime quattro partite contro l'Olimpia Milano. Milano ha assenze importanti.",
-            "pt": "O Bayern de Munique venceu os últimos quatro jogos contra o Olimpia Milano. O Milano tem desfalques importantes."
-          }
-        },
-        {
-          "mac_id": "6cb1e16fb43986d2b718c04cfc34a865",
-          "lig": "basketball_euroleague",
-          "ev_sahibi": "Paris",
-          "deplasman": "Real Madrid",
-          "baslama_utc": "2026-12-10T19:45:00Z",
-          "neden": "Real Madrid, 48 saatten kısa sürede ikinci deplasman maçına çıkacak ve önemli sakatlıkları var.",
-          "neden_ceviri": {
-            "en": "Real Madrid will play their second away game in less than 48 hours and have significant injuries.",
-            "es": "Real Madrid jugará su segundo partido fuera de casa en menos de 48 horas y tiene bajas importantes.",
-            "de": "Real Madrid bestreitet innerhalb von 48 Stunden sein zweites Auswärtsspiel und hat wichtige Verletzungen zu beklagen.",
-            "fr": "Le Real Madrid jouera son deuxième match à l'extérieur en moins de 48 heures et a des blessures importantes.",
-            "it": "Il Real Madrid giocherà la sua seconda partita in trasferta in meno di 48 ore e ha infortuni importanti.",
-            "pt": "O Real Madrid jogará sua segunda partida fora de casa em menos de 48 horas e tem desfalques importantes."
+            "en": "The uncertainty surrounding Maccabi's key players' status and Virtus Bologna's motivation to win in their new arena make predicting the game's outcome challenging.",
+            "es": "La incertidumbre sobre el estado de los jugadores clave del Maccabi y la motivación del Virtus Bologna por ganar en su nueva cancha hacen que predecir el resultado del partido sea difícil.",
+            "de": "Die ungewisse Situation wichtiger Spieler von Maccabi und die Siegesmotivation von Virtus Bologna in ihrer neuen Halle erschweren die Vorhersage des Spielausgangs.",
+            "fr": "L'incertitude concernant l'état de forme des joueurs clés du Maccabi et la motivation de Virtus Bologna pour gagner dans sa nouvelle salle rendent la prédiction du résultat du match difficile.",
+            "it": "L'incertezza sulle condizioni dei giocatori chiave del Maccabi e la motivazione della Virtus Bologna a vincere nella loro nuova arena rendono difficile prevedere l'esito della partita.",
+            "pt": "A incerteza sobre a situação dos jogadores importantes do Maccabi e a motivação do Virtus Bologna para vencer em sua nova casa tornam difícil prever o resultado da partida."
           }
         }
       ],
-      "tutan": 0,
+      "tutan": 2,
       "sonuclanan": 3
     },
     "genel": {
-      "gun": 5,
+      "gun": 6,
       "tam_isabet_gun": 1,
-      "tahmin": 15,
-      "tutan": 9
+      "tahmin": 18,
+      "tutan": 11
     }
   },
   "kombinasyonlar": null,
