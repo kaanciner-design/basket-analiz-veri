@@ -1,10 +1,9 @@
 {
-  "fetched_at_utc": "2026-12-13T07:44:04Z",
+  "fetched_at_utc": "2026-12-13T23:17:16Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2026-12-12",
       "2026-12-13"
     ]
   },
@@ -327,6 +326,46 @@
       "kaynak": "espn",
       "kaynak_id": "401910097",
       "kaynak_mac": "Portland Trail Blazers - Atlanta Hawks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "e7d2881a1bd0c61f732933569147c0e1",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-13T20:10:00Z",
+      "completed": true,
+      "home_team": "Brooklyn Nets",
+      "away_team": "Boston Celtics",
+      "scores": [
+        {
+          "name": "Brooklyn Nets",
+          "score": "105"
+        },
+        {
+          "name": "Boston Celtics",
+          "score": "115"
+        }
+      ],
+      "periyotlar": [
+        [
+          29,
+          23
+        ],
+        [
+          26,
+          24
+        ],
+        [
+          22,
+          44
+        ],
+        [
+          28,
+          24
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910098",
+      "kaynak_mac": "Brooklyn Nets - Boston Celtics",
       "benzerlik": 1.0
     }
   ]

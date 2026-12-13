@@ -1,7 +1,152 @@
 {
-  "guncelleme_utc": "2026-12-13T18:41:17Z",
-  "mac_sayisi": 249,
+  "guncelleme_utc": "2026-12-13T23:17:16Z",
+  "mac_sayisi": 253,
   "maclar": [
+    {
+      "mac_id": "668bd6ef9185b18eeb7e2c05a9e32f55",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Chicago Bulls",
+      "deplasman": "Houston Rockets",
+      "baslama_utc": "2026-12-13T23:10:00Z",
+      "gece": "2026-12-13",
+      "olasiliklar": {
+        "1": 0.2233,
+        "2": 0.7767
+      },
+      "tahmin": "2",
+      "guven": 0.5534,
+      "sayi": {
+        "toplam": 227.0,
+        "toplam_kaynak": 18,
+        "fark": -10.5,
+        "fark_kaynak": 16,
+        "ev_sayi": 108,
+        "dep_sayi": 119
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam": null,
+      "fark": null,
+      "periyotlar": null,
+      "uzatma": null,
+      "tuttu": null,
+      "ucretsiz": true
+    },
+    {
+      "mac_id": "da1f721bc9aa6db90dd73d1f7796417b",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Indiana Pacers",
+      "deplasman": "Detroit Pistons",
+      "baslama_utc": "2026-12-13T22:10:00Z",
+      "gece": "2026-12-13",
+      "olasiliklar": {
+        "1": 0.536,
+        "2": 0.464
+      },
+      "tahmin": "1",
+      "guven": 0.072,
+      "sayi": {
+        "toplam": 218.0,
+        "toplam_kaynak": 18,
+        "fark": 1.5,
+        "fark_kaynak": 18,
+        "ev_sayi": 110,
+        "dep_sayi": 108
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam": null,
+      "fark": null,
+      "periyotlar": null,
+      "uzatma": null,
+      "tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "61b7d7b7751ca34c201d398804342eea",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Oklahoma City Thunder",
+      "deplasman": "Toronto Raptors",
+      "baslama_utc": "2026-12-13T20:40:00Z",
+      "gece": "2026-12-13",
+      "olasiliklar": {
+        "1": 0.6335,
+        "2": 0.3665
+      },
+      "tahmin": "1",
+      "guven": 0.267,
+      "sayi": {
+        "toplam": 221.5,
+        "toplam_kaynak": 18,
+        "fark": 4.5,
+        "fark_kaynak": 16,
+        "ev_sayi": 113,
+        "dep_sayi": 108
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam": null,
+      "fark": null,
+      "periyotlar": null,
+      "uzatma": null,
+      "tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "e7d2881a1bd0c61f732933569147c0e1",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Brooklyn Nets",
+      "deplasman": "Boston Celtics",
+      "baslama_utc": "2026-12-13T20:10:00Z",
+      "gece": "2026-12-13",
+      "olasiliklar": {
+        "1": 0.2978,
+        "2": 0.7022
+      },
+      "tahmin": "2",
+      "guven": 0.4044,
+      "sayi": {
+        "toplam": 213.5,
+        "toplam_kaynak": 18,
+        "fark": -7.5,
+        "fark_kaynak": 18,
+        "ev_sayi": 103,
+        "dep_sayi": 110
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "gercek_sonuc": "2",
+      "skor": "105-115",
+      "toplam": 220,
+      "fark": -10,
+      "periyotlar": [
+        [
+          29,
+          23
+        ],
+        [
+          26,
+          24
+        ],
+        [
+          22,
+          44
+        ],
+        [
+          28,
+          24
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
+      "ucretsiz": false
+    },
     {
       "mac_id": "67c9f8499e6ada7cf4ccac9810a98238",
       "lig": "basketball_nbl",
