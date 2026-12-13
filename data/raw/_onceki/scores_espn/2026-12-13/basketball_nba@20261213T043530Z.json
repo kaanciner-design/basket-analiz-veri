@@ -1,0 +1,173 @@
+{
+  "fetched_at_utc": "2026-12-13T04:35:30Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-12",
+      "2026-12-13"
+    ]
+  },
+  "response": [
+    {
+      "id": "2bc28d93b1ed10f1fe59e33cbcff8120",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-12T22:10:00Z",
+      "completed": true,
+      "home_team": "Memphis Grizzlies",
+      "away_team": "Milwaukee Bucks",
+      "scores": [
+        {
+          "name": "Memphis Grizzlies",
+          "score": "136"
+        },
+        {
+          "name": "Milwaukee Bucks",
+          "score": "103"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          21
+        ],
+        [
+          39,
+          22
+        ],
+        [
+          31,
+          37
+        ],
+        [
+          38,
+          23
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910090",
+      "kaynak_mac": "Memphis Grizzlies - Milwaukee Bucks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "60f59ebe9a78cc2431a8f7222a5c2c4b",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-13T00:10:00Z",
+      "completed": true,
+      "home_team": "Washington Wizards",
+      "away_team": "Charlotte Hornets",
+      "scores": [
+        {
+          "name": "Washington Wizards",
+          "score": "90"
+        },
+        {
+          "name": "Charlotte Hornets",
+          "score": "96"
+        }
+      ],
+      "periyotlar": [
+        [
+          33,
+          19
+        ],
+        [
+          25,
+          24
+        ],
+        [
+          17,
+          29
+        ],
+        [
+          15,
+          24
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910091",
+      "kaynak_mac": "Washington Wizards - Charlotte Hornets",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "ce52f05acc97569d227181b0b9bc145d",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-13T00:40:00Z",
+      "completed": true,
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Orlando Magic",
+      "scores": [
+        {
+          "name": "Philadelphia 76ers",
+          "score": "100"
+        },
+        {
+          "name": "Orlando Magic",
+          "score": "118"
+        }
+      ],
+      "periyotlar": [
+        [
+          25,
+          37
+        ],
+        [
+          27,
+          31
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          18,
+          20
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910092",
+      "kaynak_mac": "Philadelphia 76ers - Orlando Magic",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "85fb474afed9c2bc86f25ee774cce375",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-13T01:10:00Z",
+      "completed": true,
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "Golden State Warriors",
+      "scores": [
+        {
+          "name": "Cleveland Cavaliers",
+          "score": "106"
+        },
+        {
+          "name": "Golden State Warriors",
+          "score": "116"
+        }
+      ],
+      "periyotlar": [
+        [
+          31,
+          23
+        ],
+        [
+          26,
+          28
+        ],
+        [
+          24,
+          32
+        ],
+        [
+          25,
+          33
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910093",
+      "kaynak_mac": "Cleveland Cavaliers - Golden State Warriors",
+      "benzerlik": 1.0
+    }
+  ]
+}

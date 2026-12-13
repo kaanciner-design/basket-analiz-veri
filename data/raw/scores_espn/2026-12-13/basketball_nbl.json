@@ -1,0 +1,53 @@
+{
+  "fetched_at_utc": "2026-12-13T07:44:04Z",
+  "league": "basketball_nbl",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-12",
+      "2026-12-13"
+    ]
+  },
+  "response": [
+    {
+      "id": "58e013d5b57c38ec52fe360d1316a910",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-13T04:06:00Z",
+      "completed": true,
+      "home_team": "Adelaide 36ers",
+      "away_team": "Sydney Kings",
+      "scores": [
+        {
+          "name": "Adelaide 36ers",
+          "score": "62"
+        },
+        {
+          "name": "Sydney Kings",
+          "score": "83"
+        }
+      ],
+      "periyotlar": [
+        [
+          16,
+          18
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          12,
+          25
+        ],
+        [
+          18,
+          16
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875332",
+      "kaynak_mac": "Adelaide 36ers - Sydney Kings",
+      "benzerlik": 1.0
+    }
+  ]
+}
