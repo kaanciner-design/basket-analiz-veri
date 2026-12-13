@@ -1,45 +1,51 @@
 {
   "tarih": "2026-12-13",
-  "zaman_utc": "2026-12-13T04:35:30Z",
+  "zaman_utc": "2026-12-13T10:03:48Z",
   "hatalar": [],
   "uyarilar": [],
   "sayilar": {
     "slot": "sabah",
-    "ucretsiz_sonuc": 42,
-    "sonuclanan": 235,
-    "tutan": 146,
-    "bekleyen": 14,
+    "ucretsiz_sonuc": 0,
+    "sonuclanan": 248,
+    "tutan": 156,
+    "bekleyen": 1,
     "kural_yarisi": {
       "aktif": "en_guvenli",
       "skorlar": {
         "en_guvenli": {
-          "gun": 0,
-          "tutan": 0
+          "gun": 1,
+          "tutan": 1
         },
         "en_olasi": {
-          "gun": 0,
-          "tutan": 0
+          "gun": 1,
+          "tutan": 1
         },
         "bant_orta": {
-          "gun": 0,
-          "tutan": 0
+          "gun": 1,
+          "tutan": 1
         }
       }
     },
     "kombinasyon_ogrenme": {
+      "ev_sayi": {
+        "n": 5,
+        "tutan": 3,
+        "beklenen": 4.1,
+        "katsayi": 1.0
+      },
+      "toplam_en_az": {
+        "n": 9,
+        "tutan": 4,
+        "beklenen": 6.1,
+        "katsayi": 1.0
+      },
       "ev_fark": {
         "n": 5,
         "tutan": 4,
         "beklenen": 3.6,
         "katsayi": 1.0
-      },
-      "toplam_en_az": {
-        "n": 6,
-        "tutan": 3,
-        "beklenen": 4.3,
-        "katsayi": 1.0
       }
     },
-    "bugun_mac": 8
+    "bugun_mac": 6
   }
 }
