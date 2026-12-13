@@ -1,0 +1,110 @@
+{
+  "fetched_at_utc": "2026-12-13T18:41:17Z",
+  "league": "basketball_nbl",
+  "endpoint": "/v4/sports/basketball_nbl/scores",
+  "params": {
+    "daysFrom": 3
+  },
+  "response": [
+    {
+      "id": "ac9f448f97cd0f193728fc85938301aa",
+      "sport_key": "basketball_nbl",
+      "sport_title": "NBL",
+      "commence_time": "2026-12-11T06:35:00Z",
+      "completed": true,
+      "home_team": "New Zealand Breakers",
+      "away_team": "Sydney Kings",
+      "scores": [
+        {
+          "name": "New Zealand Breakers",
+          "score": "81"
+        },
+        {
+          "name": "Sydney Kings",
+          "score": "87"
+        }
+      ],
+      "last_update": "2026-12-11T13:39:19Z"
+    },
+    {
+      "id": "c1a9102f88e8abaeea5f47e9acf2b095",
+      "sport_key": "basketball_nbl",
+      "sport_title": "NBL",
+      "commence_time": "2026-12-12T06:36:00Z",
+      "completed": true,
+      "home_team": "Cairns Taipans",
+      "away_team": "Brisbane Bullets",
+      "scores": [
+        {
+          "name": "Cairns Taipans",
+          "score": "104"
+        },
+        {
+          "name": "Brisbane Bullets",
+          "score": "107"
+        }
+      ],
+      "last_update": "2026-12-12T15:53:36Z"
+    },
+    {
+      "id": "dadc7d3de80edf6f25e0cf73beeb0f71",
+      "sport_key": "basketball_nbl",
+      "sport_title": "NBL",
+      "commence_time": "2026-12-12T08:30:00Z",
+      "completed": true,
+      "home_team": "Melbourne United",
+      "away_team": "Tasmania JackJumpers",
+      "scores": [
+        {
+          "name": "Melbourne United",
+          "score": "109"
+        },
+        {
+          "name": "Tasmania JackJumpers",
+          "score": "86"
+        }
+      ],
+      "last_update": "2026-12-12T15:53:36Z"
+    },
+    {
+      "id": "58e013d5b57c38ec52fe360d1316a910",
+      "sport_key": "basketball_nbl",
+      "sport_title": "NBL",
+      "commence_time": "2026-12-13T04:00:00Z",
+      "completed": true,
+      "home_team": "Adelaide 36ers",
+      "away_team": "Sydney Kings",
+      "scores": [
+        {
+          "name": "Adelaide 36ers",
+          "score": "62"
+        },
+        {
+          "name": "Sydney Kings",
+          "score": "83"
+        }
+      ],
+      "last_update": "2026-12-13T13:01:30Z"
+    },
+    {
+      "id": "67c9f8499e6ada7cf4ccac9810a98238",
+      "sport_key": "basketball_nbl",
+      "sport_title": "NBL",
+      "commence_time": "2026-12-13T06:06:00Z",
+      "completed": false,
+      "home_team": "S.E. Melbourne Phoenix",
+      "away_team": "Perth Wildcats",
+      "scores": [
+        {
+          "name": "S.E. Melbourne Phoenix",
+          "score": "0"
+        },
+        {
+          "name": "Perth Wildcats",
+          "score": "0"
+        }
+      ],
+      "last_update": "2026-12-13T13:01:30Z"
+    }
+  ]
+}

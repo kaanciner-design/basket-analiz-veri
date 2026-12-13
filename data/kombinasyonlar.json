@@ -163,5 +163,170 @@
     "maliyet_usd": 0.0,
     "ogrenme": {},
     "kayit_utc": "2026-12-12T18:41:20Z"
+  },
+  "2026-12-13": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "61b7d7b7751ca34c201d398804342eea",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Oklahoma City Thunder",
+            "deplasman": "Toronto Raptors",
+            "baslama_utc": "2026-12-13T20:40:00Z",
+            "kod": "dep_sayi:96",
+            "etiket": "Toronto Raptors en az 96 sayı atar",
+            "olasilik": 0.8755,
+            "olasilik_ham": 0.8755
+          },
+          {
+            "mac_id": "da1f721bc9aa6db90dd73d1f7796417b",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Indiana Pacers",
+            "deplasman": "Detroit Pistons",
+            "baslama_utc": "2026-12-13T22:10:00Z",
+            "kod": "dep_sayi:96",
+            "etiket": "Detroit Pistons en az 96 sayı atar",
+            "olasilik": 0.8721,
+            "olasilik_ham": 0.8721
+          },
+          {
+            "mac_id": "668bd6ef9185b18eeb7e2c05a9e32f55",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Chicago Bulls",
+            "deplasman": "Houston Rockets",
+            "baslama_utc": "2026-12-13T23:10:00Z",
+            "kod": "dep_sayi:106",
+            "etiket": "Houston Rockets en az 106 sayı atar",
+            "olasilik": 0.8687,
+            "olasilik_ham": 0.8687
+          }
+        ],
+        "olasilik": 0.6633,
+        "mantik": null,
+        "kaynak": "kural"
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "668bd6ef9185b18eeb7e2c05a9e32f55",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Chicago Bulls",
+            "deplasman": "Houston Rockets",
+            "baslama_utc": "2026-12-13T23:10:00Z",
+            "kod": "dep_sayi:110",
+            "etiket": "Houston Rockets en az 110 sayı atar",
+            "olasilik": 0.777,
+            "olasilik_ham": 0.777
+          },
+          {
+            "mac_id": "06790e6c20f16ac2be8cda9f8a0f53a5",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Sacramento Kings",
+            "deplasman": "New Orleans Pelicans",
+            "baslama_utc": "2026-12-14T02:10:00Z",
+            "kod": "dep_sayi:109",
+            "etiket": "New Orleans Pelicans en az 109 sayı atar",
+            "olasilik": 0.7748,
+            "olasilik_ham": 0.7748
+          },
+          {
+            "mac_id": "ad23131e87eabaccf5cc629e9f93d8e3",
+            "lig": "basketball_nba",
+            "ev_sahibi": "San Antonio Spurs",
+            "deplasman": "Los Angeles Clippers",
+            "baslama_utc": "2026-12-14T00:10:00Z",
+            "kod": "ev_sayi:106",
+            "etiket": "San Antonio Spurs en az 106 sayı atar",
+            "olasilik": 0.7741,
+            "olasilik_ham": 0.7741
+          },
+          {
+            "mac_id": "e7d2881a1bd0c61f732933569147c0e1",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Brooklyn Nets",
+            "deplasman": "Boston Celtics",
+            "baslama_utc": "2026-12-13T20:10:00Z",
+            "kod": "dep_sayi:102",
+            "etiket": "Boston Celtics en az 102 sayı atar",
+            "olasilik": 0.7719,
+            "olasilik_ham": 0.7719
+          }
+        ],
+        "olasilik": 0.3597,
+        "mantik": null,
+        "kaynak": "kural"
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "668bd6ef9185b18eeb7e2c05a9e32f55",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Chicago Bulls",
+            "deplasman": "Houston Rockets",
+            "baslama_utc": "2026-12-13T23:10:00Z",
+            "kod": "toplam_en_az:223",
+            "etiket": "Maçta toplam 223 veya daha fazla sayı olur",
+            "olasilik": 0.5961,
+            "olasilik_ham": 0.5961
+          },
+          {
+            "mac_id": "da1f721bc9aa6db90dd73d1f7796417b",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Indiana Pacers",
+            "deplasman": "Detroit Pistons",
+            "baslama_utc": "2026-12-13T22:10:00Z",
+            "kod": "toplam_en_az:214",
+            "etiket": "Maçta toplam 214 veya daha fazla sayı olur",
+            "olasilik": 0.5961,
+            "olasilik_ham": 0.5961
+          },
+          {
+            "mac_id": "ad23131e87eabaccf5cc629e9f93d8e3",
+            "lig": "basketball_nba",
+            "ev_sahibi": "San Antonio Spurs",
+            "deplasman": "Los Angeles Clippers",
+            "baslama_utc": "2026-12-14T00:10:00Z",
+            "kod": "ev_fark:5",
+            "etiket": "San Antonio Spurs en az 5 sayı farkla kazanır",
+            "olasilik": 0.5886,
+            "olasilik_ham": 0.5886
+          },
+          {
+            "mac_id": "06790e6c20f16ac2be8cda9f8a0f53a5",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Sacramento Kings",
+            "deplasman": "New Orleans Pelicans",
+            "baslama_utc": "2026-12-14T02:10:00Z",
+            "kod": "toplam_en_fazla:234",
+            "etiket": "Maçta toplam en fazla 234 sayı olur",
+            "olasilik": 0.5856,
+            "olasilik_ham": 0.5856
+          },
+          {
+            "mac_id": "61b7d7b7751ca34c201d398804342eea",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Oklahoma City Thunder",
+            "deplasman": "Toronto Raptors",
+            "baslama_utc": "2026-12-13T20:40:00Z",
+            "kod": "toplam_en_az:218",
+            "etiket": "Maçta toplam 218 veya daha fazla sayı olur",
+            "olasilik": 0.5856,
+            "olasilik_ham": 0.5856
+          }
+        ],
+        "olasilik": 0.0717,
+        "mantik": null,
+        "kaynak": "kural"
+      }
+    },
+    "aday_mac": 6,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.0,
+    "ogrenme": {},
+    "kayit_utc": "2026-12-13T18:41:20Z"
   }
 }
