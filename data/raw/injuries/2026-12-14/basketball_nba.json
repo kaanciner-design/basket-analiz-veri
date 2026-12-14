@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-14T18:41:16Z",
+  "fetched_at_utc": "2026-12-14T23:17:14Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -544,6 +544,23 @@
       "4432819": 1.0,
       "5105841": 1.0,
       "4432187": 0.0
+    },
+    "10": {
+      "4871144": 22.4,
+      "3202": 21.5,
+      "4684740": 17.1,
+      "4432639": 15.5,
+      "2991230": 12.5,
+      "4433192": 10.1,
+      "4711272": 9.3,
+      "2990992": 6.5,
+      "3037789": 4.9,
+      "4592857": 2.1,
+      "2991235": 4.0,
+      "4432827": 2.6,
+      "3102529": 2.3,
+      "5105837": 1.9,
+      "3136777": 0.7
     }
   },
   "response": {
@@ -635,6 +652,12 @@
     ],
     "Chicago Bulls": [
       {
+        "oyuncu": "Leonard Miller",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 5.1
+      },
+      {
         "oyuncu": "Caleb Wilson",
         "durum": "oynamayacak",
         "yildiz": true,
@@ -643,12 +666,6 @@
     ],
     "Cleveland Cavaliers": [
       {
-        "oyuncu": "Norchad Omier",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 3.7
-      },
-      {
         "oyuncu": "Nae'Qwan Tomlin",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -656,6 +673,12 @@
       }
     ],
     "Dallas Mavericks": [
+      {
+        "oyuncu": "Kyrie Irving",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 20.2
+      },
       {
         "oyuncu": "Sergio de Larrea",
         "durum": "oynamayacak",
@@ -685,6 +708,12 @@
     ],
     "Detroit Pistons": [
       {
+        "oyuncu": "Jalen Duren",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 13.0
+      },
+      {
         "oyuncu": "Javonte Green",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -695,12 +724,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 11.3
-      },
-      {
-        "oyuncu": "Jalen Duren",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 13.0
       },
       {
         "oyuncu": "Cade Cunningham",
@@ -735,6 +758,14 @@
         "sayi_ort": null
       }
     ],
+    "Houston Rockets": [
+      {
+        "oyuncu": "Fred VanVleet",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 12.5
+      }
+    ],
     "Indiana Pacers": [
       {
         "oyuncu": "Quenton Jackson",
@@ -764,6 +795,12 @@
       }
     ],
     "Los Angeles Lakers": [
+      {
+        "oyuncu": "Bronny James",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 1.1
+      },
       {
         "oyuncu": "Luka Doncic",
         "durum": "oynamayacak",
@@ -805,6 +842,18 @@
     ],
     "Milwaukee Bucks": [
       {
+        "oyuncu": "Kyle Kuzma",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 12.7
+      },
+      {
+        "oyuncu": "Jaime Jaquez Jr.",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 14.8
+      },
+      {
         "oyuncu": "Myles Turner",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -813,16 +862,22 @@
     ],
     "Minnesota Timberwolves": [
       {
-        "oyuncu": "LaMelo Ball",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 17.3
-      },
-      {
         "oyuncu": "Jaylen Clark",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 4.5
+      },
+      {
+        "oyuncu": "Terrence Shannon Jr.",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 13.6
+      },
+      {
+        "oyuncu": "LaMelo Ball",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 17.3
       },
       {
         "oyuncu": "Donte DiVincenzo",
@@ -993,6 +1048,18 @@
     ],
     "San Antonio Spurs": [
       {
+        "oyuncu": "Luke Kornet",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.9
+      },
+      {
+        "oyuncu": "Jayden Quaintance",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
         "oyuncu": "De'Aaron Fox",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -1003,15 +1070,15 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 8.3
-      },
-      {
-        "oyuncu": "Jayden Quaintance",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": null
       }
     ],
     "Toronto Raptors": [
+      {
+        "oyuncu": "Collin Murray-Boyles",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 10.0
+      },
       {
         "oyuncu": "RJ Barrett",
         "durum": "oynamayacak",
