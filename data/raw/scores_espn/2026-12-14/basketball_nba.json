@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-14T03:50:00Z",
+  "fetched_at_utc": "2026-12-14T08:11:30Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -172,6 +172,46 @@
       "kaynak_id": "401910102",
       "kaynak_mac": "San Antonio Spurs - LA Clippers",
       "benzerlik": 0.85
+    },
+    {
+      "id": "06790e6c20f16ac2be8cda9f8a0f53a5",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-14T02:10:00Z",
+      "completed": true,
+      "home_team": "Sacramento Kings",
+      "away_team": "New Orleans Pelicans",
+      "scores": [
+        {
+          "name": "Sacramento Kings",
+          "score": "110"
+        },
+        {
+          "name": "New Orleans Pelicans",
+          "score": "122"
+        }
+      ],
+      "periyotlar": [
+        [
+          27,
+          27
+        ],
+        [
+          27,
+          41
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          32,
+          30
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910103",
+      "kaynak_mac": "Sacramento Kings - New Orleans Pelicans",
+      "benzerlik": 1.0
     }
   ]
 }
