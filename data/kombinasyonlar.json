@@ -328,5 +328,194 @@
     "maliyet_usd": 0.0,
     "ogrenme": {},
     "kayit_utc": "2026-12-13T18:41:20Z"
+  },
+  "2026-12-14": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "f4d948ed327d7ce30cc713731b47fee0",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Detroit Pistons",
+            "deplasman": "Brooklyn Nets",
+            "baslama_utc": "2026-12-15T00:10:00Z",
+            "kod": "ev_sayi:98",
+            "etiket": "Detroit Pistons en az 98 sayı atar",
+            "olasilik": 0.8703,
+            "olasilik_ham": 0.8703
+          },
+          {
+            "mac_id": "a3ab4b705b9367f188a0e2d2d6f99258",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Charlotte Hornets",
+            "deplasman": "Toronto Raptors",
+            "baslama_utc": "2026-12-15T00:10:00Z",
+            "kod": "dep_sayi:93",
+            "etiket": "Toronto Raptors en az 93 sayı atar",
+            "olasilik": 0.8672,
+            "olasilik_ham": 0.8672
+          },
+          {
+            "mac_id": "8c46b2e825f00219fbdec92b9216d252",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Orlando Magic",
+            "deplasman": "Philadelphia 76ers",
+            "baslama_utc": "2026-12-15T00:10:00Z",
+            "kod": "ev_sayi:93",
+            "etiket": "Orlando Magic en az 93 sayı atar",
+            "olasilik": 0.8667,
+            "olasilik_ham": 0.8667
+          }
+        ],
+        "olasilik": 0.6542,
+        "mantik": "Güvenilir takımların evde ve deplasmanda belirli skorlara ulaşma olasılıkları yüksek. Sakatlıklar ve form durumları göz önüne alındı.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Reliable teams have a high probability of reaching certain scores at home and away. Injuries and form have been considered.",
+          "es": "Las probabilidades de que los equipos confiables alcancen ciertas puntuaciones en casa y fuera son altas. Se han considerado las lesiones y el estado de forma.",
+          "de": "Zuverlässige Teams haben eine hohe Wahrscheinlichkeit, zu Hause und auswärts bestimmte Punktzahlen zu erreichen. Verletzungen und die aktuelle Form wurden berücksichtigt.",
+          "fr": "Les probabilités que les équipes fiables atteignent des scores spécifiques à domicile et à l'extérieur sont élevées. Les blessures et la forme actuelle ont été prises en compte.",
+          "it": "Le squadre affidabili hanno un'alta probabilità di raggiungere determinati punteggi in casa e in trasferta. Sono state prese in considerazione infortuni e condizioni di forma.",
+          "pt": "As probabilidades de equipes confiáveis atingirem pontuações específicas em casa e fora são altas. Lesões e condições de forma foram consideradas."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "d046e964a12354295244efb4fedeff55",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Boston Celtics",
+            "deplasman": "Washington Wizards",
+            "baslama_utc": "2026-12-15T00:40:00Z",
+            "kod": "dep_sayi:95",
+            "etiket": "Washington Wizards en az 95 sayı atar",
+            "olasilik": 0.7653,
+            "olasilik_ham": 0.7653
+          },
+          {
+            "mac_id": "c4840ea749393e514e5c22fa27b3ee75",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Chicago Bulls",
+            "deplasman": "Miami Heat",
+            "baslama_utc": "2026-12-15T01:10:00Z",
+            "kod": "ev_sayi:105",
+            "etiket": "Chicago Bulls en az 105 sayı atar",
+            "olasilik": 0.7741,
+            "olasilik_ham": 0.7741
+          },
+          {
+            "mac_id": "c1a10c3775ac149135effcb2e95d48e8",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Dallas Mavericks",
+            "deplasman": "Milwaukee Bucks",
+            "baslama_utc": "2026-12-15T01:10:00Z",
+            "kod": "toplam_en_az:220",
+            "etiket": "Maçta toplam 220 veya daha fazla sayı olur",
+            "olasilik": 0.7504,
+            "olasilik_ham": 0.7504
+          },
+          {
+            "mac_id": "288428111619a0d62ffbfe45224bf9f9",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Memphis Grizzlies",
+            "deplasman": "Golden State Warriors",
+            "baslama_utc": "2026-12-15T01:10:00Z",
+            "kod": "dep_sayi:104",
+            "etiket": "Golden State Warriors en az 104 sayı atar",
+            "olasilik": 0.7785,
+            "olasilik_ham": 0.7785
+          }
+        ],
+        "olasilik": 0.3461,
+        "mantik": "Takımların ortalama skorları ve son maç formları dikkate alındı. Dengeli maçlarda toplam sayı ve bireysel skorlar hedeflendi.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Average scores and recent form of the teams were considered. For balanced games, total points and individual scores were targeted.",
+          "es": "Se consideraron las puntuaciones promedio de los equipos y su forma reciente. En partidos igualados, se apuntó a la puntuación total y a las puntuaciones individuales.",
+          "de": "Die durchschnittlichen Punktzahlen der Teams und ihre jüngsten Spielformen wurden berücksichtigt. Bei ausgeglichenen Spielen wurden die Gesamtzahl der Punkte und die individuellen Punktestände angestrebt.",
+          "fr": "Les scores moyens des équipes et leur forme récente ont été pris en compte. Pour les matchs équilibrés, les points totaux et les scores individuels ont été ciblés.",
+          "it": "Sono stati presi in considerazione i punteggi medi delle squadre e le loro recenti prestazioni. Per le partite equilibrate, l'obiettivo erano i punti totali e i punteggi individuali.",
+          "pt": "As médias de pontuação das equipes e as formas recentes foram consideradas. Em jogos equilibrados, o objetivo foi o total de pontos e as pontuações individuais."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "f4d948ed327d7ce30cc713731b47fee0",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Detroit Pistons",
+            "deplasman": "Brooklyn Nets",
+            "baslama_utc": "2026-12-15T00:10:00Z",
+            "kod": "toplam_en_az:208",
+            "etiket": "Maçta toplam 208 veya daha fazla sayı olur",
+            "olasilik": 0.5856,
+            "olasilik_ham": 0.5856
+          },
+          {
+            "mac_id": "a3ab4b705b9367f188a0e2d2d6f99258",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Charlotte Hornets",
+            "deplasman": "Toronto Raptors",
+            "baslama_utc": "2026-12-15T00:10:00Z",
+            "kod": "1",
+            "etiket": "Charlotte Hornets kazanır",
+            "olasilik": 0.5045,
+            "olasilik_ham": 0.5045
+          },
+          {
+            "mac_id": "8c46b2e825f00219fbdec92b9216d252",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Orlando Magic",
+            "deplasman": "Philadelphia 76ers",
+            "baslama_utc": "2026-12-15T00:10:00Z",
+            "kod": "2_toplam_en_az:198",
+            "etiket": "Philadelphia 76ers kazanır ve maçta toplam 198 veya daha fazla sayı olur",
+            "olasilik": 0.4083,
+            "olasilik_ham": 0.4083
+          },
+          {
+            "mac_id": "ed41f375a2f17a48806f9238016f5ff9",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Houston Rockets",
+            "deplasman": "New York Knicks",
+            "baslama_utc": "2026-12-15T01:40:00Z",
+            "kod": "ev_fark:5",
+            "etiket": "Houston Rockets en az 5 sayı farkla kazanır",
+            "olasilik": 0.4846,
+            "olasilik_ham": 0.4846
+          },
+          {
+            "mac_id": "522e09623b9c203304b3d3d82d727fd4",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Utah Jazz",
+            "deplasman": "Minnesota Timberwolves",
+            "baslama_utc": "2026-12-15T02:10:00Z",
+            "kod": "dep_fark:5",
+            "etiket": "Minnesota Timberwolves en az 5 sayı farkla kazanır",
+            "olasilik": 0.4753,
+            "olasilik_ham": 0.4753
+          }
+        ],
+        "olasilik": 0.0278,
+        "mantik": "Düşük olasılıklı ama gerçekçi sonuçlar hedeflendi. Favori takımların kazanması ve belirli skor aralıkları ile farklar öngörüldü.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Low-probability but realistic outcomes were targeted. Wins for favored teams and specific score ranges and margins were predicted.",
+          "es": "Se buscaron resultados probables pero realistas. Se predijo la victoria de los equipos favoritos y rangos de puntuación y diferencias específicos.",
+          "de": "Niedrig-wahrscheinliche, aber realistische Ergebnisse wurden angestrebt. Siege der Favoritenteams und bestimmte Punktbereiche sowie Differenzen wurden prognostiziert.",
+          "fr": "Des résultats réalistes avec une faible probabilité ont été ciblés. La victoire des équipes favorites et des écarts dans des fourchettes de scores spécifiques ont été anticipés.",
+          "it": "Sono stati previsti risultati a bassa probabilità ma realistici. Si è ipotizzato che le squadre favorite vincessero, con punteggi totali e differenze di punteggio in intervalli specifici.",
+          "pt": "Resultados de baixa probabilidade, mas realistas foram o objetivo. Previu-se a vitória das equipes favoritas, com intervalos de pontuação específicos e diferenças de placar."
+        }
+      }
+    },
+    "aday_mac": 11,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.00142,
+    "ogrenme": {},
+    "kayit_utc": "2026-12-14T18:42:35Z"
   }
 }
