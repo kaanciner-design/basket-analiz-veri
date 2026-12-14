@@ -1,7 +1,92 @@
 {
-  "guncelleme_utc": "2026-12-13T23:17:16Z",
-  "mac_sayisi": 253,
+  "guncelleme_utc": "2026-12-14T03:50:00Z",
+  "mac_sayisi": 255,
   "maclar": [
+    {
+      "mac_id": "06790e6c20f16ac2be8cda9f8a0f53a5",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Sacramento Kings",
+      "deplasman": "New Orleans Pelicans",
+      "baslama_utc": "2026-12-14T02:10:00Z",
+      "gece": "2026-12-13",
+      "olasiliklar": {
+        "1": 0.379,
+        "2": 0.621
+      },
+      "tahmin": "2",
+      "guven": 0.242,
+      "sayi": {
+        "toplam": 230.5,
+        "toplam_kaynak": 18,
+        "fark": -4.5,
+        "fark_kaynak": 18,
+        "ev_sayi": 113,
+        "dep_sayi": 118
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam": null,
+      "fark": null,
+      "periyotlar": null,
+      "uzatma": null,
+      "tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "ad23131e87eabaccf5cc629e9f93d8e3",
+      "lig": "basketball_nba",
+      "ev_sahibi": "San Antonio Spurs",
+      "deplasman": "Los Angeles Clippers",
+      "baslama_utc": "2026-12-14T00:10:00Z",
+      "gece": "2026-12-13",
+      "olasiliklar": {
+        "1": 0.7068,
+        "2": 0.2932
+      },
+      "tahmin": "1",
+      "guven": 0.4136,
+      "sayi": {
+        "toplam": 220.5,
+        "toplam_kaynak": 18,
+        "fark": 7.5,
+        "fark_kaynak": 16,
+        "ev_sayi": 114,
+        "dep_sayi": 106
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "gercek_sonuc": "1",
+      "skor": "111-106",
+      "toplam": 217,
+      "fark": 5,
+      "periyotlar": [
+        [
+          15,
+          36
+        ],
+        [
+          29,
+          26
+        ],
+        [
+          26,
+          15
+        ],
+        [
+          27,
+          20
+        ],
+        [
+          14,
+          9
+        ]
+      ],
+      "uzatma": true,
+      "tuttu": true,
+      "ucretsiz": false
+    },
     {
       "mac_id": "668bd6ef9185b18eeb7e2c05a9e32f55",
       "lig": "basketball_nba",
@@ -25,13 +110,30 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "115-107",
+      "toplam": 222,
+      "fark": 8,
+      "periyotlar": [
+        [
+          25,
+          29
+        ],
+        [
+          30,
+          24
+        ],
+        [
+          35,
+          36
+        ],
+        [
+          25,
+          18
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
       "ucretsiz": true
     },
     {
@@ -57,13 +159,30 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "122-108",
+      "toplam": 230,
+      "fark": 14,
+      "periyotlar": [
+        [
+          23,
+          24
+        ],
+        [
+          41,
+          29
+        ],
+        [
+          29,
+          28
+        ],
+        [
+          29,
+          27
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -89,13 +208,30 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "116-110",
+      "toplam": 226,
+      "fark": 6,
+      "periyotlar": [
+        [
+          27,
+          26
+        ],
+        [
+          32,
+          28
+        ],
+        [
+          26,
+          34
+        ],
+        [
+          31,
+          22
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
