@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-15T04:59:23Z",
+  "fetched_at_utc": "2026-12-15T10:08:18Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -327,6 +327,126 @@
       "kaynak": "espn",
       "kaynak_id": "401910111",
       "kaynak_mac": "Houston Rockets - New York Knicks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "18b48d840f42cf5c005542fcfa5aa5d3",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-15T02:10:00Z",
+      "completed": true,
+      "home_team": "Phoenix Suns",
+      "away_team": "Atlanta Hawks",
+      "scores": [
+        {
+          "name": "Phoenix Suns",
+          "score": "124"
+        },
+        {
+          "name": "Atlanta Hawks",
+          "score": "106"
+        }
+      ],
+      "periyotlar": [
+        [
+          29,
+          31
+        ],
+        [
+          35,
+          27
+        ],
+        [
+          37,
+          23
+        ],
+        [
+          23,
+          25
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910112",
+      "kaynak_mac": "Phoenix Suns - Atlanta Hawks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "522e09623b9c203304b3d3d82d727fd4",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-15T02:10:00Z",
+      "completed": true,
+      "home_team": "Utah Jazz",
+      "away_team": "Minnesota Timberwolves",
+      "scores": [
+        {
+          "name": "Utah Jazz",
+          "score": "115"
+        },
+        {
+          "name": "Minnesota Timberwolves",
+          "score": "119"
+        }
+      ],
+      "periyotlar": [
+        [
+          23,
+          35
+        ],
+        [
+          19,
+          26
+        ],
+        [
+          37,
+          27
+        ],
+        [
+          36,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910113",
+      "kaynak_mac": "Utah Jazz - Minnesota Timberwolves",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "d14b3874b13c4a8222d11b881936eb0f",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-15T03:11:00Z",
+      "completed": true,
+      "home_team": "Los Angeles Lakers",
+      "away_team": "New Orleans Pelicans",
+      "scores": [
+        {
+          "name": "Los Angeles Lakers",
+          "score": "111"
+        },
+        {
+          "name": "New Orleans Pelicans",
+          "score": "103"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          30
+        ],
+        [
+          29,
+          25
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          32,
+          22
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910114",
+      "kaynak_mac": "Los Angeles Lakers - New Orleans Pelicans",
       "benzerlik": 1.0
     }
   ]

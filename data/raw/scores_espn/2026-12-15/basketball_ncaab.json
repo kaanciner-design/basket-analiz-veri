@@ -1,0 +1,77 @@
+{
+  "fetched_at_utc": "2026-12-15T10:08:18Z",
+  "league": "basketball_ncaab",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-14",
+      "2026-12-15"
+    ]
+  },
+  "response": [
+    {
+      "id": "8fc026fa8e872d36f2492b3fd25d326c",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-15T03:00:00Z",
+      "completed": true,
+      "home_team": "Oregon St Beavers",
+      "away_team": "Arizona St Sun Devils",
+      "scores": [
+        {
+          "name": "Oregon St Beavers",
+          "score": "83"
+        },
+        {
+          "name": "Arizona St Sun Devils",
+          "score": "81"
+        }
+      ],
+      "periyotlar": [
+        [
+          39,
+          34
+        ],
+        [
+          44,
+          47
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401921737",
+      "kaynak_mac": "Oregon State Beavers - Arizona State Sun Devils",
+      "benzerlik": 0.93
+    },
+    {
+      "id": "3a614ea3edcbd2d15557dd51c88f13d1",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-15T03:01:32Z",
+      "completed": true,
+      "home_team": "Stanford Cardinal",
+      "away_team": "N Colorado Bears",
+      "scores": [
+        {
+          "name": "Stanford Cardinal",
+          "score": "92"
+        },
+        {
+          "name": "N Colorado Bears",
+          "score": "80"
+        }
+      ],
+      "periyotlar": [
+        [
+          51,
+          35
+        ],
+        [
+          41,
+          45
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401921730",
+      "kaynak_mac": "Stanford Cardinal - Northern Colorado Bears",
+      "benzerlik": 1.0
+    }
+  ]
+}
