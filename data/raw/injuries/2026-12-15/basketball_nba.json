@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-15T16:51:55Z",
+  "fetched_at_utc": "2026-12-15T23:17:15Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -548,10 +548,34 @@
       "4432819": 1.0,
       "5105841": 1.0,
       "4432187": 0.0
+    },
+    "14": {
+      "3032977": 27.9,
+      "4066261": 19.2,
+      "4278053": 15.7,
+      "6475": 14.4,
+      "4601025": 10.7,
+      "3059319": 8.7,
+      "5107157": 8.5,
+      "3064482": 7.6,
+      "4997528": 5.0,
+      "4431772": 3.2,
+      "3899664": 4.3,
+      "2528210": 4.1,
+      "4066993": 2.2,
+      "4278076": 1.9,
+      "4837356": 0.7,
+      "4431786": 0.0
     }
   },
   "response": {
     "Atlanta Hawks": [
+      {
+        "oyuncu": "CJ McCollum",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 14.5
+      },
       {
         "oyuncu": "Jalen Johnson",
         "durum": "oynamayacak",
@@ -569,12 +593,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 3.6
-      },
-      {
-        "oyuncu": "CJ McCollum",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 14.5
       },
       {
         "oyuncu": "Henri Veesaar",
@@ -658,10 +676,10 @@
     ],
     "Detroit Pistons": [
       {
-        "oyuncu": "Jalen Duren",
+        "oyuncu": "Paul Reed",
         "durum": "oynamayacak",
         "yildiz": false,
-        "sayi_ort": 13.0
+        "sayi_ort": 11.3
       },
       {
         "oyuncu": "Javonte Green",
@@ -670,10 +688,10 @@
         "sayi_ort": 7.0
       },
       {
-        "oyuncu": "Paul Reed",
+        "oyuncu": "Jalen Duren",
         "durum": "oynamayacak",
         "yildiz": false,
-        "sayi_ort": 11.3
+        "sayi_ort": 13.0
       },
       {
         "oyuncu": "Cade Cunningham",
@@ -711,6 +729,12 @@
     "Houston Rockets": [],
     "Indiana Pacers": [
       {
+        "oyuncu": "Johnny Furphy",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
         "oyuncu": "Quenton Jackson",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -724,6 +748,12 @@
       }
     ],
     "LA Clippers": [
+      {
+        "oyuncu": "Yanic Konan Niederhauser",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.2
+      },
       {
         "oyuncu": "Bradley Beal",
         "durum": "oynamayacak",
@@ -764,7 +794,14 @@
         "sayi_ort": null
       }
     ],
+    "Miami Heat": [],
     "Milwaukee Bucks": [
+      {
+        "oyuncu": "Jaime Jaquez Jr.",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 14.8
+      },
       {
         "oyuncu": "Myles Turner",
         "durum": "oynamayacak",
@@ -808,10 +845,22 @@
     ],
     "New York Knicks": [
       {
+        "oyuncu": "Mohamed Diawara",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.3
+      },
+      {
         "oyuncu": "Jordan Clarkson",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 4.9
+      },
+      {
+        "oyuncu": "Miles McBride",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 6.7
       }
     ],
     "Oklahoma City Thunder": [
@@ -842,18 +891,6 @@
     ],
     "Orlando Magic": [
       {
-        "oyuncu": "Franz Wagner",
-        "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 24.7
-      },
-      {
-        "oyuncu": "Izaiyah Nelson",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": null
-      },
-      {
         "oyuncu": "Noah Penda",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -870,6 +907,18 @@
         "durum": "oynamayacak",
         "yildiz": true,
         "sayi_ort": 24.5
+      },
+      {
+        "oyuncu": "Franz Wagner",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 24.7
+      },
+      {
+        "oyuncu": "Izaiyah Nelson",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
       }
     ],
     "Philadelphia 76ers": [
@@ -900,6 +949,18 @@
         "sayi_ort": 7.3
       },
       {
+        "oyuncu": "Koa Peat",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 2.6
+      },
+      {
+        "oyuncu": "Collin Gillespie",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 9.8
+      },
+      {
         "oyuncu": "Mark Williams",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -907,6 +968,12 @@
       }
     ],
     "Portland Trail Blazers": [
+      {
+        "oyuncu": "Damian Lillard",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 20.9
+      },
       {
         "oyuncu": "Yang Hansen",
         "durum": "oynamayacak",
@@ -918,12 +985,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 13.8
-      },
-      {
-        "oyuncu": "Damian Lillard",
-        "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 20.9
       },
       {
         "oyuncu": "Vit Krejci",
@@ -987,6 +1048,12 @@
       }
     ],
     "Utah Jazz": [
+      {
+        "oyuncu": "Darryn Peterson",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 16.2
+      },
       {
         "oyuncu": "Josh Green",
         "durum": "oynamayacak",
