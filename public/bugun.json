@@ -1,7 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-15T12:23:16Z",
-  "slot": "sabah",
-  "mac_sayisi": 35,
+  "guncelleme_utc": "2026-12-15T14:25:40Z",
+  "slot": "aksam",
+  "mac_sayisi": 36,
   "maclar": [
     {
       "mac_id": "94d39d4c968144a88232f953b7e944b5",
@@ -667,7 +667,7 @@
         "net_favori": false,
         "elenme": [],
         "surpriz_ihtimali": false,
-        "secildi": false
+        "secildi": true
       },
       "hareket": {
         "ilk_utc": "2026-12-14T08:11:29Z",
@@ -681,7 +681,7 @@
           "2": 0.2415
         }
       },
-      "ucretsiz": false
+      "ucretsiz": true
     },
     {
       "mac_id": "67b5f3dd4ba577cec3f386dd031f1dea",
@@ -1189,11 +1189,21 @@
       "deplasman": "Siena Saints",
       "baslama_utc": "2026-12-15T22:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.2922,
+        "2": 0.7078
+      },
+      "tahmin": "2",
+      "guven": 0.4156,
+      "sayi": {
+        "toplam": 168.5,
+        "toplam_kaynak": 11,
+        "fark": -6.5,
+        "fark_kaynak": 13,
+        "ev_sayi": 81,
+        "dep_sayi": 88
+      },
       "dinlenme": {
         "dep": {
           "gun": 2,
@@ -1202,7 +1212,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": null,
         "deplasman": {
@@ -1241,8 +1251,25 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-15T04:59:22Z",
+        "son_utc": "2026-12-15T14:25:40Z",
+        "ilk": {
+          "1": 0.311,
+          "2": 0.689
+        },
+        "son": {
+          "1": 0.2922,
+          "2": 0.7078
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -1252,22 +1279,49 @@
       "deplasman": "North Alabama Lions",
       "baslama_utc": "2026-12-15T22:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4773,
+        "2": 0.5227
+      },
+      "tahmin": "2",
+      "guven": 0.0454,
+      "sayi": {
+        "toplam": 151.0,
+        "toplam_kaynak": 10,
+        "fark": -1.5,
+        "fark_kaynak": 12,
+        "ev_sayi": 75,
+        "dep_sayi": 76
+      },
       "dinlenme": null,
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": null,
         "deplasman": null
       },
       "sakatlik": null,
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-15T04:59:22Z",
+        "son_utc": "2026-12-15T14:25:40Z",
+        "ilk": {
+          "1": 0.4695,
+          "2": 0.5305
+        },
+        "son": {
+          "1": 0.4773,
+          "2": 0.5227
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -1277,11 +1331,21 @@
       "deplasman": "Stony Brook Seawolves",
       "baslama_utc": "2026-12-15T23:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.9281,
+        "2": 0.0719
+      },
+      "tahmin": "1",
+      "guven": 0.8562,
+      "sayi": {
+        "toplam": 143.0,
+        "toplam_kaynak": 11,
+        "fark": 19.5,
+        "fark_kaynak": 13,
+        "ev_sayi": 81,
+        "dep_sayi": 62
+      },
       "dinlenme": {
         "ev": {
           "gun": 3,
@@ -1294,7 +1358,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1366,7 +1430,13 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": true,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -1377,11 +1447,21 @@
       "deplasman": "Iona Gaels",
       "baslama_utc": "2026-12-16T00:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.8713,
+        "2": 0.1287
+      },
+      "tahmin": "1",
+      "guven": 0.7426,
+      "sayi": {
+        "toplam": 134.5,
+        "toplam_kaynak": 11,
+        "fark": 13.0,
+        "fark_kaynak": 13,
+        "ev_sayi": 74,
+        "dep_sayi": 61
+      },
       "dinlenme": {
         "dep": {
           "gun": 3,
@@ -1390,7 +1470,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": null,
         "deplasman": {
@@ -1429,7 +1509,13 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": true,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -1440,11 +1526,21 @@
       "deplasman": "UT Rio Grande Valley Vaqueros",
       "baslama_utc": "2026-12-16T00:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.8625,
+        "2": 0.1375
+      },
+      "tahmin": "1",
+      "guven": 0.725,
+      "sayi": {
+        "toplam": 140.5,
+        "toplam_kaynak": 9,
+        "fark": 12.5,
+        "fark_kaynak": 11,
+        "ev_sayi": 76,
+        "dep_sayi": 64
+      },
       "dinlenme": {
         "ev": {
           "gun": 2,
@@ -1453,7 +1549,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1492,8 +1588,25 @@
         "deplasman": null
       },
       "sakatlik": null,
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": true,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-15T04:59:22Z",
+        "son_utc": "2026-12-15T14:25:40Z",
+        "ilk": {
+          "1": 0.8546,
+          "2": 0.1454
+        },
+        "son": {
+          "1": 0.8625,
+          "2": 0.1375
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -1503,11 +1616,21 @@
       "deplasman": "Delaware Blue Hens",
       "baslama_utc": "2026-12-16T00:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.7586,
+        "2": 0.2414
+      },
+      "tahmin": "1",
+      "guven": 0.5172,
+      "sayi": {
+        "toplam": 135.5,
+        "toplam_kaynak": 11,
+        "fark": 7.5,
+        "fark_kaynak": 13,
+        "ev_sayi": 72,
+        "dep_sayi": 64
+      },
       "dinlenme": {
         "ev": {
           "gun": 2,
@@ -1520,7 +1643,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1592,7 +1715,13 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -1603,21 +1732,37 @@
       "deplasman": "Drexel Dragons",
       "baslama_utc": "2026-12-16T00:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.937,
+        "2": 0.063
+      },
+      "tahmin": "1",
+      "guven": 0.874,
+      "sayi": {
+        "toplam": 137.0,
+        "toplam_kaynak": 10,
+        "fark": 20.5,
+        "fark_kaynak": 12,
+        "ev_sayi": 79,
+        "dep_sayi": 58
+      },
       "dinlenme": null,
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": null,
         "deplasman": null
       },
       "sakatlik": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": true,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -1628,11 +1773,21 @@
       "deplasman": "Northern Kentucky Norse",
       "baslama_utc": "2026-12-16T00:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.7438,
+        "2": 0.2562
+      },
+      "tahmin": "1",
+      "guven": 0.4876,
+      "sayi": {
+        "toplam": 142.5,
+        "toplam_kaynak": 10,
+        "fark": 7.5,
+        "fark_kaynak": 12,
+        "ev_sayi": 75,
+        "dep_sayi": 68
+      },
       "dinlenme": {
         "ev": {
           "gun": 3,
@@ -1645,7 +1800,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1717,8 +1872,25 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-15T04:59:22Z",
+        "son_utc": "2026-12-15T14:25:40Z",
+        "ilk": {
+          "1": 0.7174,
+          "2": 0.2826
+        },
+        "son": {
+          "1": 0.7438,
+          "2": 0.2562
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -1728,11 +1900,21 @@
       "deplasman": "Indiana St Sycamores",
       "baslama_utc": "2026-12-16T00:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.8423,
+        "2": 0.1577
+      },
+      "tahmin": "1",
+      "guven": 0.6846,
+      "sayi": {
+        "toplam": 139.5,
+        "toplam_kaynak": 11,
+        "fark": 11.5,
+        "fark_kaynak": 13,
+        "ev_sayi": 76,
+        "dep_sayi": 64
+      },
       "dinlenme": {
         "ev": {
           "gun": 3,
@@ -1745,7 +1927,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1817,7 +1999,13 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -1828,11 +2016,21 @@
       "deplasman": "North Carolina Tar Heels",
       "baslama_utc": "2026-12-16T00:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5226,
+        "2": 0.4774
+      },
+      "tahmin": "1",
+      "guven": 0.0452,
+      "sayi": {
+        "toplam": 150.5,
+        "toplam_kaynak": 11,
+        "fark": 1.5,
+        "fark_kaynak": 13,
+        "ev_sayi": 76,
+        "dep_sayi": 74
+      },
       "dinlenme": {
         "ev": {
           "gun": 4,
@@ -1845,7 +2043,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -1917,7 +2115,13 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -1928,11 +2132,21 @@
       "deplasman": "UNC Greensboro Spartans",
       "baslama_utc": "2026-12-16T00:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.9383,
+        "2": 0.0617
+      },
+      "tahmin": "1",
+      "guven": 0.8766,
+      "sayi": {
+        "toplam": 134.0,
+        "toplam_kaynak": 10,
+        "fark": 21.0,
+        "fark_kaynak": 12,
+        "ev_sayi": 78,
+        "dep_sayi": 56
+      },
       "dinlenme": {
         "ev": {
           "gun": 3,
@@ -1945,7 +2159,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2017,7 +2231,13 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": true,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -2028,11 +2248,21 @@
       "deplasman": "East Texas A&M Lions",
       "baslama_utc": "2026-12-16T00:30:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.8597,
+        "2": 0.1403
+      },
+      "tahmin": "1",
+      "guven": 0.7194,
+      "sayi": {
+        "toplam": 143.5,
+        "toplam_kaynak": 7,
+        "fark": 12.5,
+        "fark_kaynak": 9,
+        "ev_sayi": 78,
+        "dep_sayi": 66
+      },
       "dinlenme": {
         "ev": {
           "gun": 2,
@@ -2041,7 +2271,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2080,7 +2310,13 @@
         "deplasman": null
       },
       "sakatlik": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": true,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -2091,11 +2327,21 @@
       "deplasman": "Milwaukee Panthers",
       "baslama_utc": "2026-12-16T01:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.647,
+        "2": 0.353
+      },
+      "tahmin": "1",
+      "guven": 0.294,
+      "sayi": {
+        "toplam": 151.0,
+        "toplam_kaynak": 8,
+        "fark": 4.5,
+        "fark_kaynak": 10,
+        "ev_sayi": 78,
+        "dep_sayi": 73
+      },
       "dinlenme": {
         "ev": {
           "gun": 3,
@@ -2108,7 +2354,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2180,7 +2426,65 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-15T04:59:22Z",
+        "son_utc": "2026-12-15T14:25:40Z",
+        "ilk": {
+          "1": 0.6243,
+          "2": 0.3757
+        },
+        "son": {
+          "1": 0.647,
+          "2": 0.353
+        }
+      },
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "5e1f69c5214d96dcf3082fb4cec7653b",
+      "lig": "basketball_ncaab",
+      "ev_sahibi": "Auburn Tigers",
+      "deplasman": "Middle Tennessee Blue Raiders",
+      "baslama_utc": "2026-12-16T01:00:00Z",
+      "gece": "2026-12-15",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.9472,
+        "2": 0.0528
+      },
+      "tahmin": "1",
+      "guven": 0.8944,
+      "sayi": {
+        "toplam": 144.5,
+        "toplam_kaynak": 8,
+        "fark": 22.5,
+        "fark_kaynak": 10,
+        "ev_sayi": 84,
+        "dep_sayi": 61
+      },
+      "dinlenme": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-15T14:25:41Z",
+      "form": {
+        "ev_sahibi": null,
+        "deplasman": null
+      },
+      "sakatlik": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": true,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -2191,11 +2495,21 @@
       "deplasman": "Drake Bulldogs",
       "baslama_utc": "2026-12-16T01:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.3935,
+        "2": 0.6065
+      },
+      "tahmin": "2",
+      "guven": 0.213,
+      "sayi": {
+        "toplam": 143.5,
+        "toplam_kaynak": 9,
+        "fark": -3.5,
+        "fark_kaynak": 11,
+        "ev_sayi": 70,
+        "dep_sayi": 74
+      },
       "dinlenme": {
         "dep": {
           "gun": 4,
@@ -2204,7 +2518,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": null,
         "deplasman": {
@@ -2243,7 +2557,13 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -2254,11 +2574,21 @@
       "deplasman": "UC San Diego Tritons",
       "baslama_utc": "2026-12-16T01:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6816,
+        "2": 0.3184
+      },
+      "tahmin": "1",
+      "guven": 0.3632,
+      "sayi": {
+        "toplam": 157.0,
+        "toplam_kaynak": 8,
+        "fark": 5.5,
+        "fark_kaynak": 10,
+        "ev_sayi": 81,
+        "dep_sayi": 76
+      },
       "dinlenme": {
         "ev": {
           "gun": 3,
@@ -2267,7 +2597,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2315,7 +2645,13 @@
         "deplasman": null
       },
       "sakatlik": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -2326,11 +2662,21 @@
       "deplasman": "San Antonio Spurs",
       "baslama_utc": "2026-12-16T01:11:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.3674,
+        "2": 0.6326
+      },
+      "tahmin": "2",
+      "guven": 0.2652,
+      "sayi": {
+        "toplam": 224.5,
+        "toplam_kaynak": 18,
+        "fark": -4.5,
+        "fark_kaynak": 16,
+        "ev_sayi": 110,
+        "dep_sayi": 114
+      },
       "dinlenme": {
         "ev": {
           "gun": 3,
@@ -2343,7 +2689,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2522,7 +2868,13 @@
           }
         ]
       },
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -2533,11 +2885,21 @@
       "deplasman": "Pacific Tigers",
       "baslama_utc": "2026-12-16T01:30:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5179,
+        "2": 0.4821
+      },
+      "tahmin": "1",
+      "guven": 0.0358,
+      "sayi": {
+        "toplam": 137.5,
+        "toplam_kaynak": 9,
+        "fark": 1.0,
+        "fark_kaynak": 11,
+        "ev_sayi": 69,
+        "dep_sayi": 68
+      },
       "dinlenme": {
         "dep": {
           "gun": 3,
@@ -2546,7 +2908,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": null,
         "deplasman": {
@@ -2585,8 +2947,25 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-15T04:59:22Z",
+        "son_utc": "2026-12-15T14:25:40Z",
+        "ilk": {
+          "1": 0.5015,
+          "2": 0.4985
+        },
+        "son": {
+          "1": 0.5179,
+          "2": 0.4821
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -2596,11 +2975,21 @@
       "deplasman": "Sam Houston St Bearkats",
       "baslama_utc": "2026-12-16T01:45:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.3371,
+        "2": 0.6629
+      },
+      "tahmin": "2",
+      "guven": 0.3258,
+      "sayi": {
+        "toplam": 150.5,
+        "toplam_kaynak": 9,
+        "fark": -5.5,
+        "fark_kaynak": 11,
+        "ev_sayi": 72,
+        "dep_sayi": 78
+      },
       "dinlenme": {
         "dep": {
           "gun": 2,
@@ -2609,7 +2998,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": null,
         "deplasman": {
@@ -2648,8 +3037,25 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-15T04:59:22Z",
+        "son_utc": "2026-12-15T14:25:40Z",
+        "ilk": {
+          "1": 0.3473,
+          "2": 0.6527
+        },
+        "son": {
+          "1": 0.3371,
+          "2": 0.6629
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -2659,11 +3065,21 @@
       "deplasman": "Cal Poly Mustangs",
       "baslama_utc": "2026-12-16T02:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.9108,
+        "2": 0.0892
+      },
+      "tahmin": "1",
+      "guven": 0.8216,
+      "sayi": {
+        "toplam": 156.5,
+        "toplam_kaynak": 9,
+        "fark": 16.5,
+        "fark_kaynak": 11,
+        "ev_sayi": 86,
+        "dep_sayi": 70
+      },
       "dinlenme": {
         "ev": {
           "gun": 3,
@@ -2676,7 +3092,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2748,7 +3164,13 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": true,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -2759,11 +3181,21 @@
       "deplasman": "Clemson Tigers",
       "baslama_utc": "2026-12-16T02:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5873,
+        "2": 0.4127
+      },
+      "tahmin": "1",
+      "guven": 0.1746,
+      "sayi": {
+        "toplam": 135.0,
+        "toplam_kaynak": 9,
+        "fark": 3.5,
+        "fark_kaynak": 11,
+        "ev_sayi": 69,
+        "dep_sayi": 66
+      },
       "dinlenme": {
         "ev": {
           "gun": 3,
@@ -2776,7 +3208,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2848,8 +3280,25 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-15T04:59:22Z",
+        "son_utc": "2026-12-15T14:25:40Z",
+        "ilk": {
+          "1": 0.6147,
+          "2": 0.3853
+        },
+        "son": {
+          "1": 0.5873,
+          "2": 0.4127
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -2859,11 +3308,21 @@
       "deplasman": "Mercer Bears",
       "baslama_utc": "2026-12-16T02:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.942,
+        "2": 0.058
+      },
+      "tahmin": "1",
+      "guven": 0.884,
+      "sayi": {
+        "toplam": 162.5,
+        "toplam_kaynak": 8,
+        "fark": 21.5,
+        "fark_kaynak": 10,
+        "ev_sayi": 92,
+        "dep_sayi": 70
+      },
       "dinlenme": {
         "ev": {
           "gun": 3,
@@ -2872,7 +3331,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -2911,7 +3370,13 @@
         "deplasman": null
       },
       "sakatlik": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": true,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -2922,11 +3387,21 @@
       "deplasman": "Austin Peay Governors",
       "baslama_utc": "2026-12-16T03:00:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.8852,
+        "2": 0.1148
+      },
+      "tahmin": "1",
+      "guven": 0.7704,
+      "sayi": {
+        "toplam": 146.5,
+        "toplam_kaynak": 9,
+        "fark": 14.0,
+        "fark_kaynak": 11,
+        "ev_sayi": 80,
+        "dep_sayi": 66
+      },
       "dinlenme": {
         "dep": {
           "gun": 5,
@@ -2935,7 +3410,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": null,
         "deplasman": {
@@ -2974,7 +3449,13 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": true,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -2985,11 +3466,21 @@
       "deplasman": "Denver Nuggets",
       "baslama_utc": "2026-12-16T04:10:00Z",
       "gece": "2026-12-15",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4637,
+        "2": 0.5363
+      },
+      "tahmin": "2",
+      "guven": 0.0726,
+      "sayi": {
+        "toplam": 233.0,
+        "toplam_kaynak": 18,
+        "fark": -1.5,
+        "fark_kaynak": 16,
+        "ev_sayi": 116,
+        "dep_sayi": 117
+      },
       "dinlenme": {
         "ev": {
           "gun": 3,
@@ -3002,7 +3493,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-15T18:45:00Z",
+      "kilit_utc": "2026-12-15T14:25:41Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -3181,8 +3672,25 @@
           }
         ]
       },
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-15T04:59:23Z",
+        "son_utc": "2026-12-15T14:25:40Z",
+        "ilk": {
+          "1": 0.4727,
+          "2": 0.5273
+        },
+        "son": {
+          "1": 0.4637,
+          "2": 0.5363
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -3976,7 +4484,184 @@
     }
   },
   "kombinasyonlar": {
-    "gunler": [],
+    "gunler": [
+      {
+        "tarih": "2026-12-15",
+        "paketler": {
+          "saglam": {
+            "ad": "Sağlam",
+            "olasilik": 0.7477,
+            "mantik": null,
+            "secimler": [
+              {
+                "mac_id": "94d39d4c968144a88232f953b7e944b5",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "Maccabi Tel Aviv",
+                "deplasman": "Žalgiris",
+                "baslama_utc": "2026-12-15T17:00:00Z",
+                "kod": "dep_sayi:76",
+                "etiket": "Žalgiris en az 76 sayı atar",
+                "olasilik": 0.9085,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "67b5f3dd4ba577cec3f386dd031f1dea",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "Valencia",
+                "deplasman": "Dubai",
+                "baslama_utc": "2026-12-15T19:30:00Z",
+                "kod": "ev_sayi:80",
+                "etiket": "Valencia en az 80 sayı atar",
+                "olasilik": 0.9082,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "7e47a24eae205553e36ad8a3cae3a805",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "Virtus Bologna",
+                "deplasman": "ASVEL",
+                "baslama_utc": "2026-12-15T19:30:00Z",
+                "kod": "dep_sayi:75",
+                "etiket": "ASVEL en az 75 sayı atar",
+                "olasilik": 0.9062,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          },
+          "dengeli": {
+            "ad": "Dengeli",
+            "olasilik": 0.3314,
+            "mantik": null,
+            "secimler": [
+              {
+                "mac_id": "e57194a2289b9f9bbc6466242a468a0b",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Cleveland Cavaliers",
+                "deplasman": "San Antonio Spurs",
+                "baslama_utc": "2026-12-16T01:11:00Z",
+                "kod": "dep_sayi:106",
+                "etiket": "San Antonio Spurs en az 106 sayı atar",
+                "olasilik": 0.7799,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "bade1318616ed803656414ff90a37fb5",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Portland Trail Blazers",
+                "deplasman": "Denver Nuggets",
+                "baslama_utc": "2026-12-16T04:10:00Z",
+                "kod": "dep_sayi:109",
+                "etiket": "Denver Nuggets en az 109 sayı atar",
+                "olasilik": 0.7719,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "7e47a24eae205553e36ad8a3cae3a805",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "Virtus Bologna",
+                "deplasman": "ASVEL",
+                "baslama_utc": "2026-12-15T19:30:00Z",
+                "kod": "1",
+                "etiket": "Virtus Bologna kazanır",
+                "olasilik": 0.7585,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "79ee9be57ec601b5ef8fba76f9f3a9e2",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "Paris",
+                "deplasman": "Olympiakos",
+                "baslama_utc": "2026-12-15T19:45:00Z",
+                "kod": "toplam_en_fazla:184",
+                "etiket": "Maçta toplam en fazla 184 sayı olur",
+                "olasilik": 0.7257,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          },
+          "cesur": {
+            "ad": "Cesur",
+            "olasilik": 0.0696,
+            "mantik": null,
+            "secimler": [
+              {
+                "mac_id": "bade1318616ed803656414ff90a37fb5",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Portland Trail Blazers",
+                "deplasman": "Denver Nuggets",
+                "baslama_utc": "2026-12-16T04:10:00Z",
+                "kod": "toplam_en_az:229",
+                "etiket": "Maçta toplam 229 veya daha fazla sayı olur",
+                "olasilik": 0.5961,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "67b5f3dd4ba577cec3f386dd031f1dea",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "Valencia",
+                "deplasman": "Dubai",
+                "baslama_utc": "2026-12-15T19:30:00Z",
+                "kod": "1",
+                "etiket": "Valencia kazanır",
+                "olasilik": 0.5936,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "e57194a2289b9f9bbc6466242a468a0b",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Cleveland Cavaliers",
+                "deplasman": "San Antonio Spurs",
+                "baslama_utc": "2026-12-16T01:11:00Z",
+                "kod": "toplam_en_fazla:228",
+                "etiket": "Maçta toplam en fazla 228 sayı olur",
+                "olasilik": 0.5856,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "ebc186acd22154e206004cc1b367deeb",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "Fenerbahçe",
+                "deplasman": "Hapoel Tel Aviv",
+                "baslama_utc": "2026-12-15T19:15:00Z",
+                "kod": "1_toplam_en_fazla:182",
+                "etiket": "Fenerbahçe kazanır ve maçta toplam en fazla 182 sayı olur",
+                "olasilik": 0.5854,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "e2b8fa193282553355e071839c302b7b",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "Anadolu Efes",
+                "deplasman": "Partizan",
+                "baslama_utc": "2026-12-15T17:15:00Z",
+                "kod": "1",
+                "etiket": "Anadolu Efes kazanır",
+                "olasilik": 0.5734,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          }
+        }
+      }
+    ],
     "dun": {
       "tarih": "2026-12-14",
       "paketler": {
@@ -4194,16 +4879,16 @@
   },
   "lig_ortalamalari": {
     "basketball_nba": {
-      "ortalama_toplam": 223.3,
-      "mac": 151
+      "ortalama_toplam": 223.4,
+      "mac": 153
     },
     "basketball_euroleague": {
       "ortalama_toplam": 174.4,
       "mac": 37
     },
     "basketball_ncaab": {
-      "ortalama_toplam": 149.4,
-      "mac": 81
+      "ortalama_toplam": 148.6,
+      "mac": 103
     }
   },
   "min_surum": "1.0.0"

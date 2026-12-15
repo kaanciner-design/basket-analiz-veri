@@ -517,5 +517,170 @@
     "maliyet_usd": 0.00142,
     "ogrenme": {},
     "kayit_utc": "2026-12-14T18:42:35Z"
+  },
+  "2026-12-15": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "94d39d4c968144a88232f953b7e944b5",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Maccabi Tel Aviv",
+            "deplasman": "Žalgiris",
+            "baslama_utc": "2026-12-15T17:00:00Z",
+            "kod": "dep_sayi:76",
+            "etiket": "Žalgiris en az 76 sayı atar",
+            "olasilik": 0.9085,
+            "olasilik_ham": 0.9085
+          },
+          {
+            "mac_id": "67b5f3dd4ba577cec3f386dd031f1dea",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Valencia",
+            "deplasman": "Dubai",
+            "baslama_utc": "2026-12-15T19:30:00Z",
+            "kod": "ev_sayi:80",
+            "etiket": "Valencia en az 80 sayı atar",
+            "olasilik": 0.9082,
+            "olasilik_ham": 0.9082
+          },
+          {
+            "mac_id": "7e47a24eae205553e36ad8a3cae3a805",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Virtus Bologna",
+            "deplasman": "ASVEL",
+            "baslama_utc": "2026-12-15T19:30:00Z",
+            "kod": "dep_sayi:75",
+            "etiket": "ASVEL en az 75 sayı atar",
+            "olasilik": 0.9062,
+            "olasilik_ham": 0.9062
+          }
+        ],
+        "olasilik": 0.7477,
+        "mantik": null,
+        "kaynak": "kural"
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "e57194a2289b9f9bbc6466242a468a0b",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Cleveland Cavaliers",
+            "deplasman": "San Antonio Spurs",
+            "baslama_utc": "2026-12-16T01:11:00Z",
+            "kod": "dep_sayi:106",
+            "etiket": "San Antonio Spurs en az 106 sayı atar",
+            "olasilik": 0.7799,
+            "olasilik_ham": 0.7799
+          },
+          {
+            "mac_id": "bade1318616ed803656414ff90a37fb5",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Portland Trail Blazers",
+            "deplasman": "Denver Nuggets",
+            "baslama_utc": "2026-12-16T04:10:00Z",
+            "kod": "dep_sayi:109",
+            "etiket": "Denver Nuggets en az 109 sayı atar",
+            "olasilik": 0.7719,
+            "olasilik_ham": 0.7719
+          },
+          {
+            "mac_id": "7e47a24eae205553e36ad8a3cae3a805",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Virtus Bologna",
+            "deplasman": "ASVEL",
+            "baslama_utc": "2026-12-15T19:30:00Z",
+            "kod": "1",
+            "etiket": "Virtus Bologna kazanır",
+            "olasilik": 0.7585,
+            "olasilik_ham": 0.7585
+          },
+          {
+            "mac_id": "79ee9be57ec601b5ef8fba76f9f3a9e2",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Paris",
+            "deplasman": "Olympiakos",
+            "baslama_utc": "2026-12-15T19:45:00Z",
+            "kod": "toplam_en_fazla:184",
+            "etiket": "Maçta toplam en fazla 184 sayı olur",
+            "olasilik": 0.7257,
+            "olasilik_ham": 0.7257
+          }
+        ],
+        "olasilik": 0.3314,
+        "mantik": null,
+        "kaynak": "kural"
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "bade1318616ed803656414ff90a37fb5",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Portland Trail Blazers",
+            "deplasman": "Denver Nuggets",
+            "baslama_utc": "2026-12-16T04:10:00Z",
+            "kod": "toplam_en_az:229",
+            "etiket": "Maçta toplam 229 veya daha fazla sayı olur",
+            "olasilik": 0.5961,
+            "olasilik_ham": 0.5961
+          },
+          {
+            "mac_id": "67b5f3dd4ba577cec3f386dd031f1dea",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Valencia",
+            "deplasman": "Dubai",
+            "baslama_utc": "2026-12-15T19:30:00Z",
+            "kod": "1",
+            "etiket": "Valencia kazanır",
+            "olasilik": 0.5936,
+            "olasilik_ham": 0.5936
+          },
+          {
+            "mac_id": "e57194a2289b9f9bbc6466242a468a0b",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Cleveland Cavaliers",
+            "deplasman": "San Antonio Spurs",
+            "baslama_utc": "2026-12-16T01:11:00Z",
+            "kod": "toplam_en_fazla:228",
+            "etiket": "Maçta toplam en fazla 228 sayı olur",
+            "olasilik": 0.5856,
+            "olasilik_ham": 0.5856
+          },
+          {
+            "mac_id": "ebc186acd22154e206004cc1b367deeb",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Fenerbahçe",
+            "deplasman": "Hapoel Tel Aviv",
+            "baslama_utc": "2026-12-15T19:15:00Z",
+            "kod": "1_toplam_en_fazla:182",
+            "etiket": "Fenerbahçe kazanır ve maçta toplam en fazla 182 sayı olur",
+            "olasilik": 0.5854,
+            "olasilik_ham": 0.5854
+          },
+          {
+            "mac_id": "e2b8fa193282553355e071839c302b7b",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Anadolu Efes",
+            "deplasman": "Partizan",
+            "baslama_utc": "2026-12-15T17:15:00Z",
+            "kod": "1",
+            "etiket": "Anadolu Efes kazanır",
+            "olasilik": 0.5734,
+            "olasilik_ham": 0.5734
+          }
+        ],
+        "olasilik": 0.0696,
+        "mantik": null,
+        "kaynak": "kural"
+      }
+    },
+    "aday_mac": 9,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.0,
+    "ogrenme": {},
+    "kayit_utc": "2026-12-15T14:25:47Z"
   }
 }
