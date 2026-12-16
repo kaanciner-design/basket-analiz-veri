@@ -1,0 +1,52 @@
+{
+  "fetched_at_utc": "2026-12-16T21:10:22Z",
+  "league": "basketball_euroleague",
+  "endpoint": "euroleague/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-16"
+    ]
+  },
+  "response": [
+    {
+      "id": "61ab2a53e8386c37837505912b9e93c7",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-16T17:00:00Z",
+      "completed": true,
+      "home_team": "Beşiktaş J.K.",
+      "away_team": "Pallacanestro Olimpia Milano",
+      "scores": [
+        {
+          "name": "Beşiktaş J.K.",
+          "score": "77"
+        },
+        {
+          "name": "Pallacanestro Olimpia Milano",
+          "score": "84"
+        }
+      ],
+      "periyotlar": [
+        [
+          13,
+          23
+        ],
+        [
+          23,
+          21
+        ],
+        [
+          23,
+          21
+        ],
+        [
+          18,
+          19
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_167",
+      "kaynak_mac": "Besiktas - Milan",
+      "benzerlik": 0.5
+    }
+  ]
+}

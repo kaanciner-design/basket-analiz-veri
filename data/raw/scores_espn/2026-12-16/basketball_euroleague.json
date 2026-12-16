@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-16T21:10:22Z",
+  "fetched_at_utc": "2026-12-16T23:17:17Z",
   "league": "basketball_euroleague",
   "endpoint": "euroleague/scoreboard",
   "params": {
@@ -47,6 +47,86 @@
       "kaynak_id": "E2026_167",
       "kaynak_mac": "Besiktas - Milan",
       "benzerlik": 0.5
+    },
+    {
+      "id": "33e06f5997a77506beb316306407b9dc",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-16T19:15:00Z",
+      "completed": true,
+      "home_team": "Panathinaikos",
+      "away_team": "KK Crvena zvezda",
+      "scores": [
+        {
+          "name": "Panathinaikos",
+          "score": "91"
+        },
+        {
+          "name": "KK Crvena zvezda",
+          "score": "103"
+        }
+      ],
+      "periyotlar": [
+        [
+          26,
+          20
+        ],
+        [
+          24,
+          29
+        ],
+        [
+          21,
+          27
+        ],
+        [
+          20,
+          27
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_170",
+      "kaynak_mac": "Panathinaikos - Crvena",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "c9142a0f20595831a95dcc83c4c93033",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-16T19:30:00Z",
+      "completed": true,
+      "home_team": "Saski Baskonia",
+      "away_team": "FC Barcelona Bàsquet",
+      "scores": [
+        {
+          "name": "Saski Baskonia",
+          "score": "78"
+        },
+        {
+          "name": "FC Barcelona Bàsquet",
+          "score": "72"
+        }
+      ],
+      "periyotlar": [
+        [
+          18,
+          18
+        ],
+        [
+          17,
+          25
+        ],
+        [
+          23,
+          9
+        ],
+        [
+          20,
+          20
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_168",
+      "kaynak_mac": "Baskonia - Barca",
+      "benzerlik": 0.86
     }
   ]
 }

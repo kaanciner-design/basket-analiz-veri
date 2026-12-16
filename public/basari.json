@@ -1,17 +1,17 @@
 {
-  "guncelleme_utc": "2026-12-16T21:10:22Z",
-  "toplam_tahmin": 299,
+  "guncelleme_utc": "2026-12-16T23:17:17Z",
+  "toplam_tahmin": 301,
   "tutan": 194,
-  "isabet_orani": 0.6488,
-  "beklenen_isabet": 0.6799,
-  "sonuc_bekleyen": 16,
+  "isabet_orani": 0.6445,
+  "beklenen_isabet": 0.6797,
+  "sonuc_bekleyen": 14,
   "lig_bazinda": {
     "basketball_euroleague": {
-      "toplam_tahmin": 38,
+      "toplam_tahmin": 40,
       "tutan": 21,
-      "isabet_orani": 0.5526,
-      "beklenen_isabet": 0.6495,
-      "sonuc_bekleyen": 2
+      "isabet_orani": 0.525,
+      "beklenen_isabet": 0.6493,
+      "sonuc_bekleyen": 0
     },
     "basketball_nba": {
       "toplam_tahmin": 153,
@@ -37,11 +37,11 @@
   },
   "guven_araligi_bazinda": {
     "0-0.20": {
-      "toplam_tahmin": 99,
+      "toplam_tahmin": 100,
       "tutan": 47,
-      "isabet_orani": 0.4747,
-      "beklenen_isabet": 0.5464,
-      "sonuc_bekleyen": 7
+      "isabet_orani": 0.47,
+      "beklenen_isabet": 0.546,
+      "sonuc_bekleyen": 6
     },
     "0.20-0.40": {
       "toplam_tahmin": 80,
@@ -51,21 +51,21 @@
       "sonuc_bekleyen": 4
     },
     "0.40+": {
-      "toplam_tahmin": 120,
+      "toplam_tahmin": 121,
       "tutan": 94,
-      "isabet_orani": 0.7833,
-      "beklenen_isabet": 0.8075,
-      "sonuc_bekleyen": 5
+      "isabet_orani": 0.7769,
+      "beklenen_isabet": 0.8073,
+      "sonuc_bekleyen": 4
     }
   },
   "lig_guven_bazinda": {
     "basketball_euroleague": {
       "0-0.20": {
-        "toplam_tahmin": 15,
+        "toplam_tahmin": 16,
         "tutan": 5,
-        "isabet_orani": 0.3333,
-        "beklenen_isabet": 0.5366,
-        "sonuc_bekleyen": 1
+        "isabet_orani": 0.3125,
+        "beklenen_isabet": 0.5352,
+        "sonuc_bekleyen": 0
       },
       "0.20-0.40": {
         "toplam_tahmin": 10,
@@ -75,11 +75,11 @@
         "sonuc_bekleyen": 0
       },
       "0.40+": {
-        "toplam_tahmin": 13,
+        "toplam_tahmin": 14,
         "tutan": 9,
-        "isabet_orani": 0.6923,
-        "beklenen_isabet": 0.7688,
-        "sonuc_bekleyen": 1
+        "isabet_orani": 0.6429,
+        "beklenen_isabet": 0.7694,
+        "sonuc_bekleyen": 0
       }
     },
     "basketball_nba": {
@@ -155,18 +155,18 @@
   "aylik": {
     "2026-12": {
       "genel": {
-        "toplam_tahmin": 216,
+        "toplam_tahmin": 218,
         "tutan": 143,
-        "isabet_orani": 0.662,
-        "beklenen_isabet": 0.6867,
-        "sonuc_bekleyen": 16
+        "isabet_orani": 0.656,
+        "beklenen_isabet": 0.6863,
+        "sonuc_bekleyen": 14
       },
       "0-0.20": {
-        "toplam_tahmin": 68,
+        "toplam_tahmin": 69,
         "tutan": 30,
-        "isabet_orani": 0.4412,
-        "beklenen_isabet": 0.5441,
-        "sonuc_bekleyen": 7
+        "isabet_orani": 0.4348,
+        "beklenen_isabet": 0.5436,
+        "sonuc_bekleyen": 6
       },
       "0.20-0.40": {
         "toplam_tahmin": 58,
@@ -176,11 +176,11 @@
         "sonuc_bekleyen": 4
       },
       "0.40+": {
-        "toplam_tahmin": 90,
+        "toplam_tahmin": 91,
         "tutan": 73,
-        "isabet_orani": 0.8111,
-        "beklenen_isabet": 0.8149,
-        "sonuc_bekleyen": 5
+        "isabet_orani": 0.8022,
+        "beklenen_isabet": 0.8145,
+        "sonuc_bekleyen": 4
       }
     },
     "2026-11": {
@@ -218,9 +218,9 @@
     {
       "alt": 0.5,
       "ust": 0.6,
-      "mac": 99,
-      "soylenen": 0.5464,
-      "gerceklesen": 0.4747
+      "mac": 100,
+      "soylenen": 0.546,
+      "gerceklesen": 0.47
     },
     {
       "alt": 0.6,
@@ -232,9 +232,9 @@
     {
       "alt": 0.7,
       "ust": 0.8,
-      "mac": 65,
-      "soylenen": 0.7508,
-      "gerceklesen": 0.6923
+      "mac": 66,
+      "soylenen": 0.7512,
+      "gerceklesen": 0.6818
     },
     {
       "alt": 0.8,
@@ -252,10 +252,10 @@
     }
   ],
   "sayi_isabeti": {
-    "toplam_mac": 299,
-    "toplam_ort_sapma": 14.8,
-    "toplam_10_icinde": 0.4181,
-    "fark_mac": 299,
+    "toplam_mac": 301,
+    "toplam_ort_sapma": 14.9,
+    "toplam_10_icinde": 0.4153,
+    "fark_mac": 301,
     "fark_ort_sapma": 9.5
   }
 }
