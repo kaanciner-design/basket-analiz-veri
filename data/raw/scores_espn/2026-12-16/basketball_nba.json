@@ -1,0 +1,53 @@
+{
+  "fetched_at_utc": "2026-12-16T05:59:20Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-15",
+      "2026-12-16"
+    ]
+  },
+  "response": [
+    {
+      "id": "e57194a2289b9f9bbc6466242a468a0b",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-16T01:13:00Z",
+      "completed": true,
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "San Antonio Spurs",
+      "scores": [
+        {
+          "name": "Cleveland Cavaliers",
+          "score": "113"
+        },
+        {
+          "name": "San Antonio Spurs",
+          "score": "117"
+        }
+      ],
+      "periyotlar": [
+        [
+          34,
+          34
+        ],
+        [
+          25,
+          31
+        ],
+        [
+          28,
+          24
+        ],
+        [
+          26,
+          28
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910115",
+      "kaynak_mac": "Cleveland Cavaliers - San Antonio Spurs",
+      "benzerlik": 1.0
+    }
+  ]
+}
