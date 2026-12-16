@@ -1,7 +1,46 @@
 {
-  "guncelleme_utc": "2026-12-16T12:23:12Z",
-  "mac_sayisi": 298,
+  "guncelleme_utc": "2026-12-16T18:41:16Z",
+  "mac_sayisi": 299,
   "maclar": [
+    {
+      "mac_id": "61ab2a53e8386c37837505912b9e93c7",
+      "lig": "basketball_euroleague",
+      "ev_sahibi": "Beşiktaş",
+      "deplasman": "Olimpia Milano",
+      "baslama_utc": "2026-12-16T17:00:00Z",
+      "gece": "2026-12-16",
+      "olasiliklar": {
+        "1": 0.5039,
+        "2": 0.4961
+      },
+      "tahmin": "1",
+      "guven": 0.0078,
+      "sayi": {
+        "toplam": 171.5,
+        "toplam_kaynak": 15,
+        "fark": 1.0,
+        "fark_kaynak": 14,
+        "ev_sayi": 86,
+        "dep_sayi": 85
+      },
+      "ai_metin": "Bu dengeli mücadelede Beşiktaş'ın ev sahibi avantajıyla hafifçe önde olması bekleniyor. Kazanma olasılıkları %50-%50 iken, beklenen 172 sayılık toplam ve 1 sayılık fark, maçın son çeyreğe kadar başa baş geçeceğine işaret ediyor. Olimpia Milano'nun son 3 maçındaki galibiyet serisi formda olduklarını gösteriyor. Bu kadar dengeli bir maçta Olimpia Milano'nun kazanma sürpriz ihtimali oldukça yüksek.",
+      "ai_metinler": {
+        "en": "In this balanced matchup, Beşiktaş is expected to have a slight edge due to their home advantage. With winning probabilities at 50%-50%, the projected total points of 172 and a 1-point difference suggest the game will be close until the final quarter. Olimpia Milano's 3-game winning streak indicates they are in good form. In such a balanced game, the probability of an upset win for Olimpia Milano is quite high.",
+        "es": "En este partido igualado, se espera que Beşiktaş tenga una ligera ventaja debido a su condición de local. Con una probabilidad de victoria del 50%-50%, un total de puntos esperado de 172 y una diferencia de 1 punto, el partido se perfila reñido hasta el último cuarto. La racha de 3 victorias consecutivas de Olimpia Milano demuestra que están en buena forma. En un partido tan igualado, la probabilidad de que Olimpia Milano dé la sorpresa y gane es bastante alta.",
+        "de": "In diesem ausgeglichenen Spiel wird erwartet, dass Beşiktaş mit dem Heimvorteil leicht im Vorteil ist. Während die Gewinnwahrscheinlichkeiten bei 50%-50% liegen, deuten die erwarteten 172 Gesamtpunkte und ein Unterschied von 1 Punkt darauf hin, dass das Spiel bis ins letzte Viertel ausgeglichen sein wird. Die Siegesserie von Olimpia Milano in den letzten 3 Spielen zeigt, dass sie in guter Form sind. Bei einem so ausgeglichenen Spiel ist die Überraschungschance für einen Sieg von Olimpia Milano ziemlich hoch.",
+        "fr": "Dans ce match équilibré, Beşiktaş est légèrement favori grâce à son avantage à domicile. Les probabilités de victoire sont de 50%-50%, avec un total de points attendu de 172 et un écart de 1 point, ce qui suggère un match serré jusqu'au dernier quart-temps. La série de 3 victoires consécutives d'Olimpia Milano indique qu'ils sont en forme. Dans un match aussi équilibré, la probabilité d'une victoire surprise d'Olimpia Milano est assez élevée.",
+        "it": "In this balanced match, Beşiktaş is expected to have a slight advantage due to playing at home. With a 50%-50% probability of winning, the predicted total points of 172 and a 1-point difference suggest the game will be close until the final quarter. Olimpia Milano's winning streak in their last 3 games indicates they are in good form. In such a balanced game, the probability of Olimpia Milano causing an upset and winning is quite high.",
+        "pt": "Nesta partida equilibrada, espera-se que o Beşiktaş tenha uma ligeira vantagem por jogar em casa. Com probabilidades de vitória de 50%-50%, um total de pontos esperado de 172 e uma diferença de 1 ponto, a partida indica que será disputada até o último quarto. A sequência de 3 vitórias consecutivas do Olimpia Milano demonstra que eles estão em boa forma. Em uma partida tão equilibrada, a probabilidade de o Olimpia Milano vencer é bastante alta."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam": null,
+      "fark": null,
+      "periyotlar": null,
+      "uzatma": null,
+      "tuttu": null,
+      "ucretsiz": false
+    },
     {
       "mac_id": "a62e48e3a96ad703c17212b918569170",
       "lig": "basketball_nbl",
@@ -25,13 +64,34 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "113-123",
+      "toplam": 236,
+      "fark": -10,
+      "periyotlar": [
+        [
+          21,
+          23
+        ],
+        [
+          23,
+          30
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          35,
+          26
+        ],
+        [
+          9,
+          19
+        ]
+      ],
+      "uzatma": true,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -456,13 +516,13 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
+      "gercek_sonuc": "1",
+      "skor": "87-64",
+      "toplam": 151,
+      "fark": 23,
       "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {

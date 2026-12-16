@@ -1,0 +1,56 @@
+{
+  "fetched_at_utc": "2026-12-16T18:41:17Z",
+  "league": "basketball_nbl",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-16"
+    ]
+  },
+  "response": [
+    {
+      "id": "a62e48e3a96ad703c17212b918569170",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-16T10:30:00Z",
+      "completed": true,
+      "home_team": "Perth Wildcats",
+      "away_team": "Melbourne United",
+      "scores": [
+        {
+          "name": "Perth Wildcats",
+          "score": "113"
+        },
+        {
+          "name": "Melbourne United",
+          "score": "123"
+        }
+      ],
+      "periyotlar": [
+        [
+          21,
+          23
+        ],
+        [
+          23,
+          30
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          35,
+          26
+        ],
+        [
+          9,
+          19
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875318",
+      "kaynak_mac": "Perth Wildcats - Melbourne United",
+      "benzerlik": 1.0
+    }
+  ]
+}

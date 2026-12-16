@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-16T12:23:13Z",
+  "fetched_at_utc": "2026-12-16T18:41:17Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -574,6 +574,12 @@
   "response": {
     "Atlanta Hawks": [
       {
+        "oyuncu": "Mouhamed Gueye",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
         "oyuncu": "CJ McCollum",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -584,12 +590,6 @@
         "durum": "oynamayacak",
         "yildiz": true,
         "sayi_ort": 19.7
-      },
-      {
-        "oyuncu": "Mouhamed Gueye",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": null
       },
       {
         "oyuncu": "Asa Newell",
@@ -604,7 +604,14 @@
         "sayi_ort": null
       }
     ],
-    "Boston Celtics": [],
+    "Boston Celtics": [
+      {
+        "oyuncu": "Derrick White",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 13.6
+      }
+    ],
     "Brooklyn Nets": [
       {
         "oyuncu": "Moritz Wagner",
@@ -629,12 +636,6 @@
     ],
     "Chicago Bulls": [
       {
-        "oyuncu": "Leonard Miller",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 5.1
-      },
-      {
         "oyuncu": "Caleb Wilson",
         "durum": "oynamayacak",
         "yildiz": true,
@@ -651,10 +652,22 @@
     ],
     "Dallas Mavericks": [
       {
+        "oyuncu": "Jett Howard",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 1.9
+      },
+      {
         "oyuncu": "Sergio de Larrea",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 5.2
+      },
+      {
+        "oyuncu": "P.J. Washington",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 14.0
       },
       {
         "oyuncu": "Dereck Lively II",
@@ -810,8 +823,19 @@
         "sayi_ort": null
       }
     ],
-    "Miami Heat": [],
     "Milwaukee Bucks": [
+      {
+        "oyuncu": "Nate Ament",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 7.0
+      },
+      {
+        "oyuncu": "Kasparas Jakucionis",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 8.3
+      },
       {
         "oyuncu": "Jaime Jaquez Jr.",
         "durum": "oynamayacak",
@@ -826,6 +850,12 @@
       }
     ],
     "Minnesota Timberwolves": [
+      {
+        "oyuncu": "Joan Beringer",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 5.3
+      },
       {
         "oyuncu": "Jaylen Clark",
         "durum": "oynamayacak",
@@ -939,16 +969,16 @@
     ],
     "Philadelphia 76ers": [
       {
+        "oyuncu": "Labaron Philon Jr.",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.5
+      },
+      {
         "oyuncu": "Jaylen Brown",
         "durum": "oynamayacak",
         "yildiz": true,
         "sayi_ort": 21.4
-      },
-      {
-        "oyuncu": "Dean Wade",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 4.7
       },
       {
         "oyuncu": "Ariel Hukporti",
@@ -1024,18 +1054,6 @@
       }
     ],
     "San Antonio Spurs": [
-      {
-        "oyuncu": "Dylan Harper",
-        "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 18.9
-      },
-      {
-        "oyuncu": "Luke Kornet",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 3.8
-      },
       {
         "oyuncu": "Jayden Quaintance",
         "durum": "oynamayacak",

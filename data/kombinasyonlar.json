@@ -682,5 +682,185 @@
     "maliyet_usd": 0.0,
     "ogrenme": {},
     "kayit_utc": "2026-12-15T14:25:47Z"
+  },
+  "2026-12-16": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "049474ab261099ef149b8dd94d7668fa",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Boston Celtics",
+            "deplasman": "Washington Wizards",
+            "baslama_utc": "2026-12-17T00:10:00Z",
+            "kod": "1",
+            "etiket": "Boston Celtics kazanır",
+            "olasilik": 0.8088,
+            "olasilik_ham": 0.8088
+          },
+          {
+            "mac_id": "33e06f5997a77506beb316306407b9dc",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Panathinaikos",
+            "deplasman": "Kızılyıldız",
+            "baslama_utc": "2026-12-16T19:15:00Z",
+            "kod": "ev_sayi:76",
+            "etiket": "Panathinaikos en az 76 sayı atar",
+            "olasilik": 0.9044,
+            "olasilik_ham": 0.9044
+          },
+          {
+            "mac_id": "17d31bfbbb6873458ab165e698b20714",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Oklahoma City Thunder",
+            "deplasman": "Sacramento Kings",
+            "baslama_utc": "2026-12-17T01:10:00Z",
+            "kod": "1",
+            "etiket": "Oklahoma City Thunder kazanır",
+            "olasilik": 0.8417,
+            "olasilik_ham": 0.8417
+          }
+        ],
+        "olasilik": 0.6157,
+        "mantik": "Boston Celtics'in evinde güçlü formu ve Oklahoma City Thunder'ın Sacramento Kings karşısındaki favoriliği, bu maçlarda ev sahibi galibiyetlerini güvenli kılıyor. Panathinaikos'un evinde yüksek skor üretme potansiyeli de tercihleri destekliy",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "es": "La sólida forma de los Boston Celtics en casa y la condición de favoritos de los Oklahoma City Thunder contra los Sacramento Kings hacen que las victorias locales sean seguras en estos partidos. El potencial de alta puntuación de los Panathinaikos en casa también respalda estas selecciones.",
+          "de": "Die starke Heimform der Boston Celtics und die Favoritenrolle von Oklahoma City Thunder gegen die Sacramento Kings machen Heimsiege in diesen Spielen wahrscheinlich. Das Potenzial von Panathinaikos, zu Hause hohe Punktzahlen zu erzielen, unterstützt ebenfalls diese Präferenzen.",
+          "fr": "La solide forme à domicile des Boston Celtics et la faveur des Oklahoma City Thunder face aux Sacramento Kings rendent les victoires à domicile sûres dans ces matchs. Le potentiel de Panathinaikos à marquer beaucoup de points à domicile soutient également ces choix.",
+          "it": "La solida forma casalinga dei Boston Celtics e il pronostico favorevole per gli Oklahoma City Thunder contro i Sacramento Kings rendono le vittorie casalinghe in queste partite una scelta sicura. L'alto potenziale di punteggio dei Panathinaikos in casa supporta ulteriormente queste preferenze."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "c9142a0f20595831a95dcc83c4c93033",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Baskonia",
+            "deplasman": "Barcelona",
+            "baslama_utc": "2026-12-16T19:30:00Z",
+            "kod": "toplam_en_fazla:184",
+            "etiket": "Maçta toplam en fazla 184 sayı olur",
+            "olasilik": 0.7257,
+            "olasilik_ham": 0.7257
+          },
+          {
+            "mac_id": "7cf4e4adc40a4d2ac7eeaae1ef52e091",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Charlotte Hornets",
+            "deplasman": "Los Angeles Clippers",
+            "baslama_utc": "2026-12-17T00:10:00Z",
+            "kod": "toplam_en_fazla:224",
+            "etiket": "Maçta toplam en fazla 224 sayı olur",
+            "olasilik": 0.7589,
+            "olasilik_ham": 0.7589
+          },
+          {
+            "mac_id": "f1c980f857dd11d640f972dc5a5f09e3",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Orlando Magic",
+            "deplasman": "Cleveland Cavaliers",
+            "baslama_utc": "2026-12-17T00:10:00Z",
+            "kod": "toplam_en_az:208",
+            "etiket": "Maçta toplam 208 veya daha fazla sayı olur",
+            "olasilik": 0.7417,
+            "olasilik_ham": 0.7417
+          },
+          {
+            "mac_id": "70168519507adc9713c8efb4db3d0947",
+            "lig": "basketball_nba",
+            "ev_sahibi": "New Orleans Pelicans",
+            "deplasman": "New York Knicks",
+            "baslama_utc": "2026-12-17T01:10:00Z",
+            "kod": "toplam_en_az:212",
+            "etiket": "Maçta toplam 212 veya daha fazla sayı olur",
+            "olasilik": 0.7504,
+            "olasilik_ham": 0.7504
+          }
+        ],
+        "olasilik": 0.3065,
+        "mantik": "Bu maçlarda takımların ortalama skorları ve son maç performansları, belirlenen toplam sayı aralıklarının gerçekleşme olasılığını artırıyor. Özellikle Clippers ve Hornets arasındaki maçta yüksek skor bekleniyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "The average scores and recent performance of the teams in these games increase the probability of the set total points ranges occurring. A high score is particularly expected in the game between the Clippers and the Hornets.",
+          "es": "Las puntuaciones promedio de los equipos y su rendimiento en los últimos partidos en estos encuentros aumentan la probabilidad de que se alcancen los rangos de puntos totales establecidos. Se espera una alta puntuación, especialmente en el partido entre Clippers y Hornets.",
+          "de": "Die durchschnittlichen Punktzahlen der Teams und ihre jüngsten Leistungen in diesen Spielen erhöhen die Wahrscheinlichkeit, dass die festgelegten Gesamtpunktbereiche erreicht werden. Insbesondere wird bei der Partie zwischen den Clippers und den Hornets ein hohes Ergebnis erwartet.",
+          "fr": "Pour ces matchs, les scores moyens des équipes et leurs performances récentes augmentent la probabilité que les fourchettes de points totales établies se réalisent. Un score élevé est particulièrement attendu dans le match entre les Clippers et les Hornets.",
+          "it": "In queste partite, i punteggi medi delle squadre e le loro prestazioni nelle ultime partite aumentano la probabilità che si verifichino gli intervalli di punteggio totale stabiliti. In particolare, ci si aspetta un punteggio elevato nella partita tra Clippers e Hornets.",
+          "pt": "A média de pontuação das equipes e o desempenho recente em suas últimas partidas aumentam a probabilidade de os totais de pontos definidos serem alcançados. Em particular, um jogo de alta pontuação é esperado entre Clippers e Hornets."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "33e06f5997a77506beb316306407b9dc",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Panathinaikos",
+            "deplasman": "Kızılyıldız",
+            "baslama_utc": "2026-12-16T19:15:00Z",
+            "kod": "ev_fark:10",
+            "etiket": "Panathinaikos en az 10 sayı farkla kazanır",
+            "olasilik": 0.5167,
+            "olasilik_ham": 0.5167
+          },
+          {
+            "mac_id": "7cf4e4adc40a4d2ac7eeaae1ef52e091",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Charlotte Hornets",
+            "deplasman": "Los Angeles Clippers",
+            "baslama_utc": "2026-12-17T00:10:00Z",
+            "kod": "ev_fark:5",
+            "etiket": "Charlotte Hornets en az 5 sayı farkla kazanır",
+            "olasilik": 0.4681,
+            "olasilik_ham": 0.4681
+          },
+          {
+            "mac_id": "f1c980f857dd11d640f972dc5a5f09e3",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Orlando Magic",
+            "deplasman": "Cleveland Cavaliers",
+            "baslama_utc": "2026-12-17T00:10:00Z",
+            "kod": "ev_fark:3",
+            "etiket": "Orlando Magic en az 3 sayı farkla kazanır",
+            "olasilik": 0.5123,
+            "olasilik_ham": 0.5123
+          },
+          {
+            "mac_id": "22473e82c56f0132a1d7b7f6a17369b2",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Memphis Grizzlies",
+            "deplasman": "Miami Heat",
+            "baslama_utc": "2026-12-17T01:10:00Z",
+            "kod": "2",
+            "etiket": "Miami Heat kazanır",
+            "olasilik": 0.5358,
+            "olasilik_ham": 0.5358
+          },
+          {
+            "mac_id": "17d31bfbbb6873458ab165e698b20714",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Oklahoma City Thunder",
+            "deplasman": "Sacramento Kings",
+            "baslama_utc": "2026-12-17T01:10:00Z",
+            "kod": "1_toplam_en_az:216",
+            "etiket": "Oklahoma City Thunder kazanır ve maçta toplam 216 veya daha fazla sayı olur",
+            "olasilik": 0.578,
+            "olasilik_ham": 0.578
+          }
+        ],
+        "olasilik": 0.0384,
+        "mantik": "Panathinaikos'un Kızılyıldız karşısında net bir galibiyeti, Charlotte Hornets'ın Clippers'a karşı sürpriz bir galibiyeti ve Orlando Magic'in Cleveland Cavaliers'ı zorlu bir mücadeleyle yenmesi hedefleniyor. Miami Heat'in Memphis Grizzlies'a",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {}
+      }
+    },
+    "aday_mac": 14,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.00161,
+    "ogrenme": {},
+    "kayit_utc": "2026-12-16T18:42:57Z"
   }
 }
