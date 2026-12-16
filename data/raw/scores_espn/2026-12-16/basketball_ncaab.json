@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-16T05:59:20Z",
+  "fetched_at_utc": "2026-12-16T10:13:31Z",
   "league": "basketball_ncaab",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -1064,6 +1064,38 @@
       "kaynak_id": "401924900",
       "kaynak_mac": "New Mexico Lobos - Mercer Bears",
       "benzerlik": 1.0
+    },
+    {
+      "id": "934ba7a9a8fb375d2a49e18d719c54c9",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-16T03:00:00Z",
+      "completed": true,
+      "home_team": "Seattle Redhawks",
+      "away_team": "Austin Peay Governors",
+      "scores": [
+        {
+          "name": "Seattle Redhawks",
+          "score": "81"
+        },
+        {
+          "name": "Austin Peay Governors",
+          "score": "61"
+        }
+      ],
+      "periyotlar": [
+        [
+          36,
+          27
+        ],
+        [
+          45,
+          34
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401917574",
+      "kaynak_mac": "Seattle U Redhawks - Austin Peay Governors",
+      "benzerlik": 0.97
     }
   ]
 }

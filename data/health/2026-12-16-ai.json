@@ -1,64 +1,71 @@
 {
   "tarih": "2026-12-16",
-  "zaman_utc": "2026-12-16T05:59:20Z",
+  "zaman_utc": "2026-12-16T10:13:31Z",
   "hatalar": [],
-  "uyarilar": [],
+  "uyarilar": [
+    "Auburn Tigers - Middle Tennessee Blue Raiders (2026-12-16T01:00:00Z) için skor gelmedi; maç ertelenmiş ya da ad eşleşmemiş olabilir"
+  ],
   "sayilar": {
     "slot": "sabah",
-    "ucretsiz_sonuc": 15,
-    "sonuclanan": 294,
-    "tutan": 190,
-    "bekleyen": 7,
+    "ucretsiz_sonuc": 2,
+    "sonuclanan": 296,
+    "tutan": 192,
+    "bekleyen": 5,
     "kural_yarisi": {
       "aktif": "en_guvenli",
       "skorlar": {
         "en_guvenli": {
-          "gun": 3,
-          "tutan": 1
+          "gun": 4,
+          "tutan": 2
         },
         "en_olasi": {
-          "gun": 3,
-          "tutan": 1
+          "gun": 4,
+          "tutan": 2
         },
         "bant_orta": {
-          "gun": 3,
-          "tutan": 1
+          "gun": 4,
+          "tutan": 2
         }
       }
     },
-    "ai_maliyet_usd": 0.00012,
     "kombinasyon_ogrenme": {
       "ev_sayi": {
-        "n": 9,
-        "tutan": 7,
-        "beklenen": 7.4,
+        "n": 10,
+        "tutan": 8,
+        "beklenen": 8.3,
         "katsayi": 1.0
       },
       "dep_sayi": {
-        "n": 11,
-        "tutan": 9,
-        "beklenen": 9.0,
+        "n": 15,
+        "tutan": 13,
+        "beklenen": 12.4,
         "katsayi": 1.0
       },
       "toplam_en_az": {
-        "n": 14,
-        "tutan": 8,
-        "beklenen": 9.2,
+        "n": 16,
+        "tutan": 10,
+        "beklenen": 10.5,
+        "katsayi": 1.0
+      },
+      "toplam_en_fazla": {
+        "n": 5,
+        "tutan": 2,
+        "beklenen": 3.1,
         "katsayi": 1.0
       },
       "ev_fark": {
-        "n": 7,
+        "n": 8,
         "tutan": 5,
-        "beklenen": 4.6,
+        "beklenen": 5.3,
         "katsayi": 1.0
       },
       "1": {
-        "n": 8,
-        "tutan": 5,
-        "beklenen": 5.4,
+        "n": 12,
+        "tutan": 9,
+        "beklenen": 8.0,
         "katsayi": 1.0
       }
     },
-    "bugun_mac": 20
+    "bugun_mac": 21
   }
 }

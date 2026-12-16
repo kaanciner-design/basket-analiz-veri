@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-16T05:59:20Z",
+  "fetched_at_utc": "2026-12-16T10:13:31Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -47,6 +47,46 @@
       "kaynak": "espn",
       "kaynak_id": "401910115",
       "kaynak_mac": "Cleveland Cavaliers - San Antonio Spurs",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "bade1318616ed803656414ff90a37fb5",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-16T04:10:00Z",
+      "completed": true,
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Denver Nuggets",
+      "scores": [
+        {
+          "name": "Portland Trail Blazers",
+          "score": "111"
+        },
+        {
+          "name": "Denver Nuggets",
+          "score": "120"
+        }
+      ],
+      "periyotlar": [
+        [
+          26,
+          24
+        ],
+        [
+          19,
+          32
+        ],
+        [
+          28,
+          34
+        ],
+        [
+          38,
+          30
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910116",
+      "kaynak_mac": "Portland Trail Blazers - Denver Nuggets",
       "benzerlik": 1.0
     }
   ]
