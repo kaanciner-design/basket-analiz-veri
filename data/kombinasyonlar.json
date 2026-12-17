@@ -864,5 +864,194 @@
     "maliyet_usd": 0.00161,
     "ogrenme": {},
     "kayit_utc": "2026-12-16T18:42:57Z"
+  },
+  "2026-12-17": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "1561b3d3702fd51aa10afd9ff94e8be2",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Fenerbahçe",
+            "deplasman": "Maccabi Tel Aviv",
+            "baslama_utc": "2026-12-17T19:00:00Z",
+            "kod": "ev_sayi:78",
+            "etiket": "Fenerbahçe en az 78 sayı atar",
+            "olasilik": 0.8991,
+            "olasilik_ham": 0.8991
+          },
+          {
+            "mac_id": "66d8b32c3551f841970b098c3b8859f2",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Hapoel Tel Aviv",
+            "deplasman": "Žalgiris",
+            "baslama_utc": "2026-12-17T18:00:00Z",
+            "kod": "ev_sayi:76",
+            "etiket": "Hapoel Tel Aviv en az 76 sayı atar",
+            "olasilik": 0.9056,
+            "olasilik_ham": 0.9056
+          },
+          {
+            "mac_id": "fc90ebdc07c11f03efed329589fc8ea4",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "ASVEL",
+            "deplasman": "Dubai",
+            "baslama_utc": "2026-12-17T19:00:00Z",
+            "kod": "dep_sayi:81",
+            "etiket": "Dubai en az 81 sayı atar",
+            "olasilik": 0.8974,
+            "olasilik_ham": 0.8974
+          }
+        ],
+        "olasilik": 0.7307,
+        "mantik": "Fenerbahçe ve Hapoel Tel Aviv'in evde yüksek skor üretmesi, Dubai'nin ise deplasmanda etkili olması bekleniyor. Sakatlıklar bu maçlarda belirleyici olmayabilir.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Fenerbahçe and Hapoel Tel Aviv are expected to score high at home, while Dubai is anticipated to perform well on the road. Injuries may not be a decisive factor in these games.",
+          "es": "Se espera que Fenerbahçe y Hapoel Tel Aviv anoten muchos puntos en casa, mientras que Dubai será efectivo fuera de casa. Las lesiones podrían no ser un factor decisivo en estos partidos.",
+          "de": "Es wird erwartet, dass Fenerbahçe und Hapoel Tel Aviv zu Hause viele Punkte erzielen, während Dubai auswärts stark sein wird. Verletzungen könnten bei diesen Spielen keine entscheidende Rolle spielen.",
+          "fr": "Fenerbahçe et Hapoel Tel Aviv devraient marquer beaucoup de points à domicile, tandis que Dubai devrait être efficace à l'extérieur. Les blessures pourraient ne pas être déterminantes dans ces matchs.",
+          "it": "Si prevede che Fenerbahçe e Hapoel Tel Aviv segneranno molti punti in casa, mentre Dubai sarà efficace in trasferta. Gli infortuni potrebbero non essere determinanti in queste partite.",
+          "pt": "Espera-se que Fenerbahçe e Hapoel Tel Aviv marquem muitos pontos em casa, enquanto Dubai deve ser eficaz fora de casa. Lesões podem não ser decisivas nestes jogos."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "1561b3d3702fd51aa10afd9ff94e8be2",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Fenerbahçe",
+            "deplasman": "Maccabi Tel Aviv",
+            "baslama_utc": "2026-12-17T19:00:00Z",
+            "kod": "ev_fark:5",
+            "etiket": "Fenerbahçe en az 5 sayı farkla kazanır",
+            "olasilik": 0.737,
+            "olasilik_ham": 0.737
+          },
+          {
+            "mac_id": "66d8b32c3551f841970b098c3b8859f2",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Hapoel Tel Aviv",
+            "deplasman": "Žalgiris",
+            "baslama_utc": "2026-12-17T18:00:00Z",
+            "kod": "toplam_en_az:166",
+            "etiket": "Maçta toplam 166 veya daha fazla sayı olur",
+            "olasilik": 0.7257,
+            "olasilik_ham": 0.7257
+          },
+          {
+            "mac_id": "fc90ebdc07c11f03efed329589fc8ea4",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "ASVEL",
+            "deplasman": "Dubai",
+            "baslama_utc": "2026-12-17T19:00:00Z",
+            "kod": "2",
+            "etiket": "Dubai kazanır",
+            "olasilik": 0.7319,
+            "olasilik_ham": 0.7319
+          },
+          {
+            "mac_id": "8060b47cc0bdf90596c63182e5d71994",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Real Madrid",
+            "deplasman": "Valencia",
+            "baslama_utc": "2026-12-17T19:45:00Z",
+            "kod": "1",
+            "etiket": "Real Madrid kazanır",
+            "olasilik": 0.6877,
+            "olasilik_ham": 0.6877
+          }
+        ],
+        "olasilik": 0.2692,
+        "mantik": "Fenerbahçe'nin kontrollü galibiyeti, Hapoel-Žalgiris maçında yüksek skor beklentisi, Dubai'nin ASVEL karşısında favori olması ve Real Madrid'in evinde kazanması öngörülüyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Fenerbahçe's controlled victory is predicted, with a high score expected in the Hapoel-Žalgiris game. Dubai is favored against ASVEL, and Real Madrid is expected to win at home.",
+          "es": "Se prevé una victoria controlada del Fenerbahçe, un partido de alta puntuación entre Hapoel y Žalgiris, que Dubai sea el favorito contra ASVEL y que el Real Madrid gane en casa.",
+          "de": "Fenerbahçe's controlled victory, a high-scoring expectation for the Hapoel-Žalgiris game, Dubai being the favorite against ASVEL, and Real Madrid winning at home are predicted.",
+          "fr": "Victoire contrôlée de Fenerbahçe, attente d'un score élevé dans le match Hapoel-Žalgiris, Dubai favori contre ASVEL et Real Madrid devrait gagner à domicile.",
+          "it": "La vittoria controllata del Fenerbahçe, un'alta probabilità di punteggio elevato nella partita Hapoel-Žalgiris, Dubai favorito contro l'ASVEL e il Real Madrid che vince in casa sono le previsioni.",
+          "pt": "Vitória controlada do Fenerbahçe, alta pontuação esperada no jogo Hapoel-Žalgiris, Dubai favorito contra o ASVEL e Real Madrid vencendo em casa são as previsões."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "1561b3d3702fd51aa10afd9ff94e8be2",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Fenerbahçe",
+            "deplasman": "Maccabi Tel Aviv",
+            "baslama_utc": "2026-12-17T19:00:00Z",
+            "kod": "1_toplam_en_az:160",
+            "etiket": "Fenerbahçe kazanır ve maçta toplam 160 veya daha fazla sayı olur",
+            "olasilik": 0.5836,
+            "olasilik_ham": 0.5836
+          },
+          {
+            "mac_id": "66d8b32c3551f841970b098c3b8859f2",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Hapoel Tel Aviv",
+            "deplasman": "Žalgiris",
+            "baslama_utc": "2026-12-17T18:00:00Z",
+            "kod": "2",
+            "etiket": "Žalgiris kazanır",
+            "olasilik": 0.4472,
+            "olasilik_ham": 0.4472
+          },
+          {
+            "mac_id": "fc90ebdc07c11f03efed329589fc8ea4",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "ASVEL",
+            "deplasman": "Dubai",
+            "baslama_utc": "2026-12-17T19:00:00Z",
+            "kod": "dep_fark:5",
+            "etiket": "Dubai en az 5 sayı farkla kazanır",
+            "olasilik": 0.5865,
+            "olasilik_ham": 0.5865
+          },
+          {
+            "mac_id": "bbac99a30df5c40cf51a325fe9bc2847",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Philadelphia 76ers",
+            "deplasman": "Dallas Mavericks",
+            "baslama_utc": "2026-12-18T00:10:00Z",
+            "kod": "1_toplam_en_fazla:237",
+            "etiket": "Philadelphia 76ers kazanır ve maçta toplam en fazla 237 sayı olur",
+            "olasilik": 0.5425,
+            "olasilik_ham": 0.5425
+          },
+          {
+            "mac_id": "1dd29cca19d34e7c3ce46c2f17be593f",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Denver Nuggets",
+            "deplasman": "Atlanta Hawks",
+            "baslama_utc": "2026-12-18T02:10:00Z",
+            "kod": "ev_fark:5",
+            "etiket": "Denver Nuggets en az 5 sayı farkla kazanır",
+            "olasilik": 0.4941,
+            "olasilik_ham": 0.4941
+          }
+        ],
+        "olasilik": 0.041,
+        "mantik": "Fenerbahçe'nin kazanıp yüksek skorlu maç, Žalgiris'in sürpriz galibiyeti, Dubai'nin farkla kazanması, 76ers'ın kazanıp skorun sınırlı kalması ve Nuggets'ın farkla galibiyeti öngörülüyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Fenerbahçe is predicted to win a high-scoring game, Žalgiris to win as an upset, Dubai to win by a large margin, the 76ers to win a low-scoring game, and the Nuggets to win by a large margin.",
+          "es": "Se prevé una victoria de Fenerbahçe en un partido de alta puntuación, una victoria sorpresa de Žalgiris, una victoria contundente de Dubai, una victoria de los 76ers con una puntuación limitada y una victoria contundente de los Nuggets.",
+          "de": "Es wird erwartet, dass Fenerbahçe gewinnt und das Spiel eine hohe Punktzahl aufweist, Žalgiris einen Überraschungssieg erzielt, Dubai deutlich gewinnt, die 76ers gewinnen und das Spiel eine begrenzte Punktzahl hat, und die Nuggets deutlich gewinnen.",
+          "fr": "Victoire de Fenerbahçe et match à score élevé, victoire surprise de Žalgiris, victoire large de Dubai, victoire des 76ers avec un score limité, et victoire large des Nuggets sont prévus.",
+          "it": "Si prevede una vittoria del Fenerbahçe con un punteggio elevato, una vittoria a sorpresa dello Žalgiris, una vittoria netta di Dubai, una vittoria dei 76ers con un punteggio contenuto e una vittoria netta dei Nuggets.",
+          "pt": "Previsão de vitória do Fenerbahçe em um jogo com pontuação alta, vitória surpreendente do Žalgiris, vitória expressiva do Dubai, vitória do 76ers com pontuação limitada e vitória expressiva do Nuggets."
+        }
+      }
+    },
+    "aday_mac": 7,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.00101,
+    "ogrenme": {},
+    "kayit_utc": "2026-12-17T15:02:48Z"
   }
 }

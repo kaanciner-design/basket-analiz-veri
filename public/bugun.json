@@ -1,7 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-17T12:23:19Z",
-  "slot": "sabah",
-  "mac_sayisi": 12,
+  "guncelleme_utc": "2026-12-17T15:01:44Z",
+  "slot": "aksam",
+  "mac_sayisi": 15,
   "maclar": [
     {
       "mac_id": "66d8b32c3551f841970b098c3b8859f2",
@@ -10,11 +10,21 @@
       "deplasman": "Žalgiris",
       "baslama_utc": "2026-12-17T18:00:00Z",
       "gece": "2026-12-17",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5528,
+        "2": 0.4472
+      },
+      "tahmin": "1",
+      "guven": 0.1056,
+      "sayi": {
+        "toplam": 174.5,
+        "toplam_kaynak": 14,
+        "fark": 2.5,
+        "fark_kaynak": 14,
+        "ev_sayi": 88,
+        "dep_sayi": 86
+      },
       "dinlenme": {
         "ev": {
           "gun": 1,
@@ -27,7 +37,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-17T12:23:19Z",
+      "kilit_utc": "2026-12-17T15:01:50Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -153,8 +163,25 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-15T04:59:22Z",
+        "son_utc": "2026-12-17T15:01:45Z",
+        "ilk": {
+          "1": 0.5249,
+          "2": 0.4751
+        },
+        "son": {
+          "1": 0.5528,
+          "2": 0.4472
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -164,11 +191,21 @@
       "deplasman": "Dubai",
       "baslama_utc": "2026-12-17T19:00:00Z",
       "gece": "2026-12-17",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.2681,
+        "2": 0.7319
+      },
+      "tahmin": "2",
+      "guven": 0.4638,
+      "sayi": {
+        "toplam": 178.5,
+        "toplam_kaynak": 14,
+        "fark": -7.5,
+        "fark_kaynak": 14,
+        "ev_sayi": 86,
+        "dep_sayi": 93
+      },
       "dinlenme": {
         "ev": {
           "gun": 1,
@@ -179,9 +216,16 @@
           "arka_arkaya": false
         }
       },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-17T12:23:19Z",
+      "ai_metin": "Dubai, ASVEL karşısında %73'lük galibiyet olasılığıyla net favori. Yaklaşık 178 sayı beklenen bu maçta, Dubai'nin 8 sayı farkla kazanması öngörülüyor. ASVEL'in son 4 maçındaki savunma zafiyeti dikkat çekerken, Dubai'nin daha dengeli performansı öne çıkıyor. ASVEL'in kazanma ihtimali %27 ile orta seviyede bir sürpriz olarak değerlendirilebilir.",
+      "ai_metinler": {
+        "en": "Dubai is the clear favorite against ASVEL with a 73% probability of winning. With an estimated total points of 178, Dubai is projected to win by 8 points. ASVEL's defensive struggles in their last 4 games are notable, while Dubai's more consistent performance stands out. ASVEL's probability of winning is 27%, which could be considered a moderate upset.",
+        "es": "Dubai es el claro favorito con una probabilidad de victoria del 73% contra ASVEL. Se esperan aproximadamente 178 puntos en este partido, y se prevé que Dubai gane por 8 puntos de diferencia. La debilidad defensiva de ASVEL en sus últimos 4 partidos es notable, mientras que el rendimiento más equilibrado de Dubai destaca. La probabilidad de que ASVEL gane se considera una sorpresa de nivel medio con un 27%.",
+        "de": "Dubai ist mit einer Gewinnwahrscheinlichkeit von 73% gegen ASVEL der klare Favorit. In diesem Spiel, in dem rund 178 Punkte erwartet werden, wird erwartet, dass Dubai mit 8 Punkten Vorsprung gewinnt. Die defensive Schwäche von ASVEL in den letzten 4 Spielen ist bemerkenswert, während die ausgeglichenere Leistung von Dubai hervorsticht. Die Gewinnwahrscheinlichkeit von ASVEL von 27% kann als Überraschung auf mittlerem Niveau betrachtet werden.",
+        "fr": "Dubai est le favori clair avec une probabilité de victoire de 73 % contre ASVEL. Dans ce match où environ 178 points sont attendus, Dubai devrait gagner avec une avance de 8 points. La faiblesse défensive d'ASVEL lors de ses 4 derniers matchs est notable, tandis que la performance plus équilibrée de Dubai se démarque. La probabilité de victoire d'ASVEL, à 27 %, peut être considérée comme une surprise de niveau moyen.",
+        "it": "Dubai è nettamente favorita contro ASVEL con una probabilità di vittoria del 73%. In una partita con un totale di punti previsto di circa 178, si prevede che Dubai vinca con un margine di 8 punti. La debolezza difensiva di ASVEL nelle ultime 4 partite è evidente, mentre la prestazione più equilibrata di Dubai spicca. La probabilità di vittoria di ASVEL, pari al 27%, può essere considerata una sorpresa di livello medio.",
+        "pt": "Dubai é o claro favorito, com uma probabilidade de vitória de 73% contra ASVEL. Espera-se que o total de pontos nesta partida seja de aproximadamente 178, com Dubai previsto para vencer por 8 pontos de diferença. A fragilidade defensiva do ASVEL nos seus últimos 4 jogos é notável, enquanto o desempenho mais equilibrado do Dubai se destaca. A probabilidade de vitória do ASVEL, em 27%, pode ser considerada uma surpresa de nível médio."
+      },
+      "kilit_utc": "2026-12-17T15:01:52Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -307,8 +351,25 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": true
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-15T04:59:22Z",
+        "son_utc": "2026-12-17T15:01:45Z",
+        "ilk": {
+          "1": 0.3857,
+          "2": 0.6143
+        },
+        "son": {
+          "1": 0.2681,
+          "2": 0.7319
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -318,11 +379,21 @@
       "deplasman": "Maccabi Tel Aviv",
       "baslama_utc": "2026-12-17T19:00:00Z",
       "gece": "2026-12-17",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.83,
+        "2": 0.17
+      },
+      "tahmin": "1",
+      "guven": 0.66,
+      "sayi": {
+        "toplam": 167.5,
+        "toplam_kaynak": 14,
+        "fark": 11.5,
+        "fark_kaynak": 15,
+        "ev_sayi": 90,
+        "dep_sayi": 78
+      },
       "dinlenme": {
         "ev": {
           "gun": 1,
@@ -333,9 +404,16 @@
           "arka_arkaya": false
         }
       },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-17T12:23:19Z",
+      "ai_metin": "Fenerbahçe, Maccabi Tel Aviv karşısında net favori konumunda. Yüksek kazanma olasılığı ve beklenen 12 sayılık fark, ev sahibinin rahat bir galibiyet alacağına işaret ediyor. Lig ortalamasının altında beklenen 168 toplam sayı ise maçın daha kontrollü geçebileceğini gösteriyor. Fenerbahçe'nin son 4 maçındaki etkili formu, bu beklentiyi destekliyor. Maccabi'nin kazanma ihtimali %17 düzeyinde, bu da sürpriz olasılığının düşük olduğunu gösteriyor.",
+      "ai_metinler": {
+        "en": "Fenerbahçe is the clear favorite against Maccabi Tel Aviv. A high probability of winning and an expected 12-point difference suggest a comfortable victory for the home team. The projected total points of 168, which is below the league average, indicates the game may be more controlled. Fenerbahçe's strong form in their last 4 games supports this expectation. Maccabi's probability of winning is around 17%, suggesting a low probability of an upset.",
+        "es": "Fenerbahçe es el claro favorito contra Maccabi Tel Aviv. La alta probabilidad de victoria y una diferencia esperada de 12 puntos sugieren que el equipo local obtendrá una victoria cómoda. Los 168 puntos totales esperados, por debajo de la media de la liga, indican que el partido podría ser más controlado. La forma efectiva de Fenerbahçe en sus últimos 4 partidos respalda esta expectativa. La probabilidad de que Maccabi gane es del 17%, lo que sugiere una baja probabilidad de sorpresa.",
+        "de": "Fenerbahçe ist klarer Favorit gegen Maccabi Tel Aviv. Die hohe Gewinnwahrscheinlichkeit und die erwartete Differenz von 12 Punkten deuten auf einen komfortablen Sieg für die Heimmannschaft hin. Die erwarteten 168 Gesamtpunkte, unter dem Ligadurchschnitt, deuten darauf hin, dass das Spiel kontrollierter verlaufen könnte. Fenerbahçes starke Form in den letzten 4 Spielen unterstützt diese Erwartung. Die Gewinnwahrscheinlichkeit für Maccabi liegt bei 17%, was auf eine geringe Überraschungswahrscheinlichkeit hindeutet.",
+        "fr": "Fenerbahçe est le grand favori face à Maccabi Tel Aviv. La forte probabilité de victoire et un écart attendu de 12 points suggèrent une victoire confortable pour l'équipe à domicile. Le total de points attendu de 168, inférieur à la moyenne de la ligue, indique que le match pourrait être plus contrôlé. La forme impressionnante de Fenerbahçe lors de ses 4 derniers matchs soutient cette attente. La probabilité de victoire de Maccabi est de 17 %, ce qui indique une faible probabilité de surprise.",
+        "it": "Fenerbahçe è nettamente favorito contro il Maccabi Tel Aviv. L'alta probabilità di vittoria e il margine atteso di 12 punti suggeriscono che la squadra di casa otterrà una vittoria agevole. I 168 punti totali previsti, al di sotto della media del campionato, indicano che la partita potrebbe essere più controllata. La forma efficace del Fenerbahçe nelle ultime 4 partite supporta questa aspettativa. La probabilità di vittoria del Maccabi è del 17%, il che suggerisce una bassa probabilità di sorpresa.",
+        "pt": "O Fenerbahçe é o claro favorito contra o Maccabi Tel Aviv. A alta probabilidade de vitória e a diferença esperada de 12 pontos indicam que a equipe da casa terá uma vitória tranquila. Os 168 pontos totais esperados, abaixo da média da liga, sugerem que a partida pode ser mais controlada. A forma eficaz do Fenerbahçe nos seus últimos 4 jogos apoia essa expectativa. A probabilidade de vitória do Maccabi está em torno de 17%, o que indica uma baixa probabilidade de surpresa."
+      },
+      "kilit_utc": "2026-12-17T15:01:52Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -461,9 +539,26 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
-      "hareket": null,
-      "ucretsiz": false
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": true
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-15T04:59:22Z",
+        "son_utc": "2026-12-17T15:01:45Z",
+        "ilk": {
+          "1": 0.8566,
+          "2": 0.1434
+        },
+        "son": {
+          "1": 0.83,
+          "2": 0.17
+        }
+      },
+      "ucretsiz": true
     },
     {
       "mac_id": "8060b47cc0bdf90596c63182e5d71994",
@@ -472,11 +567,21 @@
       "deplasman": "Valencia",
       "baslama_utc": "2026-12-17T19:45:00Z",
       "gece": "2026-12-17",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6877,
+        "2": 0.3123
+      },
+      "tahmin": "1",
+      "guven": 0.3754,
+      "sayi": {
+        "toplam": 187.5,
+        "toplam_kaynak": 15,
+        "fark": 6.5,
+        "fark_kaynak": 12,
+        "ev_sayi": 97,
+        "dep_sayi": 90
+      },
       "dinlenme": {
         "ev": {
           "gun": 2,
@@ -487,9 +592,16 @@
           "arka_arkaya": false
         }
       },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-17T12:23:19Z",
+      "ai_metin": "Real Madrid, EuroLeague'de Valencia karşısında %69'luk galibiyet olasılığıyla net favori. Yaklaşık 188 sayı beklenen bu maçta, favorinin 6 sayı farkla kazanması öngörülüyor; bu da tempolu ve bol skorlu bir mücadeleye işaret ediyor. Real Madrid'in son 4 maçındaki 93 sayı ortalaması, lig ortalamasının üzerindeki beklenen toplam sayı ile uyumlu. Valencia'nın kazanma ihtimali %31 olarak orta düzeyde bir sürpriz olarak değerlendirilebilir.",
+      "ai_metinler": {
+        "en": "Real Madrid is the clear favorite against Valencia in the EuroLeague with a 69% probability of winning. With an estimated total of 188 points expected in this game, Real Madrid is projected to win by 6 points, indicating a fast-paced and high-scoring matchup. Real Madrid's average of 93 points in their last 4 games aligns with the expected total points, which is above the league average. Valencia's 31% probability of winning can be considered a moderate upset.",
+        "es": "Real Madrid es el claro favorito contra Valencia en la Euroliga, con una probabilidad de victoria del 69%. Se espera que el partido tenga alrededor de 188 puntos en total, y se prevé que el favorito gane por 6 puntos, lo que indica un encuentro de ritmo rápido y alta puntuación. El promedio de 93 puntos de Real Madrid en sus últimos 4 partidos se alinea con el total de puntos esperado por encima de la media de la liga. La probabilidad de que Valencia gane, del 31%, podría considerarse una sorpresa moderada.",
+        "de": "Real Madrid ist mit einer Gewinnwahrscheinlichkeit von 69% gegen Valencia in der EuroLeague klarer Favorit. Bei erwarteten insgesamt etwa 188 Punkten wird erwartet, dass der Favorit mit 6 Punkten Vorsprung gewinnt, was auf ein schnelles Spiel mit vielen Punkten hindeutet. Die durchschnittlich 93 Punkte von Real Madrid in den letzten 4 Spielen passen zu den erwarteten Gesamtzählern, die über dem Ligendurchschnitt liegen. Die Gewinnwahrscheinlichkeit von Valencia von 31% kann als mittelschwere Überraschung eingestuft werden.",
+        "fr": "Real Madrid est le favori clair contre Valencia en EuroLeague, avec une probabilité de victoire de 69 %. Avec environ 188 points attendus dans ce match, le favori devrait gagner par 6 points d'écart, ce qui suggère un match au rythme soutenu et avec beaucoup de points. La moyenne de 93 points de Real Madrid lors de ses 4 derniers matchs correspond aux points totaux attendus, supérieurs à la moyenne de la ligue. La probabilité de victoire de Valencia, évaluée à 31 %, peut être considérée comme une surprise modérée.",
+        "it": "Real Madrid è il netto favorito contro Valencia in EuroLeague, con una probabilità di vittoria del 69%. Ci si aspettano circa 188 punti totali in questa partita, con una previsione di vittoria per il favorito di 6 punti, il che suggerisce una partita a ritmo sostenuto e con molti punti. La media di 93 punti del Real Madrid nelle ultime 4 partite è in linea con i punti totali attesi, superiori alla media del campionato. La probabilità di vittoria del Valencia, valutata al 31%, può essere considerata una sorpresa di livello medio.",
+        "pt": "Real Madrid é o claro favorito contra o Valencia na EuroLeague, com uma probabilidade de vitória de 69%. Espera-se que esta partida tenha aproximadamente 188 pontos no total, com o favorito vencendo por uma margem de 6 pontos, o que sugere um jogo rápido e com muitas pontuações. A média de 93 pontos do Real Madrid nos seus últimos 4 jogos está alinhada com o total de pontos esperado acima da média da liga. A probabilidade de vitória do Valencia, avaliada em 31%, pode ser considerada uma surpresa moderada."
+      },
+      "kilit_utc": "2026-12-17T15:01:53Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -615,7 +727,750 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-14T08:11:29Z",
+        "son_utc": "2026-12-17T15:01:45Z",
+        "ilk": {
+          "1": 0.649,
+          "2": 0.351
+        },
+        "son": {
+          "1": 0.6877,
+          "2": 0.3123
+        }
+      },
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "bbac99a30df5c40cf51a325fe9bc2847",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Philadelphia 76ers",
+      "deplasman": "Dallas Mavericks",
+      "baslama_utc": "2026-12-18T00:10:00Z",
+      "gece": "2026-12-17",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.723,
+        "2": 0.277
+      },
+      "tahmin": "1",
+      "guven": 0.446,
+      "sayi": {
+        "toplam": 225.0,
+        "toplam_kaynak": 17,
+        "fark": 7.5,
+        "fark_kaynak": 15,
+        "ev_sayi": 116,
+        "dep_sayi": 109
+      },
+      "dinlenme": {
+        "ev": {
+          "gun": 3,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 0,
+          "arka_arkaya": true
+        }
+      },
+      "ai_metin": "Philadelphia 76ers, %72 kazanma olasılığıyla net favori olarak öne çıkıyor. Yaklaşık 225 sayılık beklenen toplam ve 8 sayılık fark, favorinin kontrolünde, tempolu bir maç senaryosuna işaret ediyor. Ancak, Jaylen Brown gibi önemli bir oyuncunun yokluğu ve Dallas'ın deplasmandaki son 4 maçını kazanması, sürpriz ihtimalini orta düzeyde tutuyor.",
+      "ai_metinler": {
+        "en": "Philadelphia 76ers are the clear favorite with a 72% probability of winning. An expected total of approximately 225 points and a 8-point difference suggest a fast-paced game scenario with the favorite in control. However, the absence of a key player like Jaylen Brown and Dallas's recent 4-game winning streak on the road keep the probability of an upset at a moderate level.",
+        "es": "Los Philadelphia 76ers se perfilan como claros favoritos con una probabilidad de victoria del 72%. Un total de puntos esperado de aproximadamente 225 y una diferencia de 8 puntos sugieren un escenario de partido rápido y controlado por el favorito. Sin embargo, la ausencia de un jugador clave como Jaylen Brown y las últimas 4 victorias de Dallas como visitante mantienen la probabilidad de una sorpresa en un nivel moderado.",
+        "de": "Die Philadelphia 76ers sind mit einer Gewinnwahrscheinlichkeit von 72% der klare Favorit. Eine erwartete Gesamtpunktzahl von etwa 225 Punkten und ein Unterschied von 8 Punkten deuten auf ein schnelles Spiel hin, das vom Favoriten kontrolliert wird. Das Fehlen eines Schlüsselspielers wie Jaylen Brown und die Tatsache, dass Dallas seine letzten 4 Auswärtsspiele gewonnen hat, halten die Wahrscheinlichkeit einer Überraschung jedoch auf einem mittleren Niveau.",
+        "fr": "Les Philadelphia 76ers se présentent comme les grands favoris avec une probabilité de victoire de 72 %. Un total de points attendu d'environ 225 et un écart de 8 points suggèrent un scénario de match rapide sous le contrôle des favoris. Cependant, l'absence d'un joueur clé comme Jaylen Brown et les 4 victoires récentes de Dallas à l'extérieur maintiennent la probabilité d'une surprise à un niveau moyen.",
+        "it": "Philadelphia 76ers si presenta come netto favorito con una probabilità di vittoria del 72%. Un totale di punti atteso di circa 225 e un divario di 8 punti suggeriscono uno scenario di partita frenetica sotto il controllo dei favoriti. Tuttavia, l'assenza di un giocatore chiave come Jaylen Brown e le ultime 4 vittorie esterne di Dallas mantengono la probabilità di una sorpresa a un livello medio.",
+        "pt": "Philadelphia 76ers se destaca como o claro favorito, com uma probabilidade de vitória de 72%. Um total de pontos esperado de aproximadamente 225 e uma diferença de 8 pontos indicam um cenário de jogo rápido e controlado pelo favorito. No entanto, a ausência de um jogador importante como Jaylen Brown e as últimas 4 vitórias do Dallas fora de casa mantêm a probabilidade de uma surpresa em um nível moderado."
+      },
+      "kilit_utc": "2026-12-17T15:01:46Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-15",
+              "lig": "basketball_nba",
+              "rakip": "Orlando Magic",
+              "ic_saha": false,
+              "atilan": 101,
+              "yenilen": 133,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-13",
+              "lig": "basketball_nba",
+              "rakip": "Orlando Magic",
+              "ic_saha": true,
+              "atilan": 100,
+              "yenilen": 118,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-11",
+              "lig": "basketball_nba",
+              "rakip": "Detroit Pistons",
+              "ic_saha": true,
+              "atilan": 93,
+              "yenilen": 110,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "basketball_nba",
+              "rakip": "Atlanta Hawks",
+              "ic_saha": false,
+              "atilan": 98,
+              "yenilen": 107,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_nba",
+              "rakip": "Denver Nuggets",
+              "ic_saha": true,
+              "atilan": 119,
+              "yenilen": 103,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 102.2,
+            "yenilen_ort": 114.2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 105.2,
+            "yenilen_ort": 106.4
+          },
+          "deplasman": {
+            "mac": 4,
+            "galibiyet": 1,
+            "maglubiyet": 3,
+            "atilan_ort": 100.8,
+            "yenilen_ort": 114.5
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-17",
+              "lig": "basketball_nba",
+              "rakip": "Brooklyn Nets",
+              "ic_saha": false,
+              "atilan": 124,
+              "yenilen": 118,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-15",
+              "lig": "basketball_nba",
+              "rakip": "Milwaukee Bucks",
+              "ic_saha": true,
+              "atilan": 119,
+              "yenilen": 104,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-11",
+              "lig": "basketball_nba",
+              "rakip": "Portland Trail Blazers",
+              "ic_saha": true,
+              "atilan": 129,
+              "yenilen": 95,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "basketball_nba",
+              "rakip": "San Antonio Spurs",
+              "ic_saha": true,
+              "atilan": 122,
+              "yenilen": 129,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_nba",
+              "rakip": "Orlando Magic",
+              "ic_saha": true,
+              "atilan": 96,
+              "yenilen": 104,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 118.0,
+            "yenilen_ort": 110.0
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 113.4,
+            "yenilen_ort": 111.4
+          },
+          "deplasman": {
+            "mac": 4,
+            "galibiyet": 4,
+            "maglubiyet": 0,
+            "atilan_ort": 118.2,
+            "yenilen_ort": 110.5
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "Jaylen Brown",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 21.4
+          },
+          {
+            "oyuncu": "Dean Wade",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 4.7
+          },
+          {
+            "oyuncu": "Ariel Hukporti",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "P.J. Washington",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 14.0
+          },
+          {
+            "oyuncu": "Sergio de Larrea",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 5.2
+          },
+          {
+            "oyuncu": "Dereck Lively II",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "Tarik Biberovic",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ]
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": true
+      },
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "e70266663a38061d0040939fdb73dfbf",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Indiana Pacers",
+      "deplasman": "Portland Trail Blazers",
+      "baslama_utc": "2026-12-18T00:10:00Z",
+      "gece": "2026-12-17",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4515,
+        "2": 0.5485
+      },
+      "tahmin": "2",
+      "guven": 0.097,
+      "sayi": {
+        "toplam": 227.0,
+        "toplam_kaynak": 18,
+        "fark": -2.5,
+        "fark_kaynak": 16,
+        "ev_sayi": 112,
+        "dep_sayi": 115
+      },
+      "dinlenme": {
+        "ev": {
+          "gun": 1,
+          "arka_arkaya": true
+        },
+        "dep": {
+          "gun": 1,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": "Portland Trail Blazers, hafif bir favori olarak çıktığı bu dengeli maçta ev sahibi Indiana Pacers karşısında %55 kazanma olasılığına sahip. Beklenen 227 sayılık toplam ve 2 sayılık fark, maçın tempolu geçebileceğini gösteriyor. Ancak Portland'ın önemli oyuncuları Jrue Holiday ve Damian Lillard'ın yokluğu, Pacers'ın son 5 maçta aldığı 4 galibiyetle yakaladığı formla birlikte sürpriz ihtimalini %45 seviyesinde yüksek tutuyor.",
+      "ai_metinler": {
+        "en": "Portland Trail Blazers have a 55% probability of winning this evenly matched game as slight favorites against the home team Indiana Pacers. The projected total points of 227 and a 2-point difference suggest the game could be fast-paced. However, the absence of key Portland players Jrue Holiday and Damian Lillard, combined with the Pacers' form, having won 4 of their last 5 games, keeps the probability of an upset high at 45%.",
+        "es": "Los Portland Trail Blazers, con una probabilidad de victoria del 55% en este partido igualado en el que son ligeros favoritos, se enfrentan a los Indiana Pacers en casa. El total de puntos esperado de 227 y una diferencia de 2 puntos sugieren que el partido podría ser de ritmo rápido. Sin embargo, la ausencia de jugadores clave de Portland como Jrue Holiday y Damian Lillard, junto con la forma de los Pacers, que han ganado 4 de sus últimos 5 partidos, mantiene la probabilidad de una sorpresa en un alto 45%.",
+        "de": "Die Portland Trail Blazers gehen als leichter Favorit in dieses ausgeglichene Spiel und haben eine Gewinnwahrscheinlichkeit von 55 % gegen die heimstarken Indiana Pacers. Die erwartete Gesamtpunktzahl von 227 und eine Differenz von 2 Punkten deuten auf ein schnelles Spiel hin. Das Fehlen wichtiger Spieler wie Jrue Holiday und Damian Lillard bei den Portlandern hält jedoch die Überraschungswahrscheinlichkeit bei 45 % hoch, insbesondere angesichts der Form der Pacers, die 4 ihrer letzten 5 Spiele gewonnen haben.",
+        "fr": "Les Portland Trail Blazers, favoris légers dans ce match équilibré, ont une probabilité de victoire de 55 % contre les Indiana Pacers à domicile. Le total de points attendu de 227 et une différence de 2 points suggèrent un match au rythme soutenu. Cependant, l'absence des joueurs clés de Portland, Jrue Holiday et Damian Lillard, combinée à la forme des Pacers qui ont remporté 4 de leurs 5 derniers matchs, maintient la probabilité d'une surprise à un niveau élevé de 45 %.",
+        "it": "I Portland Trail Blazers, favoriti con una probabilità di vittoria del 55% in questa partita equilibrata in casa contro gli Indiana Pacers. Il totale di punti previsto di 227 e uno scarto di 2 punti suggeriscono una partita potenzialmente ad alto ritmo. Tuttavia, l'assenza dei giocatori chiave dei Portland, Jrue Holiday e Damian Lillard, insieme alla forma degli Pacers, che hanno vinto 4 delle ultime 5 partite, mantiene alta la probabilità di una sorpresa al 45%.",
+        "pt": "O Portland Trail Blazers, com uma probabilidade de vitória de 55% contra o Indiana Pacers em casa, entra neste jogo equilibrado como um leve favorito. O total de pontos esperado de 227 e uma diferença de 2 pontos sugerem que a partida pode ser de ritmo acelerado. No entanto, a ausência dos jogadores importantes do Portland, Jrue Holiday e Damian Lillard, juntamente com a forma do Pacers, que conquistou 4 vitórias nos últimos 5 jogos, mantém a probabilidade de uma surpresa em um nível elevado de 45%."
+      },
+      "kilit_utc": "2026-12-17T15:01:47Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-17",
+              "lig": "basketball_nba",
+              "rakip": "Golden State Warriors",
+              "ic_saha": true,
+              "atilan": 129,
+              "yenilen": 106,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-13",
+              "lig": "basketball_nba",
+              "rakip": "Detroit Pistons",
+              "ic_saha": true,
+              "atilan": 122,
+              "yenilen": 108,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-11",
+              "lig": "basketball_nba",
+              "rakip": "Washington Wizards",
+              "ic_saha": false,
+              "atilan": 105,
+              "yenilen": 106,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-08",
+              "lig": "basketball_nba",
+              "rakip": "Miami Heat",
+              "ic_saha": true,
+              "atilan": 138,
+              "yenilen": 110,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_nba",
+              "rakip": "Atlanta Hawks",
+              "ic_saha": false,
+              "atilan": 127,
+              "yenilen": 119,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 124.2,
+            "yenilen_ort": 109.8
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 120.2,
+            "yenilen_ort": 111.0
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 113.8,
+            "yenilen_ort": 110.6
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-16",
+              "lig": "basketball_nba",
+              "rakip": "Denver Nuggets",
+              "ic_saha": true,
+              "atilan": 111,
+              "yenilen": 120,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-13",
+              "lig": "basketball_nba",
+              "rakip": "Atlanta Hawks",
+              "ic_saha": true,
+              "atilan": 114,
+              "yenilen": 121,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-11",
+              "lig": "basketball_nba",
+              "rakip": "Dallas Mavericks",
+              "ic_saha": false,
+              "atilan": 95,
+              "yenilen": 129,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "basketball_nba",
+              "rakip": "Memphis Grizzlies",
+              "ic_saha": true,
+              "atilan": 88,
+              "yenilen": 102,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-04",
+              "lig": "basketball_nba",
+              "rakip": "Utah Jazz",
+              "ic_saha": true,
+              "atilan": 118,
+              "yenilen": 109,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 105.2,
+            "yenilen_ort": 116.2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 107.0,
+            "yenilen_ort": 113.0
+          },
+          "deplasman": {
+            "mac": 3,
+            "galibiyet": 1,
+            "maglubiyet": 2,
+            "atilan_ort": 106.3,
+            "yenilen_ort": 112.3
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "Johnny Furphy",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "Quenton Jackson",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 9.1
+          },
+          {
+            "oyuncu": "Ben Sheppard",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 3.0
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "Yang Hansen",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 2.9
+          },
+          {
+            "oyuncu": "Jrue Holiday",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 13.8
+          },
+          {
+            "oyuncu": "Damian Lillard",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 20.9
+          },
+          {
+            "oyuncu": "Vit Krejci",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 2.7
+          },
+          {
+            "oyuncu": "Shaedon Sharpe",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ]
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "1dd29cca19d34e7c3ce46c2f17be593f",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Denver Nuggets",
+      "deplasman": "Atlanta Hawks",
+      "baslama_utc": "2026-12-18T02:10:00Z",
+      "gece": "2026-12-17",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.6199,
+        "2": 0.3801
+      },
+      "tahmin": "1",
+      "guven": 0.2398,
+      "sayi": {
+        "toplam": 233.5,
+        "toplam_kaynak": 18,
+        "fark": 4.5,
+        "fark_kaynak": 16,
+        "ev_sayi": 119,
+        "dep_sayi": 114
+      },
+      "dinlenme": {
+        "ev": {
+          "gun": 1,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 3,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": "Denver Nuggets, evinde %62 kazanma olasılığıyla favori olsa da, beklenen 234 sayılık toplamla maçın tempolu geçmesi muhtemel. Atlanta Hawks'ın önemli oyuncularından Jalen Johnson'ın yokluğu, Nuggets'ın yaklaşık 4 sayılık farkla galip gelme ihtimalini artırıyor. Buna rağmen, %38'lik sürpriz ihtimali, maçın son anlarına kadar dengeli kalabileceğini gösteriyor.",
+      "ai_metinler": {
+        "en": "The Denver Nuggets are favored at home with a 62% probability of winning, but the game is likely to be fast-paced with an expected total of 234 points. The absence of key Atlanta Hawks player Jalen Johnson increases the Nuggets' probability of winning by approximately 4 points. Despite this, a 38% probability of an upset suggests the game could remain close until the final moments.",
+        "es": "Los Denver Nuggets son los favoritos con una probabilidad de ganar del 62% en casa, y se espera que el partido sea de ritmo rápido con un total de 234 puntos. La ausencia de Jalen Johnson, un jugador clave de los Atlanta Hawks, aumenta la probabilidad de que los Nuggets ganen por aproximadamente 4 puntos. A pesar de esto, la probabilidad de una sorpresa del 38% sugiere que el partido podría permanecer reñido hasta el final.",
+        "de": "Die Denver Nuggets sind mit einer Gewinnwahrscheinlichkeit von 62% zu Hause der Favorit, und es wird erwartet, dass das Spiel mit insgesamt 234 Punkten ein schnelles Tempo haben wird. Die Abwesenheit von Jalen Johnson, einem wichtigen Spieler der Atlanta Hawks, erhöht die Wahrscheinlichkeit, dass die Nuggets mit etwa 4 Punkten Vorsprung gewinnen. Trotzdem deutet eine Überraschungswahrscheinlichkeit von 38% darauf hin, dass das Spiel bis in die letzten Momente ausgeglichen bleiben könnte.",
+        "fr": "Les Denver Nuggets sont favoris avec une probabilité de victoire de 62 % à domicile, et le match devrait être intense avec un total de points attendu de 234. L'absence de Jalen Johnson, un joueur clé des Atlanta Hawks, augmente la probabilité que les Nuggets l'emportent d'environ 4 points. Malgré cela, une probabilité de surprise de 38 % suggère que le match pourrait rester serré jusqu'aux dernières minutes.",
+        "it": "I Denver Nuggets sono favoriti in casa con una probabilità di vittoria del 62%, ma la partita si preannuncia intensa con un totale di punti previsto di 234. L'assenza di Jalen Johnson, un giocatore chiave degli Atlanta Hawks, aumenta la probabilità che i Nuggets vincano con un margine di circa 4 punti. Nonostante ciò, una probabilità di sorpresa del 38% indica che la partita potrebbe rimanere equilibrata fino agli ultimi minuti.",
+        "pt": "O Denver Nuggets é o favorito em casa, com uma probabilidade de vitória de 62%, mas espera-se que a partida seja de ritmo acelerado, com um total de 234 pontos. A ausência de Jalen Johnson, um jogador importante do Atlanta Hawks, aumenta a probabilidade de os Nuggets vencerem por cerca de 4 pontos. Apesar disso, uma probabilidade de surpresa de 38% sugere que a partida pode permanecer equilibrada até os momentos finais."
+      },
+      "kilit_utc": "2026-12-17T15:01:49Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-16",
+              "lig": "basketball_nba",
+              "rakip": "Portland Trail Blazers",
+              "ic_saha": false,
+              "atilan": 120,
+              "yenilen": 111,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-13",
+              "lig": "basketball_nba",
+              "rakip": "Utah Jazz",
+              "ic_saha": false,
+              "atilan": 137,
+              "yenilen": 123,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-11",
+              "lig": "basketball_nba",
+              "rakip": "Golden State Warriors",
+              "ic_saha": false,
+              "atilan": 117,
+              "yenilen": 142,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-07",
+              "lig": "basketball_nba",
+              "rakip": "Sacramento Kings",
+              "ic_saha": true,
+              "atilan": 115,
+              "yenilen": 102,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_nba",
+              "rakip": "Philadelphia 76ers",
+              "ic_saha": false,
+              "atilan": 103,
+              "yenilen": 119,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 118.4,
+            "yenilen_ort": 119.4
+          },
+          "ic_saha": {
+            "mac": 3,
+            "galibiyet": 2,
+            "maglubiyet": 1,
+            "atilan_ort": 116.3,
+            "yenilen_ort": 115.3
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 115.2,
+            "yenilen_ort": 121.4
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-15",
+              "lig": "basketball_nba",
+              "rakip": "Phoenix Suns",
+              "ic_saha": false,
+              "atilan": 106,
+              "yenilen": 124,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-13",
+              "lig": "basketball_nba",
+              "rakip": "Portland Trail Blazers",
+              "ic_saha": false,
+              "atilan": 121,
+              "yenilen": 114,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-09",
+              "lig": "basketball_nba",
+              "rakip": "Boston Celtics",
+              "ic_saha": true,
+              "atilan": 97,
+              "yenilen": 111,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-05",
+              "lig": "basketball_nba",
+              "rakip": "Philadelphia 76ers",
+              "ic_saha": true,
+              "atilan": 107,
+              "yenilen": 98,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-03",
+              "lig": "basketball_nba",
+              "rakip": "Indiana Pacers",
+              "ic_saha": true,
+              "atilan": 119,
+              "yenilen": 127,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 110.0,
+            "yenilen_ort": 114.8
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 108.2,
+            "yenilen_ort": 106.0
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 109.2,
+            "yenilen_ort": 107.4
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "Spencer Jones",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 3.5
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "Mouhamed Gueye",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "CJ McCollum",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 14.5
+          },
+          {
+            "oyuncu": "Jalen Johnson",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 19.7
+          },
+          {
+            "oyuncu": "Asa Newell",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 3.6
+          },
+          {
+            "oyuncu": "Henri Veesaar",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ]
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -626,11 +1481,21 @@
       "deplasman": "Tasmania JackJumpers",
       "baslama_utc": "2026-12-18T06:30:00Z",
       "gece": "2026-12-17",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.3908,
+        "2": 0.6092
+      },
+      "tahmin": "2",
+      "guven": 0.2184,
+      "sayi": {
+        "toplam": 180.5,
+        "toplam_kaynak": 3,
+        "fark": -4.5,
+        "fark_kaynak": 4,
+        "ev_sayi": 88,
+        "dep_sayi": 92
+      },
       "dinlenme": {
         "dep": {
           "gun": 5,
@@ -639,7 +1504,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-17T18:45:00Z",
+      "kilit_utc": "2026-12-17T15:01:53Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -711,8 +1576,25 @@
         }
       },
       "sakatlik": null,
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-16T03:41:15Z",
+        "son_utc": "2026-12-17T15:01:45Z",
+        "ilk": {
+          "1": 0.4313,
+          "2": 0.5687
+        },
+        "son": {
+          "1": 0.3908,
+          "2": 0.6092
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -1732,7 +2614,51 @@
     }
   ],
   "en_guclu_3": {
-    "gunler": [],
+    "gunler": [
+      {
+        "tarih": "2026-12-17",
+        "maclar": [
+          {
+            "mac_id": "1561b3d3702fd51aa10afd9ff94e8be2",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Fenerbahçe",
+            "deplasman": "Maccabi Tel Aviv",
+            "baslama_utc": "2026-12-17T19:00:00Z",
+            "tahmin": "1",
+            "olasilik": 0.83,
+            "guven": 0.66,
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "fc90ebdc07c11f03efed329589fc8ea4",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "ASVEL",
+            "deplasman": "Dubai",
+            "baslama_utc": "2026-12-17T19:00:00Z",
+            "tahmin": "2",
+            "olasilik": 0.7319,
+            "guven": 0.4638,
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "bbac99a30df5c40cf51a325fe9bc2847",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Philadelphia 76ers",
+            "deplasman": "Dallas Mavericks",
+            "baslama_utc": "2026-12-18T00:10:00Z",
+            "tahmin": "1",
+            "olasilik": 0.723,
+            "guven": 0.446,
+            "skor": null,
+            "tuttu": null
+          }
+        ],
+        "tutan": 0,
+        "sonuclanan": 0
+      }
+    ],
     "dun": {
       "tarih": "2026-12-16",
       "maclar": [
@@ -1784,7 +2710,125 @@
     }
   },
   "analiz_uclu": {
-    "gunler": [],
+    "gunler": [
+      {
+        "tarih": "2026-12-17",
+        "secimler": [
+          {
+            "mac_id": "1561b3d3702fd51aa10afd9ff94e8be2",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Fenerbahçe",
+            "deplasman": "Maccabi Tel Aviv",
+            "baslama_utc": "2026-12-17T19:00:00Z",
+            "kod": "ev_fark:4",
+            "olasilik": 0.7389,
+            "gerekce": "Fenerbahçe, Maccabi'nin son 4 maçındaki 3 mağlubiyetine rağmen evinde daha etkili ve 12 sayı fark beklentisiyle öne çıkıyor.",
+            "gerekce_ceviri": {
+              "en": "Despite Maccabi's 3 losses in their last 4 games, Fenerbahçe is more effective at home and is favored with an expected 12-point difference.",
+              "es": "Fenerbahçe, a pesar de las 3 derrotas de Maccabi en sus últimos 4 partidos, es más fuerte en casa y se perfila con una expectativa de victoria por 12 puntos.",
+              "de": "Fenerbahçe ist zu Hause stärker und erwartet einen Vorsprung von 12 Punkten, trotz Maccabis 3 Niederlagen in den letzten 4 Spielen.",
+              "fr": "Malgré les 3 défaites du Maccabi lors de ses 4 derniers matchs, Fenerbahçe est plus performant à domicile et se détache avec une attente de 12 points d'écart.",
+              "it": "Nonostante le 3 sconfitte nelle ultime 4 partite del Maccabi, il Fenerbahçe gioca meglio in casa e si prevede una vittoria con un margine di 12 punti.",
+              "pt": "Apesar das 3 derrotas do Maccabi nos últimos 4 jogos, o Fenerbahçe se mostra mais forte em casa, com uma expectativa de vitória por 12 pontos."
+            },
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "bbac99a30df5c40cf51a325fe9bc2847",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Philadelphia 76ers",
+            "deplasman": "Dallas Mavericks",
+            "baslama_utc": "2026-12-18T00:10:00Z",
+            "kod": "1",
+            "olasilik": 0.723,
+            "gerekce": "Dallas Mavericks'in üst üste ikinci maçı ve önemli eksikleri varken, Philadelphia 76ers'ın evinde dinlenmiş olması ve galibiyet serisi arayışı avantaj sağlıyor.",
+            "gerekce_ceviri": {
+              "en": "The Dallas Mavericks are playing their second consecutive game and have significant absences, while the Philadelphia 76ers are rested at home and looking for a winning streak, giving them an advantage.",
+              "es": "Los Dallas Mavericks juegan su segundo partido consecutivo y tienen ausencias importantes, mientras que los Philadelphia 76ers han descansado en casa y buscan una racha de victorias, lo que les da una ventaja.",
+              "de": "Die Dallas Mavericks bestreiten ihr zweites Spiel in Folge und haben wichtige Ausfälle zu verkraften, während die Philadelphia 76ers zu Hause ausgeruht sind und auf eine Siegesserie aus sind, was ihnen einen Vorteil verschafft.",
+              "fr": "Les Dallas Mavericks jouent leur deuxième match consécutif et sont confrontés à des absences importantes, tandis que les Philadelphia 76ers, reposés à domicile et en quête d'une série de victoires, ont un avantage.",
+              "it": "La seconda partita consecutiva per i Dallas Mavericks, che affrontano la gara con importanti assenze, mentre i Philadelphia 76ers, riposati in casa e in cerca di una striscia vincente, hanno un vantaggio.",
+              "pt": "O Dallas Mavericks está em seu segundo jogo consecutivo e com desfalques importantes, enquanto o Philadelphia 76ers está descansado em casa e buscando uma sequência de vitórias, o que lhes confere uma vantagem."
+            },
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "e70266663a38061d0040939fdb73dfbf",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Indiana Pacers",
+            "deplasman": "Portland Trail Blazers",
+            "baslama_utc": "2026-12-18T00:10:00Z",
+            "kod": "toplam_en_az:217",
+            "olasilik": 0.7148,
+            "gerekce": "Indiana Pacers'ın son 5 maçında ortalama 124 sayı atması ve Portland'ın savunma zaafları, yüksek skorlu bir maça işaret ediyor.",
+            "gerekce_ceviri": {
+              "en": "The Indiana Pacers averaging 124 points in their last 5 games and Portland's defensive weaknesses suggest a high-scoring game.",
+              "es": "La media de 124 puntos anotados por Indiana Pacers en sus últimos 5 partidos y las debilidades defensivas de Portland sugieren un partido con alta puntuación.",
+              "de": "Die Indiana Pacers erzielen in ihren letzten 5 Spielen durchschnittlich 124 Punkte, und die defensiven Schwächen von Portland deuten auf ein Spiel mit vielen Punkten hin.",
+              "fr": "Les Indiana Pacers ont marqué en moyenne 124 points lors de leurs 5 derniers matchs, et les faiblesses défensives de Portland suggèrent un match à score élevé.",
+              "it": "La media di 124 punti segnati dagli Indiana Pacers nelle loro ultime 5 partite e le debolezze difensive di Portland suggeriscono una partita con un punteggio elevato.",
+              "pt": "A média de 124 pontos do Indiana Pacers nos últimos 5 jogos e as fragilidades defensivas do Portland indicam uma partida com alta pontuação."
+            },
+            "skor": null,
+            "tuttu": null
+          }
+        ],
+        "elenenler": [
+          {
+            "mac_id": "66d8b32c3551f841970b098c3b8859f2",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Hapoel Tel Aviv",
+            "deplasman": "Žalgiris",
+            "baslama_utc": "2026-12-17T18:00:00Z",
+            "neden": "Her iki takımın da önemli oyuncu eksiklikleri ve genel form düşüklüğü, tahminleri zorlaştırıyor.",
+            "neden_ceviri": {
+              "en": "Both teams have significant player absences and a general dip in form, making predictions difficult.",
+              "es": "Las importantes ausencias de jugadores en ambos equipos y la baja forma general dificultan las predicciones.",
+              "de": "Die erheblichen Ausfälle wichtiger Spieler und die allgemeine Formschwäche beider Teams erschweren die Vorhersagen.",
+              "fr": "Les deux équipes ont des absences de joueurs importantes et une baisse de forme générale, ce qui rend les prédictions difficiles.",
+              "it": "Le significative assenze di giocatori chiave e la generale flessione di forma di entrambe le squadre rendono le previsioni difficili.",
+              "pt": "As ausências importantes de ambos os times e a queda geral na forma tornam as previsões difíceis."
+            }
+          },
+          {
+            "mac_id": "fc90ebdc07c11f03efed329589fc8ea4",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "ASVEL",
+            "deplasman": "Dubai",
+            "baslama_utc": "2026-12-17T19:00:00Z",
+            "neden": "ASVEL'in son 5 maçındaki 5 mağlubiyeti ve Dubai'nin deplasman dezavantajı, belirsizlik yaratıyor.",
+            "neden_ceviri": {
+              "en": "ASVEL's 5 losses in their last 5 games and Dubai's away disadvantage create uncertainty.",
+              "es": "Las 5 derrotas de ASVEL en sus últimos 5 partidos y la desventaja de jugar fuera de casa de Dubai crean incertidumbre.",
+              "de": "Die 5 Niederlagen von ASVEL in den letzten 5 Spielen und Dubais Nachteil als Auswärtsteam sorgen für Unsicherheit.",
+              "fr": "Les 5 défaites d'ASVEL lors de leurs 5 derniers matchs et l'avantage du terrain de Dubai créent de l'incertitude.",
+              "it": "Le 5 sconfitte consecutive dell'ASVEL e lo svantaggio di giocare in trasferta per Dubai creano incertezza.",
+              "pt": "As 5 derrotas do ASVEL nos últimos 5 jogos e a desvantagem de jogar fora de casa para o Dubai criam incerteza."
+            }
+          },
+          {
+            "mac_id": "8060b47cc0bdf90596c63182e5d71994",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Real Madrid",
+            "deplasman": "Valencia",
+            "baslama_utc": "2026-12-17T19:45:00Z",
+            "neden": "Real Madrid'in önemli sakatlıkları ve Valencia'nın formda olması, favori durumunu zayıflatıyor.",
+            "neden_ceviri": {
+              "en": "Real Madrid's significant injuries and Valencia's good form weaken their favorite status.",
+              "es": "Las importantes bajas de Real Madrid y el buen momento de forma de Valencia debilitan su condición de favorito.",
+              "de": "Die wichtigen Verletzungen von Real Madrid und die gute Form von Valencia schwächen ihre Favoritenrolle.",
+              "fr": "Les blessures importantes du Real Madrid et la bonne forme de Valence affaiblissent leur statut de favori.",
+              "it": "I significativi infortuni del Real Madrid e la buona forma del Valencia indeboliscono la loro posizione di favoriti.",
+              "pt": "As lesões significativas do Real Madrid e a boa fase do Valencia enfraquecem sua posição como favorito."
+            }
+          }
+        ],
+        "tutan": 0,
+        "sonuclanan": 0
+      }
+    ],
     "dun": {
       "tarih": "2026-12-16",
       "secimler": [
@@ -1907,7 +2951,208 @@
     }
   },
   "kombinasyonlar": {
-    "gunler": [],
+    "gunler": [
+      {
+        "tarih": "2026-12-17",
+        "paketler": {
+          "saglam": {
+            "ad": "Sağlam",
+            "olasilik": 0.7307,
+            "mantik": "Fenerbahçe ve Hapoel Tel Aviv'in evde yüksek skor üretmesi, Dubai'nin ise deplasmanda etkili olması bekleniyor. Sakatlıklar bu maçlarda belirleyici olmayabilir.",
+            "mantik_ceviri": {
+              "en": "Fenerbahçe and Hapoel Tel Aviv are expected to score high at home, while Dubai is anticipated to perform well on the road. Injuries may not be a decisive factor in these games.",
+              "es": "Se espera que Fenerbahçe y Hapoel Tel Aviv anoten muchos puntos en casa, mientras que Dubai será efectivo fuera de casa. Las lesiones podrían no ser un factor decisivo en estos partidos.",
+              "de": "Es wird erwartet, dass Fenerbahçe und Hapoel Tel Aviv zu Hause viele Punkte erzielen, während Dubai auswärts stark sein wird. Verletzungen könnten bei diesen Spielen keine entscheidende Rolle spielen.",
+              "fr": "Fenerbahçe et Hapoel Tel Aviv devraient marquer beaucoup de points à domicile, tandis que Dubai devrait être efficace à l'extérieur. Les blessures pourraient ne pas être déterminantes dans ces matchs.",
+              "it": "Si prevede che Fenerbahçe e Hapoel Tel Aviv segneranno molti punti in casa, mentre Dubai sarà efficace in trasferta. Gli infortuni potrebbero non essere determinanti in queste partite.",
+              "pt": "Espera-se que Fenerbahçe e Hapoel Tel Aviv marquem muitos pontos em casa, enquanto Dubai deve ser eficaz fora de casa. Lesões podem não ser decisivas nestes jogos."
+            },
+            "secimler": [
+              {
+                "mac_id": "1561b3d3702fd51aa10afd9ff94e8be2",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "Fenerbahçe",
+                "deplasman": "Maccabi Tel Aviv",
+                "baslama_utc": "2026-12-17T19:00:00Z",
+                "kod": "ev_sayi:78",
+                "etiket": "Fenerbahçe en az 78 sayı atar",
+                "olasilik": 0.8991,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "66d8b32c3551f841970b098c3b8859f2",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "Hapoel Tel Aviv",
+                "deplasman": "Žalgiris",
+                "baslama_utc": "2026-12-17T18:00:00Z",
+                "kod": "ev_sayi:76",
+                "etiket": "Hapoel Tel Aviv en az 76 sayı atar",
+                "olasilik": 0.9056,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "fc90ebdc07c11f03efed329589fc8ea4",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "ASVEL",
+                "deplasman": "Dubai",
+                "baslama_utc": "2026-12-17T19:00:00Z",
+                "kod": "dep_sayi:81",
+                "etiket": "Dubai en az 81 sayı atar",
+                "olasilik": 0.8974,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          },
+          "dengeli": {
+            "ad": "Dengeli",
+            "olasilik": 0.2692,
+            "mantik": "Fenerbahçe'nin kontrollü galibiyeti, Hapoel-Žalgiris maçında yüksek skor beklentisi, Dubai'nin ASVEL karşısında favori olması ve Real Madrid'in evinde kazanması öngörülüyor.",
+            "mantik_ceviri": {
+              "en": "Fenerbahçe's controlled victory is predicted, with a high score expected in the Hapoel-Žalgiris game. Dubai is favored against ASVEL, and Real Madrid is expected to win at home.",
+              "es": "Se prevé una victoria controlada del Fenerbahçe, un partido de alta puntuación entre Hapoel y Žalgiris, que Dubai sea el favorito contra ASVEL y que el Real Madrid gane en casa.",
+              "de": "Fenerbahçe's controlled victory, a high-scoring expectation for the Hapoel-Žalgiris game, Dubai being the favorite against ASVEL, and Real Madrid winning at home are predicted.",
+              "fr": "Victoire contrôlée de Fenerbahçe, attente d'un score élevé dans le match Hapoel-Žalgiris, Dubai favori contre ASVEL et Real Madrid devrait gagner à domicile.",
+              "it": "La vittoria controllata del Fenerbahçe, un'alta probabilità di punteggio elevato nella partita Hapoel-Žalgiris, Dubai favorito contro l'ASVEL e il Real Madrid che vince in casa sono le previsioni.",
+              "pt": "Vitória controlada do Fenerbahçe, alta pontuação esperada no jogo Hapoel-Žalgiris, Dubai favorito contra o ASVEL e Real Madrid vencendo em casa são as previsões."
+            },
+            "secimler": [
+              {
+                "mac_id": "1561b3d3702fd51aa10afd9ff94e8be2",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "Fenerbahçe",
+                "deplasman": "Maccabi Tel Aviv",
+                "baslama_utc": "2026-12-17T19:00:00Z",
+                "kod": "ev_fark:5",
+                "etiket": "Fenerbahçe en az 5 sayı farkla kazanır",
+                "olasilik": 0.737,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "66d8b32c3551f841970b098c3b8859f2",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "Hapoel Tel Aviv",
+                "deplasman": "Žalgiris",
+                "baslama_utc": "2026-12-17T18:00:00Z",
+                "kod": "toplam_en_az:166",
+                "etiket": "Maçta toplam 166 veya daha fazla sayı olur",
+                "olasilik": 0.7257,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "fc90ebdc07c11f03efed329589fc8ea4",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "ASVEL",
+                "deplasman": "Dubai",
+                "baslama_utc": "2026-12-17T19:00:00Z",
+                "kod": "2",
+                "etiket": "Dubai kazanır",
+                "olasilik": 0.7319,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "8060b47cc0bdf90596c63182e5d71994",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "Real Madrid",
+                "deplasman": "Valencia",
+                "baslama_utc": "2026-12-17T19:45:00Z",
+                "kod": "1",
+                "etiket": "Real Madrid kazanır",
+                "olasilik": 0.6877,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          },
+          "cesur": {
+            "ad": "Cesur",
+            "olasilik": 0.041,
+            "mantik": "Fenerbahçe'nin kazanıp yüksek skorlu maç, Žalgiris'in sürpriz galibiyeti, Dubai'nin farkla kazanması, 76ers'ın kazanıp skorun sınırlı kalması ve Nuggets'ın farkla galibiyeti öngörülüyor.",
+            "mantik_ceviri": {
+              "en": "Fenerbahçe is predicted to win a high-scoring game, Žalgiris to win as an upset, Dubai to win by a large margin, the 76ers to win a low-scoring game, and the Nuggets to win by a large margin.",
+              "es": "Se prevé una victoria de Fenerbahçe en un partido de alta puntuación, una victoria sorpresa de Žalgiris, una victoria contundente de Dubai, una victoria de los 76ers con una puntuación limitada y una victoria contundente de los Nuggets.",
+              "de": "Es wird erwartet, dass Fenerbahçe gewinnt und das Spiel eine hohe Punktzahl aufweist, Žalgiris einen Überraschungssieg erzielt, Dubai deutlich gewinnt, die 76ers gewinnen und das Spiel eine begrenzte Punktzahl hat, und die Nuggets deutlich gewinnen.",
+              "fr": "Victoire de Fenerbahçe et match à score élevé, victoire surprise de Žalgiris, victoire large de Dubai, victoire des 76ers avec un score limité, et victoire large des Nuggets sont prévus.",
+              "it": "Si prevede una vittoria del Fenerbahçe con un punteggio elevato, una vittoria a sorpresa dello Žalgiris, una vittoria netta di Dubai, una vittoria dei 76ers con un punteggio contenuto e una vittoria netta dei Nuggets.",
+              "pt": "Previsão de vitória do Fenerbahçe em um jogo com pontuação alta, vitória surpreendente do Žalgiris, vitória expressiva do Dubai, vitória do 76ers com pontuação limitada e vitória expressiva do Nuggets."
+            },
+            "secimler": [
+              {
+                "mac_id": "1561b3d3702fd51aa10afd9ff94e8be2",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "Fenerbahçe",
+                "deplasman": "Maccabi Tel Aviv",
+                "baslama_utc": "2026-12-17T19:00:00Z",
+                "kod": "1_toplam_en_az:160",
+                "etiket": "Fenerbahçe kazanır ve maçta toplam 160 veya daha fazla sayı olur",
+                "olasilik": 0.5836,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "66d8b32c3551f841970b098c3b8859f2",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "Hapoel Tel Aviv",
+                "deplasman": "Žalgiris",
+                "baslama_utc": "2026-12-17T18:00:00Z",
+                "kod": "2",
+                "etiket": "Žalgiris kazanır",
+                "olasilik": 0.4472,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "fc90ebdc07c11f03efed329589fc8ea4",
+                "lig": "basketball_euroleague",
+                "ev_sahibi": "ASVEL",
+                "deplasman": "Dubai",
+                "baslama_utc": "2026-12-17T19:00:00Z",
+                "kod": "dep_fark:5",
+                "etiket": "Dubai en az 5 sayı farkla kazanır",
+                "olasilik": 0.5865,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "bbac99a30df5c40cf51a325fe9bc2847",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Philadelphia 76ers",
+                "deplasman": "Dallas Mavericks",
+                "baslama_utc": "2026-12-18T00:10:00Z",
+                "kod": "1_toplam_en_fazla:237",
+                "etiket": "Philadelphia 76ers kazanır ve maçta toplam en fazla 237 sayı olur",
+                "olasilik": 0.5425,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "1dd29cca19d34e7c3ce46c2f17be593f",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Denver Nuggets",
+                "deplasman": "Atlanta Hawks",
+                "baslama_utc": "2026-12-18T02:10:00Z",
+                "kod": "ev_fark:5",
+                "etiket": "Denver Nuggets en az 5 sayı farkla kazanır",
+                "olasilik": 0.4941,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          }
+        }
+      }
+    ],
     "dun": {
       "tarih": "2026-12-16",
       "paketler": {
@@ -2119,11 +3364,11 @@
   "lig_ortalamalari": {
     "basketball_nba": {
       "ortalama_toplam": 223.4,
-      "mac": 166
+      "mac": 169
     },
     "basketball_euroleague": {
-      "ortalama_toplam": 174.2,
-      "mac": 40
+      "ortalama_toplam": 174.4,
+      "mac": 44
     },
     "basketball_ncaab": {
       "ortalama_toplam": 148.6,
