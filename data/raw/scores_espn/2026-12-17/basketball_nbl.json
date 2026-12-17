@@ -1,0 +1,52 @@
+{
+  "fetched_at_utc": "2026-12-17T12:23:19Z",
+  "league": "basketball_nbl",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-17"
+    ]
+  },
+  "response": [
+    {
+      "id": "5d59e38bfb2375733cd72dc047142fd4",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-17T08:30:00Z",
+      "completed": true,
+      "home_team": "Sydney Kings",
+      "away_team": "Cairns Taipans",
+      "scores": [
+        {
+          "name": "Sydney Kings",
+          "score": "97"
+        },
+        {
+          "name": "Cairns Taipans",
+          "score": "70"
+        }
+      ],
+      "periyotlar": [
+        [
+          23,
+          9
+        ],
+        [
+          30,
+          17
+        ],
+        [
+          19,
+          32
+        ],
+        [
+          25,
+          12
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875317",
+      "kaynak_mac": "Sydney Kings - Cairns Taipans",
+      "benzerlik": 1.0
+    }
+  ]
+}
