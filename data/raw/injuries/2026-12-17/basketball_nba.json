@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-17T00:36:26Z",
+  "fetched_at_utc": "2026-12-17T03:18:50Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -754,7 +754,6 @@
         "sayi_ort": null
       }
     ],
-    "Houston Rockets": [],
     "Indiana Pacers": [
       {
         "oyuncu": "Johnny Furphy",
@@ -796,6 +795,12 @@
       }
     ],
     "Los Angeles Lakers": [
+      {
+        "oyuncu": "Cameron Carr",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 2.6
+      },
       {
         "oyuncu": "Bronny James",
         "durum": "oynamayacak",
@@ -875,6 +880,12 @@
     ],
     "Minnesota Timberwolves": [
       {
+        "oyuncu": "Bones Hyland",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 12.9
+      },
+      {
         "oyuncu": "Terrence Shannon Jr.",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -885,12 +896,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 5.3
-      },
-      {
-        "oyuncu": "Jaylen Clark",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 4.5
       },
       {
         "oyuncu": "Donte DiVincenzo",
