@@ -1,0 +1,44 @@
+{
+  "fetched_at_utc": "2026-12-18T23:17:18Z",
+  "league": "basketball_ncaab",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-18"
+    ]
+  },
+  "response": [
+    {
+      "id": "040749fb60ab9423aa076072e63446ed",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "completed": true,
+      "home_team": "UIC Flames",
+      "away_team": "Charlotte 49ers",
+      "scores": [
+        {
+          "name": "UIC Flames",
+          "score": "63"
+        },
+        {
+          "name": "Charlotte 49ers",
+          "score": "67"
+        }
+      ],
+      "periyotlar": [
+        [
+          33,
+          21
+        ],
+        [
+          30,
+          46
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401925825",
+      "kaynak_mac": "UIC Flames - Charlotte 49ers",
+      "benzerlik": 1.0
+    }
+  ]
+}

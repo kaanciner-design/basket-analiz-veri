@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-18T17:44:53Z",
+  "fetched_at_utc": "2026-12-18T23:17:19Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -552,10 +552,34 @@
       "4432819": 0.9,
       "5106708": 0.5,
       "4432187": 0.0
+    },
+    "14": {
+      "3032977": 27.2,
+      "4066261": 19.6,
+      "4278053": 15.7,
+      "6475": 14.2,
+      "4601025": 10.6,
+      "5107157": 8.7,
+      "3059319": 8.5,
+      "3064482": 7.5,
+      "4997528": 5.1,
+      "4431772": 3.2,
+      "3899664": 4.3,
+      "2528210": 4.1,
+      "4066993": 2.0,
+      "4278076": 1.9,
+      "4837356": 0.7,
+      "4431786": 0.0
     }
   },
   "response": {
     "Atlanta Hawks": [
+      {
+        "oyuncu": "Aaron Wiggins",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 14.2
+      },
       {
         "oyuncu": "Mouhamed Gueye",
         "durum": "oynamayacak",
@@ -596,6 +620,12 @@
       }
     ],
     "Brooklyn Nets": [
+      {
+        "oyuncu": "Egor Demin",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 10.9
+      },
       {
         "oyuncu": "Nolan Traore",
         "durum": "oynamayacak",
@@ -641,6 +671,18 @@
         "sayi_ort": 5.2
       },
       {
+        "oyuncu": "Tarik Biberovic",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Kyrie Irving",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 19.4
+      },
+      {
         "oyuncu": "P.J. Washington",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -648,12 +690,6 @@
       },
       {
         "oyuncu": "Dereck Lively II",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": null
-      },
-      {
-        "oyuncu": "Tarik Biberovic",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": null
@@ -669,16 +705,16 @@
     ],
     "Detroit Pistons": [
       {
-        "oyuncu": "Paul Reed",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 11.3
-      },
-      {
         "oyuncu": "Javonte Green",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 7.0
+      },
+      {
+        "oyuncu": "Paul Reed",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 11.3
       },
       {
         "oyuncu": "Cade Cunningham",
@@ -694,6 +730,18 @@
       }
     ],
     "Golden State Warriors": [
+      {
+        "oyuncu": "De'Anthony Melton",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 10.0
+      },
+      {
+        "oyuncu": "Draymond Green",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 4.1
+      },
       {
         "oyuncu": "Moses Moody",
         "durum": "oynamayacak",
@@ -716,6 +764,12 @@
     "Houston Rockets": [],
     "Indiana Pacers": [
       {
+        "oyuncu": "Tyrese Haliburton",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 19.9
+      },
+      {
         "oyuncu": "Johnny Furphy",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -736,13 +790,13 @@
     ],
     "LA Clippers": [
       {
-        "oyuncu": "Zeke Nnaji",
+        "oyuncu": "Aaron Gordon",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": null
       },
       {
-        "oyuncu": "Aaron Gordon",
+        "oyuncu": "Zeke Nnaji",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": null
@@ -800,12 +854,20 @@
         "sayi_ort": null
       }
     ],
-    "Milwaukee Bucks": [
+    "Miami Heat": [
       {
-        "oyuncu": "Kyle Kuzma",
+        "oyuncu": "Andrew Wiggins",
         "durum": "oynamayacak",
         "yildiz": false,
-        "sayi_ort": 12.7
+        "sayi_ort": 8.5
+      }
+    ],
+    "Milwaukee Bucks": [
+      {
+        "oyuncu": "Nate Ament",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 7.0
       },
       {
         "oyuncu": "Jaime Jaquez Jr.",
@@ -848,6 +910,12 @@
     ],
     "New Orleans Pelicans": [
       {
+        "oyuncu": "Bryce McGowens",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 6.4
+      },
+      {
         "oyuncu": "Bennedict Mathurin",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -866,6 +934,12 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 3.1
+      },
+      {
+        "oyuncu": "Landry Shamet",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 11.6
       },
       {
         "oyuncu": "Miles McBride",
@@ -913,6 +987,12 @@
       }
     ],
     "Orlando Magic": [
+      {
+        "oyuncu": "Wendell Carter Jr.",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 12.1
+      },
       {
         "oyuncu": "Noah Penda",
         "durum": "oynamayacak",
@@ -980,16 +1060,16 @@
     ],
     "Portland Trail Blazers": [
       {
-        "oyuncu": "Jrue Holiday",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 13.8
-      },
-      {
         "oyuncu": "Yang Hansen",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 2.9
+      },
+      {
+        "oyuncu": "Jrue Holiday",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 13.8
       },
       {
         "oyuncu": "Damian Lillard",
@@ -1046,10 +1126,10 @@
     ],
     "Toronto Raptors": [
       {
-        "oyuncu": "Collin Murray-Boyles",
+        "oyuncu": "Jamison Battle",
         "durum": "oynamayacak",
         "yildiz": false,
-        "sayi_ort": 10.0
+        "sayi_ort": 9.8
       },
       {
         "oyuncu": "Scottie Barnes",
@@ -1085,6 +1165,12 @@
       }
     ],
     "Washington Wizards": [
+      {
+        "oyuncu": "Anthony Davis",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 24.8
+      },
       {
         "oyuncu": "Tristan Vukcevic",
         "durum": "oynamayacak",
