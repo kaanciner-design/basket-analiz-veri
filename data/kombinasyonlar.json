@@ -1053,5 +1053,194 @@
     "maliyet_usd": 0.00101,
     "ogrenme": {},
     "kayit_utc": "2026-12-17T15:02:48Z"
+  },
+  "2026-12-18": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "c0b2d282c70ebf75f17e98927d616d65",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Anadolu Efes",
+            "deplasman": "Olimpia Milano",
+            "baslama_utc": "2026-12-18T17:30:00Z",
+            "kod": "ev_sayi:73",
+            "etiket": "Anadolu Efes en az 73 sayı atar",
+            "olasilik": 0.8952,
+            "olasilik_ham": 0.8952
+          },
+          {
+            "mac_id": "f4f886ff0af702a8b31e38884a918020",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Kızılyıldız",
+            "deplasman": "Beşiktaş",
+            "baslama_utc": "2026-12-18T19:30:00Z",
+            "kod": "1",
+            "etiket": "Kızılyıldız kazanır",
+            "olasilik": 0.8119,
+            "olasilik_ham": 0.8119
+          },
+          {
+            "mac_id": "5493a93cf5d06f6c7b7889b95c6dedf4",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Olympiakos",
+            "deplasman": "Partizan",
+            "baslama_utc": "2026-12-18T18:30:00Z",
+            "kod": "ev_sayi:79",
+            "etiket": "Olympiakos en az 79 sayı atar",
+            "olasilik": 0.8186,
+            "olasilik_ham": 0.8186
+          }
+        ],
+        "olasilik": 0.595,
+        "mantik": "Anadolu Efes'in evinde yüksek skor potansiyeli ve Kızılyıldız'ın galibiyet beklentisi yüksek. Olympiakos'un evdeki istikrarı da bu tercihi destekliyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Anadolu Efes has high scoring potential at home, and Kızılyıldız has high expectations for a win. Olympiakos's home stability also supports this choice.",
+          "es": "El Anadolu Efes tiene un alto potencial de anotación en casa y el Estrella Roja tiene altas expectativas de victoria. La consistencia del Olympiakos en casa también respalda esta elección.",
+          "de": "Anadolu Efes hat zu Hause ein hohes Punktpotenzial und Roter Stern Belgrad hat eine hohe Erwartung an einen Sieg. Die Konstanz von Olympiakos zu Hause unterstützt diese Wahl ebenfalls.",
+          "fr": "Le potentiel de score élevé d'Anadolu Efes à domicile et les attentes de victoire élevées de Kızılyıldız. La constance d'Olympiakos à domicile soutient également ce choix.",
+          "it": "L'Anadolu Efes ha un alto potenziale di punteggio in casa e il Kızılyıldız ha alte aspettative di vittoria. La costanza dell'Olympiakos in casa supporta anche questa scelta.",
+          "pt": "O Anadolu Efes tem um alto potencial de pontuação em casa e o Kızılyıldız tem altas expectativas de vitória. A consistência do Olympiakos em casa também apoia essa escolha."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "d90c9111f3c68f591b8a36d69f010d96",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Bayern Münih",
+            "deplasman": "Panathinaikos",
+            "baslama_utc": "2026-12-18T19:00:00Z",
+            "kod": "toplam_en_az:164",
+            "etiket": "Maçta toplam 164 veya daha fazla sayı olur",
+            "olasilik": 0.7257,
+            "olasilik_ham": 0.7257
+          },
+          {
+            "mac_id": "a32b5a37f607c07ae88be5e393d0d90a",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Baskonia",
+            "deplasman": "Paris",
+            "baslama_utc": "2026-12-18T19:30:00Z",
+            "kod": "toplam_en_az:174",
+            "etiket": "Maçta toplam 174 veya daha fazla sayı olur",
+            "olasilik": 0.7257,
+            "olasilik_ham": 0.7257
+          },
+          {
+            "mac_id": "749e70f3bb96ed4274d0ea97e7a217cc",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Barcelona",
+            "deplasman": "Virtus Bologna",
+            "baslama_utc": "2026-12-18T19:45:00Z",
+            "kod": "toplam_en_az:172",
+            "etiket": "Maçta toplam 172 veya daha fazla sayı olur",
+            "olasilik": 0.7031,
+            "olasilik_ham": 0.7031
+          },
+          {
+            "mac_id": "a62f407f6e1208dcff81d624346911e9",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Charlotte Hornets",
+            "deplasman": "Oklahoma City Thunder",
+            "baslama_utc": "2026-12-19T00:10:00Z",
+            "kod": "toplam_en_az:204",
+            "etiket": "Maçta toplam 204 veya daha fazla sayı olur",
+            "olasilik": 0.677,
+            "olasilik_ham": 0.677
+          }
+        ],
+        "olasilik": 0.2507,
+        "mantik": "Takımların genel skor eğilimleri ve son maçlardaki yüksek skor ortalamaları, maçların belirli bir sayı aralığında tamamlanacağını gösteriyor. Bu, dengeli bir yaklaşım sunuyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "The teams' general scoring trends and their high scoring averages in recent games suggest the matches will finish within a specific point range. This offers a balanced approach.",
+          "es": "Las tendencias generales de puntuación de los equipos y sus promedios de alta puntuación en partidos recientes sugieren que los juegos se completarán dentro de un rango de puntos específico. Esto presenta un enfoque equilibrado.",
+          "de": "Die allgemeinen Punkttrends der Teams und ihre hohen Durchschnittswerte in den letzten Spielen deuten darauf hin, dass die Spiele in einem bestimmten Zahlenbereich abgeschlossen werden. Dies bietet einen ausgewogenen Ansatz.",
+          "fr": "Les tendances générales de score des équipes et leurs moyennes de points élevées lors des derniers matchs suggèrent que les matchs se termineront dans une certaine fourchette de points. Cela offre une approche équilibrée.",
+          "it": "Le tendenze generali di punteggio delle squadre e le loro medie di punteggio nelle partite recenti suggeriscono che le partite si concluderanno in un certo intervallo di punti. Questo offre un approccio equilibrato.",
+          "pt": "As tendências gerais de pontuação das equipes e as médias de pontuação alta em seus jogos recentes indicam que as partidas serão concluídas em uma determinada faixa de pontos. Isso oferece uma abordagem equilibrada."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "3cecb31c2f804bcfeccaa6922b5fee91",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Toronto Raptors",
+            "deplasman": "Golden State Warriors",
+            "baslama_utc": "2026-12-19T00:10:00Z",
+            "kod": "2",
+            "etiket": "Golden State Warriors kazanır",
+            "olasilik": 0.4906,
+            "olasilik_ham": 0.4906
+          },
+          {
+            "mac_id": "337a082604acb078e9485c194fca3c0f",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Miami Heat",
+            "deplasman": "Los Angeles Clippers",
+            "baslama_utc": "2026-12-19T00:10:00Z",
+            "kod": "ev_fark:10",
+            "etiket": "Miami Heat en az 10 sayı farkla kazanır",
+            "olasilik": 0.5396,
+            "olasilik_ham": 0.5396
+          },
+          {
+            "mac_id": "ce2e98943ea5c6540da03670737b9fd1",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Washington Wizards",
+            "deplasman": "New York Knicks",
+            "baslama_utc": "2026-12-19T00:10:00Z",
+            "kod": "dep_fark:5",
+            "etiket": "New York Knicks en az 5 sayı farkla kazanır",
+            "olasilik": 0.5476,
+            "olasilik_ham": 0.5476
+          },
+          {
+            "mac_id": "f8d1f260b9ff6b176b16106428da0105",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Boston Celtics",
+            "deplasman": "Utah Jazz",
+            "baslama_utc": "2026-12-19T00:40:00Z",
+            "kod": "ev_fark:10",
+            "etiket": "Boston Celtics en az 10 sayı farkla kazanır",
+            "olasilik": 0.5872,
+            "olasilik_ham": 0.5872
+          },
+          {
+            "mac_id": "43cc55052c7a57745a18e19876ab6a5c",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Brooklyn Nets",
+            "deplasman": "Orlando Magic",
+            "baslama_utc": "2026-12-19T00:40:00Z",
+            "kod": "dep_fark:5",
+            "etiket": "Orlando Magic en az 5 sayı farkla kazanır",
+            "olasilik": 0.4552,
+            "olasilik_ham": 0.4552
+          }
+        ],
+        "olasilik": 0.0387,
+        "mantik": "Zayıf rakiplerine karşı favori takımların farklı kazanma eğilimleri ve deplasman takımlarının sürpriz yapma potansiyeli, bu cesur tercihler için zemin hazırlıyor. Özellikle Orlando Magic'in deplasman performansı dikkat çekici.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "The tendency for favored teams to win by significant margins against weaker opponents, coupled with the potential for visiting teams to cause upsets, sets the stage for these bold choices. The away performance of the Orlando Magic is particularly noteworthy.",
+          "es": "Las tendencias de los equipos favoritos a ganar contra rivales débiles y el potencial de los equipos visitantes para dar sorpresas sientan las bases para estas selecciones audaces. El rendimiento de Orlando Magic como visitante es particularmente notable.",
+          "de": "Die Tendenz der Favoriten, gegen schwächere Gegner deutlich zu gewinnen, und das Potenzial der Auswärtsteams für Überraschungen schaffen die Grundlage für diese mutigen Entscheidungen. Insbesondere die Auswärtsleistung der Orlando Magic ist bemerkenswert.",
+          "fr": "Les tendances des équipes favorites à gagner largement contre des adversaires plus faibles et le potentiel des équipes à domicile de créer la surprise préparent le terrain pour ces choix audacieux. La performance d'Orlando Magic à l'extérieur est particulièrement remarquable.",
+          "it": "Le tendenze delle squadre favorite a vincere con margini ampi contro avversari più deboli e il potenziale delle squadre in trasferta di creare sorprese preparano il terreno per queste scelte audaci. In particolare, la prestazione in trasferta degli Orlando Magic è degna di nota.",
+          "pt": "As tendências de vitórias expressivas dos times favoritos contra adversários mais fracos e o potencial de zebras dos times visitantes preparam o terreno para essas escolhas ousadas. O desempenho do Orlando Magic fora de casa, em particular, é notável."
+        }
+      }
+    },
+    "aday_mac": 14,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.00146,
+    "ogrenme": {},
+    "kayit_utc": "2026-12-18T14:59:37Z"
   }
 }
