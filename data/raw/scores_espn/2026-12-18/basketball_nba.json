@@ -1,0 +1,133 @@
+{
+  "fetched_at_utc": "2026-12-18T08:11:17Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-17",
+      "2026-12-18"
+    ]
+  },
+  "response": [
+    {
+      "id": "bbac99a30df5c40cf51a325fe9bc2847",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-18T00:10:00Z",
+      "completed": true,
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Dallas Mavericks",
+      "scores": [
+        {
+          "name": "Philadelphia 76ers",
+          "score": "111"
+        },
+        {
+          "name": "Dallas Mavericks",
+          "score": "108"
+        }
+      ],
+      "periyotlar": [
+        [
+          25,
+          27
+        ],
+        [
+          34,
+          28
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          23,
+          23
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910131",
+      "kaynak_mac": "Philadelphia 76ers - Dallas Mavericks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "e70266663a38061d0040939fdb73dfbf",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-18T00:10:00Z",
+      "completed": true,
+      "home_team": "Indiana Pacers",
+      "away_team": "Portland Trail Blazers",
+      "scores": [
+        {
+          "name": "Indiana Pacers",
+          "score": "100"
+        },
+        {
+          "name": "Portland Trail Blazers",
+          "score": "108"
+        }
+      ],
+      "periyotlar": [
+        [
+          16,
+          27
+        ],
+        [
+          31,
+          35
+        ],
+        [
+          25,
+          21
+        ],
+        [
+          28,
+          25
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910130",
+      "kaynak_mac": "Indiana Pacers - Portland Trail Blazers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "1dd29cca19d34e7c3ce46c2f17be593f",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-18T02:10:00Z",
+      "completed": true,
+      "home_team": "Denver Nuggets",
+      "away_team": "Atlanta Hawks",
+      "scores": [
+        {
+          "name": "Denver Nuggets",
+          "score": "115"
+        },
+        {
+          "name": "Atlanta Hawks",
+          "score": "122"
+        }
+      ],
+      "periyotlar": [
+        [
+          36,
+          22
+        ],
+        [
+          30,
+          34
+        ],
+        [
+          25,
+          35
+        ],
+        [
+          24,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910132",
+      "kaynak_mac": "Denver Nuggets - Atlanta Hawks",
+      "benzerlik": 1.0
+    }
+  ]
+}
