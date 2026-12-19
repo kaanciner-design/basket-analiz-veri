@@ -1,37 +1,38 @@
 {
   "tarih": "2026-12-19",
-  "zaman_utc": "2026-12-19T02:17:51Z",
+  "zaman_utc": "2026-12-19T12:23:19Z",
   "hatalar": [],
-  "uyarilar": [],
+  "uyarilar": [
+    "New Zealand Breakers - Tasmania JackJumpers (2026-12-18T06:30:00Z) için skor gelmedi; maç ertelenmiş ya da ad eşleşmemiş olabilir"
+  ],
   "sayilar": {
     "slot": "sabah",
-    "ucretsiz_sonuc": 4,
-    "sonuclanan": 332,
-    "tutan": 214,
-    "bekleyen": 38,
+    "ucretsiz_sonuc": 2,
+    "sonuclanan": 370,
+    "tutan": 242,
+    "bekleyen": 1,
     "kural_yarisi": {
       "aktif": "en_guvenli",
       "skorlar": {
         "en_guvenli": {
-          "gun": 6,
-          "tutan": 4
+          "gun": 7,
+          "tutan": 5
         },
         "en_olasi": {
-          "gun": 6,
-          "tutan": 4
+          "gun": 7,
+          "tutan": 5
         },
         "bant_orta": {
-          "gun": 6,
-          "tutan": 3
+          "gun": 7,
+          "tutan": 4
         }
       }
     },
-    "ai_maliyet_usd": 0.0002,
     "kombinasyon_ogrenme": {
       "ev_sayi": {
-        "n": 13,
-        "tutan": 11,
-        "beklenen": 11.0,
+        "n": 15,
+        "tutan": 12,
+        "beklenen": 12.7,
         "katsayi": 1.0
       },
       "dep_sayi": {
@@ -41,10 +42,10 @@
         "katsayi": 1.0
       },
       "toplam_en_az": {
-        "n": 21,
-        "tutan": 14,
-        "beklenen": 14.1,
-        "katsayi": 1.0
+        "n": 25,
+        "tutan": 17,
+        "beklenen": 17.0,
+        "katsayi": 1.001
       },
       "toplam_en_fazla": {
         "n": 7,
@@ -53,24 +54,24 @@
         "katsayi": 1.0
       },
       "ev_fark": {
-        "n": 16,
-        "tutan": 10,
-        "beklenen": 10.3,
+        "n": 19,
+        "tutan": 13,
+        "beklenen": 12.0,
         "katsayi": 1.0
       },
       "1": {
-        "n": 16,
-        "tutan": 13,
-        "beklenen": 11.1,
+        "n": 18,
+        "tutan": 14,
+        "beklenen": 12.6,
         "katsayi": 1.0
       },
       "2": {
-        "n": 6,
+        "n": 8,
         "tutan": 4,
-        "beklenen": 3.8,
+        "beklenen": 5.0,
         "katsayi": 1.0
       }
     },
-    "bugun_mac": 7
+    "bugun_mac": 6
   }
 }

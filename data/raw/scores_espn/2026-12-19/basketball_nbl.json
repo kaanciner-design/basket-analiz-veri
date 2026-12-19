@@ -1,0 +1,94 @@
+{
+  "fetched_at_utc": "2026-12-19T12:23:20Z",
+  "league": "basketball_nbl",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19"
+    ]
+  },
+  "response": [
+    {
+      "id": "3cd8672c8bc56afee9d23950dbfd7cac",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-19T06:36:00Z",
+      "completed": true,
+      "home_team": "Adelaide 36ers",
+      "away_team": "Brisbane Bullets",
+      "scores": [
+        {
+          "name": "Adelaide 36ers",
+          "score": "101"
+        },
+        {
+          "name": "Brisbane Bullets",
+          "score": "94"
+        }
+      ],
+      "periyotlar": [
+        [
+          20,
+          33
+        ],
+        [
+          28,
+          23
+        ],
+        [
+          24,
+          11
+        ],
+        [
+          29,
+          27
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875329",
+      "kaynak_mac": "Adelaide 36ers - Brisbane Bullets",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "4110c9321c852c4ca8cb9797467ff99b",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-19T09:00:00Z",
+      "completed": true,
+      "home_team": "S.E. Melbourne Phoenix",
+      "away_team": "Sydney Kings",
+      "scores": [
+        {
+          "name": "S.E. Melbourne Phoenix",
+          "score": "72"
+        },
+        {
+          "name": "Sydney Kings",
+          "score": "86"
+        }
+      ],
+      "periyotlar": [
+        [
+          23,
+          25
+        ],
+        [
+          15,
+          26
+        ],
+        [
+          22,
+          13
+        ],
+        [
+          12,
+          22
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875341",
+      "kaynak_mac": "South East Melbourne Phoenix - Sydney Kings",
+      "benzerlik": 0.93
+    }
+  ]
+}
