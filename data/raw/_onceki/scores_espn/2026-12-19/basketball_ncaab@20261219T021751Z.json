@@ -1,0 +1,140 @@
+{
+  "fetched_at_utc": "2026-12-19T02:17:51Z",
+  "league": "basketball_ncaab",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-18"
+    ]
+  },
+  "response": [
+    {
+      "id": "bd2c2fc8f3afd733d469c089f4ef6dec",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-18T21:30:00Z",
+      "completed": true,
+      "home_team": "Nevada Wolf Pack",
+      "away_team": "Colorado St Rams",
+      "scores": [
+        {
+          "name": "Nevada Wolf Pack",
+          "score": "96"
+        },
+        {
+          "name": "Colorado St Rams",
+          "score": "83"
+        }
+      ],
+      "periyotlar": [
+        [
+          56,
+          33
+        ],
+        [
+          40,
+          50
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401911463",
+      "kaynak_mac": "Nevada Wolf Pack - Colorado State Rams",
+      "benzerlik": 0.96
+    },
+    {
+      "id": "0bca1bb83c6e48b276be2783a0ecd02b",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-18T22:00:00Z",
+      "completed": true,
+      "home_team": "Vanderbilt Commodores",
+      "away_team": "Southern Indiana Screaming Eagles",
+      "scores": [
+        {
+          "name": "Vanderbilt Commodores",
+          "score": "93"
+        },
+        {
+          "name": "Southern Indiana Screaming Eagles",
+          "score": "66"
+        }
+      ],
+      "periyotlar": [
+        [
+          43,
+          20
+        ],
+        [
+          50,
+          46
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401921828",
+      "kaynak_mac": "Vanderbilt Commodores - Southern Indiana Screaming Eagles",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "b5a3f20449e902364f7a57c85db65d2e",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-18T22:30:00Z",
+      "completed": true,
+      "home_team": "Indiana Hoosiers",
+      "away_team": "Missouri Tigers",
+      "scores": [
+        {
+          "name": "Indiana Hoosiers",
+          "score": "92"
+        },
+        {
+          "name": "Missouri Tigers",
+          "score": "57"
+        }
+      ],
+      "periyotlar": [
+        [
+          46,
+          20
+        ],
+        [
+          46,
+          37
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401916294",
+      "kaynak_mac": "Indiana Hoosiers - Missouri Tigers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "60a48c5a37aca1cc622e076146d2f8e7",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-18T23:00:00Z",
+      "completed": true,
+      "home_team": "Florida Gators",
+      "away_team": "Grand Canyon Antelopes",
+      "scores": [
+        {
+          "name": "Florida Gators",
+          "score": "92"
+        },
+        {
+          "name": "Grand Canyon Antelopes",
+          "score": "88"
+        }
+      ],
+      "periyotlar": [
+        [
+          38,
+          39
+        ],
+        [
+          54,
+          49
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401911353",
+      "kaynak_mac": "Florida Gators - Grand Canyon Lopes",
+      "benzerlik": 0.95
+    }
+  ]
+}

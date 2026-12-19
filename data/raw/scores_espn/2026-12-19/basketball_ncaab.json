@@ -1,10 +1,11 @@
 {
-  "fetched_at_utc": "2026-12-19T02:17:51Z",
+  "fetched_at_utc": "2026-12-19T08:11:20Z",
   "league": "basketball_ncaab",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ]
   },
   "response": [
@@ -135,6 +136,822 @@
       "kaynak_id": "401911353",
       "kaynak_mac": "Florida Gators - Grand Canyon Lopes",
       "benzerlik": 0.95
+    },
+    {
+      "id": "2f06073a418a1356225fbb931059fb50",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-18T23:30:00Z",
+      "completed": true,
+      "home_team": "Niagara Purple Eagles",
+      "away_team": "Binghamton Bearcats",
+      "scores": [
+        {
+          "name": "Niagara Purple Eagles",
+          "score": "82"
+        },
+        {
+          "name": "Binghamton Bearcats",
+          "score": "91"
+        }
+      ],
+      "periyotlar": [
+        [
+          50,
+          53
+        ],
+        [
+          32,
+          38
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401911284",
+      "kaynak_mac": "Niagara Purple Eagles - Binghamton Bearcats",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "7cfa00dd7d95cc658c36519e2b15b1a8",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-18T23:30:00Z",
+      "completed": true,
+      "home_team": "Stony Brook Seawolves",
+      "away_team": "New Haven Chargers",
+      "scores": [
+        {
+          "name": "Stony Brook Seawolves",
+          "score": "86"
+        },
+        {
+          "name": "New Haven Chargers",
+          "score": "53"
+        }
+      ],
+      "periyotlar": [
+        [
+          44,
+          24
+        ],
+        [
+          42,
+          29
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401926837",
+      "kaynak_mac": "Stony Brook Seawolves - New Haven Chargers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "bc77e942f5b5d634e8a51fe6868255b3",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T00:00:00Z",
+      "completed": true,
+      "home_team": "East Carolina Pirates",
+      "away_team": "Campbell Fighting Camels",
+      "scores": [
+        {
+          "name": "East Carolina Pirates",
+          "score": "80"
+        },
+        {
+          "name": "Campbell Fighting Camels",
+          "score": "89"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          36
+        ],
+        [
+          46,
+          38
+        ],
+        [
+          6,
+          15
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401918984",
+      "kaynak_mac": "East Carolina Pirates - Campbell Fighting Camels",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "4483fabd636292a44c56df457b39c417",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T00:00:00Z",
+      "completed": true,
+      "home_team": "Charleston Cougars",
+      "away_team": "N Colorado Bears",
+      "scores": [
+        {
+          "name": "Charleston Cougars",
+          "score": "87"
+        },
+        {
+          "name": "N Colorado Bears",
+          "score": "80"
+        }
+      ],
+      "periyotlar": [
+        [
+          49,
+          28
+        ],
+        [
+          38,
+          52
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401920562",
+      "kaynak_mac": "Charleston Cougars - Northern Colorado Bears",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "7c354cc49c8d3fae19d521b4e5bd4991",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T00:00:00Z",
+      "completed": true,
+      "home_team": "Davidson Wildcats",
+      "away_team": "Drake Bulldogs",
+      "scores": [
+        {
+          "name": "Davidson Wildcats",
+          "score": "56"
+        },
+        {
+          "name": "Drake Bulldogs",
+          "score": "45"
+        }
+      ],
+      "periyotlar": [
+        [
+          21,
+          25
+        ],
+        [
+          35,
+          20
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401925777",
+      "kaynak_mac": "Davidson Wildcats - Drake Bulldogs",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "c57627f6c207ae35a4470736529aa733",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T00:00:00Z",
+      "completed": true,
+      "home_team": "Eastern Kentucky Colonels",
+      "away_team": "South Dakota St Jackrabbits",
+      "scores": [
+        {
+          "name": "Eastern Kentucky Colonels",
+          "score": "62"
+        },
+        {
+          "name": "South Dakota St Jackrabbits",
+          "score": "69"
+        }
+      ],
+      "periyotlar": [
+        [
+          34,
+          39
+        ],
+        [
+          28,
+          30
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401929388",
+      "kaynak_mac": "Eastern Kentucky Colonels - South Dakota State Jackrabbits",
+      "benzerlik": 0.97
+    },
+    {
+      "id": "86e0c7c18934c59e0dc8cb0537f2005a",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T00:00:00Z",
+      "completed": true,
+      "home_team": "Loyola (MD) Greyhounds",
+      "away_team": "Fairleigh Dickinson Knights",
+      "scores": [
+        {
+          "name": "Loyola (MD) Greyhounds",
+          "score": "60"
+        },
+        {
+          "name": "Fairleigh Dickinson Knights",
+          "score": "68"
+        }
+      ],
+      "periyotlar": [
+        [
+          26,
+          39
+        ],
+        [
+          34,
+          29
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401919765",
+      "kaynak_mac": "Loyola Maryland Greyhounds - Fairleigh Dickinson Knights",
+      "benzerlik": 0.93
+    },
+    {
+      "id": "569694346a6a1329417d03c44b96b167",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T00:00:00Z",
+      "completed": true,
+      "home_team": "Pittsburgh Panthers",
+      "away_team": "Georgia St Panthers",
+      "scores": [
+        {
+          "name": "Pittsburgh Panthers",
+          "score": "77"
+        },
+        {
+          "name": "Georgia St Panthers",
+          "score": "70"
+        }
+      ],
+      "periyotlar": [
+        [
+          40,
+          32
+        ],
+        [
+          37,
+          38
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909714",
+      "kaynak_mac": "Pittsburgh Panthers - Georgia State Panthers",
+      "benzerlik": 0.96
+    },
+    {
+      "id": "7df21b8fa29050d92981af022946bf16",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T00:00:00Z",
+      "completed": true,
+      "home_team": "Saint Peter's Peacocks",
+      "away_team": "Le Moyne Dolphins",
+      "scores": [
+        {
+          "name": "Saint Peter's Peacocks",
+          "score": "67"
+        },
+        {
+          "name": "Le Moyne Dolphins",
+          "score": "77"
+        }
+      ],
+      "periyotlar": [
+        [
+          20,
+          25
+        ],
+        [
+          40,
+          35
+        ],
+        [
+          7,
+          17
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401919790",
+      "kaynak_mac": "Saint Peter's Peacocks - Le Moyne Dolphins",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "1d3bc2e639b0e9d8c10075719748d962",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T00:00:00Z",
+      "completed": true,
+      "home_team": "Richmond Spiders",
+      "away_team": "William & Mary Tribe",
+      "scores": [
+        {
+          "name": "Richmond Spiders",
+          "score": "87"
+        },
+        {
+          "name": "William & Mary Tribe",
+          "score": "96"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          39
+        ],
+        [
+          48,
+          37
+        ],
+        [
+          11,
+          20
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401911246",
+      "kaynak_mac": "Richmond Spiders - William & Mary Tribe",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "19720efd136dd38aac24f0a2d023c57d",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T00:00:00Z",
+      "completed": true,
+      "home_team": "Valparaiso Beacons",
+      "away_team": "SIU-Edwardsville Cougars",
+      "scores": [
+        {
+          "name": "Valparaiso Beacons",
+          "score": "74"
+        },
+        {
+          "name": "SIU-Edwardsville Cougars",
+          "score": "70"
+        }
+      ],
+      "periyotlar": [
+        [
+          44,
+          33
+        ],
+        [
+          30,
+          37
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401926150",
+      "kaynak_mac": "Valparaiso Beacons - SIU Edwardsville Cougars",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "7df5dea7ee260cbc71bcfef48b7cdec9",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T00:30:00Z",
+      "completed": true,
+      "home_team": "Tulane Green Wave",
+      "away_team": "Miss Valley St Delta Devils",
+      "scores": [
+        {
+          "name": "Tulane Green Wave",
+          "score": "69"
+        },
+        {
+          "name": "Miss Valley St Delta Devils",
+          "score": "60"
+        }
+      ],
+      "periyotlar": [
+        [
+          34,
+          30
+        ],
+        [
+          35,
+          30
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401919012",
+      "kaynak_mac": "Tulane Green Wave - Mississippi Valley State Delta Devils",
+      "benzerlik": 0.92
+    },
+    {
+      "id": "ce4af1377e396e92bb69d3c31baa17e4",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T00:30:00Z",
+      "completed": true,
+      "home_team": "Wichita St Shockers",
+      "away_team": "South Carolina St Bulldogs",
+      "scores": [
+        {
+          "name": "Wichita St Shockers",
+          "score": "91"
+        },
+        {
+          "name": "South Carolina St Bulldogs",
+          "score": "65"
+        }
+      ],
+      "periyotlar": [
+        [
+          40,
+          23
+        ],
+        [
+          51,
+          42
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401919037",
+      "kaynak_mac": "Wichita State Shockers - South Carolina State Bulldogs",
+      "benzerlik": 0.94
+    },
+    {
+      "id": "dee07cb3b0e0df9eef2e82c27a259419",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T01:00:00Z",
+      "completed": true,
+      "home_team": "Kansas St Wildcats",
+      "away_team": "Arkansas-Little Rock Trojans",
+      "scores": [
+        {
+          "name": "Kansas St Wildcats",
+          "score": "88"
+        },
+        {
+          "name": "Arkansas-Little Rock Trojans",
+          "score": "76"
+        }
+      ],
+      "periyotlar": [
+        [
+          41,
+          30
+        ],
+        [
+          47,
+          46
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909804",
+      "kaynak_mac": "Kansas State Wildcats - Little Rock Trojans",
+      "benzerlik": 0.96
+    },
+    {
+      "id": "419e518960c1105619f74f298465fcf7",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T01:00:00Z",
+      "completed": true,
+      "home_team": "Bradley Braves",
+      "away_team": "Belmont Bruins",
+      "scores": [
+        {
+          "name": "Bradley Braves",
+          "score": "68"
+        },
+        {
+          "name": "Belmont Bruins",
+          "score": "75"
+        }
+      ],
+      "periyotlar": [
+        [
+          40,
+          35
+        ],
+        [
+          28,
+          40
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401922514",
+      "kaynak_mac": "Bradley Braves - Belmont Bruins",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "d6ce04ddd33fe80074403475af1f3f5a",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T01:00:00Z",
+      "completed": true,
+      "home_team": "LSU Tigers",
+      "away_team": "High Point Panthers",
+      "scores": [
+        {
+          "name": "LSU Tigers",
+          "score": "113"
+        },
+        {
+          "name": "High Point Panthers",
+          "score": "74"
+        }
+      ],
+      "periyotlar": [
+        [
+          54,
+          39
+        ],
+        [
+          59,
+          35
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401920419",
+      "kaynak_mac": "LSU Tigers - High Point Panthers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "f0b8fb65277e65b9cb927e32cf35f623",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T01:00:00Z",
+      "completed": true,
+      "home_team": "Southern Illinois Salukis",
+      "away_team": "Northern Iowa Panthers",
+      "scores": [
+        {
+          "name": "Southern Illinois Salukis",
+          "score": "66"
+        },
+        {
+          "name": "Northern Iowa Panthers",
+          "score": "63"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          30
+        ],
+        [
+          38,
+          33
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401922515",
+      "kaynak_mac": "Southern Illinois Salukis - Northern Iowa Panthers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "a440bbec847705848c55d9e6f4c7df64",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T01:00:00Z",
+      "completed": true,
+      "home_team": "UC Riverside Highlanders",
+      "away_team": "Utah Tech Trailblazers",
+      "scores": [
+        {
+          "name": "UC Riverside Highlanders",
+          "score": "93"
+        },
+        {
+          "name": "Utah Tech Trailblazers",
+          "score": "97"
+        }
+      ],
+      "periyotlar": [
+        [
+          35,
+          28
+        ],
+        [
+          45,
+          52
+        ],
+        [
+          13,
+          17
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401925946",
+      "kaynak_mac": "UC Riverside Highlanders - Utah Tech Trailblazers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "3fdceeb92fa970c7306e08a5f73d73a7",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T01:30:00Z",
+      "completed": true,
+      "home_team": "Air Force Falcons",
+      "away_team": "Alabama St Hornets",
+      "scores": [
+        {
+          "name": "Air Force Falcons",
+          "score": "114"
+        },
+        {
+          "name": "Alabama St Hornets",
+          "score": "81"
+        }
+      ],
+      "periyotlar": [
+        [
+          58,
+          46
+        ],
+        [
+          56,
+          35
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401911342",
+      "kaynak_mac": "Air Force Falcons - Alabama State Hornets",
+      "benzerlik": 0.96
+    },
+    {
+      "id": "b086c07563af69d3df9b40177806b6d3",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T02:00:00Z",
+      "completed": true,
+      "home_team": "Montana Grizzlies",
+      "away_team": "Pepperdine Waves",
+      "scores": [
+        {
+          "name": "Montana Grizzlies",
+          "score": "64"
+        },
+        {
+          "name": "Pepperdine Waves",
+          "score": "71"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          32
+        ],
+        [
+          36,
+          39
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401922035",
+      "kaynak_mac": "Montana Grizzlies - Pepperdine Waves",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "238b57beee0bf01dbdb5f084320d68df",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T02:00:00Z",
+      "completed": true,
+      "home_team": "UC Santa Barbara Gauchos",
+      "away_team": "Weber State Wildcats",
+      "scores": [
+        {
+          "name": "UC Santa Barbara Gauchos",
+          "score": "103"
+        },
+        {
+          "name": "Weber State Wildcats",
+          "score": "79"
+        }
+      ],
+      "periyotlar": [
+        [
+          54,
+          41
+        ],
+        [
+          49,
+          38
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401925952",
+      "kaynak_mac": "UC Santa Barbara Gauchos - Weber State Wildcats",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "46febb90233375d1508b22fbc8ef2996",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T03:00:00Z",
+      "completed": true,
+      "home_team": "Saint Mary's Gaels",
+      "away_team": "Iona Gaels",
+      "scores": [
+        {
+          "name": "Saint Mary's Gaels",
+          "score": "83"
+        },
+        {
+          "name": "Iona Gaels",
+          "score": "75"
+        }
+      ],
+      "periyotlar": [
+        [
+          45,
+          42
+        ],
+        [
+          38,
+          33
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401917577",
+      "kaynak_mac": "Saint Mary's Gaels - Iona Gaels",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "64f7304dd5a2367d4f4327d48030b96f",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T03:00:00Z",
+      "completed": true,
+      "home_team": "UC Irvine Anteaters",
+      "away_team": "New Mexico Lobos",
+      "scores": [
+        {
+          "name": "UC Irvine Anteaters",
+          "score": "88"
+        },
+        {
+          "name": "New Mexico Lobos",
+          "score": "79"
+        }
+      ],
+      "periyotlar": [
+        [
+          38,
+          28
+        ],
+        [
+          50,
+          51
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401929626",
+      "kaynak_mac": "UC Irvine Anteaters - New Mexico Lobos",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "72176a8e6b8b224341dfc0a5823657ab",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T03:00:00Z",
+      "completed": true,
+      "home_team": "Stanford Cardinal",
+      "away_team": "San José St Spartans",
+      "scores": [
+        {
+          "name": "Stanford Cardinal",
+          "score": "61"
+        },
+        {
+          "name": "San José St Spartans",
+          "score": "55"
+        }
+      ],
+      "periyotlar": [
+        [
+          29,
+          31
+        ],
+        [
+          32,
+          24
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401911477",
+      "kaynak_mac": "Stanford Cardinal - San José State Spartans",
+      "benzerlik": 0.97
+    },
+    {
+      "id": "f485ce5b5b3e6151975ba1e73049cfa4",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-19T04:00:00Z",
+      "completed": true,
+      "home_team": "Pacific Tigers",
+      "away_team": "Southern Jaguars",
+      "scores": [
+        {
+          "name": "Pacific Tigers",
+          "score": "88"
+        },
+        {
+          "name": "Southern Jaguars",
+          "score": "83"
+        }
+      ],
+      "periyotlar": [
+        [
+          41,
+          41
+        ],
+        [
+          47,
+          42
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401917578",
+      "kaynak_mac": "Pacific Tigers - Southern Jaguars",
+      "benzerlik": 1.0
     }
   ]
 }
