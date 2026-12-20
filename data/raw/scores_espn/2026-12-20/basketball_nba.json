@@ -1,10 +1,9 @@
 {
-  "fetched_at_utc": "2026-12-20T08:11:20Z",
+  "fetched_at_utc": "2026-12-20T23:17:21Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2026-12-19",
       "2026-12-20"
     ]
   },
@@ -171,6 +170,46 @@
       "kaynak": "espn",
       "kaynak_id": "401910148",
       "kaynak_mac": "Denver Nuggets - Los Angeles Lakers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "fc1961ecd80ca6764043b43bd20d2888",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-20T20:10:00Z",
+      "completed": true,
+      "home_team": "Brooklyn Nets",
+      "away_team": "Washington Wizards",
+      "scores": [
+        {
+          "name": "Brooklyn Nets",
+          "score": "105"
+        },
+        {
+          "name": "Washington Wizards",
+          "score": "102"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          33
+        ],
+        [
+          23,
+          16
+        ],
+        [
+          28,
+          26
+        ],
+        [
+          26,
+          27
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910149",
+      "kaynak_mac": "Brooklyn Nets - Washington Wizards",
       "benzerlik": 1.0
     }
   ]

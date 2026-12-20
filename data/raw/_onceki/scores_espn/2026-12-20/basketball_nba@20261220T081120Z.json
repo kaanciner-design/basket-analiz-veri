@@ -1,0 +1,177 @@
+{
+  "fetched_at_utc": "2026-12-20T08:11:20Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-19",
+      "2026-12-20"
+    ]
+  },
+  "response": [
+    {
+      "id": "6fd275fee7cbf5509870e05b57267375",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-19T23:10:00Z",
+      "completed": true,
+      "home_team": "Charlotte Hornets",
+      "away_team": "Portland Trail Blazers",
+      "scores": [
+        {
+          "name": "Charlotte Hornets",
+          "score": "108"
+        },
+        {
+          "name": "Portland Trail Blazers",
+          "score": "119"
+        }
+      ],
+      "periyotlar": [
+        [
+          20,
+          26
+        ],
+        [
+          36,
+          23
+        ],
+        [
+          27,
+          32
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          2,
+          13
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910145",
+      "kaynak_mac": "Charlotte Hornets - Portland Trail Blazers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "eb144fd68b70fe42e639abfb73c195cd",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-20T00:10:00Z",
+      "completed": true,
+      "home_team": "Atlanta Hawks",
+      "away_team": "Orlando Magic",
+      "scores": [
+        {
+          "name": "Atlanta Hawks",
+          "score": "99"
+        },
+        {
+          "name": "Orlando Magic",
+          "score": "91"
+        }
+      ],
+      "periyotlar": [
+        [
+          18,
+          22
+        ],
+        [
+          39,
+          28
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          20
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910146",
+      "kaynak_mac": "Atlanta Hawks - Orlando Magic",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "eda6e3b9d9b1bbf5672382761b9196bf",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-20T01:10:00Z",
+      "completed": true,
+      "home_team": "Dallas Mavericks",
+      "away_team": "Chicago Bulls",
+      "scores": [
+        {
+          "name": "Dallas Mavericks",
+          "score": "128"
+        },
+        {
+          "name": "Chicago Bulls",
+          "score": "107"
+        }
+      ],
+      "periyotlar": [
+        [
+          33,
+          19
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          38,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910147",
+      "kaynak_mac": "Dallas Mavericks - Chicago Bulls",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "8da3d43eeaf0f9bfd42607bad6dd5899",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-20T02:10:00Z",
+      "completed": true,
+      "home_team": "Denver Nuggets",
+      "away_team": "Los Angeles Lakers",
+      "scores": [
+        {
+          "name": "Denver Nuggets",
+          "score": "106"
+        },
+        {
+          "name": "Los Angeles Lakers",
+          "score": "114"
+        }
+      ],
+      "periyotlar": [
+        [
+          34,
+          26
+        ],
+        [
+          26,
+          35
+        ],
+        [
+          26,
+          23
+        ],
+        [
+          20,
+          30
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910148",
+      "kaynak_mac": "Denver Nuggets - Los Angeles Lakers",
+      "benzerlik": 1.0
+    }
+  ]
+}
