@@ -1,0 +1,55 @@
+{
+  "fetched_at_utc": "2026-12-20T08:11:20Z",
+  "league": "basketball_nbl",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20"
+    ]
+  },
+  "response": [
+    {
+      "id": "72d0236386de33dbe880be7460ad6d77",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-20T04:00:00Z",
+      "completed": true,
+      "home_team": "Illawarra Hawks",
+      "away_team": "Melbourne United",
+      "scores": [
+        {
+          "name": "Illawarra Hawks",
+          "score": "112"
+        },
+        {
+          "name": "Melbourne United",
+          "score": "97"
+        }
+      ],
+      "periyotlar": [
+        [
+          33,
+          27
+        ],
+        [
+          30,
+          23
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          26,
+          24
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875334",
+      "kaynak_mac": "Illawarra Hawks - Melbourne United",
+      "benzerlik": 1.0
+    }
+  ]
+}

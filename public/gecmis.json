@@ -1,7 +1,299 @@
 {
-  "guncelleme_utc": "2026-12-20T01:58:57Z",
-  "mac_sayisi": 449,
+  "guncelleme_utc": "2026-12-20T08:11:20Z",
+  "mac_sayisi": 456,
   "maclar": [
+    {
+      "mac_id": "2e3d8e58f378a02597904ecadcf3758a",
+      "lig": "basketball_nbl",
+      "ev_sahibi": "Cairns Taipans",
+      "deplasman": "Perth Wildcats",
+      "baslama_utc": "2026-12-20T06:00:00Z",
+      "gece": "2026-12-19",
+      "olasiliklar": {
+        "1": 0.4848,
+        "2": 0.5152
+      },
+      "tahmin": "2",
+      "guven": 0.0304,
+      "sayi": {
+        "toplam": 189.5,
+        "toplam_kaynak": 3,
+        "fark": -1.5,
+        "fark_kaynak": 4,
+        "ev_sayi": 94,
+        "dep_sayi": 96
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "gercek_sonuc": "1",
+      "skor": "113-108",
+      "toplam": 221,
+      "fark": 5,
+      "periyotlar": null,
+      "uzatma": false,
+      "tuttu": false,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "72d0236386de33dbe880be7460ad6d77",
+      "lig": "basketball_nbl",
+      "ev_sahibi": "Illawarra Hawks",
+      "deplasman": "Melbourne United",
+      "baslama_utc": "2026-12-20T04:00:00Z",
+      "gece": "2026-12-19",
+      "olasiliklar": {
+        "1": 0.338,
+        "2": 0.662
+      },
+      "tahmin": "2",
+      "guven": 0.324,
+      "sayi": {
+        "toplam": 199.5,
+        "toplam_kaynak": 3,
+        "fark": -5.5,
+        "fark_kaynak": 4,
+        "ev_sayi": 97,
+        "dep_sayi": 102
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "gercek_sonuc": "1",
+      "skor": "112-97",
+      "toplam": 209,
+      "fark": 15,
+      "periyotlar": [
+        [
+          33,
+          27
+        ],
+        [
+          30,
+          23
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          26,
+          24
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "7dc75447d34388632fb0c1557ee919d0",
+      "lig": "basketball_ncaab",
+      "ev_sahibi": "San Diego St Aztecs",
+      "deplasman": "BYU Cougars",
+      "baslama_utc": "2026-12-20T03:00:00Z",
+      "gece": "2026-12-19",
+      "olasiliklar": {
+        "1": 0.3413,
+        "2": 0.6587
+      },
+      "tahmin": "2",
+      "guven": 0.3174,
+      "sayi": {
+        "toplam": 157.5,
+        "toplam_kaynak": 8,
+        "fark": -4.5,
+        "fark_kaynak": 10,
+        "ev_sayi": 76,
+        "dep_sayi": 81
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "gercek_sonuc": "1",
+      "skor": "70-69",
+      "toplam": 139,
+      "fark": 1,
+      "periyotlar": [
+        [
+          37,
+          33
+        ],
+        [
+          33,
+          36
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "1361e6368dd031f64992a6d73986af66",
+      "lig": "basketball_ncaab",
+      "ev_sahibi": "Washington Huskies",
+      "deplasman": "Baylor Bears",
+      "baslama_utc": "2026-12-20T03:00:00Z",
+      "gece": "2026-12-19",
+      "olasiliklar": {
+        "1": 0.25,
+        "2": 0.75
+      },
+      "tahmin": "2",
+      "guven": 0.5,
+      "sayi": {
+        "toplam": 148.5,
+        "toplam_kaynak": 8,
+        "fark": -8.0,
+        "fark_kaynak": 10,
+        "ev_sayi": 70,
+        "dep_sayi": 78
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "gercek_sonuc": "2",
+      "skor": "70-79",
+      "toplam": 149,
+      "fark": -9,
+      "periyotlar": [
+        [
+          29,
+          28
+        ],
+        [
+          41,
+          51
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "8da3d43eeaf0f9bfd42607bad6dd5899",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Denver Nuggets",
+      "deplasman": "Los Angeles Lakers",
+      "baslama_utc": "2026-12-20T02:10:00Z",
+      "gece": "2026-12-19",
+      "olasiliklar": {
+        "1": 0.6473,
+        "2": 0.3527
+      },
+      "tahmin": "1",
+      "guven": 0.2946,
+      "sayi": {
+        "toplam": 233.5,
+        "toplam_kaynak": 18,
+        "fark": 5.5,
+        "fark_kaynak": 16,
+        "ev_sayi": 120,
+        "dep_sayi": 114
+      },
+      "ai_metin": "Denver Nuggets evinde favori olsa da, Lakers'ın son form durumu ve arka arkaya ikinci gün oynaması maçı dengeli kılıyor. Yaklaşık 234 sayılık beklenen toplam ve 6 sayılık fark, tempolu bir mücadeleye işaret ediyor. Lakers'ın %35'lik sürpriz kazanma ihtimali, maçın son çeyreğine kadar çekişmeli geçebileceğini gösteriyor.",
+      "ai_metinler": {
+        "en": "Although the Denver Nuggets are favored at home, the Lakers' recent form and playing on the second night of a back-to-back make the game balanced. The expected total points of approximately 234 and a point difference of 6 indicate a fast-paced contest. The Lakers' 35% probability of an upset suggests the game could be close until the final quarter.",
+        "es": "Aunque los Denver Nuggets son los favoritos en casa, la forma reciente de los Lakers y jugar en días consecutivos equilibran el partido. Un total de puntos esperado de aproximadamente 234 y una diferencia de 6 puntos sugieren un encuentro de ritmo rápido. La probabilidad de que los Lakers ganen por sorpresa del 35% indica que el partido podría ser reñido hasta el último cuarto.",
+        "de": "Obwohl die Denver Nuggets zu Hause favorisiert sind, machen die jüngste Form der Lakers und das zweite Spiel an aufeinanderfolgenden Tagen das Spiel ausgeglichen. Die erwartete Gesamtpunktzahl von etwa 234 Punkten und eine Differenz von 6 Punkten deuten auf einen temporeichen Wettkampf hin. Die Wahrscheinlichkeit eines Überraschungssiegs der Lakers von 35 % deutet darauf hin, dass das Spiel bis ins letzte Viertel spannend bleiben könnte.",
+        "fr": "Bien que les Denver Nuggets soient favoris à domicile, la forme récente des Lakers et le fait qu'ils jouent un deuxième soir consécutif rendent le match équilibré. Le total de points attendu d'environ 234 et une différence de 6 points suggèrent une rencontre rythmée. La probabilité de victoire surprise des Lakers de 35 % indique que le match pourrait être serré jusqu'au dernier quart-temps.",
+        "it": "Anche se i Denver Nuggets sono i favoriti in casa, la forma recente dei Lakers e il fatto che giochino la seconda sera consecutiva rendono la partita equilibrata. Un totale di punti atteso di circa 234 e uno scarto di 6 punti suggeriscono una partita ad alto ritmo. La probabilità del 35% di una vittoria a sorpresa dei Lakers indica che la partita potrebbe rimanere combattuta fino all'ultimo quarto.",
+        "pt": "Embora o Denver Nuggets seja o favorito em casa, a forma recente do Lakers e o fato de jogarem o segundo dia consecutivo equilibram a partida. Um total esperado de aproximadamente 234 pontos e uma diferença de 6 pontos indicam uma disputa em ritmo acelerado. A probabilidade de 35% de vitória do Lakers sugere que a partida pode ser acirrada até o último quarto."
+      },
+      "gercek_sonuc": "2",
+      "skor": "106-114",
+      "toplam": 220,
+      "fark": -8,
+      "periyotlar": [
+        [
+          34,
+          26
+        ],
+        [
+          26,
+          35
+        ],
+        [
+          26,
+          23
+        ],
+        [
+          20,
+          30
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "12826bc53ebfa857870fe9a8d3d58c88",
+      "lig": "basketball_ncaab",
+      "ev_sahibi": "Loyola Marymount Lions",
+      "deplasman": "CSU Bakersfield Roadrunners",
+      "baslama_utc": "2026-12-20T02:00:00Z",
+      "gece": "2026-12-19",
+      "olasiliklar": {
+        "1": 0.7268,
+        "2": 0.2732
+      },
+      "tahmin": "1",
+      "guven": 0.4536,
+      "sayi": {
+        "toplam": 148.0,
+        "toplam_kaynak": 8,
+        "fark": 7.0,
+        "fark_kaynak": 10,
+        "ev_sayi": 78,
+        "dep_sayi": 70
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "gercek_sonuc": "2",
+      "skor": "59-73",
+      "toplam": 132,
+      "fark": -14,
+      "periyotlar": [
+        [
+          27,
+          41
+        ],
+        [
+          32,
+          32
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "b942d607b9ca489a11174df88b40d56a",
+      "lig": "basketball_ncaab",
+      "ev_sahibi": "Clemson Tigers",
+      "deplasman": "Cincinnati Bearcats",
+      "baslama_utc": "2026-12-20T02:00:00Z",
+      "gece": "2026-12-19",
+      "olasiliklar": {
+        "1": 0.253,
+        "2": 0.747
+      },
+      "tahmin": "2",
+      "guven": 0.494,
+      "sayi": {
+        "toplam": 139.5,
+        "toplam_kaynak": 8,
+        "fark": -7.5,
+        "fark_kaynak": 10,
+        "ev_sayi": 66,
+        "dep_sayi": 74
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "gercek_sonuc": "2",
+      "skor": "50-63",
+      "toplam": 113,
+      "fark": -13,
+      "periyotlar": null,
+      "uzatma": false,
+      "tuttu": true,
+      "ucretsiz": false
+    },
     {
       "mac_id": "8d2b8a4f6fafa458986e1322c0e36b36",
       "lig": "basketball_ncaab",
@@ -25,13 +317,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "72-61",
+      "toplam": 133,
+      "fark": 11,
+      "periyotlar": [
+        [
+          34,
+          35
+        ],
+        [
+          38,
+          26
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -57,13 +358,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "69-80",
+      "toplam": 149,
+      "fark": -11,
+      "periyotlar": [
+        [
+          27,
+          39
+        ],
+        [
+          42,
+          41
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -96,13 +406,30 @@
         "it": "Dallas Mavericks, con una probabilità di vittoria del 65%, è il chiaro favorito della partita. Si prevede un totale di circa 228 punti e uno scarto di 6 punti, indicando una partita ad alto ritmo. Tuttavia, l'assenza di Kyrie Irving rappresenta una significativa mancanza per i Mavericks. Il fatto che i Chicago Bulls giochino la seconda partita consecutiva in due giorni mantiene a un livello medio la probabilità di una sorpresa.",
         "pt": "Dallas Mavericks é o claro favorito, com uma probabilidade de vitória de 65%. A expectativa de aproximadamente 228 pontos totais e uma diferença de 6 pontos sugere um jogo de ritmo acelerado. No entanto, a ausência de Kyrie Irving é uma desfalque significativo para os Mavericks. O fato de o Chicago Bulls jogar em dias consecutivos mantém a probabilidade de uma surpresa em um nível moderado."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "128-107",
+      "toplam": 235,
+      "fark": 21,
+      "periyotlar": [
+        [
+          33,
+          19
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          38,
+          31
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -128,13 +455,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "93-96",
+      "toplam": 189,
+      "fark": -3,
+      "periyotlar": [
+        [
+          54,
+          41
+        ],
+        [
+          39,
+          55
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -160,13 +496,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "86-77",
+      "toplam": 163,
+      "fark": 9,
+      "periyotlar": [
+        [
+          46,
+          37
+        ],
+        [
+          40,
+          40
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -192,13 +537,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "59-63",
+      "toplam": 122,
+      "fark": -4,
+      "periyotlar": [
+        [
+          26,
+          27
+        ],
+        [
+          33,
+          36
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -224,13 +578,13 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
+      "gercek_sonuc": "2",
+      "skor": "48-78",
+      "toplam": 126,
+      "fark": -30,
       "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -263,13 +617,30 @@
         "it": "Gli Atlanta Hawks sembrano favoriti con una probabilità di vittoria del 62%. I 216 punti totali previsti e un margine di 4 punti suggeriscono una partita equilibrata. Nonostante gli infortuni dei giocatori chiave degli Orlando Magic e lo svantaggio casalingo degli Hawks, il fatto che i Magic giochino la seconda partita consecutiva potrebbe metterli in difficoltà. L'incertezza su chi vincerà la partita persiste, con una probabilità di sorpresa del 38%.",
         "pt": "Atlanta Hawks parece ser o favorito, com uma probabilidade de vitória de 62%. A expectativa de 216 pontos totais e uma diferença de 4 pontos sugere que a partida pode ser equilibrada. Apesar das lesões de jogadores importantes do Orlando Magic e da desvantagem de jogar em casa para os Hawks, o fato de o Magic estar jogando o segundo dia consecutivo pode representá-los um desafio. A incerteza sobre quem vencerá a partida continua, com uma probabilidade de surpresa de 38%."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "99-91",
+      "toplam": 190,
+      "fark": 8,
+      "periyotlar": [
+        [
+          18,
+          22
+        ],
+        [
+          39,
+          28
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          22,
+          20
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -295,13 +666,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "84-66",
+      "toplam": 150,
+      "fark": 18,
+      "periyotlar": [
+        [
+          41,
+          32
+        ],
+        [
+          43,
+          34
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -327,13 +707,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "68-79",
+      "toplam": 147,
+      "fark": -11,
+      "periyotlar": [
+        [
+          34,
+          38
+        ],
+        [
+          34,
+          41
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
       "ucretsiz": false
     },
     {
@@ -359,13 +748,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "81-72",
+      "toplam": 153,
+      "fark": 9,
+      "periyotlar": [
+        [
+          44,
+          37
+        ],
+        [
+          37,
+          35
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -391,13 +789,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "75-53",
+      "toplam": 128,
+      "fark": 22,
+      "periyotlar": [
+        [
+          40,
+          19
+        ],
+        [
+          35,
+          34
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -430,13 +837,34 @@
         "it": "Portland Trail Blazers è favorita con una probabilità del 62%. Un divario di circa 4 punti e un totale di punti attesi di 213 suggeriscono uno scenario di partita veloce ma equilibrato. Nonostante assenze importanti come Lillard e Holiday, il fatto che gli Hornets giochino la seconda partita consecutiva in due giorni mantiene alta la probabilità di una sorpresa.",
         "pt": "O Portland Trail Blazers se destaca como favorito com 62% de probabilidade. Uma diferença de aproximadamente 4 pontos e um total de pontos esperado de 213 sugerem um cenário de jogo rápido, mas equilibrado. Apesar das ausências importantes como Lillard e Holiday, o fato de os Hornets jogarem o segundo dia consecutivo mantém alta a probabilidade de uma surpresa."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "108-119",
+      "toplam": 227,
+      "fark": -11,
+      "periyotlar": [
+        [
+          20,
+          26
+        ],
+        [
+          36,
+          23
+        ],
+        [
+          27,
+          32
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          2,
+          13
+        ]
+      ],
+      "uzatma": true,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -462,13 +890,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "85-81",
+      "toplam": 166,
+      "fark": 4,
+      "periyotlar": [
+        [
+          43,
+          35
+        ],
+        [
+          42,
+          46
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
       "ucretsiz": false
     },
     {
@@ -494,13 +931,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "79-96",
+      "toplam": 175,
+      "fark": -17,
+      "periyotlar": [
+        [
+          31,
+          54
+        ],
+        [
+          48,
+          42
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
       "ucretsiz": false
     },
     {
@@ -526,13 +972,26 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "79-75",
+      "toplam": 154,
+      "fark": 4,
+      "periyotlar": [
+        [
+          31,
+          24
+        ],
+        [
+          35,
+          42
+        ],
+        [
+          13,
+          9
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -558,13 +1017,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "79-100",
+      "toplam": 179,
+      "fark": -21,
+      "periyotlar": [
+        [
+          26,
+          49
+        ],
+        [
+          53,
+          51
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
       "ucretsiz": false
     },
     {
@@ -1123,13 +1591,13 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
+      "gercek_sonuc": "2",
+      "skor": "63-93",
+      "toplam": 156,
+      "fark": -30,
       "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -1524,13 +1992,13 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
+      "gercek_sonuc": "1",
+      "skor": "66-56",
+      "toplam": 122,
+      "fark": 10,
       "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -1556,13 +2024,13 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
+      "gercek_sonuc": "1",
+      "skor": "73-68",
+      "toplam": 141,
+      "fark": 5,
       "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -1670,13 +2138,13 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
+      "gercek_sonuc": "2",
+      "skor": "68-76",
+      "toplam": 144,
+      "fark": -8,
       "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -2940,13 +3408,13 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
+      "gercek_sonuc": "1",
+      "skor": "90-82",
+      "toplam": 172,
+      "fark": 8,
       "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -3013,13 +3481,13 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
+      "gercek_sonuc": "2",
+      "skor": "60-80",
+      "toplam": 140,
+      "fark": -20,
       "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "uzatma": false,
+      "tuttu": false,
       "ucretsiz": false
     },
     {
@@ -18481,398 +18949,6 @@
       ],
       "uzatma": false,
       "tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "f0bc60d1516d217dba58c1f4fa653a59",
-      "lig": "basketball_nba",
-      "ev_sahibi": "Minnesota Timberwolves",
-      "deplasman": "Memphis Grizzlies",
-      "baslama_utc": "2026-11-28T01:40:00Z",
-      "gece": "2026-11-27",
-      "olasiliklar": {
-        "1": 0.6014,
-        "2": 0.3986
-      },
-      "tahmin": "1",
-      "guven": 0.2028,
-      "sayi": {
-        "toplam": 222.5,
-        "toplam_kaynak": 16,
-        "fark": 3.5,
-        "fark_kaynak": 16,
-        "ev_sayi": 113,
-        "dep_sayi": 110
-      },
-      "ai_metin": "Minnesota Timberwolves, ev sahibi olarak %60 kazanma olasılığıyla belirgin biçimde önde görünüyor; beklenen sayı farkı yaklaşık 4 sayı olduğundan bu, rahat bir galibiyetten çok son ana kadar sürebilecek dengeli bir maça işaret ediyor. Beklenen toplam sayı 222, arşivimizdeki 40 maçın ortalamasına (225) yakın; bu da tempolu ama aşırı sayı yağmuruna dönmeyecek bir senaryoyu düşündürüyor. Timberwolves'un son üç maçta 3 galibiyet alması ve Grizzlies'ın son üç maçta 2 galibiyetle ayrı bir form göstermesi tabloyu destekliyor. Memphis'in %40 olasılığı, sürpriz ihtimalinin tamamen göz ardı edilemeyeceğini ama bu maçta ana senaryonun ev sahibi galibiyeti olduğunu gösteriyor.",
-      "ai_metinler": {
-        "en": "Minnesota Timberwolves appear clearly ahead as the home team, with a 60% probability of winning. Since the expected margin is about 4 points, this points to a balanced game that could stay close until the final minutes rather than a comfortable win. The expected total points is 222, close to the average of 225 in our archive of 40 games, which suggests a fast-paced contest that won't turn into a high-scoring shootout. Timberwolves' 3 wins in their last three games and Grizzlies' 2 wins in their last three games, showing a separate form, support this picture. Memphis's 40% probability shows that an upset cannot be ruled out entirely, but the main scenario for this game is a home win for Minnesota.",
-        "es": "Los Timberwolves, como locales, aparecen claramente favoritos con una probabilidad de victoria del 60%; dado que la diferencia de puntos esperada es de aproximadamente 4 puntos, esto apunta a un partido equilibrado que podría decidirse hasta el último momento, más que a una victoria cómoda. El total de puntos esperado es de 222, cercano al promedio de 225 de nuestros 40 partidos de referencia, lo que sugiere un escenario con ritmo alto pero sin convertirse en una lluvia de anotaciones. Que los Timberwolves hayan ganado 3 de sus últimos 3 partidos y que los Grizzlies hayan obtenido 2 victorias en sus últimos 3 muestra una forma diferente para cada equipo, lo que respalda este panorama. La probabilidad del 40% de Memphis indica que la posibilidad de una sorpresa no puede descartarse por completo, pero en este partido el escenario principal es la victoria del equipo local.",
-        "de": "Minnesota Timberwolves erscheinen als Gastgeber mit einer Siegwahrscheinlichkeit von 60% deutlich im Vorteil; da der erwartete Punkteunterschied etwa 4 Punkte beträgt, deutet dies eher auf ein ausgeglichenes Spiel hin, das bis zur letzten Minute offen bleiben kann, als auf einen klaren Sieg. Die erwartete Gesamtpunktzahl liegt bei 222 und damit nahe am Durchschnitt von 225 aus den 40 Spielen in unserem Archiv, was auf ein temporeiches Spiel hindeutet, das jedoch nicht in einen übermäßigen Punkteregen ausartet. Dass die Timberwolves in ihren letzten drei Spielen 3 Siege erzielt haben und die Grizzlies in ihren letzten drei Spielen mit 2 Siegen eine eigene Form zeigen, stützt dieses Bild. Die Siegwahrscheinlichkeit von 40% für Memphis zeigt, dass eine Überraschung nicht völlig ausgeschlossen werden kann, das Hauptszenario in diesem Spiel ist jedoch ein Heimsieg.",
-        "fr": "Minnesota Timberwolves apparaît nettement favori en tant qu'équipe à domicile, avec une probabilité de victoire de 60 %. Comme l'écart de points attendu est d'environ 4 points, ce match s'annonce équilibré et pourrait se jouer jusqu'à la dernière minute, plutôt que de tourner à une victoire facile. Le total de points attendu est de 222, proche de la moyenne de 225 points observée sur les 40 matchs de nos archives ; cela laisse présager un rythme soutenu, sans pour autant tourner à la pluie de points. La forme récente soutient ce scénario : les Timberwolves ont remporté 3 de leurs 3 derniers matchs, tandis que les Grizzlies ont obtenu 2 victoires lors de leurs 3 dernières rencontres. La probabilité de 40 % pour Memphis montre qu'une surprise ne peut pas être totalement exclue, mais le scénario principal reste une victoire de l'équipe à domicile.",
-        "it": "Minnesota Timberwolves, ev sahibi olarak %60 kazanma probabilità ile belirgin biçimde önde görünüyor; beklenen sayı farkı yaklaşık 4 sayı olduğundan bu, rahat bir galibiyetten çok son ana kadar sürebilecek dengeli bir maça işaret ediyor. Beklenen total points 222, arşivimizdeki 40 maçın ortalamasına (225) yakın; bu da tempolu ama aşırı sayı yağmuruna dönmeyecek bir senaryoyu düşündürüyor. Timberwolves'un son üç maçta 3 galibiyet alması ve Grizzlies'ın son üç maçta 2 galibiyetle ayrı bir form göstermesi tabloyu destekliyor. Memphis'in %40 probabilità, sürpriz ihtimalinin tamamen göz ardı edilemeyeceğini ama bu maçta ana senaryonun ev sahibi galibiyeti olduğunu gösteriyor.",
-        "pt": "O Minnesota Timberwolves aparece claramente à frente como time da casa, com probabilidade de vitória de 60%; como a diferença de pontos esperada é de cerca de 4 pontos, isso aponta para um jogo equilibrado que pode se decidir até o último momento, e não para uma vitória tranquila. O total de pontos esperado é 222, próximo da média de 225 dos 40 jogos em nosso arquivo, o que sugere um cenário de ritmo intenso, mas sem se transformar em uma chuva de pontos. A sequência recente dos Timberwolves, com 3 vitórias nos últimos três jogos, e a forma distinta do Grizzlies, com 2 vitórias nos últimos três, sustentam esse quadro. A probabilidade de 40% do Memphis mostra que a possibilidade de surpresa não pode ser totalmente descartada, mas que, nesta partida, o cenário principal é a vitória do time da casa."
-      },
-      "gercek_sonuc": "2",
-      "skor": "109-114",
-      "toplam": 223,
-      "fark": -5,
-      "periyotlar": [
-        [
-          25,
-          32
-        ],
-        [
-          25,
-          29
-        ],
-        [
-          31,
-          21
-        ],
-        [
-          28,
-          32
-        ]
-      ],
-      "uzatma": false,
-      "tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "c5dc35b4116988de2c1425df17456478",
-      "lig": "basketball_nba",
-      "ev_sahibi": "Boston Celtics",
-      "deplasman": "Atlanta Hawks",
-      "baslama_utc": "2026-11-28T01:10:00Z",
-      "gece": "2026-11-27",
-      "olasiliklar": {
-        "1": 0.7467,
-        "2": 0.2533
-      },
-      "tahmin": "1",
-      "guven": 0.4934,
-      "sayi": {
-        "toplam": 224.5,
-        "toplam_kaynak": 16,
-        "fark": 8.5,
-        "fark_kaynak": 16,
-        "ev_sayi": 116,
-        "dep_sayi": 108
-      },
-      "ai_metin": "Boston Celtics, ev sahibi olarak %75 kazanma olasılığıyla maçın net favorisi görünüyor; beklenen 8 sayılık fark bu üstünlüğü destekliyor. Beklenen toplam 224 sayı ise lig ortalamasına yakın, dengeli ve orta tempolu bir maç senaryosuna işaret ediyor. Celtics'in son 3 maçta 1 galibiyet alması ve Atlanta'nın 5 gün dinlenmiş olması bu tabloyu bir miktar dengeliyor. Atlanta'nın kadrosunda dört oyuncunun sakat olması, Hawks'ın olasılığını %25'te tutan bir etken. Sürpriz ihtimali %25 olsa da bu, yüksek bir olasılık sayılmaz.",
-      "ai_metinler": {
-        "en": "Boston Celtics, home-court advantage with a 75% probability of winning, appears to be the clear favorite; the expected 8-point margin supports this edge. The expected total of 224 points points to a balanced, medium-tempo game close to the league average. Celtics winning just 1 of their last 3 games and Atlanta being rested for 5 days offset this picture somewhat. Four injured players on Atlanta's roster are a factor keeping the Hawks' probability at 25%. Although the upset chance is 25%, this is not considered a high probability.",
-        "es": "Los Boston Celtics aparecen como claros favoritos para ganar como anfitriones, con una probabilidad del 75%, y la diferencia esperada de 8 puntos respalda esta ventaja. El total de puntos esperado de 224 apunta a un escenario de partido equilibrado y de ritmo medio, cercano al promedio de la liga. Que los Celtics hayan ganado solo 1 de sus últimos 3 partidos y que los Hawks hayan descansado 5 días suaviza un poco este panorama. La ausencia de cuatro jugadores en la plantilla de Atlanta es un factor que mantiene la probabilidad de los Hawks en 25%. Aunque la probabilidad de una sorpresa es del 25%, no se considera una cifra alta.",
-        "de": "Boston Celtics ist als Gastgeber mit einer Wahrscheinlichkeit von 75% der klare Favorit für dieses Spiel; der erwartete Vorsprung von 8 Punkten unterstützt diese Überlegenheit. Die erwarteten total points von 224 deuten dagegen auf ein ausgeglichenes Spiel mit mittlerem Tempo hin, das nahe am Ligadurchschnitt liegt. Dass die Celtics in ihren letzten 3 Spielen nur 1 Sieg verbuchen konnten und Atlanta 5 Tage Pause hatte, relativiert dieses Bild etwas. Dass vier Spieler im Kader der Hawks verletzt fehlen, ist ein Faktor, der die Wahrscheinlichkeit für Atlanta auf 25% begrenzt. Die Überraschungswahrscheinlichkeit von 25% ist dennoch nicht gering, auch wenn sie keinen hohen Wert darstellt.",
-        "fr": "Boston Celtics, ev sahibi olarak %75 kazanma olasılığıyla maçın net favorisi görünüyor; beklenen 8 sayılık fark bu üstünlüğü destekliyor. Beklenen toplam 224 sayı ise lig ortalamasına yakın, dengeli ve orta tempolu bir maç senaryosuna işaret ediyor. Celtics'in son 3 maçta 1 galibiyet alması ve Atlanta'nın 5 gün dinlenmiş olması bu tabloyu bir miktar dengeliyor. Atlanta'nın kadrosunda dört oyuncunun sakat olması, Hawks'ın olasılığını %25'te tutan bir etken. Sürpriz ihtimali %25 olsa da bu, yüksek bir olasılık sayılmaz.",
-        "it": "Boston Celtics, ev sahibi olarak %75 kazanma olasılığıyla maçın net favorisi görünüyor; beklenen 8 sayılık fark bu üstünlüğü destekliyor. Beklenen toplam 224 sayı ise lig ortalamasına yakın, dengeli ve orta tempolu bir maç senaryosuna işaret ediyor. Celtics'in son 3 maçta 1 galibiyet alması ve Atlanta'nın 5 gün dinlenmiş olması bu tabloyu bir miktar dengeliyor. Atlanta'nın kadrosunda dört oyuncunun sakat olması, Hawks'ın olasılığını %25'te tutan bir etken. Sürpriz ihtimali %25 olsa da bu, yüksek bir olasılık sayılmaz.",
-        "pt": "Boston Celtics, ev sahibi olarak %75 kazanma olasılığıyla maçın net favorisi görünüyor; beklenen 8 sayılık fark bu üstünlüğü destekliyor. Beklenen toplam 224 sayı ise lig ortalamasına yakın, dengeli ve orta tempolu bir maç senaryosuna işaret ediyor. Celtics'in son 3 maçta 1 galibiyet alması ve Atlanta'nın 5 gün dinlenmiş olması bu tabloyu bir miktar dengeliyor. Atlanta'nın kadrosunda dört oyuncunun sakat olması, Hawks'ın olasılığını %25'te tutan bir etken. Sürpriz ihtimali %25 olsa da bu, yüksek bir olasılık sayılmaz."
-      },
-      "gercek_sonuc": "2",
-      "skor": "86-87",
-      "toplam": 173,
-      "fark": -1,
-      "periyotlar": [
-        [
-          29,
-          14
-        ],
-        [
-          22,
-          25
-        ],
-        [
-          18,
-          31
-        ],
-        [
-          17,
-          17
-        ]
-      ],
-      "uzatma": false,
-      "tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "709de4f76f95aebf383d180ac3c6f679",
-      "lig": "basketball_nba",
-      "ev_sahibi": "Toronto Raptors",
-      "deplasman": "Brooklyn Nets",
-      "baslama_utc": "2026-11-28T00:40:00Z",
-      "gece": "2026-11-27",
-      "olasiliklar": {
-        "1": 0.7531,
-        "2": 0.2469
-      },
-      "tahmin": "1",
-      "guven": 0.5062,
-      "sayi": {
-        "toplam": 219.0,
-        "toplam_kaynak": 16,
-        "fark": 9.5,
-        "fark_kaynak": 14,
-        "ev_sayi": 114,
-        "dep_sayi": 105
-      },
-      "ai_metin": "Toronto Raptors, evinde %75 kazanma olasılığıyla net favori; beklenen fark yaklaşık 10 sayı, toplam sayı ise 219 civarında. Bu tablo, Raptors'ın rahat bir galibiyet alacağı ama toplam sayının lig ortalamasının belirgin altında kalabileceği bir maça işaret ediyor. Raptors'ın 4 gün dinlenmiş olması ve Kawhi Leonard, Nate Bittle ile RJ Barrett'in oynamayacak görünmesi bu senaryoyu destekliyor. Nets'in son üç maçta maç başına 117 sayı yemesi de savunma tarafındaki zayıflığına dikkat çekiyor. Sürpriz ihtimali %25 olarak düşük değil, ancak beklenenden farklı bir sonuç için yine de yer var.",
-      "ai_metinler": {
-        "en": "Toronto Raptors, at home, are the clear favorite with a 75% probability of winning; the expected margin is about 10 points, and the total points are around 219. This picture points to a comfortable Raptors win, but a game where the total points could fall well below the league average. The Raptors being rested for 4 days and Kawhi Leonard, Nate Bittle and RJ Barrett appearing unlikely to play supports this scenario. The Nets conceding 117 points per game over their last three matches also highlights their weakness on defense. A 25% probability of an upset is not low, so there is still room for a result different from what is expected.",
-        "es": "Toronto Raptors, en casa, es el claro favorito con una probabilidad del 75%; la diferencia esperada ronda los 10 puntos y el total de puntos se sitúa en torno a 219. Este panorama apunta a un partido en el que los Raptors deberían imponerse con comodidad, aunque el total de puntos podría quedarse claramente por debajo del promedio de la liga. Que los Raptors lleven 4 días de descanso y que Kawhi Leonard, Nate Bittle y RJ Barrett no parezcan disponibles respalda este escenario. Además, que los Nets hayan recibido una media de 117 puntos en sus últimos tres partidos evidencia su debilidad defensiva. La probabilidad de una sorpresa, del 25%, no es baja, por lo que sigue existiendo margen para un resultado distinto al esperado.",
-        "de": "Die Toronto Raptors sind mit einer Siegwahrscheinlichkeit von 75% auf eigenem Platz klarer Favorit; der erwartete Abstand liegt bei etwa 10 Punkten, die Gesamtpunktzahl bei rund 219. Dieses Bild deutet auf ein Spiel hin, in dem die Raptors einen komfortablen Sieg einfahren, die Gesamtpunktzahl aber deutlich unter dem Ligadurchschnitt bleiben könnte. Dass die Raptors 4 Tage Pause hatten und Kawhi Leonard, Nate Bittle sowie RJ Barrett voraussichtlich nicht spielen werden, untermauert dieses Szenario. Dass die Nets in den letzten drei Spielen im Schnitt 117 Punkte kassiert haben, verweist außerdem auf ihre Schwäche in der Verteidigung. Die Überraschungswahrscheinlichkeit von 25% ist nicht gering, doch ein vom Erwarteten abweichendes Ergebnis bleibt durchaus möglich.",
-        "fr": "Toronto Raptors, à domicile, sont largement favoris avec une probabilité de victoire de 75 %; l'écart attendu est d'environ 10 points et le total points avoisine 219. Ce scénario laisse entrevoir une victoire confortable pour les Raptors, mais dans un match dont le total points devrait rester nettement en dessous de la moyenne de la ligue. Le fait que les Raptors aient récupéré 4 jours et que Kawhi Leonard, Nate Bittle et RJ Barrett semblent absents conforte cette lecture. Par ailleurs, les Nets ont encaissé en moyenne 117 points par match lors de leurs trois dernières rencontres, ce qui souligne leur fragilité défensive. La probabilité d'une surprise, fixée à 25 %, n'est pas négligeable : un résultat différent de celui attendu reste donc tout à fait envisageable.",
-        "it": "Toronto Raptors, in casa, sono nettamente favoriti con una probabilità del 75% di vittoria; il margine atteso è di circa 10 punti e il totale di punti previsto è intorno a 219. Questo quadro indica una partita in cui i Raptors dovrebbero ottenere una vittoria comoda, ma in cui il total points potrebbe restare sensibilmente al di sotto della media del campionato. A sostegno di questo scenario ci sono il fatto che i Raptors abbiano riposato per 4 giorni e che Kawhi Leonard, Nate Bittle e RJ Barrett non sembrino destinati a scendere in campo. Anche il fatto che i Nets abbiano subito 117 punti a partita nelle ultime tre gare evidenzia la loro fragilità difensiva. La probabilità di una sorpresa, pari al 25%, non è trascurabile, quindi resta spazio per un esito diverso da quello atteso.",
-        "pt": "Toronto Raptors, em casa, é claramente o favorito com uma probabilidade de vitória de 75%; a diferença esperada é de cerca de 10 pontos, e o total de pontos deve ficar por volta de 219. Esse cenário aponta para um jogo em que o Raptors deve vencer com tranquilidade, mas em que o total de pontos pode ficar bem abaixo da média da liga. O fato de o Raptors ter descansado 4 dias e de Kawhi Leonard, Nate Bittle e RJ Barrett aparentemente não jogarem reforça essa leitura. Além disso, o Nets sofrendo 117 pontos por jogo nas últimas três partidas chama atenção para a fragilidade defensiva da equipe. A probabilidade de uma surpresa, de 25%, não é baixa, mas ainda há espaço para um resultado diferente do esperado."
-      },
-      "gercek_sonuc": "1",
-      "skor": "124-100",
-      "toplam": 224,
-      "fark": 24,
-      "periyotlar": [
-        [
-          31,
-          27
-        ],
-        [
-          32,
-          28
-        ],
-        [
-          39,
-          24
-        ],
-        [
-          22,
-          21
-        ]
-      ],
-      "uzatma": false,
-      "tuttu": true,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "326e8215b0369df0d4d65e5c0afe9ff5",
-      "lig": "basketball_nba",
-      "ev_sahibi": "Detroit Pistons",
-      "deplasman": "Milwaukee Bucks",
-      "baslama_utc": "2026-11-28T00:40:00Z",
-      "gece": "2026-11-27",
-      "olasiliklar": {
-        "1": 0.7824,
-        "2": 0.2176
-      },
-      "tahmin": "1",
-      "guven": 0.5648,
-      "sayi": {
-        "toplam": 219.5,
-        "toplam_kaynak": 16,
-        "fark": 10.5,
-        "fark_kaynak": 14,
-        "ev_sayi": 115,
-        "dep_sayi": 104
-      },
-      "ai_metin": "Detroit Pistons, ev sahibi avantajıyla belirgin biçimde önde: kazanma olasılığı %78, beklenen fark yaklaşık 10 sayı. Beklenen toplam sayı 220, arşivdeki ortalama 225'e yakın olduğundan dengeli, orta tempolu bir maç bekleniyor. Pistons'ın 3 gün dinlenmiş olması ve Cade Cunningham, Jalen Duren ile Duncan Robinson'ın sakatlık listesinde görünmemesi bu tabloyu destekliyor. Bucks'ın tek eksik oyuncusu Kasparas Jakucionis. Sürpriz ihtimali %22; bu düşük olmayan bir olasılık ama tahmin edilen senaryonun dışında kalıyor.",
-      "ai_metinler": {
-        "en": "The Detroit Pistons hold a clear advantage as the home team, with a probability of 78% to win and an expected margin of roughly 10 points. The expected total points is 220, close to the archive average of 225, so a balanced, medium-paced game is anticipated. The Pistons' 3 days of rest and the absence of Cade Cunningham, Jalen Duren and Duncan Robinson from the injury report support this picture. For the Bucks, Kasparas Jakucionis is the only player missing. The probability of an upset is 22%; this is not a low probability, but it falls outside the predicted scenario.",
-        "es": "Detroit Pistons, ventaja de local, aparecen claramente por delante: probabilidad de victoria del 78% y una diferencia esperada de unos 10 puntos. El total de puntos esperado es de 220, cercano al promedio de 225 registrado en el archivo, por lo que se prevé un partido equilibrado y de ritmo medio. Que los Pistons hayan descansado durante 3 días y que Cade Cunningham, Jalen Duren y Duncan Robinson no figuren en la lista de lesionados respalda este escenario. El único ausente en los Bucks es Kasparas Jakucionis. La probabilidad de sorpresa es del 22%; no es una cifra baja, pero queda fuera del escenario previsto.",
-        "de": "Die Detroit Pistons liegen dank ihres Heimvorteils deutlich vorn: Die Wahrscheinlichkeit für einen Sieg beträgt 78 %, der erwartete Vorsprung liegt bei etwa 10 Punkten. Die erwartete Gesamtpunktzahl liegt bei 220. Da sie nahe am Archivdurchschnitt von 225 liegt, wird ein ausgeglichenes Spiel mit mittlerem Tempo erwartet. Dass die Pistons 3 Tage Pause hatten und Cade Cunningham, Jalen Duren sowie Duncan Robinson nicht auf der Verletztenliste stehen, unterstützt dieses Bild. Bei den Bucks fehlt lediglich Kasparas Jakucionis. Die Wahrscheinlichkeit für eine Überraschung liegt bei 22 %. Das ist kein geringer Wert, doch dieses Szenario liegt außerhalb des erwarteten Verlaufs.",
-        "fr": "Les Detroit Pistons sont nettement en tête grâce à l'avantage du terrain : probabilité de victoire de 78 %, écart attendu d'environ 10 points. Le total de points attendu est de 220, proche de la moyenne d'archive de 225, ce qui laisse présager un match équilibré à rythme modéré. Le fait que les Pistons aient 3 jours de repos et que Cade Cunningham, Jalen Duren et Duncan Robinson n'apparaissent pas sur la liste des blessés soutient ce scénario. Chez les Bucks, le seul joueur absent est Kasparas Jakucionis. La probabilité de surprise est de 22 %; ce n'est pas une probabilité faible, mais elle sort du scénario prévu.",
-        "it": "I Detroit Pistons sono nettamente in vantaggio grazie al fattore campo: probabilità di vittoria del 78%, con uno scarto atteso di circa 10 punti. I total points previsti sono 220, un valore vicino alla media d'archivio di 225, per cui si attende una partita equilibrata e a ritmo medio. A supportare questo quadro c'è il fatto che i Pistons hanno riposato per 3 giorni e che Cade Cunningham, Jalen Duren e Duncan Robinson non compaiono nella lista degli infortunati. Per i Bucks l'unico assente è Kasparas Jakucionis. La probabilità di una sorpresa è del 22%: non è un valore trascurabile, ma resta al di fuori dello scenario previsto.",
-        "pt": "Detroit Pistons, mandante vantagem, está claramente à frente: probabilidade de vitória de 78%, com diferença esperada de cerca de 10 pontos. O total de pontos esperado é 220, próximo da média do arquivo de 225, por isso se espera um jogo equilibrado, de ritmo moderado. O fato de o Pistons ter descansado 3 dias e de Cade Cunningham, Jalen Duren e Duncan Robinson não aparecerem na lista de lesionados reforça esse cenário. O único desfalque do Bucks é Kasparas Jakucionis. A probabilidade de surpresa é de 22%; não é um valor baixo, mas fica fora do cenário previsto."
-      },
-      "gercek_sonuc": "1",
-      "skor": "113-98",
-      "toplam": 211,
-      "fark": 15,
-      "periyotlar": [
-        [
-          24,
-          29
-        ],
-        [
-          24,
-          21
-        ],
-        [
-          42,
-          26
-        ],
-        [
-          23,
-          22
-        ]
-      ],
-      "uzatma": false,
-      "tuttu": true,
-      "ucretsiz": true
-    },
-    {
-      "mac_id": "5b64071f3e3bf67b0fdea8d1ac81d0ec",
-      "lig": "basketball_nba",
-      "ev_sahibi": "Indiana Pacers",
-      "deplasman": "Philadelphia 76ers",
-      "baslama_utc": "2026-11-28T00:40:00Z",
-      "gece": "2026-11-27",
-      "olasiliklar": {
-        "1": 0.406,
-        "2": 0.594
-      },
-      "tahmin": "2",
-      "guven": 0.188,
-      "sayi": {
-        "toplam": 230.0,
-        "toplam_kaynak": 16,
-        "fark": -3.5,
-        "fark_kaynak": 14,
-        "ev_sayi": 113,
-        "dep_sayi": 117
-      },
-      "ai_metin": "76ers, deplasmanda olmasına rağmen belirgin biçimde önde: kazanma olasılığı %59. Beklenen toplam sayı 230 civarı ve lig ortalamasına yakın, yani tempolu ama sayının rahat aktığı bir maç bekleniyor. Philadelphia'nın yaklaşık 4 sayılık farkı son çeyreğe kadar taşıması mümkün, Pacers'ın 4 gün dinlenmiş olması ise bu dengeyi bir ölçüde esnetebilir. Sürpriz ihtimali yaklaşık %41; bu, düşük sayılmayacak kadar gerçekçi bir ihtimal.",
-      "ai_metinler": {
-        "en": "Despite playing away, the 76ers are clearly ahead: their probability of winning is 59%. The expected total points is around 230, close to the league average, so the game is expected to be fast-paced but with scoring flowing comfortably. Philadelphia could carry a lead of about 4 points into the final quarter, though Indiana's 4 days of rest could loosen that balance somewhat. The probability of an upset is about 41%, a realistic chance that should not be considered small.",
-        "es": "Aunque juega de visitante, los 76ers están claramente por delante: su probabilidad de ganar es del 59%. Se espera un total de puntos cercano a 230, en línea con la media de la liga, así que se prevé un partido con ritmo alto pero con anotación fluida. Es posible que Philadelphia mantenga una ventaja de unos 4 puntos hasta el último cuarto, aunque el hecho de que los Pacers hayan descansado 4 días podría suavizar un poco este equilibrio. La probabilidad de una sorpresa es de alrededor del 41%, un escenario lo bastante realista como para no considerarlo improbable.",
-        "de": "Die 76ers liegen trotz Auswärtsspiel deutlich vorn: Die Siegwahrscheinlichkeit beträgt 59%. Die erwartete Gesamtpunktzahl liegt bei etwa 230 und damit nahe am Ligadurchschnitt, es ist also ein temporeiches Spiel mit einem flüssigen Punkteverlauf zu erwarten. Es ist möglich, dass Philadelphia seinen Vorsprung von etwa 4 Punkten bis ins letzte Viertel hält, während die vier Tage Erholung der Pacers dieses Gleichgewicht etwas verschieben könnten. Die Überraschungswahrscheinlichkeit liegt bei etwa 41%; das ist ein realistisches Szenario, das nicht gering ausfällt.",
-        "fr": "Les 76ers, malgré le fait de jouer à l'extérieur, prennent nettement l'avantage : probabilité de victoire de 59 %. Le total de points attendu est d'environ 230, proche de la moyenne de la ligue, ce qui laisse présager un match rythmé où les points devraient tomber régulièrement. Philadelphie pourrait conserver son avance d'environ 4 points jusqu'au dernier quart-temps, mais les Pacers, reposés depuis 4 jours, pourraient en partie remettre cet équilibre en question. La probabilité d'une surprise est d'environ 41 %, ce qui reste un scénario tout à fait réaliste et non négligeable.",
-        "it": "I 76ers, nonostante giochino in trasferta, sono nettamente avanti: probabilità di vittoria del 59%. Il totale punti atteso è intorno a 230, vicino alla media della lega, quindi ci si aspetta una partita dal ritmo elevato in cui i punti scorrono con facilità. È plausibile che Philadelphia mantenga un vantaggio di circa 4 punti fino all'ultimo quarto, mentre il fatto che i Pacers abbiano riposato per 4 giorni potrebbe in parte ridimensionare questo equilibrio. La probabilità di una sorpresa è di circa il 41%, un'ipotesi realistica che non va considerata trascurabile.",
-        "pt": "Os 76ers, mesmo jogando fora de casa, aparecem claramente à frente: probabilidade de vitória de 59%. O total de pontos esperado gira em torno de 230, próximo da média da liga, o que indica um jogo acelerado, mas com pontuação fluindo com facilidade. É possível que o Philadelphia mantenha uma vantagem de cerca de 4 pontos até o último quarto, e o fato de o Indiana Pacers estarem descansados há 4 dias pode diminuir um pouco essa diferença. A probabilidade de surpresa é de aproximadamente 41%, um cenário realista o suficiente para não ser considerado baixo."
-      },
-      "gercek_sonuc": "2",
-      "skor": "87-111",
-      "toplam": 198,
-      "fark": -24,
-      "periyotlar": [
-        [
-          22,
-          30
-        ],
-        [
-          22,
-          25
-        ],
-        [
-          14,
-          30
-        ],
-        [
-          29,
-          26
-        ]
-      ],
-      "uzatma": false,
-      "tuttu": true,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "3c522e32c3035d7dc3e1734903b84654",
-      "lig": "basketball_nba",
-      "ev_sahibi": "New York Knicks",
-      "deplasman": "Miami Heat",
-      "baslama_utc": "2026-11-28T00:10:00Z",
-      "gece": "2026-11-27",
-      "olasiliklar": {
-        "1": 0.5882,
-        "2": 0.4118
-      },
-      "tahmin": "1",
-      "guven": 0.1764,
-      "sayi": {
-        "toplam": 222.5,
-        "toplam_kaynak": 16,
-        "fark": 3.0,
-        "fark_kaynak": 14,
-        "ev_sayi": 113,
-        "dep_sayi": 110
-      },
-      "ai_metin": "New York Knicks, ev sahibi avantajıyla Miami Heat karşısında %59'a varan olasılıkla hafif favori görünüyor; yine de bu, net bir üstünlükten çok dengeli bir karşılaşmaya işaret ediyor. Beklenen toplam sayının 222 ve beklenen farkın yaklaşık 3 sayı olması, maçın son dakikalara kadar açık kalabileceği, tempolu ama yoğun bir senaryoya işaret ediyor. Knicks'in son 3 iç saha maçını kazanmış olması ve Andre Drummond, Jordan Clarkson, OG Anunoby'nin sakatlık listesinde görünmesi, ev sahibi tarafın formuna dikkat çekiyor. Miami'nin %41'lik olasılığı, sürpriz ihtimalinin de gerçekçi olduğunu gösteriyor.",
-      "ai_metinler": {
-        "en": "New York Knicks, home-court advantage, appears to be a slight favorite against the Miami Heat with a probability of up to 59%; still, this points to a balanced matchup rather than a clear advantage. An expected total of 222 points and an expected margin of roughly 3 points suggest a fast-paced, intense game that could remain open until the final minutes. The Knicks winning their last 3 home games, and Andre Drummond, Jordan Clarkson, and OG Anunoby appearing on the injury report, highlight the home side's form. Miami's 41% probability shows that an upset is also a realistic possibility.",
-        "es": "Los New York Knicks aparecen como ligeros favoritos frente a los Miami Heat, con una probabilidad de hasta el 59%, gracias a la ventaja de jugar en casa; aun así, esto apunta a un duelo equilibrado más que a una superioridad clara. Un total de puntos esperado de 222 y una diferencia esperada de unos 3 puntos sugieren un partido de ritmo alto pero muy disputado, que podría seguir abierto hasta los minutos finales. La racha de los Knicks, con victorias en sus últimos 3 partidos como local, y la presencia de Andre Drummond, Jordan Clarkson y OG Anunoby en la lista de lesionados llaman la atención sobre la forma del equipo local. La probabilidad del 41% para Miami muestra que una sorpresa también es un resultado realista.",
-        "de": "New York Knicks erscheint dank des Heimvorteils mit einer Wahrscheinlichkeit von bis zu 59% als leichter Favorit gegen die Miami Heat; dennoch deutet dies eher auf eine ausgeglichene Begegnung als auf eine klare Überlegenheit hin. Die erwartete Gesamtpunktzahl von 222 und die erwartete Differenz von etwa 3 Punkten lassen ein tempogeladenes, intensives Spiel erwarten, das bis in die letzten Minuten offen bleiben könnte. Dass die Knicks die letzten 3 Heimspiele gewonnen haben und Andre Drummond, Jordan Clarkson sowie OG Anunoby auf der Verletztenliste stehen, unterstreicht die Form der Gastgeber. Die Wahrscheinlichkeit von 41% für Miami zeigt zugleich, dass eine Überraschung durchaus realistisch ist.",
-        "fr": "New York Knicks, ev sahibi avantajıyla Miami Heat karşısında %59'a varan olasılıkla hafif favori görünüyor; yine de bu, net bir üstünlükten çok dengeli bir karşılaşmaya işaret ediyor. Beklenen toplam sayının 222 ve beklenen farkın yaklaşık 3 sayı olması, maçın son dakikalara kadar açık kalabileceği, tempolu ama yoğun bir senaryoya işaret ediyor. Knicks'in son 3 iç saha maçını kazanmış olması ve Andre Drummond, Jordan Clarkson, OG Anunoby'nin sakatlık listesinde görünmesi, ev sahibi tarafın formuna dikkat çekiyor. Miami'nin %41'lik olasılığı, sürpriz ihtimalinin de gerçekçi olduğunu gösteriyor.",
-        "it": "New York Knicks, ev sahibi avantajıyla Miami Heat karşısında %59'a varan olasılıkla hafif favori görünüyor; yine de bu, net bir üstünlükten çok dengeli bir karşılaşmaya işaret ediyor. Beklenen toplam sayının 222 ve beklenen farkın yaklaşık 3 sayı olması, maçın son dakikalara kadar açık kalabileceği, tempolu ama yoğun bir senaryoya işaret ediyor. Knicks'in son 3 iç saha maçını kazanmış olması ve Andre Drummond, Jordan Clarkson, OG Anunoby'nin sakatlık listesinde görünmesi, ev sahibi tarafın formuna dikkat çekiyor. Miami'nin %41'lik olasılığı, sürpriz ihtimalinin de gerçekçi olduğunu gösteriyor.",
-        "pt": "New York Knicks, ev sahibi avantajıyla Miami Heat karşısında %59'a varan probabilidade ile leve favorito aparece; ainda assim, isso indica um confronto equilibrado, e não uma superioridade clara. O total de pontos esperado de 222 e a diferença esperada de cerca de 3 pontos sugerem um cenário acelerado, mas intenso, em que a partida pode permanecer aberta até os minutos finais. O fato de o Knicks ter vencido seus últimos 3 jogos em casa e de Andre Drummond, Jordan Clarkson e OG Anunoby constarem na lista de lesionados chama a atenção para a forma do time da casa. A probabilidade de 41% para o Miami mostra que a possibilidade de uma surpresa também é realista."
-      },
-      "gercek_sonuc": "2",
-      "skor": "105-108",
-      "toplam": 213,
-      "fark": -3,
-      "periyotlar": [
-        [
-          21,
-          31
-        ],
-        [
-          23,
-          29
-        ],
-        [
-          35,
-          26
-        ],
-        [
-          26,
-          22
-        ]
-      ],
-      "uzatma": false,
-      "tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "e6df92326adb480e427bb7c10f445c60",
-      "lig": "basketball_nba",
-      "ev_sahibi": "Golden State Warriors",
-      "deplasman": "Sacramento Kings",
-      "baslama_utc": "2026-11-26T03:10:00Z",
-      "gece": "2026-11-25",
-      "olasiliklar": {
-        "1": 0.6906,
-        "2": 0.3094
-      },
-      "tahmin": "1",
-      "guven": 0.3812,
-      "sayi": {
-        "toplam": 216.5,
-        "toplam_kaynak": 16,
-        "fark": 6.5,
-        "fark_kaynak": 16,
-        "ev_sayi": 112,
-        "dep_sayi": 105
-      },
-      "ai_metin": "Golden State Warriors, %69 kazanma olasılığı ve yaklaşık 6 sayı farkla evinde belirgin biçimde önde görünüyor. Beklenen toplam sayının 216 olması, arşivdeki 225'lik ortalamanın altında kalan, daha kontrollü bir maç tablosuna işaret ediyor. Sacramento Kings'in son üç maçta maç başına 108 sayı yemesi ve Golden State'in üç günlük dinlenmesi, Warriors'ın bu avantajı rahat bir galibiyete çevirebileceği bir senaryoyu güçlendiriyor. Kings'in %31'lik olasılığı göz ardı edilmemeli, ancak bu ihtimalin gerçekleşmesi düşük bir olasılık olarak değerlendirilebilir.",
-      "ai_metinler": {
-        "en": "Golden State Warriors appear clearly ahead at home, with a 69% probability of winning and a margin of roughly 6 points. The expected total points of 216 point to a more controlled game than the 225 average in the archive. Sacramento Kings allowing an average of 108 points over their last three games, along with Golden State's three days of rest, supports a scenario in which the Warriors convert this advantage into a comfortable win. The Kings' 31% probability should not be overlooked, but the chance of that outcome occurring is considered low.",
-        "es": "Golden State Warriors, un 69% de probabilidad de victoria y una ventaja de unos 6 puntos, aparece como claramente favorito en su casa. Que el total de puntos esperado sea 216, por debajo del promedio de 225 registrado en el archivo, apunta a un partido de tablero más controlado. La recepción de 108 puntos por partido de los Sacramento Kings en sus últimos tres encuentros y los tres días de descanso de Golden State refuerzan un escenario en el que los Warriors podrían convertir esta ventaja en una victoria cómoda. La probabilidad del 31% de los Kings no debe descartarse, aunque que se materialice se considera una posibilidad poco probable.",
-        "de": "Golden State Warriors wirkt mit einer Gewinnwahrscheinlichkeit von 69% und einem Vorsprung von etwa 6 Punkten auf eigenem Platz deutlich im Vorteil. Die erwartete Gesamtpunktzahl von 216 deutet auf ein kontrolliertes Spiel hin, das unter dem Archivdurchschnitt von 225 liegt. Dass die Sacramento Kings in den letzten drei Spielen im Schnitt 108 Punkte kassiert haben und die Golden State Warriors drei Tage Pause hatten, stützt ein Szenario, in dem die Warriors ihren Vorteil in einen klaren Sieg ummünzen können. Die Wahrscheinlichkeit der Kings von 31% sollte dennoch nicht ignoriert werden, auch wenn das Eintreten dieses Szenarios als unwahrscheinlich gilt.",
-        "fr": "Golden State Warriors apparaît nettement favori à domicile, avec une probabilité de victoire de 69 % et un écart d'environ 6 points. Le total de points attendu de 216 laisse entrevoir un match plus maîtrisé que la moyenne des archives, qui s'établit à 225. Les Sacramento Kings ont encaissé 108 points par match lors de leurs trois dernières rencontres, et les Warriors bénéficient de trois jours de repos, des éléments qui renforcent le scénario d'une victoire aisée pour Golden State. La probabilité de 31 % pour les Kings ne doit pas être ignorée, mais la réalisation de ce scénario reste peu probable.",
-        "it": "Golden State Warriors, 69% di probabilità di vittoria e un vantaggio di circa 6 punti, appare nettamente favorita in casa. Il totale punti atteso di 216 indica una partita più controllata, al di sotto della media di 225 registrata negli archivi. Il fatto che i Sacramento Kings abbiano subito 108 punti di media nelle ultime tre partite e che i Golden State abbiano tre giorni di riposo rafforza uno scenario in cui i Warriors potrebbero trasformare questo vantaggio in una vittoria comoda. La probabilità del 31% dei Kings non va ignorata, ma la realizzazione di questa ipotesi può essere considerata poco probabile.",
-        "pt": "Golden State Warriors, 69% de probabilidade de vitória e uma vantagem de cerca de 6 pontos, parece claramente favorito em casa. O total de pontos esperado de 216 aponta para um jogo mais controlado, abaixo da média de 225 do arquivo. O fato de o Sacramento Kings ter sofrido 108 pontos por jogo nas últimas três partidas e o Golden State ter três dias de descanso reforça um cenário em que os Warriors podem transformar essa vantagem em uma vitória tranquila. A probabilidade de 31% do Kings não deve ser ignorada, mas a concretização desse cenário é considerada baixa."
-      },
-      "gercek_sonuc": "1",
-      "skor": "129-110",
-      "toplam": 239,
-      "fark": 19,
-      "periyotlar": [
-        [
-          44,
-          19
-        ],
-        [
-          28,
-          34
-        ],
-        [
-          29,
-          36
-        ],
-        [
-          28,
-          21
-        ]
-      ],
-      "uzatma": false,
-      "tuttu": true,
       "ucretsiz": false
     }
   ]
