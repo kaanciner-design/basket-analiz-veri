@@ -1242,5 +1242,201 @@
     "maliyet_usd": 0.00146,
     "ogrenme": {},
     "kayit_utc": "2026-12-18T14:59:37Z"
+  },
+  "2026-12-20": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "fc1961ecd80ca6764043b43bd20d2888",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Brooklyn Nets",
+            "deplasman": "Washington Wizards",
+            "baslama_utc": "2026-12-20T20:10:00Z",
+            "kod": "ev_sayi:101",
+            "etiket": "Brooklyn Nets en az 101 sayı atar",
+            "olasilik": 0.8767,
+            "olasilik_ham": 0.8767
+          },
+          {
+            "mac_id": "b6dbc24afd9de9febdc6ca54794f18b1",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Toronto Raptors",
+            "deplasman": "Houston Rockets",
+            "baslama_utc": "2026-12-20T20:40:00Z",
+            "kod": "dep_sayi:103",
+            "etiket": "Houston Rockets en az 103 sayı atar",
+            "olasilik": 0.8705,
+            "olasilik_ham": 0.8705
+          },
+          {
+            "mac_id": "f8ac339a665eda5683d45e0493363148",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Memphis Grizzlies",
+            "deplasman": "Phoenix Suns",
+            "baslama_utc": "2026-12-20T21:10:00Z",
+            "kod": "ev_sayi:105",
+            "etiket": "Memphis Grizzlies en az 105 sayı atar",
+            "olasilik": 0.7722,
+            "olasilik_ham": 0.7722
+          }
+        ],
+        "olasilik": 0.5893,
+        "mantik": "Güvenilir takımların skor beklentileri yüksek. Nets ve Rockets'ın skor potansiyeli, Suns'ın ise Grizzlies karşısında skor üretme ihtimali yüksek.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Reliable teams have high score expectations. Nets and Rockets have high score potential, while Suns have a high probability of scoring against Grizzlies.",
+          "es": "Las expectativas de anotación de los equipos confiables son altas. Los Nets y los Rockets tienen un alto potencial de anotación, mientras que los Suns tienen una alta probabilidad de anotar contra los Grizzlies.",
+          "de": "Die Punktewartungen für die zuverlässigen Teams sind hoch. Die Nets und Rockets haben ein hohes Punktpotential, während die Suns eine hohe Wahrscheinlichkeit haben, gegen die Grizzlies Punkte zu erzielen.",
+          "fr": "Les équipes favorites ont des attentes de score élevées. Les Nets et les Rockets ont un potentiel de score élevé, tandis que les Suns ont une forte probabilité de marquer des points contre les Grizzlies.",
+          "it": "Le aspettative di punteggio per le squadre affidabili sono alte. I Nets e i Rockets hanno un alto potenziale di punteggio, mentre i Suns hanno un'alta probabilità di segnare contro i Grizzlies.",
+          "pt": "As expectativas de pontuação das equipes confiáveis são altas. O potencial de pontuação de Nets e Rockets é alto, e a probabilidade de Suns pontuar contra Grizzlies é alta."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "63710a92da97008a76f8505525594146",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Cleveland Cavaliers",
+            "deplasman": "Utah Jazz",
+            "baslama_utc": "2026-12-20T23:10:00Z",
+            "kod": "dep_sayi:107",
+            "etiket": "Utah Jazz en az 107 sayı atar",
+            "olasilik": 0.7766,
+            "olasilik_ham": 0.7766
+          },
+          {
+            "mac_id": "4d243c3c96b31d13fc381239e6cec042",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Miami Heat",
+            "deplasman": "Sacramento Kings",
+            "baslama_utc": "2026-12-20T23:10:00Z",
+            "kod": "ev_sayi:115",
+            "etiket": "Miami Heat en az 115 sayı atar",
+            "olasilik": 0.7716,
+            "olasilik_ham": 0.7716
+          },
+          {
+            "mac_id": "f619028bc3348673fa24593a827e1b4f",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Atlanta Hawks",
+            "deplasman": "Oklahoma City Thunder",
+            "baslama_utc": "2026-12-21T00:10:00Z",
+            "kod": "toplam_en_az:212",
+            "etiket": "Maçta toplam 212 veya daha fazla sayı olur",
+            "olasilik": 0.7414,
+            "olasilik_ham": 0.7589
+          },
+          {
+            "mac_id": "7368856be3f6d4491e4926d982f05ff8",
+            "lig": "basketball_nba",
+            "ev_sahibi": "New Orleans Pelicans",
+            "deplasman": "San Antonio Spurs",
+            "baslama_utc": "2026-12-21T00:10:00Z",
+            "kod": "dep_sayi:110",
+            "etiket": "San Antonio Spurs en az 110 sayı atar",
+            "olasilik": 0.7645,
+            "olasilik_ham": 0.7645
+          }
+        ],
+        "olasilik": 0.3396,
+        "mantik": "Jazz ve Heat'in skor üretme potansiyeli, Hawks-Thunder maçının toplam sayısının az olmaması ve Spurs'un deplasmanda skor üretme gücü dikkate alındı.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Considering the scoring potential of Jazz and Heat, the total points in the Hawks-Thunder game are not expected to be low, and the Spurs' scoring power on the road.",
+          "es": "Se consideró el potencial de anotación de Jazz y Heat, que el total de puntos en el partido Hawks-Thunder no sea bajo, y la capacidad de anotación de Spurs como visitante.",
+          "de": "Die Punktewahrscheinlichkeit der Jazz und Heat, die niedrige Gesamtpunktzahl im Spiel Hawks-Thunder und die Auswärtsstärke der Spurs bei der Punkteerzielung wurden berücksichtigt.",
+          "fr": "Le potentiel de score du Jazz et du Heat, le fait que le total de points du match Hawks-Thunder ne soit pas faible, et la capacité de score des Spurs à l'extérieur ont été pris en compte.",
+          "it": "La potenziale produzione di punti di Jazz e Heat, il fatto che la partita Hawks-Thunder non avrà pochi punti totali e la capacità di Spurs di segnare in trasferta sono stati presi in considerazione.",
+          "pt": "A probabilidade de Jazz e Heat marcarem pontos foi considerada, assim como o total de pontos não ser baixo no jogo Hawks-Thunder e a força de pontuação do Spurs fora de casa."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "fc1961ecd80ca6764043b43bd20d2888",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Brooklyn Nets",
+            "deplasman": "Washington Wizards",
+            "baslama_utc": "2026-12-20T20:10:00Z",
+            "kod": "toplam_en_fazla:228",
+            "etiket": "Maçta toplam en fazla 228 sayı olur",
+            "olasilik": 0.5961,
+            "olasilik_ham": 0.5961
+          },
+          {
+            "mac_id": "b6dbc24afd9de9febdc6ca54794f18b1",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Toronto Raptors",
+            "deplasman": "Houston Rockets",
+            "baslama_utc": "2026-12-20T20:40:00Z",
+            "kod": "dep_fark:5",
+            "etiket": "Houston Rockets en az 5 sayı farkla kazanır",
+            "olasilik": 0.5699,
+            "olasilik_ham": 0.5699
+          },
+          {
+            "mac_id": "f8ac339a665eda5683d45e0493363148",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Memphis Grizzlies",
+            "deplasman": "Phoenix Suns",
+            "baslama_utc": "2026-12-20T21:10:00Z",
+            "kod": "ev_fark:5",
+            "etiket": "Memphis Grizzlies en az 5 sayı farkla kazanır",
+            "olasilik": 0.505,
+            "olasilik_ham": 0.505
+          },
+          {
+            "mac_id": "e58faf763286daa4529f08c169a0f70a",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Boston Celtics",
+            "deplasman": "Detroit Pistons",
+            "baslama_utc": "2026-12-21T01:10:00Z",
+            "kod": "toplam_en_az:210",
+            "etiket": "Maçta toplam 210 veya daha fazla sayı olur",
+            "olasilik": 0.5721,
+            "olasilik_ham": 0.5856
+          },
+          {
+            "mac_id": "0f149fbe9cee55717a879f879613bbc2",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Los Angeles Clippers",
+            "deplasman": "Indiana Pacers",
+            "baslama_utc": "2026-12-21T03:10:00Z",
+            "kod": "dep_fark:5",
+            "etiket": "Indiana Pacers en az 5 sayı farkla kazanır",
+            "olasilik": 0.4569,
+            "olasilik_ham": 0.4569
+          }
+        ],
+        "olasilik": 0.0448,
+        "mantik": "Düşük olasılıklı ama gerçekçi sonuçlar. Nets-Wizards maçında az sayı, Rockets'ın farkla kazanması, Grizzlies'in fark atması, Celtics-Pistons maçında orta skor ve Pacers'ın farkla kazanması öngörüldü.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Low probability but realistic outcomes. The Nets-Wizards game is predicted to have low scoring, the Rockets to win by a large margin, the Grizzlies to win by a large margin, the Celtics-Pistons game to have a medium score, and the Pacers to win by a large margin.",
+          "es": "Resultados de baja probabilidad pero realistas. Se prevé un marcador bajo en el partido Nets-Wizards, una victoria contundente de los Rockets, una victoria amplia de los Grizzlies, un marcador medio en el partido Celtics-Pistons y una victoria contundente de los Pacers.",
+          "de": "Niedrige Wahrscheinlichkeit, aber realistische Ergebnisse. Für das Spiel Nets-Wizards wird eine niedrige Punktzahl prognostiziert, für Rockets ein klarer Sieg, für Grizzlies ein deutlicher Sieg, für Celtics-Pistons ein mittlerer Punktestand und für Pacers ein klarer Sieg.",
+          "fr": "Résultats probables mais réalistes. Pour le match Nets-Wizards, un faible total de points est prévu. Pour le match Rockets, une victoire avec un écart important est anticipée. Pour le match Grizzlies, une victoire avec un écart important est anticipée. Pour le match Celtics-Pistons, un score moyen est prévu. Pour le match Pacers, une victoire avec un écart important est anticipée.",
+          "it": "Risultati a bassa probabilità ma realistici. Per la partita Nets-Wizards si prevede un punteggio basso, una vittoria con ampio margine per i Rockets, un ampio margine per i Grizzlies, un punteggio medio per la partita Celtics-Pistons e una vittoria con ampio margine per i Pacers.",
+          "pt": "Resultados de baixa probabilidade, mas realistas. Previu-se poucos pontos no jogo Nets-Wizards, uma vitória com diferença para os Rockets, uma vitória com diferença para os Grizzlies, pontuação média no jogo Celtics-Pistons e uma vitória com diferença para os Pacers."
+        }
+      }
+    },
+    "aday_mac": 10,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.00133,
+    "ogrenme": {
+      "toplam_en_az": {
+        "n": 28,
+        "tutan": 18,
+        "beklenen": 19.1,
+        "katsayi": 0.977
+      }
+    },
+    "kayit_utc": "2026-12-20T14:28:38Z"
   }
 }
