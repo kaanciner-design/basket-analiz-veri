@@ -1,0 +1,172 @@
+{
+  "fetched_at_utc": "2026-12-21T02:18:02Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-20"
+    ]
+  },
+  "response": [
+    {
+      "id": "b6dbc24afd9de9febdc6ca54794f18b1",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-20T20:40:00Z",
+      "completed": true,
+      "home_team": "Toronto Raptors",
+      "away_team": "Houston Rockets",
+      "scores": [
+        {
+          "name": "Toronto Raptors",
+          "score": "108"
+        },
+        {
+          "name": "Houston Rockets",
+          "score": "106"
+        }
+      ],
+      "periyotlar": [
+        [
+          29,
+          32
+        ],
+        [
+          22,
+          27
+        ],
+        [
+          31,
+          20
+        ],
+        [
+          26,
+          27
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910150",
+      "kaynak_mac": "Toronto Raptors - Houston Rockets",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "f8ac339a665eda5683d45e0493363148",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-20T21:10:00Z",
+      "completed": true,
+      "home_team": "Memphis Grizzlies",
+      "away_team": "Phoenix Suns",
+      "scores": [
+        {
+          "name": "Memphis Grizzlies",
+          "score": "96"
+        },
+        {
+          "name": "Phoenix Suns",
+          "score": "105"
+        }
+      ],
+      "periyotlar": [
+        [
+          23,
+          22
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          25,
+          34
+        ],
+        [
+          22,
+          23
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910151",
+      "kaynak_mac": "Memphis Grizzlies - Phoenix Suns",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "63710a92da97008a76f8505525594146",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-20T23:10:00Z",
+      "completed": true,
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "Utah Jazz",
+      "scores": [
+        {
+          "name": "Cleveland Cavaliers",
+          "score": "119"
+        },
+        {
+          "name": "Utah Jazz",
+          "score": "115"
+        }
+      ],
+      "periyotlar": [
+        [
+          25,
+          33
+        ],
+        [
+          40,
+          29
+        ],
+        [
+          23,
+          28
+        ],
+        [
+          31,
+          25
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910152",
+      "kaynak_mac": "Cleveland Cavaliers - Utah Jazz",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "4d243c3c96b31d13fc381239e6cec042",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-20T23:10:00Z",
+      "completed": true,
+      "home_team": "Miami Heat",
+      "away_team": "Sacramento Kings",
+      "scores": [
+        {
+          "name": "Miami Heat",
+          "score": "119"
+        },
+        {
+          "name": "Sacramento Kings",
+          "score": "107"
+        }
+      ],
+      "periyotlar": [
+        [
+          36,
+          23
+        ],
+        [
+          30,
+          34
+        ],
+        [
+          29,
+          25
+        ],
+        [
+          24,
+          25
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910153",
+      "kaynak_mac": "Miami Heat - Sacramento Kings",
+      "benzerlik": 1.0
+    }
+  ]
+}

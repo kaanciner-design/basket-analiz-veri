@@ -1,10 +1,11 @@
 {
-  "fetched_at_utc": "2026-12-21T02:18:02Z",
+  "fetched_at_utc": "2026-12-21T08:11:20Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2026-12-20"
+      "2026-12-20",
+      "2026-12-21"
     ]
   },
   "response": [
@@ -167,6 +168,206 @@
       "kaynak_id": "401910153",
       "kaynak_mac": "Miami Heat - Sacramento Kings",
       "benzerlik": 1.0
+    },
+    {
+      "id": "f619028bc3348673fa24593a827e1b4f",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-21T00:10:00Z",
+      "completed": true,
+      "home_team": "Atlanta Hawks",
+      "away_team": "Oklahoma City Thunder",
+      "scores": [
+        {
+          "name": "Atlanta Hawks",
+          "score": "110"
+        },
+        {
+          "name": "Oklahoma City Thunder",
+          "score": "120"
+        }
+      ],
+      "periyotlar": [
+        [
+          24,
+          29
+        ],
+        [
+          28,
+          25
+        ],
+        [
+          31,
+          37
+        ],
+        [
+          27,
+          29
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910154",
+      "kaynak_mac": "Atlanta Hawks - Oklahoma City Thunder",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "7368856be3f6d4491e4926d982f05ff8",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-21T00:10:00Z",
+      "completed": true,
+      "home_team": "New Orleans Pelicans",
+      "away_team": "San Antonio Spurs",
+      "scores": [
+        {
+          "name": "New Orleans Pelicans",
+          "score": "96"
+        },
+        {
+          "name": "San Antonio Spurs",
+          "score": "109"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          28
+        ],
+        [
+          19,
+          25
+        ],
+        [
+          18,
+          30
+        ],
+        [
+          31,
+          26
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910155",
+      "kaynak_mac": "New Orleans Pelicans - San Antonio Spurs",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "e58faf763286daa4529f08c169a0f70a",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-21T01:10:00Z",
+      "completed": true,
+      "home_team": "Boston Celtics",
+      "away_team": "Detroit Pistons",
+      "scores": [
+        {
+          "name": "Boston Celtics",
+          "score": "118"
+        },
+        {
+          "name": "Detroit Pistons",
+          "score": "115"
+        }
+      ],
+      "periyotlar": [
+        [
+          33,
+          37
+        ],
+        [
+          32,
+          26
+        ],
+        [
+          26,
+          29
+        ],
+        [
+          27,
+          23
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910156",
+      "kaynak_mac": "Boston Celtics - Detroit Pistons",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "b1721a91fff98ad0e9ea93c9efdff72e",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-21T01:10:00Z",
+      "completed": true,
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Golden State Warriors",
+      "scores": [
+        {
+          "name": "Milwaukee Bucks",
+          "score": "101"
+        },
+        {
+          "name": "Golden State Warriors",
+          "score": "116"
+        }
+      ],
+      "periyotlar": [
+        [
+          25,
+          21
+        ],
+        [
+          28,
+          26
+        ],
+        [
+          22,
+          36
+        ],
+        [
+          26,
+          33
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910157",
+      "kaynak_mac": "Milwaukee Bucks - Golden State Warriors",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "0f149fbe9cee55717a879f879613bbc2",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-21T03:10:00Z",
+      "completed": true,
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Indiana Pacers",
+      "scores": [
+        {
+          "name": "Los Angeles Clippers",
+          "score": "124"
+        },
+        {
+          "name": "Indiana Pacers",
+          "score": "132"
+        }
+      ],
+      "periyotlar": [
+        [
+          35,
+          38
+        ],
+        [
+          32,
+          29
+        ],
+        [
+          31,
+          38
+        ],
+        [
+          26,
+          27
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910158",
+      "kaynak_mac": "LA Clippers - Indiana Pacers",
+      "benzerlik": 0.85
     }
   ]
 }
