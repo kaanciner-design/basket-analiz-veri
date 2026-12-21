@@ -84,7 +84,7 @@ SPONSOR_WORDS = re.compile(r"\b(mozzart|meridianbet|meridian|bet\w*|tarfin|fuzul
                            re.IGNORECASE)
 
 LEAGUE_NAMES = {"basketball_nba": "NBA", "basketball_euroleague": "EuroLeague", "basketball_nbl": "NBL (Avustralya)",
-                "basketball_ncaab": "NCAA (ABD üniversite)"}
+                "basketball_ncaab": "NCAA (ABD üniversite)", "basketball_wncaab": "NCAA kadınlar (ABD üniversite)"}
 
 # The Odds API adı -> uygulamada görünen kısa ad (EuroLeague; NBA adları zaten sade).
 DISPLAY_NAMES = {
@@ -435,7 +435,8 @@ def fetch_scores(client: OddsClient, leagues: list[str], cfg: dict) -> None:
 
 ESPN_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/{slug}/scoreboard"
 ESPN_INJURY_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/{slug}/injuries"
-ESPN_LEAGUES = {"basketball_nba": "nba", "basketball_nbl": "nbl", "basketball_ncaab": "mens-college-basketball"}
+ESPN_LEAGUES = {"basketball_nba": "nba", "basketball_nbl": "nbl", "basketball_ncaab": "mens-college-basketball",
+                "basketball_wncaab": "womens-college-basketball"}
 EUROLEAGUE_URL = "https://api-live.euroleague.net/v2/competitions/E/seasons/E{season}/games"
 KICKOFF_TOLERANCE = timedelta(minutes=45)
 LOOKBACK_DAYS = 7
@@ -463,7 +464,7 @@ def _espn_finished(slug: str, day: date) -> list[dict] | None:
     for attempt in range(2):
         try:
             params = {"dates": day.strftime("%Y%m%d")}
-            if slug == "mens-college-basketball":
+            if slug in ("mens-college-basketball", "womens-college-basketball"):
                 params.update(groups="50", limit="500")  # varsayılan yalnız öne çıkan maçları verir; 50 = Division I
             resp = requests.get(ESPN_URL.format(slug=slug), params=params, timeout=20)
             if resp.status_code != 200:
@@ -587,7 +588,7 @@ def fetch_free_scores(leagues: list[str], cfg: dict) -> None:
                 if sim > best_sim:
                     best, best_sim = g, sim
             # Üniversite ligi: aynı saatte çok maç ve benzer adlar (Tennessee / Tennessee St) → daha sıkı eşik.
-            if best is None or best_sim < (0.6 if lg == "basketball_ncaab" else MIN_SIMILARITY):
+            if best is None or best_sim < (0.6 if lg in ("basketball_ncaab", "basketball_wncaab") else MIN_SIMILARITY):
                 continue
             records.append({
                 "id": ev["id"], "sport_key": lg, "commence_time": ev["commence_time"], "completed": True,
@@ -1679,6 +1680,11 @@ def selection_due(slot: str) -> bool:
     return slot in SLOT_LOCK_TIME and (NOW.hour, NOW.minute) >= (hour, minute)
 
 
+def day_pick_ok(m: dict) -> bool:
+    """Günün 3'lüsü ve ücretsiz tahmin hangi liglerden seçilir (config gunun_secimi, varsayılan açık)."""
+    return load_config()["lig_ayarlari"].get(m["lig"], {}).get("gunun_secimi", True)
+
+
 def selection_candidates(matches: list[dict]) -> list[dict]:
     """Seçime girebilecek tahminler: kesinleşmiş, henüz BAŞLAMAMIŞ ve önümüzdeki 24 saatte başlayacak maçlar.
     Başlamış ya da bitmiş maç asla seçilmez (seçim sonucu bilinmeden yapılmalı)."""
@@ -1820,7 +1826,7 @@ def choose_free_picks(matches: list[dict], per_day: int, slot: str) -> set[str]:
     race["_aktif"] = rule
     HEALTH["sayilar"]["kural_yarisi"] = {"aktif": rule, "skorlar": race_scores}
     if day not in picks and selection_due(slot):
-        strong = [m for m in selection_candidates(matches) if (m.get("secim") or {}).get("guclu")]
+        strong = [m for m in selection_candidates(matches) if (m.get("secim") or {}).get("guclu") and day_pick_ok(m)]
         kural_yarisi.record(day, strong, race)
         ordered = sorted(strong, key=lambda x: x["guven"], reverse=True)
         if strong:
@@ -1839,7 +1845,7 @@ def choose_top_picks(matches: list[dict], slot: str) -> dict[str, list[str]]:
     day = tonight()
     if day not in picks and selection_due(slot):
         # Aday: güçlü bantta (%70-85) ve hiçbir eleme kuralına takılmamış, henüz başlamamış tahmin (secim.py).
-        candidates = [m for m in selection_candidates(matches) if (m.get("secim") or {}).get("guclu")]
+        candidates = [m for m in selection_candidates(matches) if (m.get("secim") or {}).get("guclu") and day_pick_ok(m)]
         if len(candidates) >= TOP_PICKS_SIZE:
             best = sorted(candidates, key=lambda x: x["guven"], reverse=True)[:TOP_PICKS_SIZE]
             picks[day] = [m["mac_id"] for m in best]

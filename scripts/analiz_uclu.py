@@ -36,13 +36,14 @@ PICKS = 3
 # fark ~14, örneklem küçük) ve literatür (NBA toplam ~18, fark ~12-13) harmanı.
 SIGMA = {"basketball_nba": {"toplam": 18.5, "fark": 12.5}, "basketball_euroleague": {"toplam": 15.0, "fark": 12.5},
          # NBL ve NCAAB başlangıç değerleri (40 dk, düşük tempo); kendi arşivimiz biriktikçe ölçülecek.
-         "basketball_nbl": {"toplam": 16.0, "fark": 12.0}, "basketball_ncaab": {"toplam": 15.0, "fark": 11.0}}
+         "basketball_nbl": {"toplam": 16.0, "fark": 12.0}, "basketball_ncaab": {"toplam": 15.0, "fark": 11.0},
+         "basketball_wncaab": {"toplam": 14.0, "fark": 12.0}}
 TOTAL_OFFSETS = (4, 7, 10)    # beklenen toplamdan bu kadar uzak alternatif çizgiler
 MARGIN_OFFSETS = (3, 5, 8)    # favorinin beklenen farkından bu kadar aşağıdaki "en az N fark" eşikleri
 # Takip önceliği (popülerlik vekili): Türk takımının maçı (ana pazar) > EuroLeague > NBA.
 LEAGUE_LABEL = {"basketball_nba": "NBA", "basketball_euroleague": "EuroLeague", "basketball_nbl": "NBL",
-                "basketball_ncaab": "NCAA"}
-LEAGUE_PRIORITY = {"basketball_euroleague": 8, "basketball_nba": 7, "basketball_nbl": 5, "basketball_ncaab": 4}
+                "basketball_ncaab": "NCAA", "basketball_wncaab": "NCAA kadınlar"}
+LEAGUE_PRIORITY = {"basketball_euroleague": 8, "basketball_nba": 7, "basketball_nbl": 5, "basketball_ncaab": 4, "basketball_wncaab": 3}
 TURKISH = ("efes", "fenerbah", "beşiktaş", "besiktas", "galatasaray", "türk telekom", "turk telekom")
 BANNED = re.compile(r"\b(kupon|banko|iddaa|iddia|bahis|oran|handikap|tüyo)", re.I)
 

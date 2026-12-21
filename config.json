@@ -3,7 +3,8 @@
     "basketball_nba",
     "basketball_euroleague",
     "basketball_nbl",
-    "basketball_ncaab"
+    "basketball_ncaab",
+    "basketball_wncaab"
   ],
   "lig_ayarlari": {
     "basketball_nba": {
@@ -29,9 +30,19 @@
       "kilit_slotu": "aksam",
       "tazeleme_slotlari": [],
       "kilit_penceresi_saat": 16,
+      "secime_uygun": true,
+      "gunun_secimi": false,
+      "yetersiz_gizle": true,
+      "_not": "ABD üniversite; günde ~30 maç, yalnız en az 3 kaynaklı olanlar yayınlanır. 2026-12-22: 210 maçta kalibrasyon tam (%72/%72, güçlü bant %78/%76) → Analiz Üçlüsü ve Kombinasyonlara açıldı; Günün 3'lüsü ve ücretsiz tahmin NBA/EuroLeague'de kalır (gunun_secimi=false)."
+    },
+    "basketball_wncaab": {
+      "ai_yorum": false,
+      "kilit_slotu": "aksam",
+      "tazeleme_slotlari": [],
+      "kilit_penceresi_saat": 16,
       "secime_uygun": false,
       "yetersiz_gizle": true,
-      "_not": "ABD üniversite; günde ~30 maç, yalnız en az 3 kaynaklı olanlar (~14) yayınlanır. 2026-12-12 eklendi; isabet ölçülene kadar günün seçimlerine girmez."
+      "_not": "ABD kadınlar üniversite. 2026-12-22 eklendi; isabet ölçülene kadar seçimlere girmez."
     }
   },
   "slotlar": {
