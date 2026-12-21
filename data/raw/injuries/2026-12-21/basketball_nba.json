@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-21T21:07:51Z",
+  "fetched_at_utc": "2026-12-21T23:17:24Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -618,6 +618,12 @@
     "Boston Celtics": [],
     "Brooklyn Nets": [
       {
+        "oyuncu": "Day'Ron Sharpe",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 9.0
+      },
+      {
         "oyuncu": "Mikel Brown Jr.",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -714,6 +720,12 @@
     ],
     "Detroit Pistons": [
       {
+        "oyuncu": "Jalen Duren",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 12.3
+      },
+      {
         "oyuncu": "Cade Cunningham",
         "durum": "oynamayacak",
         "yildiz": true,
@@ -805,7 +817,14 @@
         "sayi_ort": null
       }
     ],
-    "Los Angeles Lakers": [],
+    "Los Angeles Lakers": [
+      {
+        "oyuncu": "Adou Thiero",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 2.5
+      }
+    ],
     "Memphis Grizzlies": [
       {
         "oyuncu": "Cameron Boozer",
@@ -844,7 +863,6 @@
         "sayi_ort": null
       }
     ],
-    "Miami Heat": [],
     "Milwaukee Bucks": [
       {
         "oyuncu": "Caris LeVert",
@@ -925,6 +943,12 @@
     ],
     "New York Knicks": [
       {
+        "oyuncu": "Jalen Brunson",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 25.4
+      },
+      {
         "oyuncu": "Miles McBride",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -935,12 +959,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 11.6
-      },
-      {
-        "oyuncu": "Jalen Brunson",
-        "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 25.4
       },
       {
         "oyuncu": "Mohamed Diawara",
@@ -956,6 +974,12 @@
       }
     ],
     "Oklahoma City Thunder": [
+      {
+        "oyuncu": "Alex Caruso",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 8.9
+      },
       {
         "oyuncu": "Ajay Mitchell",
         "durum": "oynamayacak",
@@ -1139,6 +1163,12 @@
     ],
     "Toronto Raptors": [
       {
+        "oyuncu": "Trayce Jackson-Davis",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.3
+      },
+      {
         "oyuncu": "Scottie Barnes",
         "durum": "oynamayacak",
         "yildiz": true,
@@ -1149,12 +1179,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 19.5
-      },
-      {
-        "oyuncu": "Trayce Jackson-Davis",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 3.3
       }
     ],
     "Utah Jazz": [
