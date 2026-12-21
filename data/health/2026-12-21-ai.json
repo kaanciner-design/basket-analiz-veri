@@ -1,75 +1,81 @@
 {
   "tarih": "2026-12-21",
-  "zaman_utc": "2026-12-21T02:18:02Z",
+  "zaman_utc": "2026-12-21T12:23:22Z",
   "hatalar": [],
   "uyarilar": [],
   "sayilar": {
     "slot": "sabah",
-    "ucretsiz_sonuc": 4,
-    "sonuclanan": 460,
-    "tutan": 302,
-    "bekleyen": 6,
+    "ucretsiz_sonuc": 0,
+    "sonuclanan": 465,
+    "tutan": 307,
+    "bekleyen": 1,
     "kural_yarisi": {
       "aktif": "en_guvenli",
       "skorlar": {
         "en_guvenli": {
-          "gun": 7,
-          "tutan": 5
+          "gun": 8,
+          "tutan": 6
         },
         "en_olasi": {
-          "gun": 7,
-          "tutan": 5
+          "gun": 8,
+          "tutan": 6
         },
         "bant_orta": {
-          "gun": 7,
-          "tutan": 4
+          "gun": 8,
+          "tutan": 5
         }
       }
     },
     "kombinasyon_ogrenme": {
       "ev_sayi": {
-        "n": 15,
-        "tutan": 12,
-        "beklenen": 12.7,
+        "n": 18,
+        "tutan": 14,
+        "beklenen": 15.1,
         "katsayi": 1.0
       },
       "dep_sayi": {
-        "n": 16,
-        "tutan": 14,
-        "beklenen": 13.3,
+        "n": 19,
+        "tutan": 16,
+        "beklenen": 15.7,
         "katsayi": 1.0
       },
       "toplam_en_az": {
-        "n": 28,
-        "tutan": 18,
-        "beklenen": 19.1,
-        "katsayi": 0.977
+        "n": 30,
+        "tutan": 20,
+        "beklenen": 20.4,
+        "katsayi": 0.991
       },
       "toplam_en_fazla": {
-        "n": 7,
-        "tutan": 4,
-        "beklenen": 4.6,
+        "n": 8,
+        "tutan": 5,
+        "beklenen": 5.1,
         "katsayi": 1.0
       },
       "ev_fark": {
-        "n": 19,
-        "tutan": 13,
-        "beklenen": 12.0,
+        "n": 21,
+        "tutan": 14,
+        "beklenen": 13.2,
         "katsayi": 1.0
       },
       "1": {
-        "n": 18,
-        "tutan": 14,
-        "beklenen": 12.6,
+        "n": 19,
+        "tutan": 15,
+        "beklenen": 13.3,
+        "katsayi": 1.0
+      },
+      "dep_fark": {
+        "n": 6,
+        "tutan": 2,
+        "beklenen": 3.1,
         "katsayi": 1.0
       },
       "2": {
-        "n": 8,
+        "n": 9,
         "tutan": 4,
-        "beklenen": 5.0,
+        "beklenen": 5.8,
         "katsayi": 1.0
       }
     },
-    "bugun_mac": 1
+    "bugun_mac": 15
   }
 }
