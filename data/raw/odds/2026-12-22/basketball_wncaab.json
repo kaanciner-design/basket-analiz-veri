@@ -1,0 +1,323 @@
+{
+  "fetched_at_utc": "2026-12-22T00:59:50Z",
+  "league": "basketball_wncaab",
+  "endpoint": "/v4/sports/basketball_wncaab/odds",
+  "params": {
+    "regions": "eu",
+    "markets": "h2h,totals,spreads",
+    "oddsFormat": "decimal"
+  },
+  "slot": "sabah",
+  "response": [
+    {
+      "id": "d70f443ad096b6ef8ca4eb3f9fd5d8fc",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-21T23:30:00Z",
+      "home_team": "Bellarmine Knights",
+      "away_team": "Eastern Kentucky Colonels",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-22T00:59:11Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-22T00:59:11Z",
+              "outcomes": [
+                {
+                  "name": "Bellarmine Knights",
+                  "price": 1.8,
+                  "point": 24.5
+                },
+                {
+                  "name": "Eastern Kentucky Colonels",
+                  "price": 1.91,
+                  "point": -24.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-22T00:59:11Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 137.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 137.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e3fbe2ad82cfbae6315cca860a5a634",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-21T23:30:00Z",
+      "home_team": "South Florida Bulls",
+      "away_team": "Middle Tennessee Blue Raiders",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-22T00:59:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-22T00:59:11Z",
+              "outcomes": [
+                {
+                  "name": "Middle Tennessee Blue Raiders",
+                  "price": 12.0
+                },
+                {
+                  "name": "South Florida Bulls",
+                  "price": 1.02
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-22T00:59:11Z",
+              "outcomes": [
+                {
+                  "name": "Middle Tennessee Blue Raiders",
+                  "price": 1.7,
+                  "point": 10.5
+                },
+                {
+                  "name": "South Florida Bulls",
+                  "price": 2.05,
+                  "point": -10.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dc991e590e40c89180ba95065a6e4a8c",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-22T00:00:00Z",
+      "home_team": "Fort Wayne Mastodons",
+      "away_team": "Bowling Green Falcons",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-22T00:59:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-22T00:59:11Z",
+              "outcomes": [
+                {
+                  "name": "Bowling Green Falcons",
+                  "price": 1.14
+                },
+                {
+                  "name": "Fort Wayne Mastodons",
+                  "price": 5.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-22T00:59:11Z",
+              "outcomes": [
+                {
+                  "name": "Bowling Green Falcons",
+                  "price": 1.91,
+                  "point": -9.5
+                },
+                {
+                  "name": "Fort Wayne Mastodons",
+                  "price": 1.8,
+                  "point": 9.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-22T00:59:11Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 136.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 136.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4e97009372baaed700721b5fd1b15cd",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-22T00:00:00Z",
+      "home_team": "Northwestern Wildcats",
+      "away_team": "Eastern Illinois Panthers",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-22T00:59:11Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-22T00:59:11Z",
+              "outcomes": [
+                {
+                  "name": "Eastern Illinois Panthers",
+                  "price": 1.8,
+                  "point": 21.5
+                },
+                {
+                  "name": "Northwestern Wildcats",
+                  "price": 1.91,
+                  "point": -21.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-22T00:59:11Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 141.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 141.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c63353dea51b746feb7e52ad7a201d33",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-22T01:00:00Z",
+      "home_team": "Houston Cougars",
+      "away_team": "Baylor Bears",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-22T00:59:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-22T00:59:11Z",
+              "outcomes": [
+                {
+                  "name": "Baylor Bears",
+                  "price": 1.04
+                },
+                {
+                  "name": "Houston Cougars",
+                  "price": 10.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-22T00:59:11Z",
+              "outcomes": [
+                {
+                  "name": "Baylor Bears",
+                  "price": 1.83,
+                  "point": -16.5
+                },
+                {
+                  "name": "Houston Cougars",
+                  "price": 1.83,
+                  "point": 16.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-22T00:59:11Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 153.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 153.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-22T00:59:36Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-22T00:59:36Z",
+              "outcomes": [
+                {
+                  "name": "Baylor Bears",
+                  "price": 1.77,
+                  "point": -16.5
+                },
+                {
+                  "name": "Houston Cougars",
+                  "price": 2.0,
+                  "point": 16.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-22T00:59:36Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 154.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 154.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
