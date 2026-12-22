@@ -1634,5 +1634,201 @@
       }
     },
     "kayit_utc": "2026-12-21T17:53:17Z"
+  },
+  "2026-12-22": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "7d7ff9b58a987edf730a121291b703f5",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Beşiktaş",
+            "deplasman": "Fenerbahçe",
+            "baslama_utc": "2026-12-22T17:00:00Z",
+            "kod": "dep_sayi:75",
+            "etiket": "Fenerbahçe en az 75 sayı atar",
+            "olasilik": 0.8998,
+            "olasilik_ham": 0.8998
+          },
+          {
+            "mac_id": "2fbae628a66caa775c7c0f9056723adc",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Hapoel Tel Aviv",
+            "deplasman": "Partizan",
+            "baslama_utc": "2026-12-22T18:45:00Z",
+            "kod": "ev_sayi:74",
+            "etiket": "Hapoel Tel Aviv en az 74 sayı atar",
+            "olasilik": 0.8954,
+            "olasilik_ham": 0.8954
+          },
+          {
+            "mac_id": "862eccca9db3c338a499e5916b1d19ea",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "ASVEL",
+            "deplasman": "Barcelona",
+            "baslama_utc": "2026-12-22T19:00:00Z",
+            "kod": "dep_sayi:80",
+            "etiket": "Barcelona en az 80 sayı atar",
+            "olasilik": 0.9052,
+            "olasilik_ham": 0.9052
+          }
+        ],
+        "olasilik": 0.7292,
+        "mantik": "Fenerbahçe ve Hapoel'in yüksek skor potansiyeli, Barcelona'nın ise ASVEL karşısında sayısal üstünlüğü bu maçlarda yüksek skor beklentisini destekliyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Fenerbahçe and Hapoel's high scoring potential, along with Barcelona's scoring advantage against ASVEL, support expectations for high total points in these games.",
+          "es": "El alto potencial de anotación de Fenerbahçe y Hapoel, junto con la superioridad numérica de Barcelona contra ASVEL, respaldan la expectativa de una alta puntuación en estos partidos.",
+          "de": "Das hohe Punktpotenzial von Fenerbahçe und Hapoel sowie die numerische Überlegenheit von Barcelona gegen ASVEL unterstützen die Erwartung hoher Punktzahlen in diesen Spielen.",
+          "fr": "Le potentiel de points élevés de Fenerbahçe et Hapoel, ainsi que la supériorité numérique de Barcelone face à l'ASVEL, soutiennent une attente de scores élevés dans ces matchs.",
+          "it": "L'alto potenziale di punteggio di Fenerbahçe e Hapoel, unito al vantaggio numerico del Barcelona contro l'ASVEL, supporta l'aspettativa di un alto punteggio in queste partite.",
+          "pt": "O potencial de alta pontuação de Fenerbahçe e Hapoel, juntamente com a superioridade numérica do Barcelona contra o ASVEL, apoia a expectativa de alta pontuação nesses jogos."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "fefcc68daf077b1c22ba86778802d7a4",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Bayern Münih",
+            "deplasman": "Olympiakos",
+            "baslama_utc": "2026-12-22T19:00:00Z",
+            "kod": "toplam_en_az:158",
+            "etiket": "Maçta toplam 158 veya daha fazla sayı olur",
+            "olasilik": 0.7174,
+            "olasilik_ham": 0.7145
+          },
+          {
+            "mac_id": "b2e91ecafe82090962e66a687c054999",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Virtus Bologna",
+            "deplasman": "Real Madrid",
+            "baslama_utc": "2026-12-22T19:30:00Z",
+            "kod": "toplam_en_az:178",
+            "etiket": "Maçta toplam 178 veya daha fazla sayı olur",
+            "olasilik": 0.7286,
+            "olasilik_ham": 0.7257
+          },
+          {
+            "mac_id": "d21907eacb8c50d2d52ce084bc76c9e6",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Washington Wizards",
+            "deplasman": "Toronto Raptors",
+            "baslama_utc": "2026-12-23T00:10:00Z",
+            "kod": "toplam_en_az:210",
+            "etiket": "Maçta toplam 210 veya daha fazla sayı olur",
+            "olasilik": 0.7447,
+            "olasilik_ham": 0.7417
+          },
+          {
+            "mac_id": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Oklahoma City Thunder",
+            "deplasman": "Detroit Pistons",
+            "baslama_utc": "2026-12-23T01:10:00Z",
+            "kod": "toplam_en_az:207",
+            "etiket": "Maçta toplam 207 veya daha fazla sayı olur",
+            "olasilik": 0.7534,
+            "olasilik_ham": 0.7504
+          }
+        ],
+        "olasilik": 0.2933,
+        "mantik": "Bayern-Olympiakos ve Virtus-Real maçlarında orta seviye toplam skorlar, NBA'deki yüksek tempolu maçlarda ise daha yüksek toplam skorlar bekleniyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Medium total scores are expected in the Bayern-Olympiakos and Virtus-Real games, while higher total scores are anticipated in the fast-paced NBA games.",
+          "es": "Se esperan puntuaciones totales moderadas en los partidos Bayern-Olympiakos y Virtus-Real, y puntuaciones totales más altas en los partidos de ritmo rápido de la NBA.",
+          "de": "Bei den Spielen Bayern-Olympiakos und Virtus-Real werden mittlere Gesamtpunktzahlen erwartet, während bei den temporeichen NBA-Spielen höhere Gesamtpunktzahlen prognostiziert werden.",
+          "fr": "Pour les matchs Bayern-Olympiakos et Virtus-Real, des scores totaux moyens sont attendus, tandis que des scores totaux plus élevés sont prévus pour les matchs à rythme rapide en NBA.",
+          "it": "Nelle partite Bayern-Olympiakos e Virtus-Real, ci si aspettano punteggi totali medi, mentre nelle partite NBA ad alto ritmo si prevedono punteggi totali più elevati.",
+          "pt": "Nos jogos Bayern-Olympiakos e Virtus-Real, espera-se um total de pontos moderado, enquanto nos jogos de ritmo mais acelerado da NBA, espera-se um total de pontos mais alto."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "7d7ff9b58a987edf730a121291b703f5",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Beşiktaş",
+            "deplasman": "Fenerbahçe",
+            "baslama_utc": "2026-12-22T17:00:00Z",
+            "kod": "dep_fark:5",
+            "etiket": "Fenerbahçe en az 5 sayı farkla kazanır",
+            "olasilik": 0.5318,
+            "olasilik_ham": 0.5318
+          },
+          {
+            "mac_id": "2fbae628a66caa775c7c0f9056723adc",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Hapoel Tel Aviv",
+            "deplasman": "Partizan",
+            "baslama_utc": "2026-12-22T18:45:00Z",
+            "kod": "ev_fark:5",
+            "etiket": "Hapoel Tel Aviv en az 5 sayı farkla kazanır",
+            "olasilik": 0.5484,
+            "olasilik_ham": 0.5484
+          },
+          {
+            "mac_id": "862eccca9db3c338a499e5916b1d19ea",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "ASVEL",
+            "deplasman": "Barcelona",
+            "baslama_utc": "2026-12-22T19:00:00Z",
+            "kod": "dep_fark:5",
+            "etiket": "Barcelona en az 5 sayı farkla kazanır",
+            "olasilik": 0.4557,
+            "olasilik_ham": 0.4557
+          },
+          {
+            "mac_id": "fefcc68daf077b1c22ba86778802d7a4",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Bayern Münih",
+            "deplasman": "Olympiakos",
+            "baslama_utc": "2026-12-22T19:00:00Z",
+            "kod": "dep_fark:5",
+            "etiket": "Olympiakos en az 5 sayı farkla kazanır",
+            "olasilik": 0.5536,
+            "olasilik_ham": 0.5536
+          },
+          {
+            "mac_id": "b2e91ecafe82090962e66a687c054999",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Virtus Bologna",
+            "deplasman": "Real Madrid",
+            "baslama_utc": "2026-12-22T19:30:00Z",
+            "kod": "dep_fark:5",
+            "etiket": "Real Madrid en az 5 sayı farkla kazanır",
+            "olasilik": 0.4886,
+            "olasilik_ham": 0.4886
+          }
+        ],
+        "olasilik": 0.0359,
+        "mantik": "EuroLeague'de favori takımların (Fenerbahçe, Hapoel, Barcelona, Olympiakos, Real Madrid) rakiplerine karşı belirgin farklarla kazanma eğilimleri, bu maçlarda sürprizlere açık olsa da yüksek olasılıklı senaryoları oluşturuyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "In the EuroLeague, favored teams (Fenerbahçe, Hapoel, Barcelona, Olympiakos, Real Madrid) tend to win by significant margins against their opponents. While these games can still present surprises, this trend creates high-probability scenarios.",
+          "es": "La tendencia de los equipos favoritos en la Euroliga (Fenerbahçe, Hapoel, Barcelona, Olympiakos, Real Madrid) a ganar por márgenes significativos contra sus rivales crea escenarios de alta probabilidad, aunque estos partidos pueden ser propensos a sorpresas.",
+          "de": "In der EuroLeague neigen die Favoritenteams (Fenerbahçe, Hapoel, Barcelona, Olympiakos, Real Madrid) dazu, ihre Gegner mit deutlichen Vorsprüngen zu besiegen. Dies schafft Szenarien mit hoher Wahrscheinlichkeit, auch wenn Überraschungen in diesen Spielen möglich sind.",
+          "fr": "En EuroLeague, la tendance des équipes favorites (Fenerbahçe, Hapoel, Barcelona, Olympiakos, Real Madrid) à gagner avec des écarts significatifs contre leurs adversaires crée des scénarios à forte probabilité, bien que ces matchs puissent réserver des surprises.",
+          "it": "In EuroLeague, the tendency for favored teams (Fenerbahçe, Hapoel, Barcelona, Olympiakos, Real Madrid) to win by significant margins against their opponents creates high-probability scenarios, even though these games can be open to surprises.",
+          "pt": "A tendência das equipes favoritas na EuroLeague (Fenerbahçe, Hapoel, Barcelona, Olympiakos, Real Madrid) de vencerem seus oponentes por margens significativas cria cenários de alta probabilidade, embora esses jogos possam apresentar surpresas."
+        }
+      }
+    },
+    "aday_mac": 14,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.00131,
+    "ogrenme": {
+      "toplam_en_az": {
+        "n": 32,
+        "tutan": 22,
+        "beklenen": 21.8,
+        "katsayi": 1.004
+      }
+    },
+    "kayit_utc": "2026-12-22T15:51:23Z"
   }
 }
