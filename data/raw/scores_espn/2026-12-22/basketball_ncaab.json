@@ -1,0 +1,717 @@
+{
+  "fetched_at_utc": "2026-12-22T03:57:51Z",
+  "league": "basketball_ncaab",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ]
+  },
+  "response": [
+    {
+      "id": "3d7b30b849379a226c2e2d6f4194bd28",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-21T23:01:16Z",
+      "completed": true,
+      "home_team": "Iowa State Cyclones",
+      "away_team": "Northern Arizona Lumberjacks",
+      "scores": [
+        {
+          "name": "Iowa State Cyclones",
+          "score": "75"
+        },
+        {
+          "name": "Northern Arizona Lumberjacks",
+          "score": "52"
+        }
+      ],
+      "periyotlar": [
+        [
+          39,
+          18
+        ],
+        [
+          36,
+          34
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909781",
+      "kaynak_mac": "Iowa State Cyclones - Northern Arizona Lumberjacks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "6d98a0b108d056f2c16f8dff09a61030",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-21T23:01:19Z",
+      "completed": true,
+      "home_team": "Virginia Tech Hokies",
+      "away_team": "VMI Keydets",
+      "scores": [
+        {
+          "name": "Virginia Tech Hokies",
+          "score": "77"
+        },
+        {
+          "name": "VMI Keydets",
+          "score": "54"
+        }
+      ],
+      "periyotlar": [
+        [
+          40,
+          28
+        ],
+        [
+          37,
+          26
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401920408",
+      "kaynak_mac": "Virginia Tech Hokies - VMI Keydets",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "a916181cac8ca1d981a86903d0852918",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-21T23:10:00Z",
+      "completed": true,
+      "home_team": "Purdue Boilermakers",
+      "away_team": "Cal Baptist Lancers",
+      "scores": [
+        {
+          "name": "Purdue Boilermakers",
+          "score": "108"
+        },
+        {
+          "name": "Cal Baptist Lancers",
+          "score": "70"
+        }
+      ],
+      "periyotlar": [
+        [
+          47,
+          27
+        ],
+        [
+          61,
+          43
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401920347",
+      "kaynak_mac": "Purdue Boilermakers - California Baptist Lancers",
+      "benzerlik": 0.92
+    },
+    {
+      "id": "cd54bed56ce36ac611f64ce8f19fa11e",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:00:00Z",
+      "completed": true,
+      "home_team": "Howard Bison",
+      "away_team": "Omaha Mavericks",
+      "scores": [
+        {
+          "name": "Howard Bison",
+          "score": "68"
+        },
+        {
+          "name": "Omaha Mavericks",
+          "score": "63"
+        }
+      ],
+      "periyotlar": [
+        [
+          32,
+          29
+        ],
+        [
+          36,
+          34
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401932058",
+      "kaynak_mac": "Howard Bison - Omaha Mavericks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "8386cb3e16e16e4eb02d7538f7b4f499",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:00:00Z",
+      "completed": true,
+      "home_team": "Wichita St Shockers",
+      "away_team": "Jacksonville St Gamecocks",
+      "scores": [
+        {
+          "name": "Wichita St Shockers",
+          "score": "79"
+        },
+        {
+          "name": "Jacksonville St Gamecocks",
+          "score": "80"
+        }
+      ],
+      "periyotlar": [
+        [
+          30,
+          34
+        ],
+        [
+          49,
+          46
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401919038",
+      "kaynak_mac": "Wichita State Shockers - Jacksonville State Gamecocks",
+      "benzerlik": 0.94
+    },
+    {
+      "id": "9b6a78cbebc92d324066817f437a120d",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:00:00Z",
+      "completed": true,
+      "home_team": "West Georgia Wolves",
+      "away_team": "Queens University Royals",
+      "scores": [
+        {
+          "name": "West Georgia Wolves",
+          "score": "98"
+        },
+        {
+          "name": "Queens University Royals",
+          "score": "92"
+        }
+      ],
+      "periyotlar": [
+        [
+          35,
+          52
+        ],
+        [
+          63,
+          40
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401917910",
+      "kaynak_mac": "West Georgia Wolves - Queens University Royals",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "f19ec0de03432a43792dce9340cf33cf",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:01:00Z",
+      "completed": true,
+      "home_team": "Pittsburgh Panthers",
+      "away_team": "Cleveland St Vikings",
+      "scores": [
+        {
+          "name": "Pittsburgh Panthers",
+          "score": "92"
+        },
+        {
+          "name": "Cleveland St Vikings",
+          "score": "49"
+        }
+      ],
+      "periyotlar": [
+        [
+          38,
+          22
+        ],
+        [
+          54,
+          27
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909715",
+      "kaynak_mac": "Pittsburgh Panthers - Cleveland State Vikings",
+      "benzerlik": 0.97
+    },
+    {
+      "id": "9be3f0375e82b40c252b9d02fe3b275f",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:01:41Z",
+      "completed": true,
+      "home_team": "West Virginia Mountaineers",
+      "away_team": "South Carolina St Bulldogs",
+      "scores": [
+        {
+          "name": "West Virginia Mountaineers",
+          "score": "89"
+        },
+        {
+          "name": "South Carolina St Bulldogs",
+          "score": "64"
+        }
+      ],
+      "periyotlar": [
+        [
+          41,
+          34
+        ],
+        [
+          48,
+          30
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401921771",
+      "kaynak_mac": "West Virginia Mountaineers - South Carolina State Bulldogs",
+      "benzerlik": 0.97
+    },
+    {
+      "id": "a137f026d39febc9fc608fcc12b9d884",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:02:01Z",
+      "completed": true,
+      "home_team": "Florida Gators",
+      "away_team": "Florida A&M Rattlers",
+      "scores": [
+        {
+          "name": "Florida Gators",
+          "score": "109"
+        },
+        {
+          "name": "Florida A&M Rattlers",
+          "score": "48"
+        }
+      ],
+      "periyotlar": [
+        [
+          57,
+          25
+        ],
+        [
+          52,
+          23
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401906777",
+      "kaynak_mac": "Florida Gators - Florida A&M Rattlers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "139d27e962f46f1bc909d00e4a4649f1",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:02:18Z",
+      "completed": true,
+      "home_team": "Stetson Hatters",
+      "away_team": "Tarleton State Texans",
+      "scores": [
+        {
+          "name": "Stetson Hatters",
+          "score": "76"
+        },
+        {
+          "name": "Tarleton State Texans",
+          "score": "83"
+        }
+      ],
+      "periyotlar": [
+        [
+          30,
+          38
+        ],
+        [
+          46,
+          45
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401922244",
+      "kaynak_mac": "Stetson Hatters - Tarleton State Texans",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "9b885e3935cc0c95c3bef4e948526e90",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:02:42Z",
+      "completed": true,
+      "home_team": "Iowa Hawkeyes",
+      "away_team": "Alabama Crimson Tide",
+      "scores": [
+        {
+          "name": "Iowa Hawkeyes",
+          "score": "76"
+        },
+        {
+          "name": "Alabama Crimson Tide",
+          "score": "69"
+        }
+      ],
+      "periyotlar": [
+        [
+          40,
+          29
+        ],
+        [
+          36,
+          40
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401906767",
+      "kaynak_mac": "Iowa Hawkeyes - Alabama Crimson Tide",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "ee1c8f9dd1665d656d39bfee07894393",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:02:43Z",
+      "completed": true,
+      "home_team": "North Alabama Lions",
+      "away_team": "West Florida Argonauts",
+      "scores": [
+        {
+          "name": "North Alabama Lions",
+          "score": "87"
+        },
+        {
+          "name": "West Florida Argonauts",
+          "score": "77"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          32
+        ],
+        [
+          59,
+          45
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401922257",
+      "kaynak_mac": "North Alabama Lions - West Florida Argonauts",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "6797caf6d15f169ea61a5dcc10a1f652",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:03:05Z",
+      "completed": true,
+      "home_team": "High Point Panthers",
+      "away_team": "Loyola (MD) Greyhounds",
+      "scores": [
+        {
+          "name": "High Point Panthers",
+          "score": "88"
+        },
+        {
+          "name": "Loyola (MD) Greyhounds",
+          "score": "66"
+        }
+      ],
+      "periyotlar": [
+        [
+          49,
+          35
+        ],
+        [
+          39,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401920420",
+      "kaynak_mac": "High Point Panthers - Loyola Maryland Greyhounds",
+      "benzerlik": 0.93
+    },
+    {
+      "id": "7a419e42dc7bc06fcfac0a999208779e",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:03:20Z",
+      "completed": true,
+      "home_team": "Florida Gulf Coast Eagles",
+      "away_team": "Abilene Christian Wildcats",
+      "scores": [
+        {
+          "name": "Florida Gulf Coast Eagles",
+          "score": "66"
+        },
+        {
+          "name": "Abilene Christian Wildcats",
+          "score": "74"
+        }
+      ],
+      "periyotlar": [
+        [
+          33,
+          27
+        ],
+        [
+          33,
+          47
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401917974",
+      "kaynak_mac": "Florida Gulf Coast Eagles - Abilene Christian Wildcats",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "f05fe87da9ad31c24d662a696c147236",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:03:47Z",
+      "completed": true,
+      "home_team": "Pepperdine Waves",
+      "away_team": "Quinnipiac Bobcats",
+      "scores": [
+        {
+          "name": "Pepperdine Waves",
+          "score": "88"
+        },
+        {
+          "name": "Quinnipiac Bobcats",
+          "score": "63"
+        }
+      ],
+      "periyotlar": [
+        [
+          44,
+          33
+        ],
+        [
+          44,
+          30
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401924863",
+      "kaynak_mac": "Pepperdine Waves - Quinnipiac Bobcats",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "8a2e0d350244f7edb9fe1c082392d5df",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:04:49Z",
+      "completed": true,
+      "home_team": "Hofstra Pride",
+      "away_team": "Bucknell Bison",
+      "scores": [
+        {
+          "name": "Hofstra Pride",
+          "score": "68"
+        },
+        {
+          "name": "Bucknell Bison",
+          "score": "72"
+        }
+      ],
+      "periyotlar": [
+        [
+          27,
+          28
+        ],
+        [
+          41,
+          44
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401924943",
+      "kaynak_mac": "Hofstra Pride - Bucknell Bison",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "409063543765398c8f1909f69503c4fe",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:05:10Z",
+      "completed": true,
+      "home_team": "Richmond Spiders",
+      "away_team": "Lafayette Leopards",
+      "scores": [
+        {
+          "name": "Richmond Spiders",
+          "score": "100"
+        },
+        {
+          "name": "Lafayette Leopards",
+          "score": "76"
+        }
+      ],
+      "periyotlar": [
+        [
+          48,
+          36
+        ],
+        [
+          52,
+          40
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401911247",
+      "kaynak_mac": "Richmond Spiders - Lafayette Leopards",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "28488d16b1674ab19c39bfce6065db83",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:05:22Z",
+      "completed": true,
+      "home_team": "Monmouth Hawks",
+      "away_team": "Cornell Big Red",
+      "scores": [
+        {
+          "name": "Monmouth Hawks",
+          "score": "70"
+        },
+        {
+          "name": "Cornell Big Red",
+          "score": "66"
+        }
+      ],
+      "periyotlar": [
+        [
+          37,
+          35
+        ],
+        [
+          33,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401924725",
+      "kaynak_mac": "Monmouth Hawks - Cornell Big Red",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "f64326ab2b93d5404720166b03d1e117",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:07:48Z",
+      "completed": true,
+      "home_team": "Northern Iowa Panthers",
+      "away_team": "Bradley Braves",
+      "scores": [
+        {
+          "name": "Northern Iowa Panthers",
+          "score": "69"
+        },
+        {
+          "name": "Bradley Braves",
+          "score": "66"
+        }
+      ],
+      "periyotlar": [
+        [
+          29,
+          44
+        ],
+        [
+          40,
+          22
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401922518",
+      "kaynak_mac": "Northern Iowa Panthers - Bradley Braves",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "54cb60b92a5804d863119d56d0448c86",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:30:00Z",
+      "completed": true,
+      "home_team": "East Texas A&M Lions",
+      "away_team": "McNeese Cowboys",
+      "scores": [
+        {
+          "name": "East Texas A&M Lions",
+          "score": "69"
+        },
+        {
+          "name": "McNeese Cowboys",
+          "score": "78"
+        }
+      ],
+      "periyotlar": [
+        [
+          35,
+          38
+        ],
+        [
+          34,
+          40
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401920987",
+      "kaynak_mac": "East Texas A&M Lions - McNeese Cowboys",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "096070747b78378f1da8da17a9d44d0f",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:30:00Z",
+      "completed": true,
+      "home_team": "Northwestern St Demons",
+      "away_team": "SE Louisiana Lions",
+      "scores": [
+        {
+          "name": "Northwestern St Demons",
+          "score": "81"
+        },
+        {
+          "name": "SE Louisiana Lions",
+          "score": "55"
+        }
+      ],
+      "periyotlar": [
+        [
+          47,
+          19
+        ],
+        [
+          34,
+          36
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401920823",
+      "kaynak_mac": "Northwestern State Demons - SE Louisiana Lions",
+      "benzerlik": 0.97
+    },
+    {
+      "id": "99573523e1ac8946e9c9d04c403fd737",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-22T00:32:18Z",
+      "completed": true,
+      "home_team": "UT Rio Grande Valley Vaqueros",
+      "away_team": "Lamar Cardinals",
+      "scores": [
+        {
+          "name": "UT Rio Grande Valley Vaqueros",
+          "score": "70"
+        },
+        {
+          "name": "Lamar Cardinals",
+          "score": "72"
+        }
+      ],
+      "periyotlar": [
+        [
+          31,
+          30
+        ],
+        [
+          39,
+          42
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401925018",
+      "kaynak_mac": "UT Rio Grande Valley Vaqueros - Lamar Cardinals",
+      "benzerlik": 1.0
+    }
+  ]
+}
