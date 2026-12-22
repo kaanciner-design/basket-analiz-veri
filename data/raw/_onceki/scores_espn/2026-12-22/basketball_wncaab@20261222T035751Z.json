@@ -1,0 +1,177 @@
+{
+  "fetched_at_utc": "2026-12-22T03:57:51Z",
+  "league": "basketball_wncaab",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ]
+  },
+  "response": [
+    {
+      "id": "d70f443ad096b6ef8ca4eb3f9fd5d8fc",
+      "sport_key": "basketball_wncaab",
+      "commence_time": "2026-12-21T23:30:00Z",
+      "completed": true,
+      "home_team": "Bellarmine Knights",
+      "away_team": "Eastern Kentucky Colonels",
+      "scores": [
+        {
+          "name": "Bellarmine Knights",
+          "score": "60"
+        },
+        {
+          "name": "Eastern Kentucky Colonels",
+          "score": "74"
+        }
+      ],
+      "periyotlar": [
+        [
+          8,
+          16
+        ],
+        [
+          17,
+          27
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          17,
+          16
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401918516",
+      "kaynak_mac": "Bellarmine Knights - Eastern Kentucky Colonels",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "5e3fbe2ad82cfbae6315cca860a5a634",
+      "sport_key": "basketball_wncaab",
+      "commence_time": "2026-12-21T23:30:00Z",
+      "completed": true,
+      "home_team": "South Florida Bulls",
+      "away_team": "Middle Tennessee Blue Raiders",
+      "scores": [
+        {
+          "name": "South Florida Bulls",
+          "score": "77"
+        },
+        {
+          "name": "Middle Tennessee Blue Raiders",
+          "score": "65"
+        }
+      ],
+      "periyotlar": [
+        [
+          23,
+          20
+        ],
+        [
+          13,
+          21
+        ],
+        [
+          20,
+          10
+        ],
+        [
+          21,
+          14
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401913872",
+      "kaynak_mac": "South Florida Bulls - Middle Tennessee Blue Raiders",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "dc991e590e40c89180ba95065a6e4a8c",
+      "sport_key": "basketball_wncaab",
+      "commence_time": "2026-12-22T00:00:00Z",
+      "completed": true,
+      "home_team": "Fort Wayne Mastodons",
+      "away_team": "Bowling Green Falcons",
+      "scores": [
+        {
+          "name": "Fort Wayne Mastodons",
+          "score": "70"
+        },
+        {
+          "name": "Bowling Green Falcons",
+          "score": "79"
+        }
+      ],
+      "periyotlar": [
+        [
+          16,
+          23
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          22,
+          14
+        ],
+        [
+          5,
+          14
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401929106",
+      "kaynak_mac": "Purdue Fort Wayne Mastodons - Bowling Green Falcons",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "b4e97009372baaed700721b5fd1b15cd",
+      "sport_key": "basketball_wncaab",
+      "commence_time": "2026-12-22T00:00:00Z",
+      "completed": true,
+      "home_team": "Northwestern Wildcats",
+      "away_team": "Eastern Illinois Panthers",
+      "scores": [
+        {
+          "name": "Northwestern Wildcats",
+          "score": "68"
+        },
+        {
+          "name": "Eastern Illinois Panthers",
+          "score": "58"
+        }
+      ],
+      "periyotlar": [
+        [
+          20,
+          18
+        ],
+        [
+          24,
+          13
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          15,
+          11
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401921445",
+      "kaynak_mac": "Northwestern Wildcats - Eastern Illinois Panthers",
+      "benzerlik": 1.0
+    }
+  ]
+}

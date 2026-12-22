@@ -1,66 +1,66 @@
 {
   "tarih": "2026-12-22",
-  "zaman_utc": "2026-12-22T03:57:50Z",
+  "zaman_utc": "2026-12-22T12:23:20Z",
   "hatalar": [],
   "uyarilar": [],
   "sayilar": {
     "slot": "sabah",
-    "ucretsiz_sonuc": 31,
-    "sonuclanan": 470,
-    "tutan": 310,
-    "bekleyen": 19,
+    "ucretsiz_sonuc": 17,
+    "sonuclanan": 483,
+    "tutan": 321,
+    "bekleyen": 6,
     "kural_yarisi": {
       "aktif": "en_guvenli",
       "skorlar": {
         "en_guvenli": {
-          "gun": 8,
-          "tutan": 6
+          "gun": 9,
+          "tutan": 7
         },
         "en_olasi": {
-          "gun": 8,
-          "tutan": 6
+          "gun": 9,
+          "tutan": 7
         },
         "bant_orta": {
-          "gun": 8,
-          "tutan": 5
+          "gun": 9,
+          "tutan": 6
         }
       }
     },
     "kombinasyon_ogrenme": {
       "ev_sayi": {
-        "n": 18,
-        "tutan": 14,
-        "beklenen": 15.1,
+        "n": 20,
+        "tutan": 16,
+        "beklenen": 16.8,
         "katsayi": 1.0
       },
       "dep_sayi": {
-        "n": 19,
-        "tutan": 16,
-        "beklenen": 15.7,
+        "n": 22,
+        "tutan": 17,
+        "beklenen": 18.1,
         "katsayi": 1.0
       },
       "toplam_en_az": {
-        "n": 30,
-        "tutan": 20,
-        "beklenen": 20.4,
-        "katsayi": 0.991
+        "n": 32,
+        "tutan": 22,
+        "beklenen": 21.8,
+        "katsayi": 1.004
       },
       "toplam_en_fazla": {
-        "n": 8,
-        "tutan": 5,
-        "beklenen": 5.1,
+        "n": 9,
+        "tutan": 6,
+        "beklenen": 5.7,
         "katsayi": 1.0
       },
       "ev_fark": {
-        "n": 21,
-        "tutan": 14,
-        "beklenen": 13.2,
+        "n": 24,
+        "tutan": 17,
+        "beklenen": 15.0,
         "katsayi": 1.0
       },
       "1": {
-        "n": 19,
-        "tutan": 15,
-        "beklenen": 13.3,
+        "n": 21,
+        "tutan": 17,
+        "beklenen": 14.9,
         "katsayi": 1.0
       },
       "dep_fark": {
@@ -76,6 +76,6 @@
         "katsayi": 1.0
       }
     },
-    "bugun_mac": 31
+    "bugun_mac": 30
   }
 }

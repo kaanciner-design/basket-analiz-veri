@@ -1,0 +1,213 @@
+{
+  "fetched_at_utc": "2026-12-22T03:57:50Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-21",
+      "2026-12-22"
+    ]
+  },
+  "response": [
+    {
+      "id": "dd9fa39a6ba8816678764ec93ef67b8b",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-22T00:11:00Z",
+      "completed": true,
+      "home_team": "Charlotte Hornets",
+      "away_team": "Philadelphia 76ers",
+      "scores": [
+        {
+          "name": "Charlotte Hornets",
+          "score": "107"
+        },
+        {
+          "name": "Philadelphia 76ers",
+          "score": "96"
+        }
+      ],
+      "periyotlar": [
+        [
+          27,
+          30
+        ],
+        [
+          34,
+          25
+        ],
+        [
+          26,
+          16
+        ],
+        [
+          20,
+          25
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910159",
+      "kaynak_mac": "Charlotte Hornets - Philadelphia 76ers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "f8ea204f50d5bb3fef7bea4eed6acd37",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-22T00:10:00Z",
+      "completed": true,
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "New York Knicks",
+      "scores": [
+        {
+          "name": "Cleveland Cavaliers",
+          "score": "107"
+        },
+        {
+          "name": "New York Knicks",
+          "score": "100"
+        }
+      ],
+      "periyotlar": [
+        [
+          31,
+          22
+        ],
+        [
+          22,
+          25
+        ],
+        [
+          22,
+          19
+        ],
+        [
+          32,
+          34
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910160",
+      "kaynak_mac": "Cleveland Cavaliers - New York Knicks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "cb8922b3ac0e004b0dbf29e5bf98509e",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-22T00:10:00Z",
+      "completed": true,
+      "home_team": "Orlando Magic",
+      "away_team": "Sacramento Kings",
+      "scores": [
+        {
+          "name": "Orlando Magic",
+          "score": "136"
+        },
+        {
+          "name": "Sacramento Kings",
+          "score": "103"
+        }
+      ],
+      "periyotlar": [
+        [
+          38,
+          24
+        ],
+        [
+          32,
+          25
+        ],
+        [
+          41,
+          27
+        ],
+        [
+          25,
+          27
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910161",
+      "kaynak_mac": "Orlando Magic - Sacramento Kings",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "5cfb7d965de425be6f221c01d4fd4d36",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-22T00:40:00Z",
+      "completed": true,
+      "home_team": "Brooklyn Nets",
+      "away_team": "Portland Trail Blazers",
+      "scores": [
+        {
+          "name": "Brooklyn Nets",
+          "score": "112"
+        },
+        {
+          "name": "Portland Trail Blazers",
+          "score": "95"
+        }
+      ],
+      "periyotlar": [
+        [
+          32,
+          26
+        ],
+        [
+          31,
+          23
+        ],
+        [
+          33,
+          26
+        ],
+        [
+          16,
+          20
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910162",
+      "kaynak_mac": "Brooklyn Nets - Portland Trail Blazers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "1e66036661055475504803371bc82ec3",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-22T00:42:00Z",
+      "completed": true,
+      "home_team": "Miami Heat",
+      "away_team": "Chicago Bulls",
+      "scores": [
+        {
+          "name": "Miami Heat",
+          "score": "128"
+        },
+        {
+          "name": "Chicago Bulls",
+          "score": "122"
+        }
+      ],
+      "periyotlar": [
+        [
+          40,
+          28
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          30,
+          29
+        ],
+        [
+          33,
+          40
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910163",
+      "kaynak_mac": "Miami Heat - Chicago Bulls",
+      "benzerlik": 1.0
+    }
+  ]
+}
