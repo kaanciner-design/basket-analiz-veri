@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-23T15:45:14Z",
+  "fetched_at_utc": "2026-12-23T19:04:49Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -601,7 +601,14 @@
         "sayi_ort": null
       }
     ],
-    "Boston Celtics": [],
+    "Boston Celtics": [
+      {
+        "oyuncu": "Amari Williams",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 0.0
+      }
+    ],
     "Brooklyn Nets": [
       {
         "oyuncu": "Nolan Traore",
@@ -639,6 +646,12 @@
       }
     ],
     "Cleveland Cavaliers": [
+      {
+        "oyuncu": "Jaylon Tyson",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 6.6
+      },
       {
         "oyuncu": "Nae'Qwan Tomlin",
         "durum": "oynamayacak",
@@ -853,6 +866,12 @@
     ],
     "Minnesota Timberwolves": [
       {
+        "oyuncu": "Terrence Shannon Jr.",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 13.7
+      },
+      {
         "oyuncu": "Anthony Edwards",
         "durum": "oynamayacak",
         "yildiz": true,
@@ -872,6 +891,12 @@
       }
     ],
     "New Orleans Pelicans": [
+      {
+        "oyuncu": "Zion Williamson",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 22.5
+      },
       {
         "oyuncu": "Karlo Matkovic",
         "durum": "oynamayacak",
@@ -951,16 +976,22 @@
     ],
     "Orlando Magic": [
       {
-        "oyuncu": "Paolo Banchero",
+        "oyuncu": "Jase Richardson",
         "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 24.5
+        "yildiz": false,
+        "sayi_ort": 4.3
       },
       {
         "oyuncu": "Franz Wagner",
         "durum": "oynamayacak",
         "yildiz": true,
         "sayi_ort": 24.7
+      },
+      {
+        "oyuncu": "Paolo Banchero",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 24.5
       },
       {
         "oyuncu": "Goga Bitadze",
@@ -1034,6 +1065,12 @@
       }
     ],
     "Portland Trail Blazers": [
+      {
+        "oyuncu": "Ja Morant",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 18.2
+      },
       {
         "oyuncu": "Damian Lillard",
         "durum": "oynamayacak",

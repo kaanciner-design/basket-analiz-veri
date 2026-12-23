@@ -1,0 +1,52 @@
+{
+  "fetched_at_utc": "2026-12-23T19:04:49Z",
+  "league": "basketball_euroleague",
+  "endpoint": "euroleague/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-23"
+    ]
+  },
+  "response": [
+    {
+      "id": "e60a9e243e59673a6ae00d21b177e423",
+      "sport_key": "basketball_euroleague",
+      "commence_time": "2026-12-23T16:00:00Z",
+      "completed": true,
+      "home_team": "Dubai Basketball",
+      "away_team": "Panathinaikos",
+      "scores": [
+        {
+          "name": "Dubai Basketball",
+          "score": "73"
+        },
+        {
+          "name": "Panathinaikos",
+          "score": "70"
+        }
+      ],
+      "periyotlar": [
+        [
+          19,
+          17
+        ],
+        [
+          20,
+          17
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          14,
+          16
+        ]
+      ],
+      "kaynak": "euroleague",
+      "kaynak_id": "E2026_187",
+      "kaynak_mac": "Dubai - Panathinaikos",
+      "benzerlik": 1.0
+    }
+  ]
+}
