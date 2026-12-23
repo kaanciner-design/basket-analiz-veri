@@ -1,0 +1,54 @@
+{
+  "fetched_at_utc": "2026-12-23T12:23:22Z",
+  "league": "basketball_nbl",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-23"
+    ]
+  },
+  "response": [
+    {
+      "id": "b91fdada11c79bf451dac2830d6fe365",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-23T09:06:00Z",
+      "completed": true,
+      "home_team": "Melbourne United",
+      "away_team": "Cairns Taipans",
+      "scores": [
+        {
+          "name": "Melbourne United",
+          "score": "91"
+        },
+        {
+          "name": "Cairns Taipans",
+          "score": "99"
+        }
+      ],
+      "periyotlar": [
+        [
+          21,
+          17
+        ],
+        [
+          20,
+          26
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          26,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875320",
+      "kaynak_mac": "Melbourne United - Cairns Taipans",
+      "benzerlik": 1.0
+    }
+  ]
+}
