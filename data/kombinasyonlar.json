@@ -1830,5 +1830,207 @@
       }
     },
     "kayit_utc": "2026-12-22T15:51:23Z"
+  },
+  "2026-12-23": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "b48e8349e06cffe540043192e4c7feff",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Maccabi Tel Aviv",
+            "deplasman": "Anadolu Efes",
+            "baslama_utc": "2026-12-23T19:05:00Z",
+            "kod": "dep_sayi:74",
+            "etiket": "Anadolu Efes en az 74 sayı atar",
+            "olasilik": 0.8989,
+            "olasilik_ham": 0.8989
+          },
+          {
+            "mac_id": "e60a9e243e59673a6ae00d21b177e423",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Dubai",
+            "deplasman": "Panathinaikos",
+            "baslama_utc": "2026-12-23T16:00:00Z",
+            "kod": "ev_sayi:73",
+            "etiket": "Dubai en az 73 sayı atar",
+            "olasilik": 0.8961,
+            "olasilik_ham": 0.8961
+          },
+          {
+            "mac_id": "a38517f74a493b79e407dbf89f0bce7c",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Kızılyıldız",
+            "deplasman": "Baskonia",
+            "baslama_utc": "2026-12-23T19:00:00Z",
+            "kod": "dep_sayi:71",
+            "etiket": "Baskonia en az 71 sayı atar",
+            "olasilik": 0.8948,
+            "olasilik_ham": 0.8948
+          }
+        ],
+        "olasilik": 0.7207,
+        "mantik": "Anadolu Efes ve Kızılyıldız'ın ev sahibi ortalamaları yüksek. Panathinaikos'un deplasman formu ve Dubai'nin sakatlıkları göz önüne alındı.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Anadolu Efes and Kızılyıldız have high home averages. Panathinaikos' away form and Dubai's injuries were considered.",
+          "es": "Las medias de Anadolu Efes y Kızılyıldız en casa son altas. Se ha tenido en cuenta la forma de Panathinaikos fuera de casa y las lesiones de Dubai.",
+          "de": "Die Heimdurchschnitte von Anadolu Efes und Kızılyıldız sind hoch. Die Auswärtsform von Panathinaikos und die Verletzungen von Dubai wurden berücksichtigt.",
+          "fr": "Les moyennes à domicile d'Anadolu Efes et de Kızılyıldız sont élevées. La forme à l'extérieur de Panathinaikos et les blessures de Dubai ont été prises en compte.",
+          "it": "Le medie casalinghe di Anadolu Efes e Kızılyıldız sono alte. La forma in trasferta del Panathinaikos e gli infortuni del Dubai sono stati presi in considerazione.",
+          "pt": "As médias em casa de Anadolu Efes e Kızılyıldız são altas. A forma fora de casa do Panathinaikos e as lesões do Dubai foram consideradas."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "96aba148fffa0868573aac962fceef19",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Žalgiris",
+            "deplasman": "Valencia",
+            "baslama_utc": "2026-12-23T18:00:00Z",
+            "kod": "toplam_en_az:175",
+            "etiket": "Maçta toplam 175 veya daha fazla sayı olur",
+            "olasilik": 0.736,
+            "olasilik_ham": 0.7145
+          },
+          {
+            "mac_id": "2a5d8e5f45c66e05e35455d5727d5b50",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Olimpia Milano",
+            "deplasman": "Paris",
+            "baslama_utc": "2026-12-23T19:30:00Z",
+            "kod": "toplam_en_fazla:182",
+            "etiket": "Maçta toplam en fazla 182 sayı olur",
+            "olasilik": 0.7257,
+            "olasilik_ham": 0.7257
+          },
+          {
+            "mac_id": "338167cb668384462a7a143b13009b8f",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Orlando Magic",
+            "deplasman": "Charlotte Hornets",
+            "baslama_utc": "2026-12-24T00:10:00Z",
+            "kod": "toplam_en_az:198",
+            "etiket": "Maçta toplam 198 veya daha fazla sayı olur",
+            "olasilik": 0.7073,
+            "olasilik_ham": 0.6867
+          },
+          {
+            "mac_id": "b1e9a52f3e419403923222a22a6927ad",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Brooklyn Nets",
+            "deplasman": "San Antonio Spurs",
+            "baslama_utc": "2026-12-24T00:40:00Z",
+            "kod": "toplam_en_fazla:228",
+            "etiket": "Maçta toplam en fazla 228 sayı olur",
+            "olasilik": 0.7589,
+            "olasilik_ham": 0.7589
+          }
+        ],
+        "olasilik": 0.2867,
+        "mantik": "Takımların son maç skorları ve genel formları, orta seviye toplam sayı beklentilerini destekliyor. Sakatlıklar dengeleri etkileyebilir.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "The teams' recent game scores and overall form support moderate total points expectations. Injuries may affect the balance.",
+          "es": "Los resultados de los últimos partidos de los equipos y su forma general respaldan expectativas de puntos totales moderadas. Las lesiones pueden afectar el equilibrio.",
+          "de": "Die letzten Spielstände und die allgemeine Form der Teams unterstützen eine Erwartung von mittleren Gesamtpunkten. Verletzungen könnten das Gleichgewicht beeinflussen.",
+          "fr": "Les scores des derniers matchs des équipes et leur forme générale soutiennent des attentes de points totaux moyens. Les blessures pourraient affecter l'équilibre.",
+          "it": "I punteggi delle ultime partite delle squadre e la loro forma generale supportano aspettative di punteggio totale medio. Gli infortuni potrebbero influenzare gli equilibri.",
+          "pt": "As pontuações recentes das equipes e suas formas gerais apoiam expectativas de total de pontos moderado. Lesões podem afetar o equilíbrio."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "b48e8349e06cffe540043192e4c7feff",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Maccabi Tel Aviv",
+            "deplasman": "Anadolu Efes",
+            "baslama_utc": "2026-12-23T19:05:00Z",
+            "kod": "2",
+            "etiket": "Anadolu Efes kazanır",
+            "olasilik": 0.5604,
+            "olasilik_ham": 0.5604
+          },
+          {
+            "mac_id": "e60a9e243e59673a6ae00d21b177e423",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Dubai",
+            "deplasman": "Panathinaikos",
+            "baslama_utc": "2026-12-23T16:00:00Z",
+            "kod": "1_toplam_en_fazla:180",
+            "etiket": "Dubai kazanır ve maçta toplam en fazla 180 sayı olur",
+            "olasilik": 0.4444,
+            "olasilik_ham": 0.4444
+          },
+          {
+            "mac_id": "27f9cdb61e3a6efa81053e42f017fbf4",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Atlanta Hawks",
+            "deplasman": "Detroit Pistons",
+            "baslama_utc": "2026-12-24T00:10:00Z",
+            "kod": "1_toplam_en_fazla:232",
+            "etiket": "Atlanta Hawks kazanır ve maçta toplam en fazla 232 sayı olur",
+            "olasilik": 0.4178,
+            "olasilik_ham": 0.4178
+          },
+          {
+            "mac_id": "eb98535bebbe883e46240dc1f45a5edb",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Washington Wizards",
+            "deplasman": "Cleveland Cavaliers",
+            "baslama_utc": "2026-12-24T00:10:00Z",
+            "kod": "2_toplam_en_fazla:240",
+            "etiket": "Cleveland Cavaliers kazanır ve maçta toplam en fazla 240 sayı olur",
+            "olasilik": 0.5456,
+            "olasilik_ham": 0.5456
+          },
+          {
+            "mac_id": "affeb76a197c29ca2f630ff87615cc1b",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Miami Heat",
+            "deplasman": "Chicago Bulls",
+            "baslama_utc": "2026-12-24T00:40:00Z",
+            "kod": "1_toplam_en_fazla:250",
+            "etiket": "Miami Heat kazanır ve maçta toplam en fazla 250 sayı olur",
+            "olasilik": 0.565,
+            "olasilik_ham": 0.565
+          }
+        ],
+        "olasilik": 0.0321,
+        "mantik": "Favori takımların galibiyetleri ve yüksek skorlu maç beklentileri birleştirildi. Sakatlıklar ve arka arkaya oynama dezavantajları dikkate alındı.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Favorites' wins and high-scoring game expectations were combined. Injuries and back-to-back game disadvantages were taken into account.",
+          "es": "Se combinaron las victorias de los equipos favoritos y las expectativas de partidos de alta puntuación. Se tuvieron en cuenta las lesiones y las desventajas de jugar partidos consecutivos.",
+          "de": "Die Siege der Favoriten und die Erwartung von High-Scoring-Spielen wurden kombiniert. Verletzungen und Nachteile durch aufeinanderfolgende Spiele wurden berücksichtigt.",
+          "fr": "Les victoires des équipes favorites et les attentes de matchs à score élevé ont été combinées. Les blessures et les désavantages de jouer des matchs consécutifs ont été pris en compte.",
+          "it": "Le vittorie delle squadre favorite e le aspettative di partite ad alto punteggio sono state combinate. Sono stati presi in considerazione infortuni e svantaggi dovuti a partite consecutive.",
+          "pt": "As vitórias das equipes favoritas e a expectativa de jogos com pontuação alta foram combinadas. Lesões e desvantagens de jogos consecutivos foram consideradas."
+        }
+      }
+    },
+    "aday_mac": 14,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.00155,
+    "ogrenme": {
+      "toplam_en_az": {
+        "n": 37,
+        "tutan": 27,
+        "beklenen": 25.4,
+        "katsayi": 1.03
+      },
+      "ev_fark": {
+        "n": 25,
+        "tutan": 18,
+        "beklenen": 15.6,
+        "katsayi": 1.06
+      }
+    },
+    "kayit_utc": "2026-12-23T15:46:57Z"
   }
 }
