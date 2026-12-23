@@ -1,0 +1,53 @@
+{
+  "fetched_at_utc": "2026-12-23T03:23:17Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-22",
+      "2026-12-23"
+    ]
+  },
+  "response": [
+    {
+      "id": "d21907eacb8c50d2d52ce084bc76c9e6",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-23T00:10:00Z",
+      "completed": true,
+      "home_team": "Washington Wizards",
+      "away_team": "Toronto Raptors",
+      "scores": [
+        {
+          "name": "Washington Wizards",
+          "score": "109"
+        },
+        {
+          "name": "Toronto Raptors",
+          "score": "102"
+        }
+      ],
+      "periyotlar": [
+        [
+          29,
+          21
+        ],
+        [
+          25,
+          35
+        ],
+        [
+          24,
+          27
+        ],
+        [
+          31,
+          19
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910169",
+      "kaynak_mac": "Washington Wizards - Toronto Raptors",
+      "benzerlik": 1.0
+    }
+  ]
+}
