@@ -1,0 +1,82 @@
+{
+  "tarih": "2026-12-23",
+  "zaman_utc": "2026-12-23T03:23:16Z",
+  "hatalar": [],
+  "uyarilar": [],
+  "sayilar": {
+    "slot": "sabah",
+    "ucretsiz_sonuc": 40,
+    "sonuclanan": 524,
+    "tutan": 353,
+    "bekleyen": 19,
+    "kural_yarisi": {
+      "aktif": "en_guvenli",
+      "skorlar": {
+        "en_guvenli": {
+          "gun": 9,
+          "tutan": 7
+        },
+        "en_olasi": {
+          "gun": 9,
+          "tutan": 7
+        },
+        "bant_orta": {
+          "gun": 9,
+          "tutan": 6
+        }
+      }
+    },
+    "ai_maliyet_usd": 6e-05,
+    "kombinasyon_ogrenme": {
+      "ev_sayi": {
+        "n": 20,
+        "tutan": 16,
+        "beklenen": 16.8,
+        "katsayi": 1.0
+      },
+      "dep_sayi": {
+        "n": 22,
+        "tutan": 17,
+        "beklenen": 18.1,
+        "katsayi": 1.0
+      },
+      "toplam_en_az": {
+        "n": 32,
+        "tutan": 22,
+        "beklenen": 21.8,
+        "katsayi": 1.004
+      },
+      "toplam_en_fazla": {
+        "n": 9,
+        "tutan": 6,
+        "beklenen": 5.7,
+        "katsayi": 1.0
+      },
+      "ev_fark": {
+        "n": 24,
+        "tutan": 17,
+        "beklenen": 15.0,
+        "katsayi": 1.0
+      },
+      "1": {
+        "n": 21,
+        "tutan": 17,
+        "beklenen": 14.9,
+        "katsayi": 1.0
+      },
+      "dep_fark": {
+        "n": 6,
+        "tutan": 2,
+        "beklenen": 3.1,
+        "katsayi": 1.0
+      },
+      "2": {
+        "n": 9,
+        "tutan": 4,
+        "beklenen": 5.8,
+        "katsayi": 1.0
+      }
+    },
+    "bugun_mac": 8
+  }
+}
