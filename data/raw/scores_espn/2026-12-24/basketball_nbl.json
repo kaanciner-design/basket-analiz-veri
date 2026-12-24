@@ -1,0 +1,54 @@
+{
+  "fetched_at_utc": "2026-12-24T12:23:20Z",
+  "league": "basketball_nbl",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-24"
+    ]
+  },
+  "response": [
+    {
+      "id": "8b5a0f725ec5aba8f3899b14a4b45c54",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-24T08:06:00Z",
+      "completed": true,
+      "home_team": "Adelaide 36ers",
+      "away_team": "Perth Wildcats",
+      "scores": [
+        {
+          "name": "Adelaide 36ers",
+          "score": "103"
+        },
+        {
+          "name": "Perth Wildcats",
+          "score": "96"
+        }
+      ],
+      "periyotlar": [
+        [
+          20,
+          15
+        ],
+        [
+          31,
+          23
+        ],
+        [
+          24,
+          29
+        ],
+        [
+          28,
+          29
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875347",
+      "kaynak_mac": "Adelaide 36ers - Perth Wildcats",
+      "benzerlik": 1.0
+    }
+  ]
+}
