@@ -1,0 +1,133 @@
+{
+  "fetched_at_utc": "2026-12-24T03:26:30Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-23",
+      "2026-12-24"
+    ]
+  },
+  "response": [
+    {
+      "id": "27f9cdb61e3a6efa81053e42f017fbf4",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-24T00:10:00Z",
+      "completed": true,
+      "home_team": "Atlanta Hawks",
+      "away_team": "Detroit Pistons",
+      "scores": [
+        {
+          "name": "Atlanta Hawks",
+          "score": "129"
+        },
+        {
+          "name": "Detroit Pistons",
+          "score": "102"
+        }
+      ],
+      "periyotlar": [
+        [
+          39,
+          36
+        ],
+        [
+          41,
+          29
+        ],
+        [
+          28,
+          19
+        ],
+        [
+          21,
+          18
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910172",
+      "kaynak_mac": "Atlanta Hawks - Detroit Pistons",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "338167cb668384462a7a143b13009b8f",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-24T00:10:00Z",
+      "completed": true,
+      "home_team": "Orlando Magic",
+      "away_team": "Charlotte Hornets",
+      "scores": [
+        {
+          "name": "Orlando Magic",
+          "score": "114"
+        },
+        {
+          "name": "Charlotte Hornets",
+          "score": "129"
+        }
+      ],
+      "periyotlar": [
+        [
+          30,
+          31
+        ],
+        [
+          25,
+          29
+        ],
+        [
+          30,
+          39
+        ],
+        [
+          29,
+          30
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910173",
+      "kaynak_mac": "Orlando Magic - Charlotte Hornets",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "eb98535bebbe883e46240dc1f45a5edb",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-24T00:10:00Z",
+      "completed": true,
+      "home_team": "Washington Wizards",
+      "away_team": "Cleveland Cavaliers",
+      "scores": [
+        {
+          "name": "Washington Wizards",
+          "score": "112"
+        },
+        {
+          "name": "Cleveland Cavaliers",
+          "score": "125"
+        }
+      ],
+      "periyotlar": [
+        [
+          25,
+          40
+        ],
+        [
+          36,
+          29
+        ],
+        [
+          28,
+          27
+        ],
+        [
+          23,
+          29
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910174",
+      "kaynak_mac": "Washington Wizards - Cleveland Cavaliers",
+      "benzerlik": 1.0
+    }
+  ]
+}

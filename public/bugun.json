@@ -1,374 +1,8 @@
 {
-  "guncelleme_utc": "2026-12-24T03:26:29Z",
+  "guncelleme_utc": "2026-12-24T08:11:21Z",
   "slot": "sabah",
-  "mac_sayisi": 7,
+  "mac_sayisi": 6,
   "maclar": [
-    {
-      "mac_id": "869555c0d043b4f1e82dd6bba2a02ee4",
-      "lig": "basketball_nba",
-      "ev_sahibi": "Los Angeles Clippers",
-      "deplasman": "Golden State Warriors",
-      "baslama_utc": "2026-12-24T03:40:00Z",
-      "gece": "2026-12-23",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.3745,
-        "2": 0.6255
-      },
-      "tahmin": "2",
-      "guven": 0.251,
-      "sayi": {
-        "toplam": 227.5,
-        "toplam_kaynak": 18,
-        "fark": -4.5,
-        "fark_kaynak": 18,
-        "ev_sayi": 112,
-        "dep_sayi": 116
-      },
-      "dinlenme": {
-        "ev": {
-          "gun": 2,
-          "arka_arkaya": false
-        },
-        "dep": {
-          "gun": 1,
-          "arka_arkaya": true
-        }
-      },
-      "ai_metin": "Golden State Warriors, %63 olasılıkla favori olduğu bu maçta yaklaşık 4 sayı farkla kazanması bekleniyor. Maçın toplam sayısının 228 civarında olması, tempolu bir mücadeleye işaret ediyor. Warriors'ın arka arkaya ikinci gün oynaması ve önemli oyuncularının eksikliği dikkate alındığında, Clippers'ın %37'lik sürpriz ihtimali maçın dengeli geçebileceğini gösteriyor.",
-      "ai_metinler": {
-        "en": "The Golden State Warriors are favored with a 63% probability to win this game by approximately 4 points. The game's total points are expected to be around 228, indicating a fast-paced contest. Considering the Warriors are playing on the second night of a back-to-back and are missing key players, the Clippers have a 37% probability of an upset, suggesting the game could be close.",
-        "es": "Los Golden State Warriors son los favoritos con una probabilidad del 63% y se espera que ganen por una diferencia de aproximadamente 4 puntos. Se prevé que el total de puntos del partido ronde los 228, lo que indica un encuentro de ritmo rápido. Teniendo en cuenta que los Warriors juegan el segundo día consecutivo y la ausencia de jugadores clave, la probabilidad de sorpresa del 37% para los Clippers sugiere que el partido podría ser reñido.",
-        "de": "Die Golden State Warriors sind mit einer Wahrscheinlichkeit von 63% der Favorit und werden voraussichtlich mit etwa 4 Punkten Vorsprung gewinnen. Die erwartete Gesamtpunktzahl des Spiels liegt bei etwa 228, was auf ein schnelles Spiel hindeutet. Angesichts der Tatsache, dass die Warriors am zweiten Tag in Folge spielen und wichtige Spieler fehlen, deutet die 37%ige Überraschungschance der Clippers darauf hin, dass das Spiel ausgeglichen sein könnte.",
-        "fr": "Les Golden State Warriors sont favoris avec une probabilité de 63 % et devraient gagner d'environ 4 points. Le total de points du match est estimé à environ 228, ce qui suggère un rythme de jeu élevé. Compte tenu que les Warriors jouent leur deuxième match consécutif et qu'ils ont des absences importantes, la probabilité de surprise pour les Clippers est de 37 %, indiquant que le match pourrait être équilibré.",
-        "it": "I Golden State Warriors sono favoriti con una probabilità del 63% e ci si aspetta che vincano con uno scarto di circa 4 punti. Il totale dei punti della partita è previsto intorno a 228, il che suggerisce una partita ad alto ritmo. Considerando che i Warriors giocano la seconda sera consecutiva e hanno assenze importanti tra i loro giocatori chiave, la probabilità di una sorpresa per i Clippers, pari al 37%, indica che la partita potrebbe essere equilibrata.",
-        "pt": "Golden State Warriors, com 63% de probabilidade de ser o favorito, espera-se que vença por uma margem de aproximadamente 4 pontos. O total de pontos da partida, em torno de 228, indica uma disputa de ritmo acelerado. Considerando que os Warriors jogam no segundo dia consecutivo e a ausência de jogadores importantes, a probabilidade de surpresa de 37% para os Clippers sugere que a partida pode ser equilibrada."
-      },
-      "kilit_utc": "2026-12-23T15:45:28Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-22",
-              "lig": "basketball_nba",
-              "rakip": "Denver Nuggets",
-              "ic_saha": true,
-              "atilan": 88,
-              "yenilen": 126,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-21",
-              "lig": "basketball_nba",
-              "rakip": "Indiana Pacers",
-              "ic_saha": true,
-              "atilan": 124,
-              "yenilen": 132,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-19",
-              "lig": "basketball_nba",
-              "rakip": "Miami Heat",
-              "ic_saha": false,
-              "atilan": 106,
-              "yenilen": 117,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_nba",
-              "rakip": "Charlotte Hornets",
-              "ic_saha": false,
-              "atilan": 86,
-              "yenilen": 109,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-14",
-              "lig": "basketball_nba",
-              "rakip": "San Antonio Spurs",
-              "ic_saha": false,
-              "atilan": 106,
-              "yenilen": 111,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 0,
-            "maglubiyet": 5,
-            "atilan_ort": 102.0,
-            "yenilen_ort": 119.0
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 0,
-            "maglubiyet": 5,
-            "atilan_ort": 110.2,
-            "yenilen_ort": 122.8
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 1,
-            "maglubiyet": 4,
-            "atilan_ort": 101.2,
-            "yenilen_ort": 107.2
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-23",
-              "lig": "basketball_nba",
-              "rakip": "Dallas Mavericks",
-              "ic_saha": true,
-              "atilan": 118,
-              "yenilen": 128,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-21",
-              "lig": "basketball_nba",
-              "rakip": "Milwaukee Bucks",
-              "ic_saha": false,
-              "atilan": 116,
-              "yenilen": 101,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-19",
-              "lig": "basketball_nba",
-              "rakip": "Toronto Raptors",
-              "ic_saha": false,
-              "atilan": 112,
-              "yenilen": 115,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_nba",
-              "rakip": "Indiana Pacers",
-              "ic_saha": false,
-              "atilan": 106,
-              "yenilen": 129,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-15",
-              "lig": "basketball_nba",
-              "rakip": "Memphis Grizzlies",
-              "ic_saha": false,
-              "atilan": 129,
-              "yenilen": 135,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "maglubiyet": 4,
-            "atilan_ort": 116.2,
-            "yenilen_ort": 121.6
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 3,
-            "maglubiyet": 2,
-            "atilan_ort": 120.8,
-            "yenilen_ort": 114.4
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 2,
-            "maglubiyet": 3,
-            "atilan_ort": 115.8,
-            "yenilen_ort": 117.2
-          }
-        }
-      },
-      "sakatlik": {
-        "ev_sahibi": [],
-        "deplasman": [
-          {
-            "oyuncu": "De'Anthony Melton",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 10.0
-          },
-          {
-            "oyuncu": "Moses Moody",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": null
-          },
-          {
-            "oyuncu": "Jimmy Butler III",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": null
-          },
-          {
-            "oyuncu": "Kristaps Porzingis",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": null
-          }
-        ]
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "elenme": [
-          {
-            "kod": "yorgunluk_riski",
-            "takim": "deplasman"
-          }
-        ],
-        "surpriz_ihtimali": false,
-        "secildi": false
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-23T08:11:20Z",
-        "son_utc": "2026-12-23T15:45:14Z",
-        "ilk": {
-          "1": 0.3886,
-          "2": 0.6114
-        },
-        "son": {
-          "1": 0.3745,
-          "2": 0.6255
-        }
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "8b5a0f725ec5aba8f3899b14a4b45c54",
-      "lig": "basketball_nbl",
-      "ev_sahibi": "Adelaide 36ers",
-      "deplasman": "Perth Wildcats",
-      "baslama_utc": "2026-12-24T08:06:00Z",
-      "gece": "2026-12-24",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
-      "dinlenme": {
-        "ev": {
-          "gun": 5,
-          "arka_arkaya": false
-        },
-        "dep": {
-          "gun": 4,
-          "arka_arkaya": false
-        }
-      },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-24T03:26:29Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-19",
-              "lig": "basketball_nbl",
-              "rakip": "Brisbane Bullets",
-              "ic_saha": true,
-              "atilan": 101,
-              "yenilen": 94,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "basketball_nbl",
-              "rakip": "Sydney Kings",
-              "ic_saha": true,
-              "atilan": 62,
-              "yenilen": 83,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 81.5,
-            "yenilen_ort": 88.5
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 81.5,
-            "yenilen_ort": 88.5
-          },
-          "deplasman": {
-            "mac": 0,
-            "galibiyet": 0,
-            "maglubiyet": 0,
-            "atilan_ort": null,
-            "yenilen_ort": null
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-20",
-              "lig": "basketball_nbl",
-              "rakip": "Cairns Taipans",
-              "ic_saha": false,
-              "atilan": 108,
-              "yenilen": 113,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-16",
-              "lig": "basketball_nbl",
-              "rakip": "Melbourne United",
-              "ic_saha": true,
-              "atilan": 113,
-              "yenilen": 123,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "basketball_nbl",
-              "rakip": "S.E. Melbourne Phoenix",
-              "ic_saha": false,
-              "atilan": 97,
-              "yenilen": 88,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 3,
-            "galibiyet": 1,
-            "maglubiyet": 2,
-            "atilan_ort": 106.0,
-            "yenilen_ort": 108.0
-          },
-          "ic_saha": {
-            "mac": 1,
-            "galibiyet": 0,
-            "maglubiyet": 1,
-            "atilan_ort": 113.0,
-            "yenilen_ort": 123.0
-          },
-          "deplasman": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 102.5,
-            "yenilen_ort": 100.5
-          }
-        }
-      },
-      "sakatlik": null,
-      "secim": null,
-      "hareket": null,
-      "ucretsiz": false
-    },
     {
       "mac_id": "fefd8263b9839beb77bcb70bc6b628aa",
       "lig": "basketball_nbl",
@@ -525,6 +159,15 @@
         "ev_sahibi": {
           "son_maclar": [
             {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Utah Jazz",
+              "ic_saha": true,
+              "atilan": 114,
+              "yenilen": 127,
+              "sonuc": "M"
+            },
+            {
               "tarih": "2026-12-22",
               "lig": "basketball_nba",
               "rakip": "Cleveland Cavaliers",
@@ -559,30 +202,21 @@
               "atilan": 113,
               "yenilen": 107,
               "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "basketball_nba",
-              "rakip": "Miami Heat",
-              "ic_saha": false,
-              "atilan": 98,
-              "yenilen": 104,
-              "sonuc": "M"
             }
           ],
           "son": {
             "mac": 5,
             "galibiyet": 2,
             "maglubiyet": 3,
-            "atilan_ort": 106.0,
-            "yenilen_ort": 107.8
+            "atilan_ort": 109.2,
+            "yenilen_ort": 112.4
           },
           "ic_saha": {
             "mac": 5,
-            "galibiyet": 2,
-            "maglubiyet": 3,
-            "atilan_ort": 111.8,
-            "yenilen_ort": 112.6
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 112.0,
+            "yenilen_ort": 116.8
           },
           "deplasman": {
             "mac": 5,
@@ -594,6 +228,15 @@
         },
         "deplasman": {
           "son_maclar": [
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Brooklyn Nets",
+              "ic_saha": false,
+              "atilan": 94,
+              "yenilen": 90,
+              "sonuc": "G"
+            },
             {
               "tarih": "2026-12-22",
               "lig": "basketball_nba",
@@ -629,23 +272,14 @@
               "atilan": 106,
               "yenilen": 93,
               "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-16",
-              "lig": "basketball_nba",
-              "rakip": "Cleveland Cavaliers",
-              "ic_saha": false,
-              "atilan": 117,
-              "yenilen": 113,
-              "sonuc": "G"
             }
           ],
           "son": {
             "mac": 5,
             "galibiyet": 4,
             "maglubiyet": 1,
-            "atilan_ort": 111.4,
-            "yenilen_ort": 103.2
+            "atilan_ort": 106.8,
+            "yenilen_ort": 98.6
           },
           "ic_saha": {
             "mac": 5,
@@ -658,8 +292,8 @@
             "mac": 5,
             "galibiyet": 4,
             "maglubiyet": 1,
-            "atilan_ort": 105.0,
-            "yenilen_ort": 97.4
+            "atilan_ort": 102.0,
+            "yenilen_ort": 97.2
           }
         }
       },
@@ -744,6 +378,15 @@
         "ev_sahibi": {
           "son_maclar": [
             {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Portland Trail Blazers",
+              "ic_saha": true,
+              "atilan": 107,
+              "yenilen": 104,
+              "sonuc": "G"
+            },
+            {
               "tarih": "2026-12-21",
               "lig": "basketball_nba",
               "rakip": "Detroit Pistons",
@@ -778,30 +421,21 @@
               "atilan": 134,
               "yenilen": 103,
               "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "basketball_nba",
-              "rakip": "Brooklyn Nets",
-              "ic_saha": false,
-              "atilan": 115,
-              "yenilen": 105,
-              "sonuc": "G"
             }
           ],
           "son": {
             "mac": 5,
             "galibiyet": 5,
             "maglubiyet": 0,
-            "atilan_ort": 126.0,
-            "yenilen_ort": 113.2
+            "atilan_ort": 124.4,
+            "yenilen_ort": 113.0
           },
           "ic_saha": {
             "mac": 5,
             "galibiyet": 5,
             "maglubiyet": 0,
-            "atilan_ort": 121.8,
-            "yenilen_ort": 109.0
+            "atilan_ort": 124.4,
+            "yenilen_ort": 113.0
           },
           "deplasman": {
             "mac": 5,
@@ -813,6 +447,15 @@
         },
         "deplasman": {
           "son_maclar": [
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Chicago Bulls",
+              "ic_saha": true,
+              "atilan": 110,
+              "yenilen": 143,
+              "sonuc": "M"
+            },
             {
               "tarih": "2026-12-22",
               "lig": "basketball_nba",
@@ -848,30 +491,21 @@
               "atilan": 106,
               "yenilen": 113,
               "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-15",
-              "lig": "basketball_nba",
-              "rakip": "Chicago Bulls",
-              "ic_saha": false,
-              "atilan": 125,
-              "yenilen": 120,
-              "sonuc": "G"
             }
           ],
           "son": {
             "mac": 5,
-            "galibiyet": 4,
-            "maglubiyet": 1,
-            "atilan_ort": 119.0,
-            "yenilen_ort": 113.6
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 116.0,
+            "yenilen_ort": 118.2
           },
           "ic_saha": {
             "mac": 5,
-            "galibiyet": 5,
-            "maglubiyet": 0,
-            "atilan_ort": 121.4,
-            "yenilen_ort": 104.4
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 115.6,
+            "yenilen_ort": 115.2
           },
           "deplasman": {
             "mac": 5,
@@ -926,6 +560,15 @@
         "ev_sahibi": {
           "son_maclar": [
             {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Denver Nuggets",
+              "ic_saha": true,
+              "atilan": 110,
+              "yenilen": 132,
+              "sonuc": "M"
+            },
+            {
               "tarih": "2026-12-22",
               "lig": "basketball_nba",
               "rakip": "Indiana Pacers",
@@ -960,30 +603,21 @@
               "atilan": 121,
               "yenilen": 118,
               "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-15",
-              "lig": "basketball_nba",
-              "rakip": "New Orleans Pelicans",
-              "ic_saha": true,
-              "atilan": 111,
-              "yenilen": 103,
-              "sonuc": "G"
             }
           ],
           "son": {
             "mac": 5,
-            "galibiyet": 5,
-            "maglubiyet": 0,
-            "atilan_ort": 117.2,
-            "yenilen_ort": 110.2
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 117.0,
+            "yenilen_ort": 116.0
           },
           "ic_saha": {
             "mac": 5,
-            "galibiyet": 4,
-            "maglubiyet": 1,
-            "atilan_ort": 110.8,
-            "yenilen_ort": 105.8
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 111.6,
+            "yenilen_ort": 111.4
           },
           "deplasman": {
             "mac": 5,
@@ -995,6 +629,15 @@
         },
         "deplasman": {
           "son_maclar": [
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Houston Rockets",
+              "ic_saha": true,
+              "atilan": 97,
+              "yenilen": 124,
+              "sonuc": "M"
+            },
             {
               "tarih": "2026-12-22",
               "lig": "basketball_nba",
@@ -1030,30 +673,21 @@
               "atilan": 100,
               "yenilen": 118,
               "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-11",
-              "lig": "basketball_nba",
-              "rakip": "Detroit Pistons",
-              "ic_saha": true,
-              "atilan": 93,
-              "yenilen": 110,
-              "sonuc": "M"
             }
           ],
           "son": {
             "mac": 5,
             "galibiyet": 1,
             "maglubiyet": 4,
-            "atilan_ort": 100.2,
-            "yenilen_ort": 115.2
+            "atilan_ort": 101.0,
+            "yenilen_ort": 118.0
           },
           "ic_saha": {
             "mac": 5,
-            "galibiyet": 3,
-            "maglubiyet": 2,
-            "atilan_ort": 105.2,
-            "yenilen_ort": 107.2
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 104.0,
+            "yenilen_ort": 112.6
           },
           "deplasman": {
             "mac": 5,
@@ -1120,6 +754,15 @@
         "ev_sahibi": {
           "son_maclar": [
             {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Milwaukee Bucks",
+              "ic_saha": false,
+              "atilan": 104,
+              "yenilen": 96,
+              "sonuc": "G"
+            },
+            {
               "tarih": "2026-12-22",
               "lig": "basketball_nba",
               "rakip": "Phoenix Suns",
@@ -1154,23 +797,14 @@
               "atilan": 119,
               "yenilen": 115,
               "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "basketball_nba",
-              "rakip": "Phoenix Suns",
-              "ic_saha": false,
-              "atilan": 131,
-              "yenilen": 119,
-              "sonuc": "G"
             }
           ],
           "son": {
             "mac": 5,
             "galibiyet": 2,
             "maglubiyet": 3,
-            "atilan_ort": 119.4,
-            "yenilen_ort": 121.0
+            "atilan_ort": 114.0,
+            "yenilen_ort": 116.4
           },
           "ic_saha": {
             "mac": 5,
@@ -1183,12 +817,21 @@
             "mac": 5,
             "galibiyet": 4,
             "maglubiyet": 1,
-            "atilan_ort": 118.6,
-            "yenilen_ort": 113.8
+            "atilan_ort": 116.8,
+            "yenilen_ort": 112.2
           }
         },
         "deplasman": {
           "son_maclar": [
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "New Orleans Pelicans",
+              "ic_saha": false,
+              "atilan": 108,
+              "yenilen": 98,
+              "sonuc": "G"
+            },
             {
               "tarih": "2026-12-23",
               "lig": "basketball_nba",
@@ -1224,23 +867,14 @@
               "atilan": 113,
               "yenilen": 102,
               "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "basketball_nba",
-              "rakip": "Toronto Raptors",
-              "ic_saha": true,
-              "atilan": 116,
-              "yenilen": 110,
-              "sonuc": "G"
             }
           ],
           "son": {
             "mac": 5,
             "galibiyet": 3,
             "maglubiyet": 2,
-            "atilan_ort": 115.0,
-            "yenilen_ort": 114.0
+            "atilan_ort": 113.4,
+            "yenilen_ort": 111.6
           },
           "ic_saha": {
             "mac": 5,
@@ -1251,10 +885,10 @@
           },
           "deplasman": {
             "mac": 5,
-            "galibiyet": 3,
-            "maglubiyet": 2,
-            "atilan_ort": 114.4,
-            "yenilen_ort": 111.0
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 113.8,
+            "yenilen_ort": 106.8
           }
         }
       },
@@ -1333,558 +967,445 @@
       "secim": null,
       "hareket": null,
       "ucretsiz": false
+    },
+    {
+      "mac_id": "85a2379bc49135f2759709e55af0c4c6",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Golden State Warriors",
+      "deplasman": "Denver Nuggets",
+      "baslama_utc": "2026-12-26T03:30:00Z",
+      "gece": "2026-12-25",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 1,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 2,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-25T18:45:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Clippers",
+              "ic_saha": false,
+              "atilan": 109,
+              "yenilen": 114,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-23",
+              "lig": "basketball_nba",
+              "rakip": "Dallas Mavericks",
+              "ic_saha": true,
+              "atilan": 118,
+              "yenilen": 128,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-21",
+              "lig": "basketball_nba",
+              "rakip": "Milwaukee Bucks",
+              "ic_saha": false,
+              "atilan": 116,
+              "yenilen": 101,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Toronto Raptors",
+              "ic_saha": false,
+              "atilan": 112,
+              "yenilen": 115,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-17",
+              "lig": "basketball_nba",
+              "rakip": "Indiana Pacers",
+              "ic_saha": false,
+              "atilan": 106,
+              "yenilen": 129,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 112.2,
+            "yenilen_ort": 117.4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 120.8,
+            "yenilen_ort": 114.4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 114.4,
+            "yenilen_ort": 118.8
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Lakers",
+              "ic_saha": false,
+              "atilan": 132,
+              "yenilen": 110,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Clippers",
+              "ic_saha": false,
+              "atilan": 126,
+              "yenilen": 88,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-20",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Lakers",
+              "ic_saha": true,
+              "atilan": 106,
+              "yenilen": 114,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-18",
+              "lig": "basketball_nba",
+              "rakip": "Atlanta Hawks",
+              "ic_saha": true,
+              "atilan": 115,
+              "yenilen": 122,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-16",
+              "lig": "basketball_nba",
+              "rakip": "Portland Trail Blazers",
+              "ic_saha": false,
+              "atilan": 120,
+              "yenilen": 111,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 119.8,
+            "yenilen_ort": 109.0
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 114.0,
+            "yenilen_ort": 116.4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 126.4,
+            "yenilen_ort": 114.8
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "De'Anthony Melton",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 10.0
+          },
+          {
+            "oyuncu": "Moses Moody",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "Jimmy Butler III",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "Kristaps Porzingis",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "Trevon Brazile",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 6.1
+          }
+        ]
+      },
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
     }
   ],
   "en_guclu_3": {
-    "gunler": [
-      {
-        "tarih": "2026-12-23",
-        "maclar": [
-          {
-            "mac_id": "b1e9a52f3e419403923222a22a6927ad",
-            "lig": "basketball_nba",
-            "ev_sahibi": "Brooklyn Nets",
-            "deplasman": "San Antonio Spurs",
-            "baslama_utc": "2026-12-24T00:40:00Z",
-            "tahmin": "2",
-            "olasilik": 0.8101,
-            "guven": 0.6202,
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "69f628aec5d6e8c8d01f3ed078188c6e",
-            "lig": "basketball_nba",
-            "ev_sahibi": "Boston Celtics",
-            "deplasman": "Portland Trail Blazers",
-            "baslama_utc": "2026-12-24T00:40:00Z",
-            "tahmin": "1",
-            "olasilik": 0.7821,
-            "guven": 0.5642,
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "a215e7359254ae74596ad8c6867202ab",
-            "lig": "basketball_nba",
-            "ev_sahibi": "Milwaukee Bucks",
-            "deplasman": "Minnesota Timberwolves",
-            "baslama_utc": "2026-12-24T01:10:00Z",
-            "tahmin": "2",
-            "olasilik": 0.7781,
-            "guven": 0.5562,
-            "skor": null,
-            "tuttu": null
-          }
-        ],
-        "tutan": 0,
-        "sonuclanan": 0
-      }
-    ],
-    "dun": null,
-    "genel": {
-      "gun": 20,
-      "tam_isabet_gun": 6,
-      "tahmin": 60,
-      "tutan": 45
-    }
-  },
-  "analiz_uclu": {
-    "gunler": [
-      {
-        "tarih": "2026-12-23",
-        "secimler": [
-          {
-            "mac_id": "affeb76a197c29ca2f630ff87615cc1b",
-            "lig": "basketball_nba",
-            "ev_sahibi": "Miami Heat",
-            "deplasman": "Chicago Bulls",
-            "baslama_utc": "2026-12-24T00:40:00Z",
-            "kod": "1",
-            "olasilik": 0.7445,
-            "gerekce": "Miami Heat, Chicago Bulls'a karşı evinde üst üste ikinci maçını oynuyor ve son 5 iç saha maçını kazandı. Bulls'un sayı lideri Caleb Wilson şüpheli.",
-            "gerekce_ceviri": {
-              "en": "Miami Heat is playing their second consecutive home game against the Chicago Bulls and has won their last 5 home games. Bulls' leading scorer Caleb Wilson is questionable.",
-              "es": "Miami Heat juega su segundo partido consecutivo en casa contra los Chicago Bulls y ha ganado sus últimos 5 partidos en casa. El máximo anotador de los Bulls, Caleb Wilson, es duda.",
-              "de": "Miami Heat spielt das zweite Heimspiel in Folge gegen die Chicago Bulls und hat die letzten 5 Heimspiele gewonnen. Der Topscorer der Bulls, Caleb Wilson, ist fraglich.",
-              "fr": "Le Miami Heat joue son deuxième match consécutif à domicile contre les Chicago Bulls et a remporté ses 5 derniers matchs à domicile. Le meilleur marqueur des Bulls, Caleb Wilson, est incertain.",
-              "it": "I Miami Heat giocano la seconda partita consecutiva in casa contro i Chicago Bulls e hanno vinto le ultime 5 partite casalinghe. Il leader dei Bulls per punti, Caleb Wilson, è in dubbio.",
-              "pt": "O Miami Heat joga sua segunda partida consecutiva em casa contra o Chicago Bulls e venceu seus últimos 5 jogos em casa. O cestinha dos Bulls, Caleb Wilson, é dúvida."
-            },
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "b1e9a52f3e419403923222a22a6927ad",
-            "lig": "basketball_nba",
-            "ev_sahibi": "Brooklyn Nets",
-            "deplasman": "San Antonio Spurs",
-            "baslama_utc": "2026-12-24T00:40:00Z",
-            "kod": "dep_fark:4",
-            "olasilik": 0.7389,
-            "gerekce": "San Antonio Spurs, deplasmanda son 5 maçının 4'ünü kazandı ve rakibi Brooklyn Nets iç sahada son 5 maçının 3'ünü kaybetti. Spurs'un önemli oyuncuları Keldon Johnson ve De'Aaron Fox yok.",
-            "gerekce_ceviri": {
-              "en": "San Antonio Spurs have won 4 of their last 5 away games, while their opponent Brooklyn Nets have lost 3 of their last 5 home games. Key Spurs players Keldon Johnson and De'Aaron Fox are out.",
-              "es": "Los San Antonio Spurs han ganado 4 de sus últimos 5 partidos como visitante, mientras que sus oponentes, los Brooklyn Nets, han perdido 3 de sus últimos 5 partidos en casa. Los jugadores clave de los Spurs, Keldon Johnson y De'Aaron Fox, no estarán disponibles.",
-              "de": "Die San Antonio Spurs haben 4 ihrer letzten 5 Auswärtsspiele gewonnen, während ihr Gegner Brooklyn Nets 3 ihrer letzten 5 Heimspiele verloren hat. Wichtige Spieler für die Spurs, Keldon Johnson und De'Aaron Fox, fehlen.",
-              "fr": "Les San Antonio Spurs ont remporté 4 de leurs 5 derniers matchs à l'extérieur, tandis que leurs adversaires, les Brooklyn Nets, ont perdu 3 de leurs 5 derniers matchs à domicile. Les joueurs clés des Spurs, Keldon Johnson et De'Aaron Fox, sont absents.",
-              "it": "I San Antonio Spurs hanno vinto 4 delle ultime 5 partite in trasferta, mentre i Brooklyn Nets hanno perso 3 delle ultime 5 partite in casa. I giocatori chiave degli Spurs, Keldon Johnson e De'Aaron Fox, sono assenti.",
-              "pt": "O San Antonio Spurs venceu 4 de seus últimos 5 jogos fora de casa, enquanto o Brooklyn Nets perdeu 3 de seus últimos 5 jogos em casa. Os Spurs não contarão com os jogadores importantes Keldon Johnson e De'Aaron Fox."
-            },
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "eb98535bebbe883e46240dc1f45a5edb",
-            "lig": "basketball_nba",
-            "ev_sahibi": "Washington Wizards",
-            "deplasman": "Cleveland Cavaliers",
-            "baslama_utc": "2026-12-24T00:10:00Z",
-            "kod": "2",
-            "olasilik": 0.7189,
-            "gerekce": "Cleveland Cavaliers, Washington Wizards'a karşı deplasmanda oynuyor. Wizards, arka arkaya ikinci gün maçına çıkıyor ve sayı lideri Jalen Johnson sakat.",
-            "gerekce_ceviri": {
-              "en": "Cleveland Cavaliers are playing the Washington Wizards on the road. The Wizards are playing their second game in as many days, and their leading scorer Jalen Johnson is injured.",
-              "es": "Cleveland Cavaliers juega fuera de casa contra los Washington Wizards. Los Wizards juegan su segundo partido consecutivo en días seguidos y su máximo anotador, Jalen Johnson, está lesionado.",
-              "de": "Cleveland Cavaliers spielt auswärts gegen die Washington Wizards. Die Wizards spielen ihr zweites Spiel an zwei aufeinanderfolgenden Tagen und ihr Topscorer Jalen Johnson ist verletzt.",
-              "fr": "Les Cleveland Cavaliers jouent à l'extérieur contre les Washington Wizards. Les Wizards jouent leur deuxième match consécutif et leur meilleur marqueur, Jalen Johnson, est blessé.",
-              "it": "Cleveland Cavaliers gioca in trasferta contro i Washington Wizards. I Wizards giocano la seconda partita consecutiva in due giorni e il loro capocannoniere Jalen Johnson è infortunato.",
-              "pt": "Cleveland Cavaliers joga fora contra o Washington Wizards. Os Wizards estão jogando a segunda partida de um back-to-back e seu líder em pontuação, Jalen Johnson, está lesionado."
-            },
-            "skor": "112-125",
-            "tuttu": true
-          }
-        ],
-        "elenenler": [
-          {
-            "mac_id": "b48e8349e06cffe540043192e4c7feff",
-            "lig": "basketball_euroleague",
-            "ev_sahibi": "Maccabi Tel Aviv",
-            "deplasman": "Anadolu Efes",
-            "baslama_utc": "2026-12-23T19:05:00Z",
-            "neden": "Her iki takımın da önemli sakatlıkları var ve form durumları belirsiz. Anadolu Efes'in 5 gün dinlenmiş olması avantaj ancak Maccabi'nin de galibiyet arayışı var.",
-            "neden_ceviri": {
-              "en": "Both teams have significant injuries and their current form is uncertain. Anadolu Efes having had 5 days of rest is an advantage, but Maccabi is also seeking a win.",
-              "es": "Ambos equipos tienen lesiones importantes y su forma actual es incierta. El Anadolu Efes tiene la ventaja de haber descansado 5 días, pero el Maccabi también busca una victoria.",
-              "de": "Beide Teams haben wichtige Verletzungen und ihre Form ist ungewiss. Anadolu Efes hat einen Vorteil, da sie 5 Tage Pause hatten, aber Maccabi ist ebenfalls auf der Suche nach einem Sieg.",
-              "fr": "Les deux équipes ont des blessures importantes et leur forme est incertaine. Le fait que Anadolu Efes ait eu 5 jours de repos est un avantage, mais Maccabi est également à la recherche d'une victoire.",
-              "it": "Entrambe le squadre hanno infortuni significativi e la loro forma attuale è incerta. Il vantaggio dell'Anadolu Efes è che ha avuto 5 giorni di riposo, ma anche il Maccabi è alla ricerca di una vittoria.",
-              "pt": "Ambas as equipes têm desfalques importantes e seu momento atual é incerto. O Anadolu Efes tem a vantagem de ter descansado por 5 dias, mas o Maccabi também está em busca de vitórias."
-            }
-          },
-          {
-            "mac_id": "96aba148fffa0868573aac962fceef19",
-            "lig": "basketball_euroleague",
-            "ev_sahibi": "Žalgiris",
-            "deplasman": "Valencia",
-            "baslama_utc": "2026-12-23T18:00:00Z",
-            "neden": "Her iki takımın da önemli sakatlıkları var. Valencia'nın temposu ve hücum verimliliği daha yüksek olsa da, Žalgiris'in koç değişikliği sonrası yükselişi dikkate alınmalı.",
-            "neden_ceviri": {
-              "en": "Both teams have significant injuries. While Valencia has a higher tempo and offensive efficiency, Žalgiris's rise after the coaching change should be considered.",
-              "es": "Ambos equipos tienen bajas importantes. Aunque el Valencia tiene un ritmo y una eficiencia ofensiva más altos, el repunte del Žalgiris tras el cambio de entrenador debe tenerse en cuenta.",
-              "de": "Beide Teams haben wichtige Ausfälle zu verzeichnen. Obwohl Valencia ein höheres Tempo und eine höhere offensive Effizienz aufweist, sollte der Aufschwung von Žalgiris nach dem Trainerwechsel berücksichtigt werden.",
-              "fr": "Les deux équipes ont des blessures importantes. Bien que Valence ait un rythme et une efficacité offensive plus élevés, la montée en puissance de Žalgiris après le changement d'entraîneur doit être prise en compte.",
-              "it": "Entrambe le squadre hanno infortuni importanti. Sebbene il Valencia abbia un ritmo e un'efficienza offensiva superiori, l'ascesa dello Žalgiris dopo il cambio di allenatore dovrebbe essere presa in considerazione.",
-              "pt": "Ambos os times têm desfalques importantes. Embora o Valencia tenha um ritmo e uma eficiência ofensiva maiores, a ascensão do Žalgiris após a mudança de técnico deve ser considerada."
-            }
-          },
-          {
-            "mac_id": "a38517f74a493b79e407dbf89f0bce7c",
-            "lig": "basketball_euroleague",
-            "ev_sahibi": "Kızılyıldız",
-            "deplasman": "Baskonia",
-            "baslama_utc": "2026-12-23T19:00:00Z",
-            "neden": "Baskonia son 5 EuroLeague maçını kazandı. Kızılyıldız'ın da formda olması ve ev sahibi avantajı olsa da, Baskonia'nın serisi göz ardı edilemez.",
-            "neden_ceviri": {
-              "en": "Baskonia has won their last 5 EuroLeague games. While Kızılyıldız is also in good form and has the home advantage, Baskonia's winning streak cannot be ignored.",
-              "es": "Baskonia ha ganado sus últimos 5 partidos de Euroliga. Aunque Estrella Roja también está en buena forma y tiene la ventaja de jugar en casa, la racha de Baskonia no puede ser ignorada.",
-              "de": "Baskonia hat die letzten 5 EuroLeague-Spiele gewonnen. Obwohl Roter Stern ebenfalls in guter Form ist und den Heimvorteil hat, ist die Siegesserie von Baskonia nicht zu unterschätzen.",
-              "fr": "Baskonia a remporté ses 5 derniers matchs d'EuroLeague. Bien que Kızılyıldız soit également en forme et bénéficie de l'avantage du terrain, la série de Baskonia ne peut être ignorée.",
-              "it": "Baskonia ha vinto le ultime 5 partite di EuroLeague. Nonostante la buona forma del Kızılyıldız e il vantaggio casalingo, la serie positiva di Baskonia non può essere ignorata.",
-              "pt": "O Baskonia venceu seus últimos 5 jogos na EuroLeague. Embora o Estrela Vermelha também esteja em boa forma e tenha a vantagem de jogar em casa, a sequência do Baskonia não pode ser ignorada."
-            }
-          }
-        ],
-        "tutan": 1,
-        "sonuclanan": 1
-      }
-    ],
+    "gunler": [],
     "dun": {
-      "tarih": "2026-12-22",
-      "secimler": [
+      "tarih": "2026-12-23",
+      "maclar": [
         {
-          "mac_id": "7d7ff9b58a987edf730a121291b703f5",
-          "lig": "basketball_euroleague",
-          "ev_sahibi": "Beşiktaş",
-          "deplasman": "Fenerbahçe",
-          "baslama_utc": "2026-12-22T17:00:00Z",
-          "kod": "2",
-          "olasilik": 0.6843,
-          "gerekce": "Fenerbahçe, EuroLeague'de 2. sırada ve son 5 maçını kazanmışken, Beşiktaş'ın önemli oyuncuları sakat.",
-          "gerekce_ceviri": {
-            "en": "Fenerbahçe is 2nd in the EuroLeague and has won their last 5 games, while Beşiktaş has key players injured.",
-            "es": "Fenerbahçe está en el puesto 2 de la Euroliga y ha ganado sus últimos 5 partidos, mientras que Beşiktaş tiene jugadores importantes lesionados.",
-            "fr": "Fenerbahçe est 2ème en EuroLeague et a remporté ses 5 derniers matchs, tandis que Beşiktaş a des joueurs importants blessés.",
-            "it": "Il Fenerbahçe è al 2° posto in EuroLeague e ha vinto le ultime 5 partite, mentre il Beşiktaş ha giocatori importanti infortunati.",
-            "pt": "O Fenerbahçe está em 2º lugar na EuroLeague e venceu seus últimos 5 jogos, enquanto o Beşiktaş tem jogadores importantes lesionados."
-          },
-          "skor": "71-90",
-          "tuttu": true
-        },
-        {
-          "mac_id": "fefcc68daf077b1c22ba86778802d7a4",
-          "lig": "basketball_euroleague",
-          "ev_sahibi": "Bayern Münih",
-          "deplasman": "Olympiakos",
-          "baslama_utc": "2026-12-22T19:00:00Z",
-          "kod": "2",
-          "olasilik": 0.7036,
-          "gerekce": "Olympiakos lig lideri ve son 5 maçında 4 galibiyet alırken, Bayern Münih formsuz.",
-          "gerekce_ceviri": {
-            "en": "Olympiakos is the league leader and has won 4 of their last 5 games, while Bayern Munich is in poor form.",
-            "es": "Olympiakos es el líder de la liga y ha ganado 4 de sus últimos 5 partidos, mientras que el Bayern Múnich está en mala forma.",
-            "de": "Olympiakos ist Tabellenführer und hat 4 der letzten 5 Spiele gewonnen, während Bayern München in schlechter Form ist.",
-            "fr": "Olympiakos est le leader du championnat et a remporté 4 de ses 5 derniers matchs, tandis que le Bayern Munich est en mauvaise forme.",
-            "it": "L'Olympiakos è capolista del campionato e ha vinto 4 delle ultime 5 partite, mentre il Bayern Monaco è in un momento di forma non ottimale.",
-            "pt": "Olympiakos é o líder da liga e venceu 4 de seus últimos 5 jogos, enquanto o Bayern de Munique está em má fase."
-          },
-          "skor": "71-94",
-          "tuttu": true
-        },
-        {
-          "mac_id": "579feb8412bfc62b1689f8f81b86796d",
+          "mac_id": "b1e9a52f3e419403923222a22a6927ad",
           "lig": "basketball_nba",
-          "ev_sahibi": "Golden State Warriors",
-          "deplasman": "Dallas Mavericks",
-          "baslama_utc": "2026-12-23T03:40:00Z",
-          "kod": "toplam_en_az:220",
-          "olasilik": 0.6673,
-          "gerekce": "Dallas Mavericks deplasmanda son 5 maçının 4'ünü kazanıp yüksek skorlu oynarken, Warriors da evinde formda.",
-          "gerekce_ceviri": {
-            "en": "Dallas Mavericks have won 4 of their last 5 away games and are playing high-scoring games, while Warriors are in good form at home.",
-            "es": "Los Dallas Mavericks han ganado 4 de sus últimos 5 partidos fuera de casa y están jugando con anotación alta, mientras que los Warriors también están en buena forma en casa.",
-            "de": "Die Dallas Mavericks haben 4 ihrer letzten 5 Auswärtsspiele gewonnen und spielen mit vielen Punkten, während die Warriors zu Hause in guter Form sind.",
-            "fr": "Les Dallas Mavericks ont remporté 4 de leurs 5 derniers matchs à l'extérieur, avec des scores élevés, tandis que les Warriors sont en forme à domicile.",
-            "it": "I Dallas Mavericks hanno vinto 4 delle ultime 5 partite in trasferta, giocando partite con punteggi elevati, mentre i Warriors sono in forma in casa.",
-            "pt": "O Dallas Mavericks venceu 4 de seus últimos 5 jogos fora de casa, com partidas de alta pontuação, enquanto o Warriors também está em boa forma em casa."
-          },
-          "skor": "118-128",
+          "ev_sahibi": "Brooklyn Nets",
+          "deplasman": "San Antonio Spurs",
+          "baslama_utc": "2026-12-24T00:40:00Z",
+          "tahmin": "2",
+          "olasilik": 0.8101,
+          "guven": 0.6202,
+          "skor": "90-94",
           "tuttu": true
-        }
-      ],
-      "elenenler": [
-        {
-          "mac_id": "2fbae628a66caa775c7c0f9056723adc",
-          "lig": "basketball_euroleague",
-          "ev_sahibi": "Hapoel Tel Aviv",
-          "deplasman": "Partizan",
-          "baslama_utc": "2026-12-22T18:45:00Z",
-          "neden": "Hapoel'de Bruno Caboclo ve Vasilije Micić şüpheli, Partizan'da ise Luca Vildoza ve Vanja Marinković eksik.",
-          "neden_ceviri": {
-            "en": "Bruno Caboclo and Vasilije Micić are questionable for Hapoel, while Luca Vildoza and Vanja Marinković are out for Partizan.",
-            "es": "Bruno Caboclo y Vasilije Micić son duda, mientras que Luca Vildoza y Vanja Marinković están ausentes en Partizan.",
-            "de": "Bei Hapoel sind Bruno Caboclo und Vasilije Micić fraglich, bei Partizan fehlen Luca Vildoza und Vanja Marinković.",
-            "fr": "Bruno Caboclo et Vasilije Micić sont incertains pour Hapoel, tandis que Luca Vildoza et Vanja Marinković sont absents pour Partizan.",
-            "it": "Hapoel: Bruno Caboclo e Vasilije Micić sono in dubbio, Partizan: Luca Vildoza e Vanja Marinković sono assenti.",
-            "pt": "Em Hapoel, Bruno Caboclo e Vasilije Micić são dúvidas, enquanto em Partizan, Luca Vildoza e Vanja Marinković estão fora."
-          }
         },
         {
-          "mac_id": "862eccca9db3c338a499e5916b1d19ea",
-          "lig": "basketball_euroleague",
-          "ev_sahibi": "ASVEL",
-          "deplasman": "Barcelona",
-          "baslama_utc": "2026-12-22T19:00:00Z",
-          "neden": "Her iki takım da son 5 EuroLeague maçını kaybetmiş durumda, bu durum maçın skorunu ve sonucunu öngörmeyi zorlaştırıyor.",
-          "neden_ceviri": {
-            "en": "Both teams have lost their last 5 EuroLeague games, making it difficult to predict the game's score and outcome.",
-            "es": "Ambos equipos han perdido sus últimos 5 partidos de Euroliga, lo que dificulta predecir el total de puntos y el resultado del partido.",
-            "de": "Beide Teams haben ihre letzten 5 EuroLeague-Spiele verloren, was es schwierig macht, den Spielstand und das Ergebnis vorherzusagen.",
-            "fr": "Les deux équipes ont perdu leurs 5 derniers matchs d'EuroLeague, ce qui rend difficile la prédiction du score et du résultat du match.",
-            "it": "Entrambe le squadre hanno perso le ultime 5 partite di EuroLeague, rendendo difficile prevedere il punteggio e l'esito della partita.",
-            "pt": "Ambos os times perderam seus últimos 5 jogos da EuroLeague, o que torna difícil prever a pontuação e o resultado da partida."
-          }
+          "mac_id": "69f628aec5d6e8c8d01f3ed078188c6e",
+          "lig": "basketball_nba",
+          "ev_sahibi": "Boston Celtics",
+          "deplasman": "Portland Trail Blazers",
+          "baslama_utc": "2026-12-24T00:40:00Z",
+          "tahmin": "1",
+          "olasilik": 0.7821,
+          "guven": 0.5642,
+          "skor": "107-104",
+          "tuttu": true
         },
         {
-          "mac_id": "b2e91ecafe82090962e66a687c054999",
-          "lig": "basketball_euroleague",
-          "ev_sahibi": "Virtus Bologna",
-          "deplasman": "Real Madrid",
-          "baslama_utc": "2026-12-22T19:30:00Z",
-          "neden": "Real Madrid'de Gabriel Deck, Usman Garuba, Timothé Luwawu-Cabarrot ve Olivier Sarr gibi önemli oyuncular yok.",
-          "neden_ceviri": {
-            "en": "Real Madrid is missing key players like Gabriel Deck, Usman Garuba, Timothé Luwawu-Cabarrot, and Olivier Sarr.",
-            "es": "En el Real Madrid, faltan jugadores importantes como Gabriel Deck, Usman Garuba, Timothé Luwawu-Cabarrot y Olivier Sarr.",
-            "de": "Bei Real Madrid fehlen wichtige Spieler wie Gabriel Deck, Usman Garuba, Timothé Luwawu-Cabarrot und Olivier Sarr.",
-            "fr": "Au Real Madrid, des joueurs importants comme Gabriel Deck, Usman Garuba, Timothé Luwawu-Cabarrot et Olivier Sarr sont absents.",
-            "it": "Il Real Madrid è privo di giocatori chiave come Gabriel Deck, Usman Garuba, Timothé Luwawu-Cabarrot e Olivier Sarr.",
-            "pt": "No Real Madrid, jogadores importantes como Gabriel Deck, Usman Garuba, Timothé Luwawu-Cabarrot e Olivier Sarr estão ausentes."
-          }
+          "mac_id": "a215e7359254ae74596ad8c6867202ab",
+          "lig": "basketball_nba",
+          "ev_sahibi": "Milwaukee Bucks",
+          "deplasman": "Minnesota Timberwolves",
+          "baslama_utc": "2026-12-24T01:10:00Z",
+          "tahmin": "2",
+          "olasilik": 0.7781,
+          "guven": 0.5562,
+          "skor": "96-104",
+          "tuttu": true
         }
       ],
       "tutan": 3,
       "sonuclanan": 3
     },
     "genel": {
-      "gun": 15,
+      "gun": 21,
+      "tam_isabet_gun": 7,
+      "tahmin": 63,
+      "tutan": 48
+    }
+  },
+  "analiz_uclu": {
+    "gunler": [],
+    "dun": {
+      "tarih": "2026-12-23",
+      "secimler": [
+        {
+          "mac_id": "affeb76a197c29ca2f630ff87615cc1b",
+          "lig": "basketball_nba",
+          "ev_sahibi": "Miami Heat",
+          "deplasman": "Chicago Bulls",
+          "baslama_utc": "2026-12-24T00:40:00Z",
+          "kod": "1",
+          "olasilik": 0.7445,
+          "gerekce": "Miami Heat, Chicago Bulls'a karşı evinde üst üste ikinci maçını oynuyor ve son 5 iç saha maçını kazandı. Bulls'un sayı lideri Caleb Wilson şüpheli.",
+          "gerekce_ceviri": {
+            "en": "Miami Heat is playing their second consecutive home game against the Chicago Bulls and has won their last 5 home games. Bulls' leading scorer Caleb Wilson is questionable.",
+            "es": "Miami Heat juega su segundo partido consecutivo en casa contra los Chicago Bulls y ha ganado sus últimos 5 partidos en casa. El máximo anotador de los Bulls, Caleb Wilson, es duda.",
+            "de": "Miami Heat spielt das zweite Heimspiel in Folge gegen die Chicago Bulls und hat die letzten 5 Heimspiele gewonnen. Der Topscorer der Bulls, Caleb Wilson, ist fraglich.",
+            "fr": "Le Miami Heat joue son deuxième match consécutif à domicile contre les Chicago Bulls et a remporté ses 5 derniers matchs à domicile. Le meilleur marqueur des Bulls, Caleb Wilson, est incertain.",
+            "it": "I Miami Heat giocano la seconda partita consecutiva in casa contro i Chicago Bulls e hanno vinto le ultime 5 partite casalinghe. Il leader dei Bulls per punti, Caleb Wilson, è in dubbio.",
+            "pt": "O Miami Heat joga sua segunda partida consecutiva em casa contra o Chicago Bulls e venceu seus últimos 5 jogos em casa. O cestinha dos Bulls, Caleb Wilson, é dúvida."
+          },
+          "skor": "110-143",
+          "tuttu": false
+        },
+        {
+          "mac_id": "b1e9a52f3e419403923222a22a6927ad",
+          "lig": "basketball_nba",
+          "ev_sahibi": "Brooklyn Nets",
+          "deplasman": "San Antonio Spurs",
+          "baslama_utc": "2026-12-24T00:40:00Z",
+          "kod": "dep_fark:4",
+          "olasilik": 0.7389,
+          "gerekce": "San Antonio Spurs, deplasmanda son 5 maçının 4'ünü kazandı ve rakibi Brooklyn Nets iç sahada son 5 maçının 3'ünü kaybetti. Spurs'un önemli oyuncuları Keldon Johnson ve De'Aaron Fox yok.",
+          "gerekce_ceviri": {
+            "en": "San Antonio Spurs have won 4 of their last 5 away games, while their opponent Brooklyn Nets have lost 3 of their last 5 home games. Key Spurs players Keldon Johnson and De'Aaron Fox are out.",
+            "es": "Los San Antonio Spurs han ganado 4 de sus últimos 5 partidos como visitante, mientras que sus oponentes, los Brooklyn Nets, han perdido 3 de sus últimos 5 partidos en casa. Los jugadores clave de los Spurs, Keldon Johnson y De'Aaron Fox, no estarán disponibles.",
+            "de": "Die San Antonio Spurs haben 4 ihrer letzten 5 Auswärtsspiele gewonnen, während ihr Gegner Brooklyn Nets 3 ihrer letzten 5 Heimspiele verloren hat. Wichtige Spieler für die Spurs, Keldon Johnson und De'Aaron Fox, fehlen.",
+            "fr": "Les San Antonio Spurs ont remporté 4 de leurs 5 derniers matchs à l'extérieur, tandis que leurs adversaires, les Brooklyn Nets, ont perdu 3 de leurs 5 derniers matchs à domicile. Les joueurs clés des Spurs, Keldon Johnson et De'Aaron Fox, sont absents.",
+            "it": "I San Antonio Spurs hanno vinto 4 delle ultime 5 partite in trasferta, mentre i Brooklyn Nets hanno perso 3 delle ultime 5 partite in casa. I giocatori chiave degli Spurs, Keldon Johnson e De'Aaron Fox, sono assenti.",
+            "pt": "O San Antonio Spurs venceu 4 de seus últimos 5 jogos fora de casa, enquanto o Brooklyn Nets perdeu 3 de seus últimos 5 jogos em casa. Os Spurs não contarão com os jogadores importantes Keldon Johnson e De'Aaron Fox."
+          },
+          "skor": "90-94",
+          "tuttu": true
+        },
+        {
+          "mac_id": "eb98535bebbe883e46240dc1f45a5edb",
+          "lig": "basketball_nba",
+          "ev_sahibi": "Washington Wizards",
+          "deplasman": "Cleveland Cavaliers",
+          "baslama_utc": "2026-12-24T00:10:00Z",
+          "kod": "2",
+          "olasilik": 0.7189,
+          "gerekce": "Cleveland Cavaliers, Washington Wizards'a karşı deplasmanda oynuyor. Wizards, arka arkaya ikinci gün maçına çıkıyor ve sayı lideri Jalen Johnson sakat.",
+          "gerekce_ceviri": {
+            "en": "Cleveland Cavaliers are playing the Washington Wizards on the road. The Wizards are playing their second game in as many days, and their leading scorer Jalen Johnson is injured.",
+            "es": "Cleveland Cavaliers juega fuera de casa contra los Washington Wizards. Los Wizards juegan su segundo partido consecutivo en días seguidos y su máximo anotador, Jalen Johnson, está lesionado.",
+            "de": "Cleveland Cavaliers spielt auswärts gegen die Washington Wizards. Die Wizards spielen ihr zweites Spiel an zwei aufeinanderfolgenden Tagen und ihr Topscorer Jalen Johnson ist verletzt.",
+            "fr": "Les Cleveland Cavaliers jouent à l'extérieur contre les Washington Wizards. Les Wizards jouent leur deuxième match consécutif et leur meilleur marqueur, Jalen Johnson, est blessé.",
+            "it": "Cleveland Cavaliers gioca in trasferta contro i Washington Wizards. I Wizards giocano la seconda partita consecutiva in due giorni e il loro capocannoniere Jalen Johnson è infortunato.",
+            "pt": "Cleveland Cavaliers joga fora contra o Washington Wizards. Os Wizards estão jogando a segunda partida de um back-to-back e seu líder em pontuação, Jalen Johnson, está lesionado."
+          },
+          "skor": "112-125",
+          "tuttu": true
+        }
+      ],
+      "elenenler": [
+        {
+          "mac_id": "b48e8349e06cffe540043192e4c7feff",
+          "lig": "basketball_euroleague",
+          "ev_sahibi": "Maccabi Tel Aviv",
+          "deplasman": "Anadolu Efes",
+          "baslama_utc": "2026-12-23T19:05:00Z",
+          "neden": "Her iki takımın da önemli sakatlıkları var ve form durumları belirsiz. Anadolu Efes'in 5 gün dinlenmiş olması avantaj ancak Maccabi'nin de galibiyet arayışı var.",
+          "neden_ceviri": {
+            "en": "Both teams have significant injuries and their current form is uncertain. Anadolu Efes having had 5 days of rest is an advantage, but Maccabi is also seeking a win.",
+            "es": "Ambos equipos tienen lesiones importantes y su forma actual es incierta. El Anadolu Efes tiene la ventaja de haber descansado 5 días, pero el Maccabi también busca una victoria.",
+            "de": "Beide Teams haben wichtige Verletzungen und ihre Form ist ungewiss. Anadolu Efes hat einen Vorteil, da sie 5 Tage Pause hatten, aber Maccabi ist ebenfalls auf der Suche nach einem Sieg.",
+            "fr": "Les deux équipes ont des blessures importantes et leur forme est incertaine. Le fait que Anadolu Efes ait eu 5 jours de repos est un avantage, mais Maccabi est également à la recherche d'une victoire.",
+            "it": "Entrambe le squadre hanno infortuni significativi e la loro forma attuale è incerta. Il vantaggio dell'Anadolu Efes è che ha avuto 5 giorni di riposo, ma anche il Maccabi è alla ricerca di una vittoria.",
+            "pt": "Ambas as equipes têm desfalques importantes e seu momento atual é incerto. O Anadolu Efes tem a vantagem de ter descansado por 5 dias, mas o Maccabi também está em busca de vitórias."
+          }
+        },
+        {
+          "mac_id": "96aba148fffa0868573aac962fceef19",
+          "lig": "basketball_euroleague",
+          "ev_sahibi": "Žalgiris",
+          "deplasman": "Valencia",
+          "baslama_utc": "2026-12-23T18:00:00Z",
+          "neden": "Her iki takımın da önemli sakatlıkları var. Valencia'nın temposu ve hücum verimliliği daha yüksek olsa da, Žalgiris'in koç değişikliği sonrası yükselişi dikkate alınmalı.",
+          "neden_ceviri": {
+            "en": "Both teams have significant injuries. While Valencia has a higher tempo and offensive efficiency, Žalgiris's rise after the coaching change should be considered.",
+            "es": "Ambos equipos tienen bajas importantes. Aunque el Valencia tiene un ritmo y una eficiencia ofensiva más altos, el repunte del Žalgiris tras el cambio de entrenador debe tenerse en cuenta.",
+            "de": "Beide Teams haben wichtige Ausfälle zu verzeichnen. Obwohl Valencia ein höheres Tempo und eine höhere offensive Effizienz aufweist, sollte der Aufschwung von Žalgiris nach dem Trainerwechsel berücksichtigt werden.",
+            "fr": "Les deux équipes ont des blessures importantes. Bien que Valence ait un rythme et une efficacité offensive plus élevés, la montée en puissance de Žalgiris après le changement d'entraîneur doit être prise en compte.",
+            "it": "Entrambe le squadre hanno infortuni importanti. Sebbene il Valencia abbia un ritmo e un'efficienza offensiva superiori, l'ascesa dello Žalgiris dopo il cambio di allenatore dovrebbe essere presa in considerazione.",
+            "pt": "Ambos os times têm desfalques importantes. Embora o Valencia tenha um ritmo e uma eficiência ofensiva maiores, a ascensão do Žalgiris após a mudança de técnico deve ser considerada."
+          }
+        },
+        {
+          "mac_id": "a38517f74a493b79e407dbf89f0bce7c",
+          "lig": "basketball_euroleague",
+          "ev_sahibi": "Kızılyıldız",
+          "deplasman": "Baskonia",
+          "baslama_utc": "2026-12-23T19:00:00Z",
+          "neden": "Baskonia son 5 EuroLeague maçını kazandı. Kızılyıldız'ın da formda olması ve ev sahibi avantajı olsa da, Baskonia'nın serisi göz ardı edilemez.",
+          "neden_ceviri": {
+            "en": "Baskonia has won their last 5 EuroLeague games. While Kızılyıldız is also in good form and has the home advantage, Baskonia's winning streak cannot be ignored.",
+            "es": "Baskonia ha ganado sus últimos 5 partidos de Euroliga. Aunque Estrella Roja también está en buena forma y tiene la ventaja de jugar en casa, la racha de Baskonia no puede ser ignorada.",
+            "de": "Baskonia hat die letzten 5 EuroLeague-Spiele gewonnen. Obwohl Roter Stern ebenfalls in guter Form ist und den Heimvorteil hat, ist die Siegesserie von Baskonia nicht zu unterschätzen.",
+            "fr": "Baskonia a remporté ses 5 derniers matchs d'EuroLeague. Bien que Kızılyıldız soit également en forme et bénéficie de l'avantage du terrain, la série de Baskonia ne peut être ignorée.",
+            "it": "Baskonia ha vinto le ultime 5 partite di EuroLeague. Nonostante la buona forma del Kızılyıldız e il vantaggio casalingo, la serie positiva di Baskonia non può essere ignorata.",
+            "pt": "O Baskonia venceu seus últimos 5 jogos na EuroLeague. Embora o Estrela Vermelha também esteja em boa forma e tenha a vantagem de jogar em casa, a sequência do Baskonia não pode ser ignorada."
+          }
+        }
+      ],
+      "tutan": 2,
+      "sonuclanan": 3
+    },
+    "genel": {
+      "gun": 16,
       "tam_isabet_gun": 4,
-      "tahmin": 45,
-      "tutan": 30
+      "tahmin": 48,
+      "tutan": 32
     }
   },
   "kombinasyonlar": {
-    "gunler": [
-      {
-        "tarih": "2026-12-23",
-        "paketler": {
-          "saglam": {
-            "ad": "Sağlam",
-            "olasilik": 0.7207,
-            "mantik": "Anadolu Efes ve Kızılyıldız'ın ev sahibi ortalamaları yüksek. Panathinaikos'un deplasman formu ve Dubai'nin sakatlıkları göz önüne alındı.",
-            "mantik_ceviri": {
-              "en": "Anadolu Efes and Kızılyıldız have high home averages. Panathinaikos' away form and Dubai's injuries were considered.",
-              "es": "Las medias de Anadolu Efes y Kızılyıldız en casa son altas. Se ha tenido en cuenta la forma de Panathinaikos fuera de casa y las lesiones de Dubai.",
-              "de": "Die Heimdurchschnitte von Anadolu Efes und Kızılyıldız sind hoch. Die Auswärtsform von Panathinaikos und die Verletzungen von Dubai wurden berücksichtigt.",
-              "fr": "Les moyennes à domicile d'Anadolu Efes et de Kızılyıldız sont élevées. La forme à l'extérieur de Panathinaikos et les blessures de Dubai ont été prises en compte.",
-              "it": "Le medie casalinghe di Anadolu Efes e Kızılyıldız sono alte. La forma in trasferta del Panathinaikos e gli infortuni del Dubai sono stati presi in considerazione.",
-              "pt": "As médias em casa de Anadolu Efes e Kızılyıldız são altas. A forma fora de casa do Panathinaikos e as lesões do Dubai foram consideradas."
-            },
-            "secimler": [
-              {
-                "mac_id": "b48e8349e06cffe540043192e4c7feff",
-                "lig": "basketball_euroleague",
-                "ev_sahibi": "Maccabi Tel Aviv",
-                "deplasman": "Anadolu Efes",
-                "baslama_utc": "2026-12-23T19:05:00Z",
-                "kod": "dep_sayi:74",
-                "etiket": "Anadolu Efes en az 74 sayı atar",
-                "olasilik": 0.8989,
-                "skor": "103-94",
-                "tuttu": true
-              },
-              {
-                "mac_id": "e60a9e243e59673a6ae00d21b177e423",
-                "lig": "basketball_euroleague",
-                "ev_sahibi": "Dubai",
-                "deplasman": "Panathinaikos",
-                "baslama_utc": "2026-12-23T16:00:00Z",
-                "kod": "ev_sayi:73",
-                "etiket": "Dubai en az 73 sayı atar",
-                "olasilik": 0.8961,
-                "skor": "73-70",
-                "tuttu": true
-              },
-              {
-                "mac_id": "a38517f74a493b79e407dbf89f0bce7c",
-                "lig": "basketball_euroleague",
-                "ev_sahibi": "Kızılyıldız",
-                "deplasman": "Baskonia",
-                "baslama_utc": "2026-12-23T19:00:00Z",
-                "kod": "dep_sayi:71",
-                "etiket": "Baskonia en az 71 sayı atar",
-                "olasilik": 0.8948,
-                "skor": "82-73",
-                "tuttu": true
-              }
-            ],
-            "tuttu": true,
-            "tutan": 3
-          },
-          "dengeli": {
-            "ad": "Dengeli",
-            "olasilik": 0.2867,
-            "mantik": "Takımların son maç skorları ve genel formları, orta seviye toplam sayı beklentilerini destekliyor. Sakatlıklar dengeleri etkileyebilir.",
-            "mantik_ceviri": {
-              "en": "The teams' recent game scores and overall form support moderate total points expectations. Injuries may affect the balance.",
-              "es": "Los resultados de los últimos partidos de los equipos y su forma general respaldan expectativas de puntos totales moderadas. Las lesiones pueden afectar el equilibrio.",
-              "de": "Die letzten Spielstände und die allgemeine Form der Teams unterstützen eine Erwartung von mittleren Gesamtpunkten. Verletzungen könnten das Gleichgewicht beeinflussen.",
-              "fr": "Les scores des derniers matchs des équipes et leur forme générale soutiennent des attentes de points totaux moyens. Les blessures pourraient affecter l'équilibre.",
-              "it": "I punteggi delle ultime partite delle squadre e la loro forma generale supportano aspettative di punteggio totale medio. Gli infortuni potrebbero influenzare gli equilibri.",
-              "pt": "As pontuações recentes das equipes e suas formas gerais apoiam expectativas de total de pontos moderado. Lesões podem afetar o equilíbrio."
-            },
-            "secimler": [
-              {
-                "mac_id": "96aba148fffa0868573aac962fceef19",
-                "lig": "basketball_euroleague",
-                "ev_sahibi": "Žalgiris",
-                "deplasman": "Valencia",
-                "baslama_utc": "2026-12-23T18:00:00Z",
-                "kod": "toplam_en_az:175",
-                "etiket": "Maçta toplam 175 veya daha fazla sayı olur",
-                "olasilik": 0.736,
-                "skor": "89-96",
-                "tuttu": true
-              },
-              {
-                "mac_id": "2a5d8e5f45c66e05e35455d5727d5b50",
-                "lig": "basketball_euroleague",
-                "ev_sahibi": "Olimpia Milano",
-                "deplasman": "Paris",
-                "baslama_utc": "2026-12-23T19:30:00Z",
-                "kod": "toplam_en_fazla:182",
-                "etiket": "Maçta toplam en fazla 182 sayı olur",
-                "olasilik": 0.7257,
-                "skor": "103-94",
-                "tuttu": false
-              },
-              {
-                "mac_id": "338167cb668384462a7a143b13009b8f",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Orlando Magic",
-                "deplasman": "Charlotte Hornets",
-                "baslama_utc": "2026-12-24T00:10:00Z",
-                "kod": "toplam_en_az:198",
-                "etiket": "Maçta toplam 198 veya daha fazla sayı olur",
-                "olasilik": 0.7073,
-                "skor": "114-129",
-                "tuttu": true
-              },
-              {
-                "mac_id": "b1e9a52f3e419403923222a22a6927ad",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Brooklyn Nets",
-                "deplasman": "San Antonio Spurs",
-                "baslama_utc": "2026-12-24T00:40:00Z",
-                "kod": "toplam_en_fazla:228",
-                "etiket": "Maçta toplam en fazla 228 sayı olur",
-                "olasilik": 0.7589,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 2
-          },
-          "cesur": {
-            "ad": "Cesur",
-            "olasilik": 0.0321,
-            "mantik": "Favori takımların galibiyetleri ve yüksek skorlu maç beklentileri birleştirildi. Sakatlıklar ve arka arkaya oynama dezavantajları dikkate alındı.",
-            "mantik_ceviri": {
-              "en": "Favorites' wins and high-scoring game expectations were combined. Injuries and back-to-back game disadvantages were taken into account.",
-              "es": "Se combinaron las victorias de los equipos favoritos y las expectativas de partidos de alta puntuación. Se tuvieron en cuenta las lesiones y las desventajas de jugar partidos consecutivos.",
-              "de": "Die Siege der Favoriten und die Erwartung von High-Scoring-Spielen wurden kombiniert. Verletzungen und Nachteile durch aufeinanderfolgende Spiele wurden berücksichtigt.",
-              "fr": "Les victoires des équipes favorites et les attentes de matchs à score élevé ont été combinées. Les blessures et les désavantages de jouer des matchs consécutifs ont été pris en compte.",
-              "it": "Le vittorie delle squadre favorite e le aspettative di partite ad alto punteggio sono state combinate. Sono stati presi in considerazione infortuni e svantaggi dovuti a partite consecutive.",
-              "pt": "As vitórias das equipes favoritas e a expectativa de jogos com pontuação alta foram combinadas. Lesões e desvantagens de jogos consecutivos foram consideradas."
-            },
-            "secimler": [
-              {
-                "mac_id": "b48e8349e06cffe540043192e4c7feff",
-                "lig": "basketball_euroleague",
-                "ev_sahibi": "Maccabi Tel Aviv",
-                "deplasman": "Anadolu Efes",
-                "baslama_utc": "2026-12-23T19:05:00Z",
-                "kod": "2",
-                "etiket": "Anadolu Efes kazanır",
-                "olasilik": 0.5604,
-                "skor": "103-94",
-                "tuttu": false
-              },
-              {
-                "mac_id": "e60a9e243e59673a6ae00d21b177e423",
-                "lig": "basketball_euroleague",
-                "ev_sahibi": "Dubai",
-                "deplasman": "Panathinaikos",
-                "baslama_utc": "2026-12-23T16:00:00Z",
-                "kod": "1_toplam_en_fazla:180",
-                "etiket": "Dubai kazanır ve maçta toplam en fazla 180 sayı olur",
-                "olasilik": 0.4444,
-                "skor": "73-70",
-                "tuttu": true
-              },
-              {
-                "mac_id": "27f9cdb61e3a6efa81053e42f017fbf4",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Atlanta Hawks",
-                "deplasman": "Detroit Pistons",
-                "baslama_utc": "2026-12-24T00:10:00Z",
-                "kod": "1_toplam_en_fazla:232",
-                "etiket": "Atlanta Hawks kazanır ve maçta toplam en fazla 232 sayı olur",
-                "olasilik": 0.4178,
-                "skor": "129-102",
-                "tuttu": true
-              },
-              {
-                "mac_id": "eb98535bebbe883e46240dc1f45a5edb",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Washington Wizards",
-                "deplasman": "Cleveland Cavaliers",
-                "baslama_utc": "2026-12-24T00:10:00Z",
-                "kod": "2_toplam_en_fazla:240",
-                "etiket": "Cleveland Cavaliers kazanır ve maçta toplam en fazla 240 sayı olur",
-                "olasilik": 0.5456,
-                "skor": "112-125",
-                "tuttu": true
-              },
-              {
-                "mac_id": "affeb76a197c29ca2f630ff87615cc1b",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Miami Heat",
-                "deplasman": "Chicago Bulls",
-                "baslama_utc": "2026-12-24T00:40:00Z",
-                "kod": "1_toplam_en_fazla:250",
-                "etiket": "Miami Heat kazanır ve maçta toplam en fazla 250 sayı olur",
-                "olasilik": 0.565,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 3
-          }
-        }
-      }
-    ],
+    "gunler": [],
     "dun": {
-      "tarih": "2026-12-22",
+      "tarih": "2026-12-23",
       "paketler": {
         "saglam": {
           "ad": "Sağlam",
-          "olasilik": 0.7292,
-          "mantik": "Fenerbahçe ve Hapoel'in yüksek skor potansiyeli, Barcelona'nın ise ASVEL karşısında sayısal üstünlüğü bu maçlarda yüksek skor beklentisini destekliyor.",
+          "olasilik": 0.7207,
+          "mantik": "Anadolu Efes ve Kızılyıldız'ın ev sahibi ortalamaları yüksek. Panathinaikos'un deplasman formu ve Dubai'nin sakatlıkları göz önüne alındı.",
           "mantik_ceviri": {
-            "en": "Fenerbahçe and Hapoel's high scoring potential, along with Barcelona's scoring advantage against ASVEL, support expectations for high total points in these games.",
-            "es": "El alto potencial de anotación de Fenerbahçe y Hapoel, junto con la superioridad numérica de Barcelona contra ASVEL, respaldan la expectativa de una alta puntuación en estos partidos.",
-            "de": "Das hohe Punktpotenzial von Fenerbahçe und Hapoel sowie die numerische Überlegenheit von Barcelona gegen ASVEL unterstützen die Erwartung hoher Punktzahlen in diesen Spielen.",
-            "fr": "Le potentiel de points élevés de Fenerbahçe et Hapoel, ainsi que la supériorité numérique de Barcelone face à l'ASVEL, soutiennent une attente de scores élevés dans ces matchs.",
-            "it": "L'alto potenziale di punteggio di Fenerbahçe e Hapoel, unito al vantaggio numerico del Barcelona contro l'ASVEL, supporta l'aspettativa di un alto punteggio in queste partite.",
-            "pt": "O potencial de alta pontuação de Fenerbahçe e Hapoel, juntamente com a superioridade numérica do Barcelona contra o ASVEL, apoia a expectativa de alta pontuação nesses jogos."
+            "en": "Anadolu Efes and Kızılyıldız have high home averages. Panathinaikos' away form and Dubai's injuries were considered.",
+            "es": "Las medias de Anadolu Efes y Kızılyıldız en casa son altas. Se ha tenido en cuenta la forma de Panathinaikos fuera de casa y las lesiones de Dubai.",
+            "de": "Die Heimdurchschnitte von Anadolu Efes und Kızılyıldız sind hoch. Die Auswärtsform von Panathinaikos und die Verletzungen von Dubai wurden berücksichtigt.",
+            "fr": "Les moyennes à domicile d'Anadolu Efes et de Kızılyıldız sont élevées. La forme à l'extérieur de Panathinaikos et les blessures de Dubai ont été prises en compte.",
+            "it": "Le medie casalinghe di Anadolu Efes e Kızılyıldız sono alte. La forma in trasferta del Panathinaikos e gli infortuni del Dubai sono stati presi in considerazione.",
+            "pt": "As médias em casa de Anadolu Efes e Kızılyıldız são altas. A forma fora de casa do Panathinaikos e as lesões do Dubai foram consideradas."
           },
           "secimler": [
             {
-              "mac_id": "7d7ff9b58a987edf730a121291b703f5",
+              "mac_id": "b48e8349e06cffe540043192e4c7feff",
               "lig": "basketball_euroleague",
-              "ev_sahibi": "Beşiktaş",
-              "deplasman": "Fenerbahçe",
-              "baslama_utc": "2026-12-22T17:00:00Z",
-              "kod": "dep_sayi:75",
-              "etiket": "Fenerbahçe en az 75 sayı atar",
-              "olasilik": 0.8998,
-              "skor": "71-90",
+              "ev_sahibi": "Maccabi Tel Aviv",
+              "deplasman": "Anadolu Efes",
+              "baslama_utc": "2026-12-23T19:05:00Z",
+              "kod": "dep_sayi:74",
+              "etiket": "Anadolu Efes en az 74 sayı atar",
+              "olasilik": 0.8989,
+              "skor": "103-94",
               "tuttu": true
             },
             {
-              "mac_id": "2fbae628a66caa775c7c0f9056723adc",
+              "mac_id": "e60a9e243e59673a6ae00d21b177e423",
               "lig": "basketball_euroleague",
-              "ev_sahibi": "Hapoel Tel Aviv",
-              "deplasman": "Partizan",
-              "baslama_utc": "2026-12-22T18:45:00Z",
-              "kod": "ev_sayi:74",
-              "etiket": "Hapoel Tel Aviv en az 74 sayı atar",
-              "olasilik": 0.8954,
-              "skor": "101-90",
+              "ev_sahibi": "Dubai",
+              "deplasman": "Panathinaikos",
+              "baslama_utc": "2026-12-23T16:00:00Z",
+              "kod": "ev_sayi:73",
+              "etiket": "Dubai en az 73 sayı atar",
+              "olasilik": 0.8961,
+              "skor": "73-70",
               "tuttu": true
             },
             {
-              "mac_id": "862eccca9db3c338a499e5916b1d19ea",
+              "mac_id": "a38517f74a493b79e407dbf89f0bce7c",
               "lig": "basketball_euroleague",
-              "ev_sahibi": "ASVEL",
-              "deplasman": "Barcelona",
-              "baslama_utc": "2026-12-22T19:00:00Z",
-              "kod": "dep_sayi:80",
-              "etiket": "Barcelona en az 80 sayı atar",
-              "olasilik": 0.9052,
-              "skor": "85-93",
+              "ev_sahibi": "Kızılyıldız",
+              "deplasman": "Baskonia",
+              "baslama_utc": "2026-12-23T19:00:00Z",
+              "kod": "dep_sayi:71",
+              "etiket": "Baskonia en az 71 sayı atar",
+              "olasilik": 0.8948,
+              "skor": "82-73",
               "tuttu": true
             }
           ],
@@ -1893,159 +1414,159 @@
         },
         "dengeli": {
           "ad": "Dengeli",
-          "olasilik": 0.2933,
-          "mantik": "Bayern-Olympiakos ve Virtus-Real maçlarında orta seviye toplam skorlar, NBA'deki yüksek tempolu maçlarda ise daha yüksek toplam skorlar bekleniyor.",
+          "olasilik": 0.2867,
+          "mantik": "Takımların son maç skorları ve genel formları, orta seviye toplam sayı beklentilerini destekliyor. Sakatlıklar dengeleri etkileyebilir.",
           "mantik_ceviri": {
-            "en": "Medium total scores are expected in the Bayern-Olympiakos and Virtus-Real games, while higher total scores are anticipated in the fast-paced NBA games.",
-            "es": "Se esperan puntuaciones totales moderadas en los partidos Bayern-Olympiakos y Virtus-Real, y puntuaciones totales más altas en los partidos de ritmo rápido de la NBA.",
-            "de": "Bei den Spielen Bayern-Olympiakos und Virtus-Real werden mittlere Gesamtpunktzahlen erwartet, während bei den temporeichen NBA-Spielen höhere Gesamtpunktzahlen prognostiziert werden.",
-            "fr": "Pour les matchs Bayern-Olympiakos et Virtus-Real, des scores totaux moyens sont attendus, tandis que des scores totaux plus élevés sont prévus pour les matchs à rythme rapide en NBA.",
-            "it": "Nelle partite Bayern-Olympiakos e Virtus-Real, ci si aspettano punteggi totali medi, mentre nelle partite NBA ad alto ritmo si prevedono punteggi totali più elevati.",
-            "pt": "Nos jogos Bayern-Olympiakos e Virtus-Real, espera-se um total de pontos moderado, enquanto nos jogos de ritmo mais acelerado da NBA, espera-se um total de pontos mais alto."
+            "en": "The teams' recent game scores and overall form support moderate total points expectations. Injuries may affect the balance.",
+            "es": "Los resultados de los últimos partidos de los equipos y su forma general respaldan expectativas de puntos totales moderadas. Las lesiones pueden afectar el equilibrio.",
+            "de": "Die letzten Spielstände und die allgemeine Form der Teams unterstützen eine Erwartung von mittleren Gesamtpunkten. Verletzungen könnten das Gleichgewicht beeinflussen.",
+            "fr": "Les scores des derniers matchs des équipes et leur forme générale soutiennent des attentes de points totaux moyens. Les blessures pourraient affecter l'équilibre.",
+            "it": "I punteggi delle ultime partite delle squadre e la loro forma generale supportano aspettative di punteggio totale medio. Gli infortuni potrebbero influenzare gli equilibri.",
+            "pt": "As pontuações recentes das equipes e suas formas gerais apoiam expectativas de total de pontos moderado. Lesões podem afetar o equilíbrio."
           },
           "secimler": [
             {
-              "mac_id": "fefcc68daf077b1c22ba86778802d7a4",
+              "mac_id": "96aba148fffa0868573aac962fceef19",
               "lig": "basketball_euroleague",
-              "ev_sahibi": "Bayern Münih",
-              "deplasman": "Olympiakos",
-              "baslama_utc": "2026-12-22T19:00:00Z",
-              "kod": "toplam_en_az:158",
-              "etiket": "Maçta toplam 158 veya daha fazla sayı olur",
-              "olasilik": 0.7174,
-              "skor": "71-94",
+              "ev_sahibi": "Žalgiris",
+              "deplasman": "Valencia",
+              "baslama_utc": "2026-12-23T18:00:00Z",
+              "kod": "toplam_en_az:175",
+              "etiket": "Maçta toplam 175 veya daha fazla sayı olur",
+              "olasilik": 0.736,
+              "skor": "89-96",
               "tuttu": true
             },
             {
-              "mac_id": "b2e91ecafe82090962e66a687c054999",
+              "mac_id": "2a5d8e5f45c66e05e35455d5727d5b50",
               "lig": "basketball_euroleague",
-              "ev_sahibi": "Virtus Bologna",
-              "deplasman": "Real Madrid",
-              "baslama_utc": "2026-12-22T19:30:00Z",
-              "kod": "toplam_en_az:178",
-              "etiket": "Maçta toplam 178 veya daha fazla sayı olur",
-              "olasilik": 0.7286,
-              "skor": "113-105",
+              "ev_sahibi": "Olimpia Milano",
+              "deplasman": "Paris",
+              "baslama_utc": "2026-12-23T19:30:00Z",
+              "kod": "toplam_en_fazla:182",
+              "etiket": "Maçta toplam en fazla 182 sayı olur",
+              "olasilik": 0.7257,
+              "skor": "103-94",
+              "tuttu": false
+            },
+            {
+              "mac_id": "338167cb668384462a7a143b13009b8f",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Orlando Magic",
+              "deplasman": "Charlotte Hornets",
+              "baslama_utc": "2026-12-24T00:10:00Z",
+              "kod": "toplam_en_az:198",
+              "etiket": "Maçta toplam 198 veya daha fazla sayı olur",
+              "olasilik": 0.7073,
+              "skor": "114-129",
               "tuttu": true
             },
             {
-              "mac_id": "d21907eacb8c50d2d52ce084bc76c9e6",
+              "mac_id": "b1e9a52f3e419403923222a22a6927ad",
               "lig": "basketball_nba",
-              "ev_sahibi": "Washington Wizards",
-              "deplasman": "Toronto Raptors",
-              "baslama_utc": "2026-12-23T00:10:00Z",
-              "kod": "toplam_en_az:210",
-              "etiket": "Maçta toplam 210 veya daha fazla sayı olur",
-              "olasilik": 0.7447,
-              "skor": "109-102",
-              "tuttu": true
-            },
-            {
-              "mac_id": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
-              "lig": "basketball_nba",
-              "ev_sahibi": "Oklahoma City Thunder",
-              "deplasman": "Detroit Pistons",
-              "baslama_utc": "2026-12-23T01:10:00Z",
-              "kod": "toplam_en_az:207",
-              "etiket": "Maçta toplam 207 veya daha fazla sayı olur",
-              "olasilik": 0.7534,
-              "skor": "117-127",
+              "ev_sahibi": "Brooklyn Nets",
+              "deplasman": "San Antonio Spurs",
+              "baslama_utc": "2026-12-24T00:40:00Z",
+              "kod": "toplam_en_fazla:228",
+              "etiket": "Maçta toplam en fazla 228 sayı olur",
+              "olasilik": 0.7589,
+              "skor": "90-94",
               "tuttu": true
             }
           ],
-          "tuttu": true,
-          "tutan": 4
+          "tuttu": false,
+          "tutan": 3
         },
         "cesur": {
           "ad": "Cesur",
-          "olasilik": 0.0359,
-          "mantik": "EuroLeague'de favori takımların (Fenerbahçe, Hapoel, Barcelona, Olympiakos, Real Madrid) rakiplerine karşı belirgin farklarla kazanma eğilimleri, bu maçlarda sürprizlere açık olsa da yüksek olasılıklı senaryoları oluşturuyor.",
+          "olasilik": 0.0321,
+          "mantik": "Favori takımların galibiyetleri ve yüksek skorlu maç beklentileri birleştirildi. Sakatlıklar ve arka arkaya oynama dezavantajları dikkate alındı.",
           "mantik_ceviri": {
-            "en": "In the EuroLeague, favored teams (Fenerbahçe, Hapoel, Barcelona, Olympiakos, Real Madrid) tend to win by significant margins against their opponents. While these games can still present surprises, this trend creates high-probability scenarios.",
-            "es": "La tendencia de los equipos favoritos en la Euroliga (Fenerbahçe, Hapoel, Barcelona, Olympiakos, Real Madrid) a ganar por márgenes significativos contra sus rivales crea escenarios de alta probabilidad, aunque estos partidos pueden ser propensos a sorpresas.",
-            "de": "In der EuroLeague neigen die Favoritenteams (Fenerbahçe, Hapoel, Barcelona, Olympiakos, Real Madrid) dazu, ihre Gegner mit deutlichen Vorsprüngen zu besiegen. Dies schafft Szenarien mit hoher Wahrscheinlichkeit, auch wenn Überraschungen in diesen Spielen möglich sind.",
-            "fr": "En EuroLeague, la tendance des équipes favorites (Fenerbahçe, Hapoel, Barcelona, Olympiakos, Real Madrid) à gagner avec des écarts significatifs contre leurs adversaires crée des scénarios à forte probabilité, bien que ces matchs puissent réserver des surprises.",
-            "it": "In EuroLeague, the tendency for favored teams (Fenerbahçe, Hapoel, Barcelona, Olympiakos, Real Madrid) to win by significant margins against their opponents creates high-probability scenarios, even though these games can be open to surprises.",
-            "pt": "A tendência das equipes favoritas na EuroLeague (Fenerbahçe, Hapoel, Barcelona, Olympiakos, Real Madrid) de vencerem seus oponentes por margens significativas cria cenários de alta probabilidade, embora esses jogos possam apresentar surpresas."
+            "en": "Favorites' wins and high-scoring game expectations were combined. Injuries and back-to-back game disadvantages were taken into account.",
+            "es": "Se combinaron las victorias de los equipos favoritos y las expectativas de partidos de alta puntuación. Se tuvieron en cuenta las lesiones y las desventajas de jugar partidos consecutivos.",
+            "de": "Die Siege der Favoriten und die Erwartung von High-Scoring-Spielen wurden kombiniert. Verletzungen und Nachteile durch aufeinanderfolgende Spiele wurden berücksichtigt.",
+            "fr": "Les victoires des équipes favorites et les attentes de matchs à score élevé ont été combinées. Les blessures et les désavantages de jouer des matchs consécutifs ont été pris en compte.",
+            "it": "Le vittorie delle squadre favorite e le aspettative di partite ad alto punteggio sono state combinate. Sono stati presi in considerazione infortuni e svantaggi dovuti a partite consecutive.",
+            "pt": "As vitórias das equipes favoritas e a expectativa de jogos com pontuação alta foram combinadas. Lesões e desvantagens de jogos consecutivos foram consideradas."
           },
           "secimler": [
             {
-              "mac_id": "7d7ff9b58a987edf730a121291b703f5",
+              "mac_id": "b48e8349e06cffe540043192e4c7feff",
               "lig": "basketball_euroleague",
-              "ev_sahibi": "Beşiktaş",
-              "deplasman": "Fenerbahçe",
-              "baslama_utc": "2026-12-22T17:00:00Z",
-              "kod": "dep_fark:5",
-              "etiket": "Fenerbahçe en az 5 sayı farkla kazanır",
-              "olasilik": 0.5318,
-              "skor": "71-90",
+              "ev_sahibi": "Maccabi Tel Aviv",
+              "deplasman": "Anadolu Efes",
+              "baslama_utc": "2026-12-23T19:05:00Z",
+              "kod": "2",
+              "etiket": "Anadolu Efes kazanır",
+              "olasilik": 0.5604,
+              "skor": "103-94",
+              "tuttu": false
+            },
+            {
+              "mac_id": "e60a9e243e59673a6ae00d21b177e423",
+              "lig": "basketball_euroleague",
+              "ev_sahibi": "Dubai",
+              "deplasman": "Panathinaikos",
+              "baslama_utc": "2026-12-23T16:00:00Z",
+              "kod": "1_toplam_en_fazla:180",
+              "etiket": "Dubai kazanır ve maçta toplam en fazla 180 sayı olur",
+              "olasilik": 0.4444,
+              "skor": "73-70",
               "tuttu": true
             },
             {
-              "mac_id": "2fbae628a66caa775c7c0f9056723adc",
-              "lig": "basketball_euroleague",
-              "ev_sahibi": "Hapoel Tel Aviv",
-              "deplasman": "Partizan",
-              "baslama_utc": "2026-12-22T18:45:00Z",
-              "kod": "ev_fark:5",
-              "etiket": "Hapoel Tel Aviv en az 5 sayı farkla kazanır",
-              "olasilik": 0.5484,
-              "skor": "101-90",
+              "mac_id": "27f9cdb61e3a6efa81053e42f017fbf4",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Atlanta Hawks",
+              "deplasman": "Detroit Pistons",
+              "baslama_utc": "2026-12-24T00:10:00Z",
+              "kod": "1_toplam_en_fazla:232",
+              "etiket": "Atlanta Hawks kazanır ve maçta toplam en fazla 232 sayı olur",
+              "olasilik": 0.4178,
+              "skor": "129-102",
               "tuttu": true
             },
             {
-              "mac_id": "862eccca9db3c338a499e5916b1d19ea",
-              "lig": "basketball_euroleague",
-              "ev_sahibi": "ASVEL",
-              "deplasman": "Barcelona",
-              "baslama_utc": "2026-12-22T19:00:00Z",
-              "kod": "dep_fark:5",
-              "etiket": "Barcelona en az 5 sayı farkla kazanır",
-              "olasilik": 0.4557,
-              "skor": "85-93",
+              "mac_id": "eb98535bebbe883e46240dc1f45a5edb",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Washington Wizards",
+              "deplasman": "Cleveland Cavaliers",
+              "baslama_utc": "2026-12-24T00:10:00Z",
+              "kod": "2_toplam_en_fazla:240",
+              "etiket": "Cleveland Cavaliers kazanır ve maçta toplam en fazla 240 sayı olur",
+              "olasilik": 0.5456,
+              "skor": "112-125",
               "tuttu": true
             },
             {
-              "mac_id": "fefcc68daf077b1c22ba86778802d7a4",
-              "lig": "basketball_euroleague",
-              "ev_sahibi": "Bayern Münih",
-              "deplasman": "Olympiakos",
-              "baslama_utc": "2026-12-22T19:00:00Z",
-              "kod": "dep_fark:5",
-              "etiket": "Olympiakos en az 5 sayı farkla kazanır",
-              "olasilik": 0.5536,
-              "skor": "71-94",
-              "tuttu": true
-            },
-            {
-              "mac_id": "b2e91ecafe82090962e66a687c054999",
-              "lig": "basketball_euroleague",
-              "ev_sahibi": "Virtus Bologna",
-              "deplasman": "Real Madrid",
-              "baslama_utc": "2026-12-22T19:30:00Z",
-              "kod": "dep_fark:5",
-              "etiket": "Real Madrid en az 5 sayı farkla kazanır",
-              "olasilik": 0.4886,
-              "skor": "113-105",
+              "mac_id": "affeb76a197c29ca2f630ff87615cc1b",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Miami Heat",
+              "deplasman": "Chicago Bulls",
+              "baslama_utc": "2026-12-24T00:40:00Z",
+              "kod": "1_toplam_en_fazla:250",
+              "etiket": "Miami Heat kazanır ve maçta toplam en fazla 250 sayı olur",
+              "olasilik": 0.565,
+              "skor": "110-143",
               "tuttu": false
             }
           ],
           "tuttu": false,
-          "tutan": 4
+          "tutan": 3
         }
       }
     },
     "genel": {
       "saglam": {
-        "gun": 10,
-        "tuttu": 7
+        "gun": 11,
+        "tuttu": 8
       },
       "dengeli": {
-        "gun": 10,
+        "gun": 11,
         "tuttu": 5
       },
       "cesur": {
-        "gun": 10,
+        "gun": 11,
         "tuttu": 0
       }
     }
