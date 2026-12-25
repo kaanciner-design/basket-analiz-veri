@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-25T21:14:37Z",
+  "fetched_at_utc": "2026-12-25T23:17:19Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -46,6 +46,46 @@
       "kaynak": "espn",
       "kaynak_id": "401909097",
       "kaynak_mac": "New York Knicks - San Antonio Spurs",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "d60e7fc0690e4dff121a086395e24de4",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-25T19:49:00Z",
+      "completed": true,
+      "home_team": "Boston Celtics",
+      "away_team": "Miami Heat",
+      "scores": [
+        {
+          "name": "Boston Celtics",
+          "score": "131"
+        },
+        {
+          "name": "Miami Heat",
+          "score": "85"
+        }
+      ],
+      "periyotlar": [
+        [
+          33,
+          24
+        ],
+        [
+          27,
+          17
+        ],
+        [
+          33,
+          18
+        ],
+        [
+          38,
+          26
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909098",
+      "kaynak_mac": "Boston Celtics - Miami Heat",
       "benzerlik": 1.0
     }
   ]
