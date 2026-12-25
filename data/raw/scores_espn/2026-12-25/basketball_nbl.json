@@ -1,0 +1,52 @@
+{
+  "fetched_at_utc": "2026-12-25T21:14:38Z",
+  "league": "basketball_nbl",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-25"
+    ]
+  },
+  "response": [
+    {
+      "id": "fefd8263b9839beb77bcb70bc6b628aa",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-25T08:36:00Z",
+      "completed": true,
+      "home_team": "Sydney Kings",
+      "away_team": "Illawarra Hawks",
+      "scores": [
+        {
+          "name": "Sydney Kings",
+          "score": "97"
+        },
+        {
+          "name": "Illawarra Hawks",
+          "score": "98"
+        }
+      ],
+      "periyotlar": [
+        [
+          23,
+          24
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          21,
+          8
+        ],
+        [
+          24,
+          36
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875333",
+      "kaynak_mac": "Sydney Kings - Illawarra Hawks",
+      "benzerlik": 1.0
+    }
+  ]
+}

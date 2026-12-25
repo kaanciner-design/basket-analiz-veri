@@ -1,0 +1,52 @@
+{
+  "fetched_at_utc": "2026-12-25T21:14:37Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-25"
+    ]
+  },
+  "response": [
+    {
+      "id": "a6555e8b7252dfb32f1817fc8c59ad83",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-25T17:00:00Z",
+      "completed": true,
+      "home_team": "New York Knicks",
+      "away_team": "San Antonio Spurs",
+      "scores": [
+        {
+          "name": "New York Knicks",
+          "score": "91"
+        },
+        {
+          "name": "San Antonio Spurs",
+          "score": "93"
+        }
+      ],
+      "periyotlar": [
+        [
+          18,
+          21
+        ],
+        [
+          24,
+          33
+        ],
+        [
+          19,
+          14
+        ],
+        [
+          30,
+          25
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909097",
+      "kaynak_mac": "New York Knicks - San Antonio Spurs",
+      "benzerlik": 1.0
+    }
+  ]
+}

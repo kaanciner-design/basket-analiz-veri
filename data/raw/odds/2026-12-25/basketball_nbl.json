@@ -1,0 +1,484 @@
+{
+  "fetched_at_utc": "2026-12-25T21:14:37Z",
+  "league": "basketball_nbl",
+  "endpoint": "/v4/sports/basketball_nbl/odds",
+  "params": {
+    "regions": "eu",
+    "markets": "h2h,totals,spreads",
+    "oddsFormat": "decimal"
+  },
+  "slot": "aksam",
+  "response": [
+    {
+      "id": "ea4a1b2959185964e3bf3dfac2c09a8b",
+      "sport_key": "basketball_nbl",
+      "sport_title": "NBL",
+      "commence_time": "2026-12-26T08:36:00Z",
+      "home_team": "Tasmania JackJumpers",
+      "away_team": "S.E. Melbourne Phoenix",
+      "bookmakers": [
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-12-25T21:14:24Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-25T21:14:24Z",
+              "outcomes": [
+                {
+                  "name": "S.E. Melbourne Phoenix",
+                  "price": 1.83
+                },
+                {
+                  "name": "Tasmania JackJumpers",
+                  "price": 1.69
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-25T21:14:09Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-25T21:14:09Z",
+              "outcomes": [
+                {
+                  "name": "S.E. Melbourne Phoenix",
+                  "price": 1.95
+                },
+                {
+                  "name": "Tasmania JackJumpers",
+                  "price": 1.78
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-25T21:14:09Z",
+              "outcomes": [
+                {
+                  "name": "S.E. Melbourne Phoenix",
+                  "price": 1.82,
+                  "point": 1.5
+                },
+                {
+                  "name": "Tasmania JackJumpers",
+                  "price": 1.88,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-25T21:14:09Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.82,
+                  "point": 186.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 186.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-25T21:14:25Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-25T21:14:25Z",
+              "outcomes": [
+                {
+                  "name": "S.E. Melbourne Phoenix",
+                  "price": 2.06
+                },
+                {
+                  "name": "Tasmania JackJumpers",
+                  "price": 1.84
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-25T21:14:25Z",
+              "outcomes": [
+                {
+                  "name": "S.E. Melbourne Phoenix",
+                  "price": 2.18
+                },
+                {
+                  "name": "Tasmania JackJumpers",
+                  "price": 1.94
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-25T21:14:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-25T21:14:00Z",
+              "outcomes": [
+                {
+                  "name": "S.E. Melbourne Phoenix",
+                  "price": 1.96
+                },
+                {
+                  "name": "Tasmania JackJumpers",
+                  "price": 1.82
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-25T21:14:00Z",
+              "outcomes": [
+                {
+                  "name": "S.E. Melbourne Phoenix",
+                  "price": 1.83,
+                  "point": 1.5
+                },
+                {
+                  "name": "Tasmania JackJumpers",
+                  "price": 1.93,
+                  "point": -1.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-12-25T21:14:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-25T21:14:27Z",
+              "outcomes": [
+                {
+                  "name": "S.E. Melbourne Phoenix",
+                  "price": 2.0
+                },
+                {
+                  "name": "Tasmania JackJumpers",
+                  "price": 1.78
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-25T21:14:27Z",
+              "outcomes": [
+                {
+                  "name": "S.E. Melbourne Phoenix",
+                  "price": 1.89,
+                  "point": 1.5
+                },
+                {
+                  "name": "Tasmania JackJumpers",
+                  "price": 1.89,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-25T21:14:27Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.93,
+                  "point": 187.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 187.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-25T21:13:52Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-25T21:13:52Z",
+              "outcomes": [
+                {
+                  "name": "S.E. Melbourne Phoenix",
+                  "price": 2.02
+                },
+                {
+                  "name": "Tasmania JackJumpers",
+                  "price": 1.78
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-25T21:13:52Z",
+              "outcomes": [
+                {
+                  "name": "S.E. Melbourne Phoenix",
+                  "price": 1.88,
+                  "point": 2.0
+                },
+                {
+                  "name": "Tasmania JackJumpers",
+                  "price": 1.91,
+                  "point": -2.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-25T21:13:52Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 186.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.94,
+                  "point": 186.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9da1a260dfc85a9450075be1dd747507",
+      "sport_key": "basketball_nbl",
+      "sport_title": "NBL",
+      "commence_time": "2026-12-27T06:06:00Z",
+      "home_team": "Brisbane Bullets",
+      "away_team": "Cairns Taipans",
+      "bookmakers": [
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-12-25T21:14:24Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-25T21:14:24Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.72
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.73
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-25T21:14:09Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-25T21:14:09Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.86
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.86
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-25T21:14:09Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.95,
+                  "point": -1.5
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.76,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-25T21:14:09Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 193.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 193.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-25T21:14:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-25T21:14:00Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.87
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.91
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-25T21:14:00Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.87,
+                  "point": 0.5
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.91,
+                  "point": -0.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-25T21:14:25Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-25T21:14:25Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.88
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.65
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-25T21:14:25Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 2.54
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 2.14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-12-25T21:14:27Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-25T21:14:27Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.93
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.85
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-25T21:14:27Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.85,
+                  "point": 1.5
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.93,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-25T21:14:27Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 193.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.9,
+                  "point": 193.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
