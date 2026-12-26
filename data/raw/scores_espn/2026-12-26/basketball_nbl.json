@@ -1,0 +1,52 @@
+{
+  "fetched_at_utc": "2026-12-26T12:23:17Z",
+  "league": "basketball_nbl",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-26"
+    ]
+  },
+  "response": [
+    {
+      "id": "ea4a1b2959185964e3bf3dfac2c09a8b",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-26T08:36:00Z",
+      "completed": true,
+      "home_team": "Tasmania JackJumpers",
+      "away_team": "S.E. Melbourne Phoenix",
+      "scores": [
+        {
+          "name": "Tasmania JackJumpers",
+          "score": "92"
+        },
+        {
+          "name": "S.E. Melbourne Phoenix",
+          "score": "98"
+        }
+      ],
+      "periyotlar": [
+        [
+          23,
+          20
+        ],
+        [
+          18,
+          31
+        ],
+        [
+          26,
+          22
+        ],
+        [
+          25,
+          25
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875342",
+      "kaynak_mac": "Tasmania JackJumpers - South East Melbourne Phoenix",
+      "benzerlik": 0.93
+    }
+  ]
+}
