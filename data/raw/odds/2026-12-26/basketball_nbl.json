@@ -1,0 +1,621 @@
+{
+  "fetched_at_utc": "2026-12-26T14:52:44Z",
+  "league": "basketball_nbl",
+  "endpoint": "/v4/sports/basketball_nbl/odds",
+  "params": {
+    "regions": "eu",
+    "markets": "h2h,totals,spreads",
+    "oddsFormat": "decimal"
+  },
+  "slot": "aksam",
+  "response": [
+    {
+      "id": "93f2bdac0ce64661e8cdecf0cd2c23ee",
+      "sport_key": "basketball_nbl",
+      "sport_title": "NBL",
+      "commence_time": "2026-12-27T04:06:00Z",
+      "home_team": "Illawarra Hawks",
+      "away_team": "New Zealand Breakers",
+      "bookmakers": [
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-12-26T14:52:31Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-26T14:52:31Z",
+              "outcomes": [
+                {
+                  "name": "Illawarra Hawks",
+                  "price": 1.54
+                },
+                {
+                  "name": "New Zealand Breakers",
+                  "price": 2.43
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-26T14:52:31Z",
+              "outcomes": [
+                {
+                  "name": "Illawarra Hawks",
+                  "price": 1.93,
+                  "point": -4.5
+                },
+                {
+                  "name": "New Zealand Breakers",
+                  "price": 1.85,
+                  "point": 4.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-26T14:52:31Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 191.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 191.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-26T14:52:19Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-26T14:52:19Z",
+              "outcomes": [
+                {
+                  "name": "Illawarra Hawks",
+                  "price": 1.52
+                },
+                {
+                  "name": "New Zealand Breakers",
+                  "price": 2.4
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-26T14:52:19Z",
+              "outcomes": [
+                {
+                  "name": "Illawarra Hawks",
+                  "price": 1.9,
+                  "point": -4.5
+                },
+                {
+                  "name": "New Zealand Breakers",
+                  "price": 1.8,
+                  "point": 4.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-26T14:52:19Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 191.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 191.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-12-26T14:52:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-26T14:52:35Z",
+              "outcomes": [
+                {
+                  "name": "Illawarra Hawks",
+                  "price": 1.45
+                },
+                {
+                  "name": "New Zealand Breakers",
+                  "price": 2.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-26T14:52:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-26T14:52:40Z",
+              "outcomes": [
+                {
+                  "name": "Illawarra Hawks",
+                  "price": 1.59
+                },
+                {
+                  "name": "New Zealand Breakers",
+                  "price": 2.6
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-26T14:52:40Z",
+              "outcomes": [
+                {
+                  "name": "Illawarra Hawks",
+                  "price": 1.62
+                },
+                {
+                  "name": "New Zealand Breakers",
+                  "price": 2.74
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-26T14:52:30Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-26T14:52:30Z",
+              "outcomes": [
+                {
+                  "name": "Illawarra Hawks",
+                  "price": 1.54
+                },
+                {
+                  "name": "New Zealand Breakers",
+                  "price": 2.45
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-26T14:52:30Z",
+              "outcomes": [
+                {
+                  "name": "Illawarra Hawks",
+                  "price": 1.83,
+                  "point": -3.5
+                },
+                {
+                  "name": "New Zealand Breakers",
+                  "price": 1.94,
+                  "point": 3.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-26T14:52:34Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-26T14:52:34Z",
+              "outcomes": [
+                {
+                  "name": "Illawarra Hawks",
+                  "price": 1.54
+                },
+                {
+                  "name": "New Zealand Breakers",
+                  "price": 2.45
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-26T14:52:34Z",
+              "outcomes": [
+                {
+                  "name": "Illawarra Hawks",
+                  "price": 1.88,
+                  "point": -4.0
+                },
+                {
+                  "name": "New Zealand Breakers",
+                  "price": 1.9,
+                  "point": 4.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-26T14:52:34Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 191.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 191.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9da1a260dfc85a9450075be1dd747507",
+      "sport_key": "basketball_nbl",
+      "sport_title": "NBL",
+      "commence_time": "2026-12-27T06:06:00Z",
+      "home_team": "Brisbane Bullets",
+      "away_team": "Cairns Taipans",
+      "bookmakers": [
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-12-26T14:52:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-26T14:52:35Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.7
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.78
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-26T14:52:19Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-26T14:52:19Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.8
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.92
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-26T14:52:19Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.9,
+                  "point": -1.5
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.8,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-26T14:52:19Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.82,
+                  "point": 194.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 194.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-26T14:52:30Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-26T14:52:30Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.87
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.91
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-26T14:52:30Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.87,
+                  "point": 0.5
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.91,
+                  "point": -0.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-26T14:52:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-26T14:52:40Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.95
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.96
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-26T14:52:40Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 2.04
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 2.06
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-12-26T14:52:31Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-26T14:52:31Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.87
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.9
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-26T14:52:31Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.82,
+                  "point": 1.5
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.96,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-26T14:52:31Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 194.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.9,
+                  "point": 194.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-26T14:52:34Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-26T14:52:34Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.85
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.94
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-26T14:52:34Z",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bullets",
+                  "price": 1.88,
+                  "point": -1.0
+                },
+                {
+                  "name": "Cairns Taipans",
+                  "price": 1.91,
+                  "point": 1.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-26T14:52:34Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.93,
+                  "point": 195.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.86,
+                  "point": 195.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36709adcd363e7a66b1f5f8ae2468a9b",
+      "sport_key": "basketball_nbl",
+      "sport_title": "NBL",
+      "commence_time": "2026-12-29T08:36:00Z",
+      "home_team": "Sydney Kings",
+      "away_team": "Melbourne United",
+      "bookmakers": [
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2026-12-26T14:52:35Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-26T14:52:35Z",
+              "outcomes": [
+                {
+                  "name": "Melbourne United",
+                  "price": 1.89
+                },
+                {
+                  "name": "Sydney Kings",
+                  "price": 1.58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-26T14:52:19Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-26T14:52:19Z",
+              "outcomes": [
+                {
+                  "name": "Melbourne United",
+                  "price": 2.05
+                },
+                {
+                  "name": "Sydney Kings",
+                  "price": 1.7
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-26T14:52:19Z",
+              "outcomes": [
+                {
+                  "name": "Melbourne United",
+                  "price": 1.8,
+                  "point": 2.5
+                },
+                {
+                  "name": "Sydney Kings",
+                  "price": 1.9,
+                  "point": -2.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-26T14:52:19Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 189.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 189.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

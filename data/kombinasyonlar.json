@@ -2032,5 +2032,213 @@
       }
     },
     "kayit_utc": "2026-12-23T15:46:57Z"
+  },
+  "2026-12-26": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "9309de3312832381732f0c61d63dbf50",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Atlanta Hawks",
+            "deplasman": "Charlotte Hornets",
+            "baslama_utc": "2026-12-26T20:40:00Z",
+            "kod": "ev_sayi:98",
+            "etiket": "Atlanta Hawks en az 98 sayı atar",
+            "olasilik": 0.8695,
+            "olasilik_ham": 0.8695
+          },
+          {
+            "mac_id": "6d44f442ccd625d5aa74066003030039",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Utah Jazz",
+            "deplasman": "Indiana Pacers",
+            "baslama_utc": "2026-12-26T22:10:00Z",
+            "kod": "dep_sayi:105",
+            "etiket": "Indiana Pacers en az 105 sayı atar",
+            "olasilik": 0.8658,
+            "olasilik_ham": 0.8763
+          },
+          {
+            "mac_id": "d9c0710852c86a326f1fc450fb4c25cd",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Brooklyn Nets",
+            "deplasman": "New Orleans Pelicans",
+            "baslama_utc": "2026-12-26T23:10:00Z",
+            "kod": "ev_sayi:102",
+            "etiket": "Brooklyn Nets en az 102 sayı atar",
+            "olasilik": 0.866,
+            "olasilik_ham": 0.866
+          }
+        ],
+        "olasilik": 0.6519,
+        "mantik": "Atlanta ve Indiana'nın yüksek skor potansiyeli, Brooklyn'in ise evinde ortalama üstü sayı atma eğilimi bu tercihlerde etkili oldu. Sakatlıklar dengeleri değiştirebilir.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Atlanta and Indiana's high scoring potential, along with Brooklyn's tendency to score above average at home, influenced these choices. Injuries could alter the balance.",
+          "es": "El potencial de alta puntuación de Atlanta e Indiana, junto con la tendencia de Brooklyn a anotar por encima de su promedio en casa, influyeron en estas selecciones. Las lesiones podrían alterar el equilibrio.",
+          "de": "Das hohe Punktpotenzial von Atlanta und Indiana sowie Brooklyns Tendenz, zu Hause überdurchschnittlich viele Punkte zu erzielen, haben diese Entscheidungen beeinflusst. Verletzungen können das Gleichgewicht verschieben.",
+          "fr": "Le potentiel de score élevé d'Atlanta et d'Indiana, ainsi que la tendance de Brooklyn à marquer au-dessus de la moyenne à domicile, ont influencé ces choix. Les blessures pourraient modifier l'équilibre.",
+          "it": "L'alto potenziale di punteggio di Atlanta e Indiana, unito alla tendenza di Brooklyn a segnare sopra la media in casa, ha influenzato queste scelte. Gli infortuni potrebbero alterare gli equilibri.",
+          "pt": "O potencial de alta pontuação de Atlanta e Indiana, juntamente com a tendência do Brooklyn de marcar acima da média em casa, influenciaram essas escolhas. Lesões podem alterar o equilíbrio."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "de67d90d643a0a3e7b6c41da95a1a0a5",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Washington Wizards",
+            "deplasman": "Portland Trail Blazers",
+            "baslama_utc": "2026-12-26T18:10:00Z",
+            "kod": "dep_sayi:106",
+            "etiket": "Portland Trail Blazers en az 106 sayı atar",
+            "olasilik": 0.7702,
+            "olasilik_ham": 0.7796
+          },
+          {
+            "mac_id": "9309de3312832381732f0c61d63dbf50",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Atlanta Hawks",
+            "deplasman": "Charlotte Hornets",
+            "baslama_utc": "2026-12-26T20:40:00Z",
+            "kod": "ev_sayi:102",
+            "etiket": "Atlanta Hawks en az 102 sayı atar",
+            "olasilik": 0.7781,
+            "olasilik_ham": 0.7781
+          },
+          {
+            "mac_id": "6d44f442ccd625d5aa74066003030039",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Utah Jazz",
+            "deplasman": "Indiana Pacers",
+            "baslama_utc": "2026-12-26T22:10:00Z",
+            "kod": "toplam_en_az:221",
+            "etiket": "Maçta toplam 221 veya daha fazla sayı olur",
+            "olasilik": 0.7744,
+            "olasilik_ham": 0.7504
+          },
+          {
+            "mac_id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Orlando Magic",
+            "deplasman": "Toronto Raptors",
+            "baslama_utc": "2026-12-27T00:10:00Z",
+            "kod": "dep_sayi:98",
+            "etiket": "Toronto Raptors en az 98 sayı atar",
+            "olasilik": 0.7723,
+            "olasilik_ham": 0.7817
+          }
+        ],
+        "olasilik": 0.3584,
+        "mantik": "Portland'ın deplasmanda ortalama üstü, Atlanta'nın evde yüksek skor beklentisi, Utah-Indiana maçında toplam sayı ve Toronto'nun deplasmanda ortalama altı sayı atma ihtimali dikkate alındı.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Portland's above-average performance on the road, Atlanta's expectation for high scoring at home, the total points in the Utah-Indiana game, and Toronto's probability of scoring below average on the road were considered.",
+          "es": "Se consideró que Portland anotaría por encima de su promedio fuera de casa, que Atlanta tendría altas expectativas de anotación en casa, el total de puntos en el partido Utah-Indiana y la probabilidad de que Toronto anotara por debajo de su promedio fuera de casa.",
+          "de": "Die Wahrscheinlichkeit, dass Portland auswärts über seinem Durchschnitt punktet, die Erwartung hoher Punktzahlen für Atlanta zu Hause, die Gesamtzahl der Punkte im Spiel Utah-Indiana und die Wahrscheinlichkeit, dass Toronto auswärts unter seinem Durchschnitt punktet, wurden berücksichtigt.",
+          "fr": "La probabilité que Portland marque plus que la moyenne à l'extérieur, qu'Atlanta marque un total de points élevé à domicile, le total de points attendu dans le match Utah-Indiana et la probabilité que Toronto marque moins que la moyenne à l'extérieur ont été pris en compte.",
+          "it": "Considerando la media di punti sopra la media di Portland in trasferta, l'aspettativa di punteggio elevato di Atlanta in casa, il totale di punti nella partita Utah-Indiana e la probabilità che Toronto segni sotto la media in trasferta.",
+          "pt": "Considerou-se que Portland tem uma média acima de pontos fora de casa, Atlanta tem uma expectativa de pontuação alta em casa, o total de pontos na partida Utah-Indiana e a probabilidade de Toronto marcar abaixo da média fora de casa."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "de67d90d643a0a3e7b6c41da95a1a0a5",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Washington Wizards",
+            "deplasman": "Portland Trail Blazers",
+            "baslama_utc": "2026-12-26T18:10:00Z",
+            "kod": "dep_fark:5",
+            "etiket": "Portland Trail Blazers en az 5 sayı farkla kazanır",
+            "olasilik": 0.5066,
+            "olasilik_ham": 0.5066
+          },
+          {
+            "mac_id": "9309de3312832381732f0c61d63dbf50",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Atlanta Hawks",
+            "deplasman": "Charlotte Hornets",
+            "baslama_utc": "2026-12-26T20:40:00Z",
+            "kod": "ev_fark:5",
+            "etiket": "Atlanta Hawks en az 5 sayı farkla kazanır",
+            "olasilik": 0.567,
+            "olasilik_ham": 0.5349
+          },
+          {
+            "mac_id": "6d44f442ccd625d5aa74066003030039",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Utah Jazz",
+            "deplasman": "Indiana Pacers",
+            "baslama_utc": "2026-12-26T22:10:00Z",
+            "kod": "2",
+            "etiket": "Indiana Pacers kazanır",
+            "olasilik": 0.5737,
+            "olasilik_ham": 0.5737
+          },
+          {
+            "mac_id": "d9c0710852c86a326f1fc450fb4c25cd",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Brooklyn Nets",
+            "deplasman": "New Orleans Pelicans",
+            "baslama_utc": "2026-12-26T23:10:00Z",
+            "kod": "1",
+            "etiket": "Brooklyn Nets kazanır",
+            "olasilik": 0.5551,
+            "olasilik_ham": 0.5551
+          },
+          {
+            "mac_id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Orlando Magic",
+            "deplasman": "Toronto Raptors",
+            "baslama_utc": "2026-12-27T00:10:00Z",
+            "kod": "ev_fark:5",
+            "etiket": "Orlando Magic en az 5 sayı farkla kazanır",
+            "olasilik": 0.5006,
+            "olasilik_ham": 0.4723
+          }
+        ],
+        "olasilik": 0.0458,
+        "mantik": "Portland'ın Wizards'a karşı farkla kazanma, Atlanta'nın Hornets'a karşı farkla galip gelme, Indiana'nın Utah'ı yenme, Brooklyn'in kazanma ve Orlando'nun evde farkla galip gelme olasılıkları değerlendirildi.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "The probabilities of Portland winning by a margin against the Wizards, Atlanta winning by a margin against the Hornets, Indiana beating Utah, Brooklyn winning, and Orlando winning by a margin at home were assessed.",
+          "es": "Se evaluaron las probabilidades de que Portland gane por un margen contra los Wizards, Atlanta gane por un margen contra los Hornets, Indiana derrote a Utah, Brooklyn gane y Orlando gane por un margen en casa.",
+          "de": "Die Wahrscheinlichkeiten für einen deutlichen Sieg von Portland gegen die Wizards, einen deutlichen Sieg von Atlanta gegen die Hornets, einen Sieg von Indiana gegen Utah, einen Sieg von Brooklyn und einen deutlichen Heimsieg von Orlando wurden bewertet.",
+          "fr": "Les probabilités de victoire de Portland contre les Wizards avec une marge significative, d'Atlanta contre les Hornets avec une marge significative, d'Indiana contre Utah, de Brooklyn, et d'Orlando à domicile avec une marge significative ont été évaluées.",
+          "it": "Sono state valutate le probabilità che Portland vinca con un ampio margine contro i Wizards, che Atlanta vinca con un ampio margine contro gli Hornets, che Indiana batta Utah, che Brooklyn vinca e che Orlando vinca con un ampio margine in casa.",
+          "pt": "As probabilidades de vitória do Portland sobre o Wizards com diferença, vitória do Atlanta sobre o Hornets com diferença, vitória do Indiana sobre o Utah, vitória do Brooklyn e vitória do Orlando em casa com diferença foram avaliadas."
+        }
+      }
+    },
+    "aday_mac": 8,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.00096,
+    "ogrenme": {
+      "dep_sayi": {
+        "n": 26,
+        "tutan": 21,
+        "beklenen": 21.7,
+        "katsayi": 0.988
+      },
+      "toplam_en_az": {
+        "n": 41,
+        "tutan": 30,
+        "beklenen": 28.2,
+        "katsayi": 1.032
+      },
+      "ev_fark": {
+        "n": 25,
+        "tutan": 18,
+        "beklenen": 15.6,
+        "katsayi": 1.06
+      }
+    },
+    "kayit_utc": "2026-12-26T14:53:28Z"
   }
 }
