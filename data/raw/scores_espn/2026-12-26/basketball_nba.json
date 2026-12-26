@@ -1,10 +1,9 @@
 {
-  "fetched_at_utc": "2026-12-26T08:11:17Z",
+  "fetched_at_utc": "2026-12-26T23:17:18Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2026-12-25",
       "2026-12-26"
     ]
   },
@@ -127,6 +126,46 @@
       "kaynak": "espn",
       "kaynak_id": "401909101",
       "kaynak_mac": "Golden State Warriors - Denver Nuggets",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "de67d90d643a0a3e7b6c41da95a1a0a5",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-26T18:10:00Z",
+      "completed": true,
+      "home_team": "Washington Wizards",
+      "away_team": "Portland Trail Blazers",
+      "scores": [
+        {
+          "name": "Washington Wizards",
+          "score": "123"
+        },
+        {
+          "name": "Portland Trail Blazers",
+          "score": "113"
+        }
+      ],
+      "periyotlar": [
+        [
+          36,
+          22
+        ],
+        [
+          28,
+          34
+        ],
+        [
+          31,
+          28
+        ],
+        [
+          28,
+          29
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910187",
+      "kaynak_mac": "Washington Wizards - Portland Trail Blazers",
       "benzerlik": 1.0
     }
   ]
