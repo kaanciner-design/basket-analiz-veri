@@ -1,10 +1,11 @@
 {
-  "fetched_at_utc": "2026-12-26T03:06:47Z",
+  "fetched_at_utc": "2026-12-26T08:11:17Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ]
   },
   "response": [
@@ -46,6 +47,86 @@
       "kaynak": "espn",
       "kaynak_id": "401909099",
       "kaynak_mac": "Los Angeles Lakers - Philadelphia 76ers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "2b7218aa25cf98318a40e6f2469a5c5d",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-26T01:00:00Z",
+      "completed": true,
+      "home_team": "Minnesota Timberwolves",
+      "away_team": "Oklahoma City Thunder",
+      "scores": [
+        {
+          "name": "Minnesota Timberwolves",
+          "score": "107"
+        },
+        {
+          "name": "Oklahoma City Thunder",
+          "score": "114"
+        }
+      ],
+      "periyotlar": [
+        [
+          35,
+          26
+        ],
+        [
+          21,
+          26
+        ],
+        [
+          22,
+          28
+        ],
+        [
+          29,
+          34
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909100",
+      "kaynak_mac": "Minnesota Timberwolves - Oklahoma City Thunder",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "85a2379bc49135f2759709e55af0c4c6",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-26T03:30:00Z",
+      "completed": true,
+      "home_team": "Golden State Warriors",
+      "away_team": "Denver Nuggets",
+      "scores": [
+        {
+          "name": "Golden State Warriors",
+          "score": "108"
+        },
+        {
+          "name": "Denver Nuggets",
+          "score": "116"
+        }
+      ],
+      "periyotlar": [
+        [
+          30,
+          24
+        ],
+        [
+          29,
+          31
+        ],
+        [
+          25,
+          37
+        ],
+        [
+          24,
+          24
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909101",
+      "kaynak_mac": "Golden State Warriors - Denver Nuggets",
       "benzerlik": 1.0
     }
   ]

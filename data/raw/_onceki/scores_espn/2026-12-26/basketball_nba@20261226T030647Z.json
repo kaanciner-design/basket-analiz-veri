@@ -1,0 +1,52 @@
+{
+  "fetched_at_utc": "2026-12-26T03:06:47Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-25"
+    ]
+  },
+  "response": [
+    {
+      "id": "dfd908bad3a3bfcae9e08bf128273b18",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-25T22:00:00Z",
+      "completed": true,
+      "home_team": "Los Angeles Lakers",
+      "away_team": "Philadelphia 76ers",
+      "scores": [
+        {
+          "name": "Los Angeles Lakers",
+          "score": "104"
+        },
+        {
+          "name": "Philadelphia 76ers",
+          "score": "126"
+        }
+      ],
+      "periyotlar": [
+        [
+          39,
+          26
+        ],
+        [
+          22,
+          37
+        ],
+        [
+          27,
+          32
+        ],
+        [
+          16,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909099",
+      "kaynak_mac": "Los Angeles Lakers - Philadelphia 76ers",
+      "benzerlik": 1.0
+    }
+  ]
+}
