@@ -1,7 +1,46 @@
 {
-  "guncelleme_utc": "2026-12-25T23:17:19Z",
-  "mac_sayisi": 565,
+  "guncelleme_utc": "2026-12-26T03:06:47Z",
+  "mac_sayisi": 566,
   "maclar": [
+    {
+      "mac_id": "2b7218aa25cf98318a40e6f2469a5c5d",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Minnesota Timberwolves",
+      "deplasman": "Oklahoma City Thunder",
+      "baslama_utc": "2026-12-26T01:00:00Z",
+      "gece": "2026-12-25",
+      "olasiliklar": {
+        "1": 0.619,
+        "2": 0.381
+      },
+      "tahmin": "1",
+      "guven": 0.238,
+      "sayi": {
+        "toplam": 223.5,
+        "toplam_kaynak": 18,
+        "fark": 4.5,
+        "fark_kaynak": 18,
+        "ev_sayi": 114,
+        "dep_sayi": 110
+      },
+      "ai_metin": "Minnesota Timberwolves maça ev sahibi olarak favori çıksa da, Oklahoma City Thunder'ın deplasmanlardaki güçlü performansı maçı dengeli kılıyor. Yaklaşık 224 sayı beklenen bu mücadelede, favori Timberwolves'un 4 sayı farkla kazanması öngörülüyor. Ancak, Thunder'ın sayı liderlerinden Ajay Mitchell ve Jalen Williams'ın yokluğu, sürpriz ihtimalini %38 seviyesinde yüksek tutuyor.",
+      "ai_metinler": {
+        "en": "Although the Minnesota Timberwolves are favored to win at home, the Oklahoma City Thunder's strong road performance makes the game balanced. With an expected total of approximately 224 points, the favored Timberwolves are projected to win by 4 points. However, the absence of Thunder's leading scorers, Ajay Mitchell and Jalen Williams, keeps the probability of an upset high at 38%.",
+        "es": "Aunque los Minnesota Timberwolves parten como favoritos en casa, el sólido rendimiento de los Oklahoma City Thunder como visitantes equilibra el partido. Se espera que este encuentro, con un total de puntos proyectado de aproximadamente 224, vea a los favoritos Timberwolves ganar por una diferencia de 4 puntos. Sin embargo, la ausencia de líderes anotadores de los Thunder como Ajay Mitchell y Jalen Williams mantiene la probabilidad de una sorpresa en un alto 38%.",
+        "de": "Obwohl die Minnesota Timberwolves als Favorit in dieses Heimspiel gehen, sorgt die starke Auswärtsleistung der Oklahoma City Thunder für ein ausgeglichenes Spiel. In dieser Begegnung, bei der rund 224 Punkte erwartet werden, wird ein Sieg der favorisierten Timberwolves mit 4 Punkten Vorsprung prognostiziert. Das Fehlen der Topscorer der Thunder, Ajay Mitchell und Jalen Williams, hält jedoch die Wahrscheinlichkeit einer Überraschung bei 38% hoch.",
+        "fr": "Bien que les Minnesota Timberwolves soient favoris à domicile, la solide performance de l'Oklahoma City Thunder à l'extérieur rend le match équilibré. Dans cette rencontre où l'on attend environ 224 points au total, les Timberwolves, favoris, devraient remporter la victoire avec une différence de 4 points. Cependant, l'absence des leaders de score du Thunder, Ajay Mitchell et Jalen Williams, maintient la probabilité d'une surprise à un niveau élevé de 38 %.",
+        "it": "Sebbene i Minnesota Timberwolves siano favoriti in casa, le solide prestazioni in trasferta degli Oklahoma City Thunder rendono la partita equilibrata. In questa partita, in cui si prevedono circa 224 punti totali, si prevede che i Timberwolves favoriti vincano con un margine di 4 punti. Tuttavia, l'assenza dei leader di punteggio dei Thunder, Ajay Mitchell e Jalen Williams, mantiene alta la probabilità di una sorpresa al 38%.",
+        "pt": "Embora o Minnesota Timberwolves seja o favorito para vencer em casa, o forte desempenho do Oklahoma City Thunder fora de casa equilibra a partida. Espera-se que esta partida tenha cerca de 224 pontos, com os Timberwolves favoritos vencendo por 4 pontos. No entanto, a ausência dos líderes de pontuação do Thunder, Ajay Mitchell e Jalen Williams, mantém a probabilidade de uma surpresa em 38%."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam": null,
+      "fark": null,
+      "periyotlar": null,
+      "uzatma": null,
+      "tuttu": null,
+      "ucretsiz": false
+    },
     {
       "mac_id": "dfd908bad3a3bfcae9e08bf128273b18",
       "lig": "basketball_nba",
@@ -32,13 +71,30 @@
         "it": "I Los Angeles Lakers sono leggermente favoriti contro i Philadelphia 76ers. Con un totale di circa 218 punti previsti per questa partita, si prevede che i Lakers vincano con uno scarto di 2 punti, il che suggerisce una partita intensa e combattuta. Sebbene l'assenza di Luka Doncic, uno dei leader di punti dei Lakers, sia uno svantaggio significativo, la recente forma negativa dei 76ers in trasferta e l'infortunio di Embiid mantengono alta la probabilità di una sorpresa.",
         "pt": "Los Angeles Lakers é o leve favorito contra o Philadelphia 76ers. Com uma expectativa de aproximadamente 218 pontos totais, prevê-se que os Lakers vençam por 2 pontos de diferença, indicando uma partida intensa e disputada. Embora a ausência de Luka Doncic, um dos líderes de pontuação dos Lakers, seja uma desvantagem significativa, a má forma recente do 76ers fora de casa e a lesão de Embiid mantêm a probabilidade de uma surpresa elevada."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "104-126",
+      "toplam": 230,
+      "fark": -22,
+      "periyotlar": [
+        [
+          39,
+          26
+        ],
+        [
+          22,
+          37
+        ],
+        [
+          27,
+          32
+        ],
+        [
+          16,
+          31
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
       "ucretsiz": false
     },
     {
@@ -18133,47 +18189,6 @@
         ],
         [
           39,
-          43
-        ]
-      ],
-      "uzatma": false,
-      "tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "646dfb0e2d396b103e3cbf9ad3303151",
-      "lig": "basketball_ncaab",
-      "ev_sahibi": "Boston College Eagles",
-      "deplasman": "GW Revolutionaries",
-      "baslama_utc": "2026-12-12T17:00:00Z",
-      "gece": "2026-12-12",
-      "olasiliklar": {
-        "1": 0.5818,
-        "2": 0.4182
-      },
-      "tahmin": "1",
-      "guven": 0.1636,
-      "sayi": {
-        "toplam": 136.5,
-        "toplam_kaynak": 6,
-        "fark": 2.0,
-        "fark_kaynak": 8,
-        "ev_sayi": 69,
-        "dep_sayi": 67
-      },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "gercek_sonuc": "2",
-      "skor": "74-77",
-      "toplam": 151,
-      "fark": -3,
-      "periyotlar": [
-        [
-          42,
-          34
-        ],
-        [
-          32,
           43
         ]
       ],
