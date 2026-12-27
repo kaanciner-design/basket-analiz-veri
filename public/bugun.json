@@ -1,53 +1,2215 @@
 {
-  "guncelleme_utc": "2026-12-27T02:39:51Z",
+  "guncelleme_utc": "2026-12-27T08:11:21Z",
   "slot": "sabah",
-  "mac_sayisi": 13,
+  "mac_sayisi": 12,
   "maclar": [
     {
-      "mac_id": "ab2c8ee57af001c27ae4db05e15e3b00",
+      "mac_id": "1d08c42d1c7e9e05aa7999caa59e843d",
       "lig": "basketball_nba",
-      "ev_sahibi": "Los Angeles Clippers",
-      "deplasman": "Memphis Grizzlies",
-      "baslama_utc": "2026-12-27T03:40:00Z",
-      "gece": "2026-12-26",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.2472,
-        "2": 0.7528
-      },
-      "tahmin": "2",
-      "guven": 0.5056,
-      "sayi": {
-        "toplam": 219.5,
-        "toplam_kaynak": 18,
-        "fark": -9.0,
-        "fark_kaynak": 18,
-        "ev_sayi": 105,
-        "dep_sayi": 114
-      },
+      "ev_sahibi": "Houston Rockets",
+      "deplasman": "Oklahoma City Thunder",
+      "baslama_utc": "2026-12-27T20:40:00Z",
+      "gece": "2026-12-27",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
       "dinlenme": {
         "ev": {
           "gun": 3,
           "arka_arkaya": false
         },
         "dep": {
+          "gun": 1,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-27T18:45:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Philadelphia 76ers",
+              "ic_saha": false,
+              "atilan": 124,
+              "yenilen": 97,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-20",
+              "lig": "basketball_nba",
+              "rakip": "Toronto Raptors",
+              "ic_saha": false,
+              "atilan": 106,
+              "yenilen": 108,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Memphis Grizzlies",
+              "ic_saha": false,
+              "atilan": 131,
+              "yenilen": 104,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-17",
+              "lig": "basketball_nba",
+              "rakip": "Milwaukee Bucks",
+              "ic_saha": true,
+              "atilan": 122,
+              "yenilen": 111,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-15",
+              "lig": "basketball_nba",
+              "rakip": "New York Knicks",
+              "ic_saha": true,
+              "atilan": 107,
+              "yenilen": 113,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 118.0,
+            "yenilen_ort": 106.6
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 115.8,
+            "yenilen_ort": 110.6
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 119.0,
+            "yenilen_ort": 107.4
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "Minnesota Timberwolves",
+              "ic_saha": false,
+              "atilan": 114,
+              "yenilen": 107,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "New Orleans Pelicans",
+              "ic_saha": false,
+              "atilan": 108,
+              "yenilen": 98,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-23",
+              "lig": "basketball_nba",
+              "rakip": "Detroit Pistons",
+              "ic_saha": true,
+              "atilan": 117,
+              "yenilen": 127,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-21",
+              "lig": "basketball_nba",
+              "rakip": "Atlanta Hawks",
+              "ic_saha": false,
+              "atilan": 120,
+              "yenilen": 110,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Charlotte Hornets",
+              "ic_saha": false,
+              "atilan": 109,
+              "yenilen": 121,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 113.6,
+            "yenilen_ort": 112.6
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 114.0,
+            "yenilen_ort": 115.0
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 114.8,
+            "yenilen_ort": 108.0
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [],
+        "deplasman": [
+          {
+            "oyuncu": "Isaiah Hartenstein",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 8.6
+          },
+          {
+            "oyuncu": "Jaylin Williams",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 2.8
+          },
+          {
+            "oyuncu": "Alex Caruso",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 8.8
+          },
+          {
+            "oyuncu": "Shai Gilgeous-Alexander",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 30.7
+          },
+          {
+            "oyuncu": "Ajay Mitchell",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 17.2
+          },
+          {
+            "oyuncu": "Jalen Williams",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 13.7
+          },
+          {
+            "oyuncu": "Thomas Sorber",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "Cason Wallace",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 6.3
+          },
+          {
+            "oyuncu": "Chet Holmgren",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 12.0
+          }
+        ]
+      },
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "0bc6f06ce733090aebc162502efa0d7d",
+      "lig": "basketball_nba",
+      "ev_sahibi": "New York Knicks",
+      "deplasman": "Brooklyn Nets",
+      "baslama_utc": "2026-12-27T23:10:00Z",
+      "gece": "2026-12-27",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 2,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 1,
+          "arka_arkaya": true
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-27T18:45:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-25",
+              "lig": "basketball_nba",
+              "rakip": "San Antonio Spurs",
+              "ic_saha": true,
+              "atilan": 91,
+              "yenilen": 93,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Utah Jazz",
+              "ic_saha": true,
+              "atilan": 114,
+              "yenilen": 127,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Cleveland Cavaliers",
+              "ic_saha": false,
+              "atilan": 100,
+              "yenilen": 107,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Washington Wizards",
+              "ic_saha": false,
+              "atilan": 105,
+              "yenilen": 108,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-17",
+              "lig": "basketball_nba",
+              "rakip": "New Orleans Pelicans",
+              "ic_saha": false,
+              "atilan": 114,
+              "yenilen": 113,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 104.8,
+            "yenilen_ort": 109.6
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 0,
+            "maglubiyet": 5,
+            "atilan_ort": 106.0,
+            "yenilen_ort": 115.0
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 106.0,
+            "yenilen_ort": 107.8
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "New Orleans Pelicans",
+              "ic_saha": true,
+              "atilan": 113,
+              "yenilen": 110,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "San Antonio Spurs",
+              "ic_saha": true,
+              "atilan": 90,
+              "yenilen": 94,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Portland Trail Blazers",
+              "ic_saha": true,
+              "atilan": 112,
+              "yenilen": 95,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-20",
+              "lig": "basketball_nba",
+              "rakip": "Washington Wizards",
+              "ic_saha": true,
+              "atilan": 105,
+              "yenilen": 102,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Orlando Magic",
+              "ic_saha": true,
+              "atilan": 97,
+              "yenilen": 101,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 103.4,
+            "yenilen_ort": 100.4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 103.4,
+            "yenilen_ort": 100.4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 112.6,
+            "yenilen_ort": 109.6
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "Mohamed Diawara",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 3.1
+          },
+          {
+            "oyuncu": "Landry Shamet",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 11.6
+          },
+          {
+            "oyuncu": "Miles McBride",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 6.7
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "Nolan Traore",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 12.9
+          }
+        ]
+      },
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "6096ed1bf26268622d4bc6f3da0f0c7d",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Miami Heat",
+      "deplasman": "Charlotte Hornets",
+      "baslama_utc": "2026-12-27T23:10:00Z",
+      "gece": "2026-12-27",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 2,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 1,
+          "arka_arkaya": true
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-27T18:45:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-25",
+              "lig": "basketball_nba",
+              "rakip": "Boston Celtics",
+              "ic_saha": false,
+              "atilan": 85,
+              "yenilen": 131,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Chicago Bulls",
+              "ic_saha": true,
+              "atilan": 110,
+              "yenilen": 143,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Chicago Bulls",
+              "ic_saha": true,
+              "atilan": 128,
+              "yenilen": 122,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-20",
+              "lig": "basketball_nba",
+              "rakip": "Sacramento Kings",
+              "ic_saha": true,
+              "atilan": 119,
+              "yenilen": 107,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Clippers",
+              "ic_saha": true,
+              "atilan": 117,
+              "yenilen": 106,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 111.8,
+            "yenilen_ort": 121.8
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 115.6,
+            "yenilen_ort": 115.2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 110.0,
+            "yenilen_ort": 124.2
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "Atlanta Hawks",
+              "ic_saha": false,
+              "atilan": 111,
+              "yenilen": 107,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Orlando Magic",
+              "ic_saha": false,
+              "atilan": 129,
+              "yenilen": 114,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Philadelphia 76ers",
+              "ic_saha": true,
+              "atilan": 107,
+              "yenilen": 96,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Portland Trail Blazers",
+              "ic_saha": true,
+              "atilan": 108,
+              "yenilen": 119,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Oklahoma City Thunder",
+              "ic_saha": true,
+              "atilan": 121,
+              "yenilen": 109,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 115.2,
+            "yenilen_ort": 109.0
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 111.0,
+            "yenilen_ort": 101.8
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 109.2,
+            "yenilen_ort": 106.6
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [],
+        "deplasman": [
+          {
+            "oyuncu": "Kon Knueppel",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 3.0
+          }
+        ]
+      },
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "c5c7e995033853dc33d3f59eec77f0d5",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Cleveland Cavaliers",
+      "deplasman": "Washington Wizards",
+      "baslama_utc": "2026-12-27T23:10:00Z",
+      "gece": "2026-12-27",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 3,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 1,
+          "arka_arkaya": true
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-27T18:45:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Washington Wizards",
+              "ic_saha": false,
+              "atilan": 125,
+              "yenilen": 112,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "New York Knicks",
+              "ic_saha": true,
+              "atilan": 107,
+              "yenilen": 100,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-20",
+              "lig": "basketball_nba",
+              "rakip": "Utah Jazz",
+              "ic_saha": true,
+              "atilan": 119,
+              "yenilen": 115,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Detroit Pistons",
+              "ic_saha": false,
+              "atilan": 109,
+              "yenilen": 118,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-17",
+              "lig": "basketball_nba",
+              "rakip": "Orlando Magic",
+              "ic_saha": false,
+              "atilan": 130,
+              "yenilen": 112,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 118.0,
+            "yenilen_ort": 111.4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 110.0,
+            "yenilen_ort": 113.2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 113.8,
+            "yenilen_ort": 117.0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "Portland Trail Blazers",
+              "ic_saha": true,
+              "atilan": 123,
+              "yenilen": 113,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Cleveland Cavaliers",
+              "ic_saha": true,
+              "atilan": 112,
+              "yenilen": 125,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-23",
+              "lig": "basketball_nba",
+              "rakip": "Toronto Raptors",
+              "ic_saha": true,
+              "atilan": 109,
+              "yenilen": 102,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-20",
+              "lig": "basketball_nba",
+              "rakip": "Brooklyn Nets",
+              "ic_saha": false,
+              "atilan": 102,
+              "yenilen": 105,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "New York Knicks",
+              "ic_saha": true,
+              "atilan": 108,
+              "yenilen": 105,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 110.8,
+            "yenilen_ort": 110.0
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 108.4,
+            "yenilen_ort": 108.2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 111.0,
+            "yenilen_ort": 119.0
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "Jaylon Tyson",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 6.6
+          },
+          {
+            "oyuncu": "Nae'Qwan Tomlin",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "Tristan Vukcevic",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "Justin Champagnie",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 7.2
+          },
+          {
+            "oyuncu": "Jamir Watkins",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ]
+      },
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "5629844b64f516e3ac845e724ab277ff",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Orlando Magic",
+      "deplasman": "Milwaukee Bucks",
+      "baslama_utc": "2026-12-27T23:10:00Z",
+      "gece": "2026-12-27",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 0,
+          "arka_arkaya": true
+        },
+        "dep": {
           "gun": 3,
           "arka_arkaya": false
         }
       },
-      "ai_metin": "Memphis Grizzlies, Los Angeles Clippers karşısında %75 kazanma olasılığıyla net favori görünüyor. Yaklaşık 220 sayı beklenen maçta Grizzlies'in 9 sayı farkla kazanması öngörülüyor, bu da tempolu bir mücadeleye işaret ediyor. Clippers'ın son 5 maçındaki 4 mağlubiyeti ve sakatlıklar, özellikle sayı liderlerinden Ty Jerome'un yokluğu, bu durumu destekliyor. Ancak %25'lik sürpriz ihtimali, Clippers'ın orta düzeyde bir şansa sahip olduğunu gösteriyor.",
-      "ai_metinler": {
-        "en": "Memphis Grizzlies are clear favorites against the Los Angeles Clippers with a 75% probability of winning. With an estimated total points of around 220, the Grizzlies are projected to win by 9 points, indicating a fast-paced game. The Clippers' 4 losses in their last 5 games and injuries, especially the absence of key scorer Ty Jerome, support this outlook. However, a 25% probability of an upset suggests the Clippers have a moderate chance.",
-        "es": "Los Memphis Grizzlies se perfilan como claros favoritos contra los Los Angeles Clippers, con una probabilidad de ganar del 75%. Se espera un partido con aproximadamente 220 puntos en total, y se prevé que los Grizzlies ganen por una diferencia de 9 puntos, lo que indica un encuentro de ritmo rápido. Las 4 derrotas de los Clippers en sus últimos 5 partidos y las lesiones, especialmente la ausencia de su líder anotador Ty Jerome, respaldan esta situación. Sin embargo, la probabilidad de una sorpresa del 25% indica que los Clippers tienen una oportunidad moderada.",
-        "de": "Die Memphis Grizzlies sind mit einer Gewinnwahrscheinlichkeit von 75% klare Favoriten gegen die Los Angeles Clippers. In einem Spiel, in dem insgesamt etwa 220 Punkte erwartet werden, wird prognostiziert, dass die Grizzlies mit 9 Punkten Vorsprung gewinnen, was auf einen temporeichen Wettkampf hindeutet. Die letzten 4 Niederlagen der Clippers in ihren letzten 5 Spielen und Verletzungen, insbesondere das Fehlen ihres führenden Scorers Ty Jerome, stützen diese Einschätzung. Die 25%ige Wahrscheinlichkeit für eine Überraschung zeigt jedoch, dass die Clippers eine moderate Chance haben.",
-        "fr": "Les Memphis Grizzlies apparaissent comme les grands favoris avec une probabilité de victoire de 75 % contre les Los Angeles Clippers. Avec un total de points attendu d'environ 220, les Grizzlies devraient remporter le match avec une avance de 9 points, ce qui suggère une rencontre animée. Les 4 défaites des Clippers lors de leurs 5 derniers matchs et leurs blessures, notamment l'absence de leur leader au scoring, Ty Jerome, soutiennent cette prévision. Cependant, une probabilité de surprise de 25 % indique que les Clippers ont une chance modérée.",
-        "it": "I Memphis Grizzlies appaiono nettamente favoriti contro i Los Angeles Clippers, con una probabilità di vittoria del 75%. Ci si aspetta una partita con circa 220 punti totali, e si prevede che i Grizzlies vincano con un margine di 9 punti, suggerendo una contesa ad alto ritmo. Le 4 sconfitte dei Clippers nelle ultime 5 partite e gli infortuni, in particolare l'assenza del loro leader per punti Ty Jerome, supportano questa previsione. Tuttavia, una probabilità del 25% di una sorpresa indica che i Clippers hanno una possibilità moderata.",
-        "pt": "Memphis Grizzlies parece ser o claro favorito contra o Los Angeles Clippers, com uma probabilidade de vitória de 75%. Espera-se que a partida tenha cerca de 220 pontos, com os Grizzlies previstos para vencer por 9 pontos, indicando um confronto de ritmo acelerado. As 4 derrotas dos Clippers nos últimos 5 jogos e as lesões, especialmente a ausência de um dos seus principais pontuadores, Ty Jerome, apoiam essa projeção. No entanto, a probabilidade de uma surpresa de 25% sugere que os Clippers têm uma chance moderada."
-      },
-      "kilit_utc": "2026-12-26T14:52:51Z",
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-27T18:45:00Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
+            {
+              "tarih": "2026-12-27",
+              "lig": "basketball_nba",
+              "rakip": "Toronto Raptors",
+              "ic_saha": true,
+              "atilan": 94,
+              "yenilen": 84,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Charlotte Hornets",
+              "ic_saha": true,
+              "atilan": 114,
+              "yenilen": 129,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Sacramento Kings",
+              "ic_saha": true,
+              "atilan": 136,
+              "yenilen": 103,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-20",
+              "lig": "basketball_nba",
+              "rakip": "Atlanta Hawks",
+              "ic_saha": false,
+              "atilan": 91,
+              "yenilen": 99,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Brooklyn Nets",
+              "ic_saha": false,
+              "atilan": 101,
+              "yenilen": 97,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 107.2,
+            "yenilen_ort": 102.4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 117.8,
+            "yenilen_ort": 109.4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 106.4,
+            "yenilen_ort": 99.4
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Minnesota Timberwolves",
+              "ic_saha": true,
+              "atilan": 96,
+              "yenilen": 104,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "San Antonio Spurs",
+              "ic_saha": false,
+              "atilan": 103,
+              "yenilen": 118,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-21",
+              "lig": "basketball_nba",
+              "rakip": "Golden State Warriors",
+              "ic_saha": true,
+              "atilan": 101,
+              "yenilen": 116,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Phoenix Suns",
+              "ic_saha": true,
+              "atilan": 113,
+              "yenilen": 119,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-17",
+              "lig": "basketball_nba",
+              "rakip": "Houston Rockets",
+              "ic_saha": false,
+              "atilan": 111,
+              "yenilen": 122,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 0,
+            "maglubiyet": 5,
+            "atilan_ort": 104.8,
+            "yenilen_ort": 115.8
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 108.6,
+            "yenilen_ort": 114.4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 0,
+            "maglubiyet": 5,
+            "atilan_ort": 106.0,
+            "yenilen_ort": 126.2
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "Franz Wagner",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 24.7
+          },
+          {
+            "oyuncu": "Paolo Banchero",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 24.5
+          },
+          {
+            "oyuncu": "Goga Bitadze",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 5.7
+          },
+          {
+            "oyuncu": "Noah Penda",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "Jonathan Isaac",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "Izaiyah Nelson",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "Kyle Kuzma",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 13.1
+          },
+          {
+            "oyuncu": "Caris LeVert",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 2.6
+          },
+          {
+            "oyuncu": "Ousmane Dieng",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 5.9
+          },
+          {
+            "oyuncu": "Jaime Jaquez Jr.",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 14.8
+          },
+          {
+            "oyuncu": "Myles Turner",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 7.9
+          }
+        ]
+      },
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "c9278850beae8cad061017701480f1cd",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Sacramento Kings",
+      "deplasman": "Utah Jazz",
+      "baslama_utc": "2026-12-27T23:10:00Z",
+      "gece": "2026-12-27",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 3,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 1,
+          "arka_arkaya": true
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-27T18:45:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Dallas Mavericks",
+              "ic_saha": true,
+              "atilan": 111,
+              "yenilen": 117,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Orlando Magic",
+              "ic_saha": false,
+              "atilan": 103,
+              "yenilen": 136,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-20",
+              "lig": "basketball_nba",
+              "rakip": "Miami Heat",
+              "ic_saha": false,
+              "atilan": 107,
+              "yenilen": 119,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "New Orleans Pelicans",
+              "ic_saha": false,
+              "atilan": 123,
+              "yenilen": 112,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-17",
+              "lig": "basketball_nba",
+              "rakip": "Oklahoma City Thunder",
+              "ic_saha": false,
+              "atilan": 102,
+              "yenilen": 113,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 109.2,
+            "yenilen_ort": 119.4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 106.6,
+            "yenilen_ort": 114.8
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 107.4,
+            "yenilen_ort": 119.0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "Indiana Pacers",
+              "ic_saha": true,
+              "atilan": 114,
+              "yenilen": 118,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "New York Knicks",
+              "ic_saha": false,
+              "atilan": 127,
+              "yenilen": 114,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-20",
+              "lig": "basketball_nba",
+              "rakip": "Cleveland Cavaliers",
+              "ic_saha": false,
+              "atilan": 115,
+              "yenilen": 119,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Boston Celtics",
+              "ic_saha": false,
+              "atilan": 129,
+              "yenilen": 144,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-17",
+              "lig": "basketball_nba",
+              "rakip": "Chicago Bulls",
+              "ic_saha": false,
+              "atilan": 96,
+              "yenilen": 131,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 116.2,
+            "yenilen_ort": 125.2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 120.0,
+            "yenilen_ort": 117.6
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 117.4,
+            "yenilen_ort": 125.4
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "Leaky Black",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 3.6
+          },
+          {
+            "oyuncu": "Keegan Murray",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 10.8
+          },
+          {
+            "oyuncu": "Ben Simmons",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "Jusuf Nurkic",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 7.1
+          },
+          {
+            "oyuncu": "Josh Green",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 4.4
+          },
+          {
+            "oyuncu": "Darryn Peterson",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 15.6
+          }
+        ]
+      },
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "f6dae664b09deb354075b57032fdf18c",
+      "lig": "basketball_nba",
+      "ev_sahibi": "San Antonio Spurs",
+      "deplasman": "Atlanta Hawks",
+      "baslama_utc": "2026-12-28T00:10:00Z",
+      "gece": "2026-12-27",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 2,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 1,
+          "arka_arkaya": true
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-27T18:45:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-25",
+              "lig": "basketball_nba",
+              "rakip": "New York Knicks",
+              "ic_saha": false,
+              "atilan": 93,
+              "yenilen": 91,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Brooklyn Nets",
+              "ic_saha": false,
+              "atilan": 94,
+              "yenilen": 90,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Milwaukee Bucks",
+              "ic_saha": true,
+              "atilan": 118,
+              "yenilen": 103,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-21",
+              "lig": "basketball_nba",
+              "rakip": "New Orleans Pelicans",
+              "ic_saha": false,
+              "atilan": 109,
+              "yenilen": 96,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Chicago Bulls",
+              "ic_saha": true,
+              "atilan": 107,
+              "yenilen": 111,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 104.2,
+            "yenilen_ort": 98.2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 116.4,
+            "yenilen_ort": 106.8
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 5,
+            "maglubiyet": 0,
+            "atilan_ort": 103.8,
+            "yenilen_ort": 96.6
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "Charlotte Hornets",
+              "ic_saha": true,
+              "atilan": 107,
+              "yenilen": 111,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Detroit Pistons",
+              "ic_saha": true,
+              "atilan": 129,
+              "yenilen": 102,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-21",
+              "lig": "basketball_nba",
+              "rakip": "Oklahoma City Thunder",
+              "ic_saha": true,
+              "atilan": 110,
+              "yenilen": 120,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-20",
+              "lig": "basketball_nba",
+              "rakip": "Orlando Magic",
+              "ic_saha": true,
+              "atilan": 99,
+              "yenilen": 91,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-18",
+              "lig": "basketball_nba",
+              "rakip": "Denver Nuggets",
+              "ic_saha": false,
+              "atilan": 122,
+              "yenilen": 115,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 113.4,
+            "yenilen_ort": 107.8
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 108.4,
+            "yenilen_ort": 107.0
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 116.2,
+            "yenilen_ort": 113.2
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "Jayden Quaintance",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "De'Aaron Fox",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 12.7
+          },
+          {
+            "oyuncu": "Keldon Johnson",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 8.3
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "Aaron Wiggins",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 13.7
+          },
+          {
+            "oyuncu": "Mouhamed Gueye",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "CJ McCollum",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 14.5
+          },
+          {
+            "oyuncu": "Jalen Johnson",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 19.7
+          },
+          {
+            "oyuncu": "Asa Newell",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 3.6
+          },
+          {
+            "oyuncu": "Henri Veesaar",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ]
+      },
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "c15b99332759d26013dbcfb249f371cb",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Detroit Pistons",
+      "deplasman": "Portland Trail Blazers",
+      "baslama_utc": "2026-12-28T00:10:00Z",
+      "gece": "2026-12-27",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 0,
+          "arka_arkaya": true
+        },
+        "dep": {
+          "gun": 1,
+          "arka_arkaya": true
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-27T18:45:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-27",
+              "lig": "basketball_nba",
+              "rakip": "Chicago Bulls",
+              "ic_saha": false,
+              "atilan": 115,
+              "yenilen": 106,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Atlanta Hawks",
+              "ic_saha": false,
+              "atilan": 102,
+              "yenilen": 129,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-23",
+              "lig": "basketball_nba",
+              "rakip": "Oklahoma City Thunder",
+              "ic_saha": false,
+              "atilan": 127,
+              "yenilen": 117,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-21",
+              "lig": "basketball_nba",
+              "rakip": "Boston Celtics",
+              "ic_saha": false,
+              "atilan": 115,
+              "yenilen": 118,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Cleveland Cavaliers",
+              "ic_saha": true,
+              "atilan": 118,
+              "yenilen": 109,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 115.4,
+            "yenilen_ort": 115.8
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 106.4,
+            "yenilen_ort": 108.6
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 113.4,
+            "yenilen_ort": 118.4
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "Washington Wizards",
+              "ic_saha": false,
+              "atilan": 113,
+              "yenilen": 123,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Boston Celtics",
+              "ic_saha": false,
+              "atilan": 104,
+              "yenilen": 107,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Brooklyn Nets",
+              "ic_saha": false,
+              "atilan": 95,
+              "yenilen": 112,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Charlotte Hornets",
+              "ic_saha": false,
+              "atilan": 119,
+              "yenilen": 108,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-18",
+              "lig": "basketball_nba",
+              "rakip": "Indiana Pacers",
+              "ic_saha": false,
+              "atilan": 108,
+              "yenilen": 100,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 107.8,
+            "yenilen_ort": 110.0
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 107.0,
+            "yenilen_ort": 113.0
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 107.8,
+            "yenilen_ort": 110.0
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "Cade Cunningham",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 24.2
+          },
+          {
+            "oyuncu": "Jalen Duren",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 12.3
+          },
+          {
+            "oyuncu": "Taurean Prince",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 2.0
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "Damian Lillard",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 20.9
+          },
+          {
+            "oyuncu": "Vit Krejci",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 2.7
+          },
+          {
+            "oyuncu": "Shaedon Sharpe",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ]
+      },
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "169054107e05e46cd457492d878e90fe",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Denver Nuggets",
+      "deplasman": "Indiana Pacers",
+      "baslama_utc": "2026-12-28T01:10:00Z",
+      "gece": "2026-12-27",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 1,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 1,
+          "arka_arkaya": true
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-27T18:45:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "Golden State Warriors",
+              "ic_saha": false,
+              "atilan": 116,
+              "yenilen": 108,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Lakers",
+              "ic_saha": false,
+              "atilan": 132,
+              "yenilen": 110,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Clippers",
+              "ic_saha": false,
+              "atilan": 126,
+              "yenilen": 88,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-20",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Lakers",
+              "ic_saha": true,
+              "atilan": 106,
+              "yenilen": 114,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-18",
+              "lig": "basketball_nba",
+              "rakip": "Atlanta Hawks",
+              "ic_saha": true,
+              "atilan": 115,
+              "yenilen": 122,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 119.0,
+            "yenilen_ort": 108.4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 114.0,
+            "yenilen_ort": 116.4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 5,
+            "maglubiyet": 0,
+            "atilan_ort": 126.2,
+            "yenilen_ort": 108.0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "Utah Jazz",
+              "ic_saha": false,
+              "atilan": 118,
+              "yenilen": 114,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Phoenix Suns",
+              "ic_saha": false,
+              "atilan": 111,
+              "yenilen": 82,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Lakers",
+              "ic_saha": false,
+              "atilan": 108,
+              "yenilen": 109,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-21",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Clippers",
+              "ic_saha": false,
+              "atilan": 132,
+              "yenilen": 124,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-18",
+              "lig": "basketball_nba",
+              "rakip": "Portland Trail Blazers",
+              "ic_saha": true,
+              "atilan": 100,
+              "yenilen": 108,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 113.8,
+            "yenilen_ort": 107.4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 115.2,
+            "yenilen_ort": 108.6
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 114.8,
+            "yenilen_ort": 107.0
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "Trevon Brazile",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 6.1
+          },
+          {
+            "oyuncu": "Spencer Jones",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 3.4
+          },
+          {
+            "oyuncu": "DeMar DeRozan",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 9.8
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "Tyrese Haliburton",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 19.9
+          },
+          {
+            "oyuncu": "Quenton Jackson",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 9.1
+          },
+          {
+            "oyuncu": "Ben Sheppard",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 3.0
+          }
+        ]
+      },
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "0c4be7559b2ad55500930c8d4fb66a9f",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Golden State Warriors",
+      "deplasman": "Minnesota Timberwolves",
+      "baslama_utc": "2026-12-28T01:40:00Z",
+      "gece": "2026-12-27",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 1,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 2,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-27T18:45:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "Denver Nuggets",
+              "ic_saha": true,
+              "atilan": 108,
+              "yenilen": 116,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Clippers",
+              "ic_saha": false,
+              "atilan": 109,
+              "yenilen": 114,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-23",
+              "lig": "basketball_nba",
+              "rakip": "Dallas Mavericks",
+              "ic_saha": true,
+              "atilan": 118,
+              "yenilen": 128,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-21",
+              "lig": "basketball_nba",
+              "rakip": "Milwaukee Bucks",
+              "ic_saha": false,
+              "atilan": 116,
+              "yenilen": 101,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Toronto Raptors",
+              "ic_saha": false,
+              "atilan": 112,
+              "yenilen": 115,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 112.6,
+            "yenilen_ort": 114.8
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 116.6,
+            "yenilen_ort": 115.6
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 114.4,
+            "yenilen_ort": 118.8
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "Oklahoma City Thunder",
+              "ic_saha": true,
+              "atilan": 107,
+              "yenilen": 114,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Milwaukee Bucks",
+              "ic_saha": false,
+              "atilan": 104,
+              "yenilen": 96,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Phoenix Suns",
+              "ic_saha": true,
+              "atilan": 113,
+              "yenilen": 119,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Lakers",
+              "ic_saha": true,
+              "atilan": 116,
+              "yenilen": 131,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-17",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Lakers",
+              "ic_saha": true,
+              "atilan": 118,
+              "yenilen": 121,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 111.6,
+            "yenilen_ort": 116.2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 111.8,
+            "yenilen_ort": 117.8
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 116.8,
+            "yenilen_ort": 112.2
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "De'Anthony Melton",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 10.0
+          },
+          {
+            "oyuncu": "Moses Moody",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "Jimmy Butler III",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "Kristaps Porzingis",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "Terrence Shannon Jr.",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 13.7
+          },
+          {
+            "oyuncu": "Bones Hyland",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 12.6
+          },
+          {
+            "oyuncu": "Donte DiVincenzo",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 13.0
+          },
+          {
+            "oyuncu": "Jaylen Clark",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 4.2
+          },
+          {
+            "oyuncu": "Joan Beringer",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 5.3
+          },
+          {
+            "oyuncu": "Anthony Edwards",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 33.2
+          }
+        ]
+      },
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "905903cb978f25e3d19378be9f4d166a",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Los Angeles Clippers",
+      "deplasman": "Philadelphia 76ers",
+      "baslama_utc": "2026-12-28T02:10:00Z",
+      "gece": "2026-12-27",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 0,
+          "arka_arkaya": true
+        },
+        "dep": {
+          "gun": 2,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-27T18:45:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-27",
+              "lig": "basketball_nba",
+              "rakip": "Memphis Grizzlies",
+              "ic_saha": true,
+              "atilan": 100,
+              "yenilen": 122,
+              "sonuc": "M"
+            },
             {
               "tarih": "2026-12-24",
               "lig": "basketball_nba",
@@ -83,30 +2245,21 @@
               "atilan": 106,
               "yenilen": 117,
               "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_nba",
-              "rakip": "Charlotte Hornets",
-              "ic_saha": false,
-              "atilan": 86,
-              "yenilen": 109,
-              "sonuc": "M"
             }
           ],
           "son": {
             "mac": 5,
             "galibiyet": 1,
             "maglubiyet": 4,
-            "atilan_ort": 103.6,
-            "yenilen_ort": 118.6
+            "atilan_ort": 106.4,
+            "yenilen_ort": 121.2
           },
           "ic_saha": {
             "mac": 5,
             "galibiyet": 1,
             "maglubiyet": 4,
-            "atilan_ort": 112.2,
-            "yenilen_ort": 123.6
+            "atilan_ort": 107.8,
+            "yenilen_ort": 123.2
           },
           "deplasman": {
             "mac": 5,
@@ -118,6 +2271,203 @@
         },
         "deplasman": {
           "son_maclar": [
+            {
+              "tarih": "2026-12-25",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Lakers",
+              "ic_saha": false,
+              "atilan": 126,
+              "yenilen": 104,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Houston Rockets",
+              "ic_saha": true,
+              "atilan": 97,
+              "yenilen": 124,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Charlotte Hornets",
+              "ic_saha": false,
+              "atilan": 96,
+              "yenilen": 107,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-18",
+              "lig": "basketball_nba",
+              "rakip": "Dallas Mavericks",
+              "ic_saha": true,
+              "atilan": 111,
+              "yenilen": 108,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-15",
+              "lig": "basketball_nba",
+              "rakip": "Orlando Magic",
+              "ic_saha": false,
+              "atilan": 101,
+              "yenilen": 133,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 106.2,
+            "yenilen_ort": 115.2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 104.0,
+            "yenilen_ort": 112.6
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 102.8,
+            "yenilen_ort": 116.4
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [],
+        "deplasman": [
+          {
+            "oyuncu": "Joel Embiid",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 20.1
+          },
+          {
+            "oyuncu": "Ariel Hukporti",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ]
+      },
+      "secim": null,
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "63b6ce78d173fb2b424ca34daf663502",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Los Angeles Lakers",
+      "deplasman": "Memphis Grizzlies",
+      "baslama_utc": "2026-12-28T02:10:00Z",
+      "gece": "2026-12-27",
+      "durum": "kilit_bekliyor",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "sayi": null,
+      "dinlenme": {
+        "ev": {
+          "gun": 2,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 0,
+          "arka_arkaya": true
+        }
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "kilit_utc": "2026-12-27T18:45:00Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-25",
+              "lig": "basketball_nba",
+              "rakip": "Philadelphia 76ers",
+              "ic_saha": true,
+              "atilan": 104,
+              "yenilen": 126,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Denver Nuggets",
+              "ic_saha": true,
+              "atilan": 110,
+              "yenilen": 132,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Indiana Pacers",
+              "ic_saha": true,
+              "atilan": 109,
+              "yenilen": 108,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-20",
+              "lig": "basketball_nba",
+              "rakip": "Denver Nuggets",
+              "ic_saha": false,
+              "atilan": 114,
+              "yenilen": 106,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-19",
+              "lig": "basketball_nba",
+              "rakip": "Minnesota Timberwolves",
+              "ic_saha": false,
+              "atilan": 131,
+              "yenilen": 116,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 113.6,
+            "yenilen_ort": 117.6
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 110.6,
+            "yenilen_ort": 117.8
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 5,
+            "maglubiyet": 0,
+            "atilan_ort": 122.4,
+            "yenilen_ort": 115.2
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-27",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Clippers",
+              "ic_saha": false,
+              "atilan": 122,
+              "yenilen": 100,
+              "sonuc": "G"
+            },
             {
               "tarih": "2026-12-24",
               "lig": "basketball_nba",
@@ -153,23 +2503,14 @@
               "atilan": 104,
               "yenilen": 131,
               "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_nba",
-              "rakip": "Miami Heat",
-              "ic_saha": true,
-              "atilan": 113,
-              "yenilen": 106,
-              "sonuc": "G"
             }
           ],
           "son": {
             "mac": 5,
             "galibiyet": 3,
             "maglubiyet": 2,
-            "atilan_ort": 111.2,
-            "yenilen_ort": 107.2
+            "atilan_ort": 113.0,
+            "yenilen_ort": 106.0
           },
           "ic_saha": {
             "mac": 5,
@@ -182,8 +2523,8 @@
             "mac": 5,
             "galibiyet": 3,
             "maglubiyet": 2,
-            "atilan_ort": 100.8,
-            "yenilen_ort": 97.4
+            "atilan_ort": 102.4,
+            "yenilen_ort": 95.6
           }
         }
       },
@@ -222,1838 +2563,6 @@
           }
         ]
       },
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "elenme": [],
-        "surpriz_ihtimali": false,
-        "secildi": true
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-26T08:11:17Z",
-        "son_utc": "2026-12-26T14:52:44Z",
-        "ilk": {
-          "1": 0.2604,
-          "2": 0.7396
-        },
-        "son": {
-          "1": 0.2472,
-          "2": 0.7528
-        }
-      },
-      "ucretsiz": true
-    },
-    {
-      "mac_id": "93f2bdac0ce64661e8cdecf0cd2c23ee",
-      "lig": "basketball_nbl",
-      "ev_sahibi": "Illawarra Hawks",
-      "deplasman": "New Zealand Breakers",
-      "baslama_utc": "2026-12-27T04:06:00Z",
-      "gece": "2026-12-26",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.6126,
-        "2": 0.3874
-      },
-      "tahmin": "1",
-      "guven": 0.2252,
-      "sayi": {
-        "toplam": 191.5,
-        "toplam_kaynak": 3,
-        "fark": 4.0,
-        "fark_kaynak": 4,
-        "ev_sayi": 98,
-        "dep_sayi": 94
-      },
-      "dinlenme": {
-        "ev": {
-          "gun": 1,
-          "arka_arkaya": false
-        },
-        "dep": {
-          "gun": 4,
-          "arka_arkaya": false
-        }
-      },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-26T14:52:51Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-25",
-              "lig": "basketball_nbl",
-              "rakip": "Sydney Kings",
-              "ic_saha": false,
-              "atilan": 98,
-              "yenilen": 97,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-20",
-              "lig": "basketball_nbl",
-              "rakip": "Melbourne United",
-              "ic_saha": true,
-              "atilan": 112,
-              "yenilen": 97,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 2,
-            "galibiyet": 2,
-            "maglubiyet": 0,
-            "atilan_ort": 105.0,
-            "yenilen_ort": 97.0
-          },
-          "ic_saha": {
-            "mac": 1,
-            "galibiyet": 1,
-            "maglubiyet": 0,
-            "atilan_ort": 112.0,
-            "yenilen_ort": 97.0
-          },
-          "deplasman": {
-            "mac": 1,
-            "galibiyet": 1,
-            "maglubiyet": 0,
-            "atilan_ort": 98.0,
-            "yenilen_ort": 97.0
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-22",
-              "lig": "basketball_nbl",
-              "rakip": "Brisbane Bullets",
-              "ic_saha": true,
-              "atilan": 98,
-              "yenilen": 86,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-11",
-              "lig": "basketball_nbl",
-              "rakip": "Sydney Kings",
-              "ic_saha": true,
-              "atilan": 81,
-              "yenilen": 87,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 89.5,
-            "yenilen_ort": 86.5
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 89.5,
-            "yenilen_ort": 86.5
-          },
-          "deplasman": {
-            "mac": 0,
-            "galibiyet": 0,
-            "maglubiyet": 0,
-            "atilan_ort": null,
-            "yenilen_ort": null
-          }
-        }
-      },
-      "sakatlik": null,
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "elenme": [],
-        "surpriz_ihtimali": false,
-        "secildi": false
-      },
-      "hareket": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "9da1a260dfc85a9450075be1dd747507",
-      "lig": "basketball_nbl",
-      "ev_sahibi": "Brisbane Bullets",
-      "deplasman": "Cairns Taipans",
-      "baslama_utc": "2026-12-27T06:06:00Z",
-      "gece": "2026-12-26",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.5077,
-        "2": 0.4923
-      },
-      "tahmin": "1",
-      "guven": 0.0154,
-      "sayi": {
-        "toplam": 194.5,
-        "toplam_kaynak": 3,
-        "fark": 0.0,
-        "fark_kaynak": 4,
-        "ev_sayi": 97,
-        "dep_sayi": 97
-      },
-      "dinlenme": {
-        "ev": {
-          "gun": 4,
-          "arka_arkaya": false
-        },
-        "dep": {
-          "gun": 3,
-          "arka_arkaya": false
-        }
-      },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-26T14:52:51Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-22",
-              "lig": "basketball_nbl",
-              "rakip": "New Zealand Breakers",
-              "ic_saha": false,
-              "atilan": 86,
-              "yenilen": 98,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-19",
-              "lig": "basketball_nbl",
-              "rakip": "Adelaide 36ers",
-              "ic_saha": false,
-              "atilan": 94,
-              "yenilen": 101,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "basketball_nbl",
-              "rakip": "Cairns Taipans",
-              "ic_saha": false,
-              "atilan": 107,
-              "yenilen": 104,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 3,
-            "galibiyet": 1,
-            "maglubiyet": 2,
-            "atilan_ort": 95.7,
-            "yenilen_ort": 101.0
-          },
-          "ic_saha": {
-            "mac": 0,
-            "galibiyet": 0,
-            "maglubiyet": 0,
-            "atilan_ort": null,
-            "yenilen_ort": null
-          },
-          "deplasman": {
-            "mac": 3,
-            "galibiyet": 1,
-            "maglubiyet": 2,
-            "atilan_ort": 95.7,
-            "yenilen_ort": 101.0
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-23",
-              "lig": "basketball_nbl",
-              "rakip": "Melbourne United",
-              "ic_saha": false,
-              "atilan": 99,
-              "yenilen": 91,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-20",
-              "lig": "basketball_nbl",
-              "rakip": "Perth Wildcats",
-              "ic_saha": true,
-              "atilan": 113,
-              "yenilen": 108,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_nbl",
-              "rakip": "Sydney Kings",
-              "ic_saha": false,
-              "atilan": 70,
-              "yenilen": 97,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "basketball_nbl",
-              "rakip": "Brisbane Bullets",
-              "ic_saha": true,
-              "atilan": 104,
-              "yenilen": 107,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 4,
-            "galibiyet": 2,
-            "maglubiyet": 2,
-            "atilan_ort": 96.5,
-            "yenilen_ort": 100.8
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 108.5,
-            "yenilen_ort": 107.5
-          },
-          "deplasman": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 84.5,
-            "yenilen_ort": 94.0
-          }
-        }
-      },
-      "sakatlik": null,
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "elenme": [],
-        "surpriz_ihtimali": false,
-        "secildi": false
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-25T21:14:37Z",
-        "son_utc": "2026-12-26T14:52:44Z",
-        "ilk": {
-          "1": 0.4905,
-          "2": 0.5095
-        },
-        "son": {
-          "1": 0.5077,
-          "2": 0.4923
-        }
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "36709adcd363e7a66b1f5f8ae2468a9b",
-      "lig": "basketball_nbl",
-      "ev_sahibi": "Sydney Kings",
-      "deplasman": "Melbourne United",
-      "baslama_utc": "2026-12-29T08:36:00Z",
-      "gece": "2026-12-29",
-      "durum": "yetersiz_veri",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
-      "dinlenme": {
-        "ev": {
-          "gun": 4,
-          "arka_arkaya": false
-        },
-        "dep": {
-          "gun": 5,
-          "arka_arkaya": false
-        }
-      },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": null,
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-25",
-              "lig": "basketball_nbl",
-              "rakip": "Illawarra Hawks",
-              "ic_saha": true,
-              "atilan": 97,
-              "yenilen": 98,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-19",
-              "lig": "basketball_nbl",
-              "rakip": "S.E. Melbourne Phoenix",
-              "ic_saha": false,
-              "atilan": 86,
-              "yenilen": 72,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_nbl",
-              "rakip": "Cairns Taipans",
-              "ic_saha": true,
-              "atilan": 97,
-              "yenilen": 70,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "basketball_nbl",
-              "rakip": "Adelaide 36ers",
-              "ic_saha": false,
-              "atilan": 83,
-              "yenilen": 62,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-11",
-              "lig": "basketball_nbl",
-              "rakip": "New Zealand Breakers",
-              "ic_saha": false,
-              "atilan": 87,
-              "yenilen": 81,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 4,
-            "maglubiyet": 1,
-            "atilan_ort": 90.0,
-            "yenilen_ort": 76.6
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 97.0,
-            "yenilen_ort": 84.0
-          },
-          "deplasman": {
-            "mac": 3,
-            "galibiyet": 3,
-            "maglubiyet": 0,
-            "atilan_ort": 85.3,
-            "yenilen_ort": 71.7
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-23",
-              "lig": "basketball_nbl",
-              "rakip": "Cairns Taipans",
-              "ic_saha": true,
-              "atilan": 91,
-              "yenilen": 99,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-20",
-              "lig": "basketball_nbl",
-              "rakip": "Illawarra Hawks",
-              "ic_saha": false,
-              "atilan": 97,
-              "yenilen": 112,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-16",
-              "lig": "basketball_nbl",
-              "rakip": "Perth Wildcats",
-              "ic_saha": false,
-              "atilan": 123,
-              "yenilen": 113,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "basketball_nbl",
-              "rakip": "Tasmania JackJumpers",
-              "ic_saha": true,
-              "atilan": 109,
-              "yenilen": 86,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 4,
-            "galibiyet": 2,
-            "maglubiyet": 2,
-            "atilan_ort": 105.0,
-            "yenilen_ort": 102.5
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 100.0,
-            "yenilen_ort": 92.5
-          },
-          "deplasman": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 110.0,
-            "yenilen_ort": 112.5
-          }
-        }
-      },
-      "sakatlik": null,
-      "secim": null,
-      "hareket": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "a510424cdc0771e98b35466d95527fb2",
-      "lig": "basketball_ncaab",
-      "ev_sahibi": "Clemson Tigers",
-      "deplasman": "Virginia Cavaliers",
-      "baslama_utc": "2026-12-29T17:00:00Z",
-      "gece": "2026-12-29",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
-      "dinlenme": null,
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-29T08:15:00Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-22",
-              "lig": "basketball_ncaab",
-              "rakip": "Colgate Raiders",
-              "ic_saha": true,
-              "atilan": 72,
-              "yenilen": 61,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-20",
-              "lig": "basketball_ncaab",
-              "rakip": "Cincinnati Bearcats",
-              "ic_saha": true,
-              "atilan": 50,
-              "yenilen": 63,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-16",
-              "lig": "basketball_ncaab",
-              "rakip": "South Carolina Gamecocks",
-              "ic_saha": false,
-              "atilan": 66,
-              "yenilen": 57,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "basketball_ncaab",
-              "rakip": "TCU Horned Frogs",
-              "ic_saha": false,
-              "atilan": 53,
-              "yenilen": 69,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 4,
-            "galibiyet": 2,
-            "maglubiyet": 2,
-            "atilan_ort": 60.2,
-            "yenilen_ort": 62.5
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 61.0,
-            "yenilen_ort": 62.0
-          },
-          "deplasman": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 59.5,
-            "yenilen_ort": 63.0
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-20",
-              "lig": "basketball_ncaab",
-              "rakip": "UConn Huskies",
-              "ic_saha": true,
-              "atilan": 70,
-              "yenilen": 59,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 1,
-            "galibiyet": 1,
-            "maglubiyet": 0,
-            "atilan_ort": 70.0,
-            "yenilen_ort": 59.0
-          },
-          "ic_saha": {
-            "mac": 1,
-            "galibiyet": 1,
-            "maglubiyet": 0,
-            "atilan_ort": 70.0,
-            "yenilen_ort": 59.0
-          },
-          "deplasman": {
-            "mac": 0,
-            "galibiyet": 0,
-            "maglubiyet": 0,
-            "atilan_ort": null,
-            "yenilen_ort": null
-          }
-        }
-      },
-      "sakatlik": null,
-      "secim": null,
-      "hareket": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "0cda7990f86a6e800ba4b37f779cd4a7",
-      "lig": "basketball_euroleague",
-      "ev_sahibi": "Fenerbahçe",
-      "deplasman": "Panathinaikos",
-      "baslama_utc": "2026-12-29T17:45:00Z",
-      "gece": "2026-12-29",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
-      "dinlenme": null,
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-29T08:15:00Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-22",
-              "lig": "basketball_euroleague",
-              "rakip": "Beşiktaş",
-              "ic_saha": false,
-              "atilan": 90,
-              "yenilen": 71,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_euroleague",
-              "rakip": "Maccabi Tel Aviv",
-              "ic_saha": true,
-              "atilan": 98,
-              "yenilen": 85,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-15",
-              "lig": "basketball_euroleague",
-              "rakip": "Hapoel Tel Aviv",
-              "ic_saha": true,
-              "atilan": 75,
-              "yenilen": 65,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-10",
-              "lig": "basketball_euroleague",
-              "rakip": "Anadolu Efes",
-              "ic_saha": true,
-              "atilan": 86,
-              "yenilen": 79,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-03",
-              "lig": "basketball_euroleague",
-              "rakip": "Kızılyıldız",
-              "ic_saha": true,
-              "atilan": 95,
-              "yenilen": 85,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 5,
-            "maglubiyet": 0,
-            "atilan_ort": 88.8,
-            "yenilen_ort": 77.0
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 4,
-            "maglubiyet": 0,
-            "atilan_ort": 88.5,
-            "yenilen_ort": 78.5
-          },
-          "deplasman": {
-            "mac": 2,
-            "galibiyet": 2,
-            "maglubiyet": 0,
-            "atilan_ort": 86.5,
-            "yenilen_ort": 74.0
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-23",
-              "lig": "basketball_euroleague",
-              "rakip": "Dubai",
-              "ic_saha": false,
-              "atilan": 70,
-              "yenilen": 73,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-18",
-              "lig": "basketball_euroleague",
-              "rakip": "Bayern Münih",
-              "ic_saha": false,
-              "atilan": 85,
-              "yenilen": 70,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-16",
-              "lig": "basketball_euroleague",
-              "rakip": "Kızılyıldız",
-              "ic_saha": true,
-              "atilan": 91,
-              "yenilen": 103,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-11",
-              "lig": "basketball_euroleague",
-              "rakip": "Olympiakos",
-              "ic_saha": true,
-              "atilan": 83,
-              "yenilen": 76,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-04",
-              "lig": "basketball_euroleague",
-              "rakip": "Beşiktaş",
-              "ic_saha": false,
-              "atilan": 84,
-              "yenilen": 72,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 3,
-            "maglubiyet": 2,
-            "atilan_ort": 82.6,
-            "yenilen_ort": 78.8
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 87.0,
-            "yenilen_ort": 89.5
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 3,
-            "maglubiyet": 1,
-            "atilan_ort": 81.2,
-            "yenilen_ort": 74.5
-          }
-        }
-      },
-      "sakatlik": null,
-      "secim": null,
-      "hareket": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "8ff0ddaa3bc2eb1acfb6044f4c568595",
-      "lig": "basketball_euroleague",
-      "ev_sahibi": "Hapoel Tel Aviv",
-      "deplasman": "Maccabi Tel Aviv",
-      "baslama_utc": "2026-12-29T19:00:00Z",
-      "gece": "2026-12-29",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
-      "dinlenme": {
-        "dep": {
-          "gun": 5,
-          "arka_arkaya": false
-        }
-      },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-29T08:15:00Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-22",
-              "lig": "basketball_euroleague",
-              "rakip": "Partizan",
-              "ic_saha": true,
-              "atilan": 101,
-              "yenilen": 90,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_euroleague",
-              "rakip": "Žalgiris",
-              "ic_saha": true,
-              "atilan": 109,
-              "yenilen": 110,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-15",
-              "lig": "basketball_euroleague",
-              "rakip": "Fenerbahçe",
-              "ic_saha": false,
-              "atilan": 65,
-              "yenilen": 75,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-10",
-              "lig": "basketball_euroleague",
-              "rakip": "ASVEL",
-              "ic_saha": true,
-              "atilan": 110,
-              "yenilen": 81,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-03",
-              "lig": "basketball_euroleague",
-              "rakip": "Olimpia Milano",
-              "ic_saha": true,
-              "atilan": 74,
-              "yenilen": 83,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "maglubiyet": 3,
-            "atilan_ort": 91.8,
-            "yenilen_ort": 87.8
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 2,
-            "maglubiyet": 2,
-            "atilan_ort": 98.5,
-            "yenilen_ort": 91.0
-          },
-          "deplasman": {
-            "mac": 2,
-            "galibiyet": 0,
-            "maglubiyet": 2,
-            "atilan_ort": 72.0,
-            "yenilen_ort": 89.5
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-23",
-              "lig": "basketball_euroleague",
-              "rakip": "Anadolu Efes",
-              "ic_saha": true,
-              "atilan": 103,
-              "yenilen": 94,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_euroleague",
-              "rakip": "Fenerbahçe",
-              "ic_saha": false,
-              "atilan": 85,
-              "yenilen": 98,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-15",
-              "lig": "basketball_euroleague",
-              "rakip": "Žalgiris",
-              "ic_saha": true,
-              "atilan": 77,
-              "yenilen": 93,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-11",
-              "lig": "basketball_euroleague",
-              "rakip": "Virtus Bologna",
-              "ic_saha": false,
-              "atilan": 87,
-              "yenilen": 100,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-03",
-              "lig": "basketball_euroleague",
-              "rakip": "Baskonia",
-              "ic_saha": false,
-              "atilan": 64,
-              "yenilen": 89,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "maglubiyet": 4,
-            "atilan_ort": 83.2,
-            "yenilen_ort": 94.8
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 90.0,
-            "yenilen_ort": 93.5
-          },
-          "deplasman": {
-            "mac": 4,
-            "galibiyet": 1,
-            "maglubiyet": 3,
-            "atilan_ort": 80.8,
-            "yenilen_ort": 91.5
-          }
-        }
-      },
-      "sakatlik": null,
-      "secim": null,
-      "hareket": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "b300497fe14bab13c503f9fd2dab7dc0",
-      "lig": "basketball_euroleague",
-      "ev_sahibi": "Baskonia",
-      "deplasman": "Valencia",
-      "baslama_utc": "2026-12-29T19:30:00Z",
-      "gece": "2026-12-29",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
-      "dinlenme": null,
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-29T08:15:00Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-23",
-              "lig": "basketball_euroleague",
-              "rakip": "Kızılyıldız",
-              "ic_saha": false,
-              "atilan": 73,
-              "yenilen": 82,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-18",
-              "lig": "basketball_euroleague",
-              "rakip": "Paris",
-              "ic_saha": true,
-              "atilan": 100,
-              "yenilen": 83,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-16",
-              "lig": "basketball_euroleague",
-              "rakip": "Barcelona",
-              "ic_saha": true,
-              "atilan": 78,
-              "yenilen": 72,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-10",
-              "lig": "basketball_euroleague",
-              "rakip": "Žalgiris",
-              "ic_saha": false,
-              "atilan": 107,
-              "yenilen": 93,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-03",
-              "lig": "basketball_euroleague",
-              "rakip": "Maccabi Tel Aviv",
-              "ic_saha": true,
-              "atilan": 89,
-              "yenilen": 64,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 4,
-            "maglubiyet": 1,
-            "atilan_ort": 89.4,
-            "yenilen_ort": 78.8
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 4,
-            "maglubiyet": 0,
-            "atilan_ort": 88.2,
-            "yenilen_ort": 75.0
-          },
-          "deplasman": {
-            "mac": 2,
-            "galibiyet": 1,
-            "maglubiyet": 1,
-            "atilan_ort": 90.0,
-            "yenilen_ort": 87.5
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-23",
-              "lig": "basketball_euroleague",
-              "rakip": "Žalgiris",
-              "ic_saha": false,
-              "atilan": 96,
-              "yenilen": 89,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_euroleague",
-              "rakip": "Real Madrid",
-              "ic_saha": false,
-              "atilan": 101,
-              "yenilen": 107,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-15",
-              "lig": "basketball_euroleague",
-              "rakip": "Dubai",
-              "ic_saha": true,
-              "atilan": 94,
-              "yenilen": 77,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-10",
-              "lig": "basketball_euroleague",
-              "rakip": "Kızılyıldız",
-              "ic_saha": true,
-              "atilan": 104,
-              "yenilen": 117,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-03",
-              "lig": "basketball_euroleague",
-              "rakip": "Anadolu Efes",
-              "ic_saha": false,
-              "atilan": 79,
-              "yenilen": 78,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 3,
-            "maglubiyet": 2,
-            "atilan_ort": 94.8,
-            "yenilen_ort": 93.6
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 1,
-            "maglubiyet": 2,
-            "atilan_ort": 93.7,
-            "yenilen_ort": 93.3
-          },
-          "deplasman": {
-            "mac": 3,
-            "galibiyet": 2,
-            "maglubiyet": 1,
-            "atilan_ort": 92.0,
-            "yenilen_ort": 91.3
-          }
-        }
-      },
-      "sakatlik": null,
-      "secim": null,
-      "hareket": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "884cced3f061e6b9d7e04417b0efb68a",
-      "lig": "basketball_euroleague",
-      "ev_sahibi": "Partizan",
-      "deplasman": "Žalgiris",
-      "baslama_utc": "2026-12-29T19:45:00Z",
-      "gece": "2026-12-29",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
-      "dinlenme": null,
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-29T08:15:00Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-22",
-              "lig": "basketball_euroleague",
-              "rakip": "Hapoel Tel Aviv",
-              "ic_saha": false,
-              "atilan": 90,
-              "yenilen": 101,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-18",
-              "lig": "basketball_euroleague",
-              "rakip": "Olympiakos",
-              "ic_saha": false,
-              "atilan": 71,
-              "yenilen": 80,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-15",
-              "lig": "basketball_euroleague",
-              "rakip": "Anadolu Efes",
-              "ic_saha": false,
-              "atilan": 76,
-              "yenilen": 89,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-11",
-              "lig": "basketball_euroleague",
-              "rakip": "Barcelona",
-              "ic_saha": true,
-              "atilan": 83,
-              "yenilen": 76,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-03",
-              "lig": "basketball_euroleague",
-              "rakip": "Virtus Bologna",
-              "ic_saha": false,
-              "atilan": 89,
-              "yenilen": 83,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "maglubiyet": 3,
-            "atilan_ort": 81.8,
-            "yenilen_ort": 85.8
-          },
-          "ic_saha": {
-            "mac": 1,
-            "galibiyet": 1,
-            "maglubiyet": 0,
-            "atilan_ort": 83.0,
-            "yenilen_ort": 76.0
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 2,
-            "maglubiyet": 3,
-            "atilan_ort": 82.0,
-            "yenilen_ort": 84.8
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-23",
-              "lig": "basketball_euroleague",
-              "rakip": "Valencia",
-              "ic_saha": true,
-              "atilan": 89,
-              "yenilen": 96,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_euroleague",
-              "rakip": "Hapoel Tel Aviv",
-              "ic_saha": false,
-              "atilan": 110,
-              "yenilen": 109,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-15",
-              "lig": "basketball_euroleague",
-              "rakip": "Maccabi Tel Aviv",
-              "ic_saha": false,
-              "atilan": 93,
-              "yenilen": 77,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-10",
-              "lig": "basketball_euroleague",
-              "rakip": "Baskonia",
-              "ic_saha": true,
-              "atilan": 93,
-              "yenilen": 107,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-04",
-              "lig": "basketball_euroleague",
-              "rakip": "Dubai",
-              "ic_saha": true,
-              "atilan": 90,
-              "yenilen": 109,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "maglubiyet": 3,
-            "atilan_ort": 95.0,
-            "yenilen_ort": 99.6
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 0,
-            "maglubiyet": 3,
-            "atilan_ort": 90.7,
-            "yenilen_ort": 104.0
-          },
-          "deplasman": {
-            "mac": 3,
-            "galibiyet": 2,
-            "maglubiyet": 1,
-            "atilan_ort": 98.7,
-            "yenilen_ort": 98.0
-          }
-        }
-      },
-      "sakatlik": null,
-      "secim": null,
-      "hareket": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "01a3f57de809ab06bcc617d4ad581ec6",
-      "lig": "basketball_euroleague",
-      "ev_sahibi": "Real Madrid",
-      "deplasman": "Dubai",
-      "baslama_utc": "2026-12-29T20:00:00Z",
-      "gece": "2026-12-29",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
-      "dinlenme": null,
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-29T08:15:00Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-22",
-              "lig": "basketball_euroleague",
-              "rakip": "Virtus Bologna",
-              "ic_saha": false,
-              "atilan": 105,
-              "yenilen": 113,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_euroleague",
-              "rakip": "Valencia",
-              "ic_saha": true,
-              "atilan": 107,
-              "yenilen": 101,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-15",
-              "lig": "basketball_euroleague",
-              "rakip": "Bayern Münih",
-              "ic_saha": true,
-              "atilan": 99,
-              "yenilen": 100,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-10",
-              "lig": "basketball_euroleague",
-              "rakip": "Paris",
-              "ic_saha": false,
-              "atilan": 75,
-              "yenilen": 80,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-03",
-              "lig": "basketball_euroleague",
-              "rakip": "Barcelona",
-              "ic_saha": true,
-              "atilan": 89,
-              "yenilen": 77,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "maglubiyet": 3,
-            "atilan_ort": 95.0,
-            "yenilen_ort": 94.2
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 3,
-            "maglubiyet": 1,
-            "atilan_ort": 100.8,
-            "yenilen_ort": 92.8
-          },
-          "deplasman": {
-            "mac": 2,
-            "galibiyet": 0,
-            "maglubiyet": 2,
-            "atilan_ort": 90.0,
-            "yenilen_ort": 96.5
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-23",
-              "lig": "basketball_euroleague",
-              "rakip": "Panathinaikos",
-              "ic_saha": true,
-              "atilan": 73,
-              "yenilen": 70,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_euroleague",
-              "rakip": "ASVEL",
-              "ic_saha": false,
-              "atilan": 101,
-              "yenilen": 85,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-15",
-              "lig": "basketball_euroleague",
-              "rakip": "Valencia",
-              "ic_saha": false,
-              "atilan": 77,
-              "yenilen": 94,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-11",
-              "lig": "basketball_euroleague",
-              "rakip": "Beşiktaş",
-              "ic_saha": true,
-              "atilan": 103,
-              "yenilen": 82,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-04",
-              "lig": "basketball_euroleague",
-              "rakip": "Žalgiris",
-              "ic_saha": false,
-              "atilan": 109,
-              "yenilen": 90,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 4,
-            "maglubiyet": 1,
-            "atilan_ort": 92.6,
-            "yenilen_ort": 84.2
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 2,
-            "maglubiyet": 1,
-            "atilan_ort": 82.3,
-            "yenilen_ort": 78.7
-          },
-          "deplasman": {
-            "mac": 3,
-            "galibiyet": 2,
-            "maglubiyet": 1,
-            "atilan_ort": 95.7,
-            "yenilen_ort": 89.7
-          }
-        }
-      },
-      "sakatlik": null,
-      "secim": null,
-      "hareket": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "32b9775f096e2a7e0f7c41d7e35d20de",
-      "lig": "basketball_ncaab",
-      "ev_sahibi": "Florida St Seminoles",
-      "deplasman": "Syracuse Orange",
-      "baslama_utc": "2026-12-29T23:00:00Z",
-      "gece": "2026-12-29",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
-      "dinlenme": null,
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-29T18:45:00Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-22",
-              "lig": "basketball_ncaab",
-              "rakip": "-Cookman Wildcats",
-              "ic_saha": true,
-              "atilan": 76,
-              "yenilen": 73,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-20",
-              "lig": "basketball_ncaab",
-              "rakip": "Houston Cougars",
-              "ic_saha": true,
-              "atilan": 70,
-              "yenilen": 81,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_ncaab",
-              "rakip": "Jacksonville Dolphins",
-              "ic_saha": true,
-              "atilan": 84,
-              "yenilen": 71,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "basketball_ncaab",
-              "rakip": "Texas A&M Aggies",
-              "ic_saha": true,
-              "atilan": 90,
-              "yenilen": 95,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 4,
-            "galibiyet": 2,
-            "maglubiyet": 2,
-            "atilan_ort": 80.0,
-            "yenilen_ort": 80.0
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 2,
-            "maglubiyet": 2,
-            "atilan_ort": 80.0,
-            "yenilen_ort": 80.0
-          },
-          "deplasman": {
-            "mac": 0,
-            "galibiyet": 0,
-            "maglubiyet": 0,
-            "atilan_ort": null,
-            "yenilen_ort": null
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-22",
-              "lig": "basketball_ncaab",
-              "rakip": "Binghamton Bearcats",
-              "ic_saha": true,
-              "atilan": 92,
-              "yenilen": 44,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-19",
-              "lig": "basketball_ncaab",
-              "rakip": "Providence Friars",
-              "ic_saha": false,
-              "atilan": 80,
-              "yenilen": 60,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_ncaab",
-              "rakip": "Canisius Golden Griffins",
-              "ic_saha": true,
-              "atilan": 104,
-              "yenilen": 47,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "basketball_ncaab",
-              "rakip": "Mercyhurst Lakers",
-              "ic_saha": true,
-              "atilan": 91,
-              "yenilen": 51,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 4,
-            "galibiyet": 4,
-            "maglubiyet": 0,
-            "atilan_ort": 91.8,
-            "yenilen_ort": 50.5
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 3,
-            "maglubiyet": 0,
-            "atilan_ort": 95.7,
-            "yenilen_ort": 47.3
-          },
-          "deplasman": {
-            "mac": 1,
-            "galibiyet": 1,
-            "maglubiyet": 0,
-            "atilan_ort": 80.0,
-            "yenilen_ort": 60.0
-          }
-        }
-      },
-      "sakatlik": null,
-      "secim": null,
-      "hareket": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "234bc707ac290092cf9301880e952769",
-      "lig": "basketball_ncaab",
-      "ev_sahibi": "Miami Hurricanes",
-      "deplasman": "NC State Wolfpack",
-      "baslama_utc": "2026-12-30T01:00:00Z",
-      "gece": "2026-12-29",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
-      "dinlenme": null,
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-29T18:45:00Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-21",
-              "lig": "basketball_ncaab",
-              "rakip": "South Carolina Upstate Spartans",
-              "ic_saha": true,
-              "atilan": 97,
-              "yenilen": 69,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-17",
-              "lig": "basketball_ncaab",
-              "rakip": "Alcorn St Braves",
-              "ic_saha": true,
-              "atilan": 119,
-              "yenilen": 56,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "basketball_ncaab",
-              "rakip": "Texas Longhorns",
-              "ic_saha": false,
-              "atilan": 80,
-              "yenilen": 85,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 3,
-            "galibiyet": 2,
-            "maglubiyet": 1,
-            "atilan_ort": 98.7,
-            "yenilen_ort": 70.0
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 2,
-            "maglubiyet": 0,
-            "atilan_ort": 108.0,
-            "yenilen_ort": 62.5
-          },
-          "deplasman": {
-            "mac": 1,
-            "galibiyet": 0,
-            "maglubiyet": 1,
-            "atilan_ort": 80.0,
-            "yenilen_ort": 85.0
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-22",
-              "lig": "basketball_ncaab",
-              "rakip": "Alabama A&M Bulldogs",
-              "ic_saha": true,
-              "atilan": 88,
-              "yenilen": 42,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-20",
-              "lig": "basketball_ncaab",
-              "rakip": "Ole Miss Rebels",
-              "ic_saha": false,
-              "atilan": 66,
-              "yenilen": 84,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-16",
-              "lig": "basketball_ncaab",
-              "rakip": "North Carolina Tar Heels",
-              "ic_saha": true,
-              "atilan": 84,
-              "yenilen": 86,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "basketball_ncaab",
-              "rakip": "UNC Greensboro Spartans",
-              "ic_saha": true,
-              "atilan": 80,
-              "yenilen": 49,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 4,
-            "galibiyet": 2,
-            "maglubiyet": 2,
-            "atilan_ort": 79.5,
-            "yenilen_ort": 65.2
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 2,
-            "maglubiyet": 1,
-            "atilan_ort": 84.0,
-            "yenilen_ort": 59.0
-          },
-          "deplasman": {
-            "mac": 1,
-            "galibiyet": 0,
-            "maglubiyet": 1,
-            "atilan_ort": 66.0,
-            "yenilen_ort": 84.0
-          }
-        }
-      },
-      "sakatlik": null,
-      "secim": null,
-      "hareket": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "acfeda6cc1ee0242b2126833f73262d5",
-      "lig": "basketball_ncaab",
-      "ev_sahibi": "UCLA Bruins",
-      "deplasman": "San Diego St Aztecs",
-      "baslama_utc": "2026-12-30T03:00:00Z",
-      "gece": "2026-12-29",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
-      "dinlenme": null,
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-29T18:45:00Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-22",
-              "lig": "basketball_ncaab",
-              "rakip": "UC Riverside Highlanders",
-              "ic_saha": true,
-              "atilan": 82,
-              "yenilen": 50,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-19",
-              "lig": "basketball_ncaab",
-              "rakip": "Quinnipiac Bobcats",
-              "ic_saha": true,
-              "atilan": 114,
-              "yenilen": 46,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-14",
-              "lig": "basketball_ncaab",
-              "rakip": "Washington Huskies",
-              "ic_saha": false,
-              "atilan": 91,
-              "yenilen": 78,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 3,
-            "galibiyet": 3,
-            "maglubiyet": 0,
-            "atilan_ort": 95.7,
-            "yenilen_ort": 58.0
-          },
-          "ic_saha": {
-            "mac": 2,
-            "galibiyet": 2,
-            "maglubiyet": 0,
-            "atilan_ort": 98.0,
-            "yenilen_ort": 48.0
-          },
-          "deplasman": {
-            "mac": 1,
-            "galibiyet": 1,
-            "maglubiyet": 0,
-            "atilan_ort": 91.0,
-            "yenilen_ort": 78.0
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-22",
-              "lig": "basketball_ncaab",
-              "rakip": "LIU Sharks",
-              "ic_saha": true,
-              "atilan": 86,
-              "yenilen": 49,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-20",
-              "lig": "basketball_ncaab",
-              "rakip": "BYU Cougars",
-              "ic_saha": true,
-              "atilan": 70,
-              "yenilen": 69,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "basketball_ncaab",
-              "rakip": "Montana St Bobcats",
-              "ic_saha": true,
-              "atilan": 81,
-              "yenilen": 60,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 3,
-            "galibiyet": 3,
-            "maglubiyet": 0,
-            "atilan_ort": 79.0,
-            "yenilen_ort": 59.3
-          },
-          "ic_saha": {
-            "mac": 3,
-            "galibiyet": 3,
-            "maglubiyet": 0,
-            "atilan_ort": 79.0,
-            "yenilen_ort": 59.3
-          },
-          "deplasman": {
-            "mac": 0,
-            "galibiyet": 0,
-            "maglubiyet": 0,
-            "atilan_ort": null,
-            "yenilen_ort": null
-          }
-        }
-      },
-      "sakatlik": null,
       "secim": null,
       "hareket": null,
       "ucretsiz": false
@@ -2071,74 +2580,7 @@
   },
   "analiz_uclu": {
     "gunler": [],
-    "dun": {
-      "tarih": "2026-12-25",
-      "secimler": [
-        {
-          "mac_id": "dfd908bad3a3bfcae9e08bf128273b18",
-          "lig": "basketball_nba",
-          "ev_sahibi": "Los Angeles Lakers",
-          "deplasman": "Philadelphia 76ers",
-          "baslama_utc": "2026-12-25T22:00:00Z",
-          "kod": "toplam_en_az:208",
-          "olasilik": 0.7239,
-          "gerekce": "Lakers'ın yüksek hücum ortalaması ve 76ers'ın savunma zaafları, maçın 208 sayı barajını aşma olasılığını artırıyor.",
-          "gerekce_ceviri": {
-            "en": "The Lakers' high offensive average and the 76ers' defensive weaknesses increase the probability of the game exceeding 208 total points.",
-            "es": "La alta media de puntos de los Lakers y las debilidades defensivas de los 76ers aumentan la probabilidad de que el partido supere los 208 puntos totales.",
-            "de": "Die hohe Offensivleistung der Lakers und die defensiven Schwächen der 76ers erhöhen die Wahrscheinlichkeit, dass das Spiel die 208-Punkte-Marke überschreitet.",
-            "fr": "La moyenne offensive élevée des Lakers et les faiblesses défensives des 76ers augmentent la probabilité que le match dépasse la barre des 208 points.",
-            "it": "L'elevata media offensiva dei Lakers e le debolezze difensive dei 76ers aumentano la probabilità che la partita superi la soglia dei 208 punti totali.",
-            "pt": "A alta média de pontuação dos Lakers e as fraquezas defensivas dos 76ers aumentam a probabilidade de o jogo ultrapassar a marca de 208 pontos totais."
-          },
-          "skor": "104-126",
-          "tuttu": true
-        },
-        {
-          "mac_id": "2b7218aa25cf98318a40e6f2469a5c5d",
-          "lig": "basketball_nba",
-          "ev_sahibi": "Minnesota Timberwolves",
-          "deplasman": "Oklahoma City Thunder",
-          "baslama_utc": "2026-12-26T01:00:00Z",
-          "kod": "toplam_en_fazla:234",
-          "olasilik": 0.7239,
-          "gerekce": "Her iki takımın da önemli oyuncularının eksikliği ve son maçlardaki skor ortalamaları, maçın 234 sayıyı geçme ihtimalini düşürüyor.",
-          "gerekce_ceviri": {
-            "en": "The absence of key players for both teams and their recent scoring averages reduce the probability of the game exceeding 234 total points.",
-            "es": "La ausencia de jugadores clave en ambos equipos y las medias de puntuación de los últimos partidos reducen la probabilidad de que el partido supere los 234 puntos totales.",
-            "de": "Die Ausfälle wichtiger Spieler auf beiden Seiten und die durchschnittlichen Ergebnisse der letzten Spiele verringern die Wahrscheinlichkeit, dass das Spiel über 234 Punkte erzielt.",
-            "fr": "L'absence de joueurs clés dans les deux équipes et les moyennes de points des derniers matchs réduisent la probabilité que le match dépasse 234 points.",
-            "it": "La mancanza di giocatori chiave in entrambe le squadre e le medie di punteggio delle ultime partite riducono la probabilità che la partita superi i 234 punti.",
-            "pt": "A ausência de jogadores importantes em ambas as equipes e as médias de pontuação dos últimos jogos diminuem a probabilidade de a partida ultrapassar 234 pontos totais."
-          },
-          "skor": "107-114",
-          "tuttu": true
-        },
-        {
-          "mac_id": "85a2379bc49135f2759709e55af0c4c6",
-          "lig": "basketball_nba",
-          "ev_sahibi": "Golden State Warriors",
-          "deplasman": "Denver Nuggets",
-          "baslama_utc": "2026-12-26T03:30:00Z",
-          "kod": "toplam_en_az:228",
-          "olasilik": 0.6673,
-          "gerekce": "Nuggets'ın güçlü deplasman performansı ve Warriors'ın son maçlardaki skorları, maçın 228 sayıya ulaşma olasılığını destekliyor.",
-          "gerekce_ceviri": {
-            "en": "The Nuggets' strong road performance and the Warriors' recent scoring suggest a probability of the game reaching 228 total points.",
-            "es": "El sólido rendimiento de los Nuggets como visitante y las puntuaciones recientes de los Warriors respaldan la probabilidad de que el partido alcance un total de 228 puntos.",
-            "de": "Die starke Auswärtsleistung der Nuggets und die jüngsten Ergebnisse der Warriors sprechen für eine Wahrscheinlichkeit von 228 Gesamtpunkten für das Spiel.",
-            "fr": "La solide performance des Nuggets à l'extérieur et les scores récents des Warriors soutiennent la probabilité que le match atteigne 228 points au total.",
-            "it": "La solida prestazione in trasferta dei Nuggets e i recenti punteggi dei Warriors supportano la probabilità che la partita raggiunga 228 punti totali.",
-            "pt": "O forte desempenho fora de casa dos Nuggets e as pontuações recentes dos Warriors apoiam a probabilidade de o jogo atingir 228 pontos totais."
-          },
-          "skor": "108-116",
-          "tuttu": false
-        }
-      ],
-      "elenenler": [],
-      "tutan": 2,
-      "sonuclanan": 3
-    },
+    "dun": null,
     "genel": {
       "gun": 17,
       "tam_isabet_gun": 4,
@@ -2147,220 +2589,218 @@
     }
   },
   "kombinasyonlar": {
-    "gunler": [
-      {
-        "tarih": "2026-12-26",
-        "paketler": {
-          "saglam": {
-            "ad": "Sağlam",
-            "olasilik": 0.6519,
-            "mantik": "Atlanta ve Indiana'nın yüksek skor potansiyeli, Brooklyn'in ise evinde ortalama üstü sayı atma eğilimi bu tercihlerde etkili oldu. Sakatlıklar dengeleri değiştirebilir.",
-            "mantik_ceviri": {
-              "en": "Atlanta and Indiana's high scoring potential, along with Brooklyn's tendency to score above average at home, influenced these choices. Injuries could alter the balance.",
-              "es": "El potencial de alta puntuación de Atlanta e Indiana, junto con la tendencia de Brooklyn a anotar por encima de su promedio en casa, influyeron en estas selecciones. Las lesiones podrían alterar el equilibrio.",
-              "de": "Das hohe Punktpotenzial von Atlanta und Indiana sowie Brooklyns Tendenz, zu Hause überdurchschnittlich viele Punkte zu erzielen, haben diese Entscheidungen beeinflusst. Verletzungen können das Gleichgewicht verschieben.",
-              "fr": "Le potentiel de score élevé d'Atlanta et d'Indiana, ainsi que la tendance de Brooklyn à marquer au-dessus de la moyenne à domicile, ont influencé ces choix. Les blessures pourraient modifier l'équilibre.",
-              "it": "L'alto potenziale di punteggio di Atlanta e Indiana, unito alla tendenza di Brooklyn a segnare sopra la media in casa, ha influenzato queste scelte. Gli infortuni potrebbero alterare gli equilibri.",
-              "pt": "O potencial de alta pontuação de Atlanta e Indiana, juntamente com a tendência do Brooklyn de marcar acima da média em casa, influenciaram essas escolhas. Lesões podem alterar o equilíbrio."
-            },
-            "secimler": [
-              {
-                "mac_id": "9309de3312832381732f0c61d63dbf50",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Atlanta Hawks",
-                "deplasman": "Charlotte Hornets",
-                "baslama_utc": "2026-12-26T20:40:00Z",
-                "kod": "ev_sayi:98",
-                "etiket": "Atlanta Hawks en az 98 sayı atar",
-                "olasilik": 0.8695,
-                "skor": "107-111",
-                "tuttu": true
-              },
-              {
-                "mac_id": "6d44f442ccd625d5aa74066003030039",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Utah Jazz",
-                "deplasman": "Indiana Pacers",
-                "baslama_utc": "2026-12-26T22:10:00Z",
-                "kod": "dep_sayi:105",
-                "etiket": "Indiana Pacers en az 105 sayı atar",
-                "olasilik": 0.8658,
-                "skor": "114-118",
-                "tuttu": true
-              },
-              {
-                "mac_id": "d9c0710852c86a326f1fc450fb4c25cd",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Brooklyn Nets",
-                "deplasman": "New Orleans Pelicans",
-                "baslama_utc": "2026-12-26T23:10:00Z",
-                "kod": "ev_sayi:102",
-                "etiket": "Brooklyn Nets en az 102 sayı atar",
-                "olasilik": 0.866,
-                "skor": "113-110",
-                "tuttu": true
-              }
-            ],
-            "tuttu": true,
-            "tutan": 3
+    "gunler": [],
+    "dun": {
+      "tarih": "2026-12-26",
+      "paketler": {
+        "saglam": {
+          "ad": "Sağlam",
+          "olasilik": 0.6519,
+          "mantik": "Atlanta ve Indiana'nın yüksek skor potansiyeli, Brooklyn'in ise evinde ortalama üstü sayı atma eğilimi bu tercihlerde etkili oldu. Sakatlıklar dengeleri değiştirebilir.",
+          "mantik_ceviri": {
+            "en": "Atlanta and Indiana's high scoring potential, along with Brooklyn's tendency to score above average at home, influenced these choices. Injuries could alter the balance.",
+            "es": "El potencial de alta puntuación de Atlanta e Indiana, junto con la tendencia de Brooklyn a anotar por encima de su promedio en casa, influyeron en estas selecciones. Las lesiones podrían alterar el equilibrio.",
+            "de": "Das hohe Punktpotenzial von Atlanta und Indiana sowie Brooklyns Tendenz, zu Hause überdurchschnittlich viele Punkte zu erzielen, haben diese Entscheidungen beeinflusst. Verletzungen können das Gleichgewicht verschieben.",
+            "fr": "Le potentiel de score élevé d'Atlanta et d'Indiana, ainsi que la tendance de Brooklyn à marquer au-dessus de la moyenne à domicile, ont influencé ces choix. Les blessures pourraient modifier l'équilibre.",
+            "it": "L'alto potenziale di punteggio di Atlanta e Indiana, unito alla tendenza di Brooklyn a segnare sopra la media in casa, ha influenzato queste scelte. Gli infortuni potrebbero alterare gli equilibri.",
+            "pt": "O potencial de alta pontuação de Atlanta e Indiana, juntamente com a tendência do Brooklyn de marcar acima da média em casa, influenciaram essas escolhas. Lesões podem alterar o equilíbrio."
           },
-          "dengeli": {
-            "ad": "Dengeli",
-            "olasilik": 0.3584,
-            "mantik": "Portland'ın deplasmanda ortalama üstü, Atlanta'nın evde yüksek skor beklentisi, Utah-Indiana maçında toplam sayı ve Toronto'nun deplasmanda ortalama altı sayı atma ihtimali dikkate alındı.",
-            "mantik_ceviri": {
-              "en": "Portland's above-average performance on the road, Atlanta's expectation for high scoring at home, the total points in the Utah-Indiana game, and Toronto's probability of scoring below average on the road were considered.",
-              "es": "Se consideró que Portland anotaría por encima de su promedio fuera de casa, que Atlanta tendría altas expectativas de anotación en casa, el total de puntos en el partido Utah-Indiana y la probabilidad de que Toronto anotara por debajo de su promedio fuera de casa.",
-              "de": "Die Wahrscheinlichkeit, dass Portland auswärts über seinem Durchschnitt punktet, die Erwartung hoher Punktzahlen für Atlanta zu Hause, die Gesamtzahl der Punkte im Spiel Utah-Indiana und die Wahrscheinlichkeit, dass Toronto auswärts unter seinem Durchschnitt punktet, wurden berücksichtigt.",
-              "fr": "La probabilité que Portland marque plus que la moyenne à l'extérieur, qu'Atlanta marque un total de points élevé à domicile, le total de points attendu dans le match Utah-Indiana et la probabilité que Toronto marque moins que la moyenne à l'extérieur ont été pris en compte.",
-              "it": "Considerando la media di punti sopra la media di Portland in trasferta, l'aspettativa di punteggio elevato di Atlanta in casa, il totale di punti nella partita Utah-Indiana e la probabilità che Toronto segni sotto la media in trasferta.",
-              "pt": "Considerou-se que Portland tem uma média acima de pontos fora de casa, Atlanta tem uma expectativa de pontuação alta em casa, o total de pontos na partida Utah-Indiana e a probabilidade de Toronto marcar abaixo da média fora de casa."
+          "secimler": [
+            {
+              "mac_id": "9309de3312832381732f0c61d63dbf50",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Atlanta Hawks",
+              "deplasman": "Charlotte Hornets",
+              "baslama_utc": "2026-12-26T20:40:00Z",
+              "kod": "ev_sayi:98",
+              "etiket": "Atlanta Hawks en az 98 sayı atar",
+              "olasilik": 0.8695,
+              "skor": "107-111",
+              "tuttu": true
             },
-            "secimler": [
-              {
-                "mac_id": "de67d90d643a0a3e7b6c41da95a1a0a5",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Washington Wizards",
-                "deplasman": "Portland Trail Blazers",
-                "baslama_utc": "2026-12-26T18:10:00Z",
-                "kod": "dep_sayi:106",
-                "etiket": "Portland Trail Blazers en az 106 sayı atar",
-                "olasilik": 0.7702,
-                "skor": "123-113",
-                "tuttu": true
-              },
-              {
-                "mac_id": "9309de3312832381732f0c61d63dbf50",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Atlanta Hawks",
-                "deplasman": "Charlotte Hornets",
-                "baslama_utc": "2026-12-26T20:40:00Z",
-                "kod": "ev_sayi:102",
-                "etiket": "Atlanta Hawks en az 102 sayı atar",
-                "olasilik": 0.7781,
-                "skor": "107-111",
-                "tuttu": true
-              },
-              {
-                "mac_id": "6d44f442ccd625d5aa74066003030039",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Utah Jazz",
-                "deplasman": "Indiana Pacers",
-                "baslama_utc": "2026-12-26T22:10:00Z",
-                "kod": "toplam_en_az:221",
-                "etiket": "Maçta toplam 221 veya daha fazla sayı olur",
-                "olasilik": 0.7744,
-                "skor": "114-118",
-                "tuttu": true
-              },
-              {
-                "mac_id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Orlando Magic",
-                "deplasman": "Toronto Raptors",
-                "baslama_utc": "2026-12-27T00:10:00Z",
-                "kod": "dep_sayi:98",
-                "etiket": "Toronto Raptors en az 98 sayı atar",
-                "olasilik": 0.7723,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 3
+            {
+              "mac_id": "6d44f442ccd625d5aa74066003030039",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Utah Jazz",
+              "deplasman": "Indiana Pacers",
+              "baslama_utc": "2026-12-26T22:10:00Z",
+              "kod": "dep_sayi:105",
+              "etiket": "Indiana Pacers en az 105 sayı atar",
+              "olasilik": 0.8658,
+              "skor": "114-118",
+              "tuttu": true
+            },
+            {
+              "mac_id": "d9c0710852c86a326f1fc450fb4c25cd",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Brooklyn Nets",
+              "deplasman": "New Orleans Pelicans",
+              "baslama_utc": "2026-12-26T23:10:00Z",
+              "kod": "ev_sayi:102",
+              "etiket": "Brooklyn Nets en az 102 sayı atar",
+              "olasilik": 0.866,
+              "skor": "113-110",
+              "tuttu": true
+            }
+          ],
+          "tuttu": true,
+          "tutan": 3
+        },
+        "dengeli": {
+          "ad": "Dengeli",
+          "olasilik": 0.3584,
+          "mantik": "Portland'ın deplasmanda ortalama üstü, Atlanta'nın evde yüksek skor beklentisi, Utah-Indiana maçında toplam sayı ve Toronto'nun deplasmanda ortalama altı sayı atma ihtimali dikkate alındı.",
+          "mantik_ceviri": {
+            "en": "Portland's above-average performance on the road, Atlanta's expectation for high scoring at home, the total points in the Utah-Indiana game, and Toronto's probability of scoring below average on the road were considered.",
+            "es": "Se consideró que Portland anotaría por encima de su promedio fuera de casa, que Atlanta tendría altas expectativas de anotación en casa, el total de puntos en el partido Utah-Indiana y la probabilidad de que Toronto anotara por debajo de su promedio fuera de casa.",
+            "de": "Die Wahrscheinlichkeit, dass Portland auswärts über seinem Durchschnitt punktet, die Erwartung hoher Punktzahlen für Atlanta zu Hause, die Gesamtzahl der Punkte im Spiel Utah-Indiana und die Wahrscheinlichkeit, dass Toronto auswärts unter seinem Durchschnitt punktet, wurden berücksichtigt.",
+            "fr": "La probabilité que Portland marque plus que la moyenne à l'extérieur, qu'Atlanta marque un total de points élevé à domicile, le total de points attendu dans le match Utah-Indiana et la probabilité que Toronto marque moins que la moyenne à l'extérieur ont été pris en compte.",
+            "it": "Considerando la media di punti sopra la media di Portland in trasferta, l'aspettativa di punteggio elevato di Atlanta in casa, il totale di punti nella partita Utah-Indiana e la probabilità che Toronto segni sotto la media in trasferta.",
+            "pt": "Considerou-se que Portland tem uma média acima de pontos fora de casa, Atlanta tem uma expectativa de pontuação alta em casa, o total de pontos na partida Utah-Indiana e a probabilidade de Toronto marcar abaixo da média fora de casa."
           },
-          "cesur": {
-            "ad": "Cesur",
-            "olasilik": 0.0458,
-            "mantik": "Portland'ın Wizards'a karşı farkla kazanma, Atlanta'nın Hornets'a karşı farkla galip gelme, Indiana'nın Utah'ı yenme, Brooklyn'in kazanma ve Orlando'nun evde farkla galip gelme olasılıkları değerlendirildi.",
-            "mantik_ceviri": {
-              "en": "The probabilities of Portland winning by a margin against the Wizards, Atlanta winning by a margin against the Hornets, Indiana beating Utah, Brooklyn winning, and Orlando winning by a margin at home were assessed.",
-              "es": "Se evaluaron las probabilidades de que Portland gane por un margen contra los Wizards, Atlanta gane por un margen contra los Hornets, Indiana derrote a Utah, Brooklyn gane y Orlando gane por un margen en casa.",
-              "de": "Die Wahrscheinlichkeiten für einen deutlichen Sieg von Portland gegen die Wizards, einen deutlichen Sieg von Atlanta gegen die Hornets, einen Sieg von Indiana gegen Utah, einen Sieg von Brooklyn und einen deutlichen Heimsieg von Orlando wurden bewertet.",
-              "fr": "Les probabilités de victoire de Portland contre les Wizards avec une marge significative, d'Atlanta contre les Hornets avec une marge significative, d'Indiana contre Utah, de Brooklyn, et d'Orlando à domicile avec une marge significative ont été évaluées.",
-              "it": "Sono state valutate le probabilità che Portland vinca con un ampio margine contro i Wizards, che Atlanta vinca con un ampio margine contro gli Hornets, che Indiana batta Utah, che Brooklyn vinca e che Orlando vinca con un ampio margine in casa.",
-              "pt": "As probabilidades de vitória do Portland sobre o Wizards com diferença, vitória do Atlanta sobre o Hornets com diferença, vitória do Indiana sobre o Utah, vitória do Brooklyn e vitória do Orlando em casa com diferença foram avaliadas."
+          "secimler": [
+            {
+              "mac_id": "de67d90d643a0a3e7b6c41da95a1a0a5",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Washington Wizards",
+              "deplasman": "Portland Trail Blazers",
+              "baslama_utc": "2026-12-26T18:10:00Z",
+              "kod": "dep_sayi:106",
+              "etiket": "Portland Trail Blazers en az 106 sayı atar",
+              "olasilik": 0.7702,
+              "skor": "123-113",
+              "tuttu": true
             },
-            "secimler": [
-              {
-                "mac_id": "de67d90d643a0a3e7b6c41da95a1a0a5",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Washington Wizards",
-                "deplasman": "Portland Trail Blazers",
-                "baslama_utc": "2026-12-26T18:10:00Z",
-                "kod": "dep_fark:5",
-                "etiket": "Portland Trail Blazers en az 5 sayı farkla kazanır",
-                "olasilik": 0.5066,
-                "skor": "123-113",
-                "tuttu": false
-              },
-              {
-                "mac_id": "9309de3312832381732f0c61d63dbf50",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Atlanta Hawks",
-                "deplasman": "Charlotte Hornets",
-                "baslama_utc": "2026-12-26T20:40:00Z",
-                "kod": "ev_fark:5",
-                "etiket": "Atlanta Hawks en az 5 sayı farkla kazanır",
-                "olasilik": 0.567,
-                "skor": "107-111",
-                "tuttu": false
-              },
-              {
-                "mac_id": "6d44f442ccd625d5aa74066003030039",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Utah Jazz",
-                "deplasman": "Indiana Pacers",
-                "baslama_utc": "2026-12-26T22:10:00Z",
-                "kod": "2",
-                "etiket": "Indiana Pacers kazanır",
-                "olasilik": 0.5737,
-                "skor": "114-118",
-                "tuttu": true
-              },
-              {
-                "mac_id": "d9c0710852c86a326f1fc450fb4c25cd",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Brooklyn Nets",
-                "deplasman": "New Orleans Pelicans",
-                "baslama_utc": "2026-12-26T23:10:00Z",
-                "kod": "1",
-                "etiket": "Brooklyn Nets kazanır",
-                "olasilik": 0.5551,
-                "skor": "113-110",
-                "tuttu": true
-              },
-              {
-                "mac_id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
-                "lig": "basketball_nba",
-                "ev_sahibi": "Orlando Magic",
-                "deplasman": "Toronto Raptors",
-                "baslama_utc": "2026-12-27T00:10:00Z",
-                "kod": "ev_fark:5",
-                "etiket": "Orlando Magic en az 5 sayı farkla kazanır",
-                "olasilik": 0.5006,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 2
-          }
+            {
+              "mac_id": "9309de3312832381732f0c61d63dbf50",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Atlanta Hawks",
+              "deplasman": "Charlotte Hornets",
+              "baslama_utc": "2026-12-26T20:40:00Z",
+              "kod": "ev_sayi:102",
+              "etiket": "Atlanta Hawks en az 102 sayı atar",
+              "olasilik": 0.7781,
+              "skor": "107-111",
+              "tuttu": true
+            },
+            {
+              "mac_id": "6d44f442ccd625d5aa74066003030039",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Utah Jazz",
+              "deplasman": "Indiana Pacers",
+              "baslama_utc": "2026-12-26T22:10:00Z",
+              "kod": "toplam_en_az:221",
+              "etiket": "Maçta toplam 221 veya daha fazla sayı olur",
+              "olasilik": 0.7744,
+              "skor": "114-118",
+              "tuttu": true
+            },
+            {
+              "mac_id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Orlando Magic",
+              "deplasman": "Toronto Raptors",
+              "baslama_utc": "2026-12-27T00:10:00Z",
+              "kod": "dep_sayi:98",
+              "etiket": "Toronto Raptors en az 98 sayı atar",
+              "olasilik": 0.7723,
+              "skor": "94-84",
+              "tuttu": false
+            }
+          ],
+          "tuttu": false,
+          "tutan": 3
+        },
+        "cesur": {
+          "ad": "Cesur",
+          "olasilik": 0.0458,
+          "mantik": "Portland'ın Wizards'a karşı farkla kazanma, Atlanta'nın Hornets'a karşı farkla galip gelme, Indiana'nın Utah'ı yenme, Brooklyn'in kazanma ve Orlando'nun evde farkla galip gelme olasılıkları değerlendirildi.",
+          "mantik_ceviri": {
+            "en": "The probabilities of Portland winning by a margin against the Wizards, Atlanta winning by a margin against the Hornets, Indiana beating Utah, Brooklyn winning, and Orlando winning by a margin at home were assessed.",
+            "es": "Se evaluaron las probabilidades de que Portland gane por un margen contra los Wizards, Atlanta gane por un margen contra los Hornets, Indiana derrote a Utah, Brooklyn gane y Orlando gane por un margen en casa.",
+            "de": "Die Wahrscheinlichkeiten für einen deutlichen Sieg von Portland gegen die Wizards, einen deutlichen Sieg von Atlanta gegen die Hornets, einen Sieg von Indiana gegen Utah, einen Sieg von Brooklyn und einen deutlichen Heimsieg von Orlando wurden bewertet.",
+            "fr": "Les probabilités de victoire de Portland contre les Wizards avec une marge significative, d'Atlanta contre les Hornets avec une marge significative, d'Indiana contre Utah, de Brooklyn, et d'Orlando à domicile avec une marge significative ont été évaluées.",
+            "it": "Sono state valutate le probabilità che Portland vinca con un ampio margine contro i Wizards, che Atlanta vinca con un ampio margine contro gli Hornets, che Indiana batta Utah, che Brooklyn vinca e che Orlando vinca con un ampio margine in casa.",
+            "pt": "As probabilidades de vitória do Portland sobre o Wizards com diferença, vitória do Atlanta sobre o Hornets com diferença, vitória do Indiana sobre o Utah, vitória do Brooklyn e vitória do Orlando em casa com diferença foram avaliadas."
+          },
+          "secimler": [
+            {
+              "mac_id": "de67d90d643a0a3e7b6c41da95a1a0a5",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Washington Wizards",
+              "deplasman": "Portland Trail Blazers",
+              "baslama_utc": "2026-12-26T18:10:00Z",
+              "kod": "dep_fark:5",
+              "etiket": "Portland Trail Blazers en az 5 sayı farkla kazanır",
+              "olasilik": 0.5066,
+              "skor": "123-113",
+              "tuttu": false
+            },
+            {
+              "mac_id": "9309de3312832381732f0c61d63dbf50",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Atlanta Hawks",
+              "deplasman": "Charlotte Hornets",
+              "baslama_utc": "2026-12-26T20:40:00Z",
+              "kod": "ev_fark:5",
+              "etiket": "Atlanta Hawks en az 5 sayı farkla kazanır",
+              "olasilik": 0.567,
+              "skor": "107-111",
+              "tuttu": false
+            },
+            {
+              "mac_id": "6d44f442ccd625d5aa74066003030039",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Utah Jazz",
+              "deplasman": "Indiana Pacers",
+              "baslama_utc": "2026-12-26T22:10:00Z",
+              "kod": "2",
+              "etiket": "Indiana Pacers kazanır",
+              "olasilik": 0.5737,
+              "skor": "114-118",
+              "tuttu": true
+            },
+            {
+              "mac_id": "d9c0710852c86a326f1fc450fb4c25cd",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Brooklyn Nets",
+              "deplasman": "New Orleans Pelicans",
+              "baslama_utc": "2026-12-26T23:10:00Z",
+              "kod": "1",
+              "etiket": "Brooklyn Nets kazanır",
+              "olasilik": 0.5551,
+              "skor": "113-110",
+              "tuttu": true
+            },
+            {
+              "mac_id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
+              "lig": "basketball_nba",
+              "ev_sahibi": "Orlando Magic",
+              "deplasman": "Toronto Raptors",
+              "baslama_utc": "2026-12-27T00:10:00Z",
+              "kod": "ev_fark:5",
+              "etiket": "Orlando Magic en az 5 sayı farkla kazanır",
+              "olasilik": 0.5006,
+              "skor": "94-84",
+              "tuttu": true
+            }
+          ],
+          "tuttu": false,
+          "tutan": 3
         }
       }
-    ],
-    "dun": null,
+    },
     "genel": {
       "saglam": {
-        "gun": 11,
-        "tuttu": 8
+        "gun": 12,
+        "tuttu": 9
       },
       "dengeli": {
-        "gun": 11,
+        "gun": 12,
         "tuttu": 5
       },
       "cesur": {
-        "gun": 11,
+        "gun": 12,
         "tuttu": 0
       }
     }

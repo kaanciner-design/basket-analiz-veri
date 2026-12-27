@@ -1,10 +1,11 @@
 {
-  "fetched_at_utc": "2026-12-27T02:39:51Z",
+  "fetched_at_utc": "2026-12-27T08:11:22Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-27"
     ]
   },
   "response": [
@@ -127,6 +128,166 @@
       "kaynak_id": "401910190",
       "kaynak_mac": "Brooklyn Nets - New Orleans Pelicans",
       "benzerlik": 1.0
+    },
+    {
+      "id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-27T00:10:00Z",
+      "completed": true,
+      "home_team": "Orlando Magic",
+      "away_team": "Toronto Raptors",
+      "scores": [
+        {
+          "name": "Orlando Magic",
+          "score": "94"
+        },
+        {
+          "name": "Toronto Raptors",
+          "score": "84"
+        }
+      ],
+      "periyotlar": [
+        [
+          25,
+          22
+        ],
+        [
+          18,
+          31
+        ],
+        [
+          28,
+          13
+        ],
+        [
+          23,
+          18
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910191",
+      "kaynak_mac": "Orlando Magic - Toronto Raptors",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "3301eda55963f5f3b07831c63daf38c8",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-27T01:10:00Z",
+      "completed": true,
+      "home_team": "Chicago Bulls",
+      "away_team": "Detroit Pistons",
+      "scores": [
+        {
+          "name": "Chicago Bulls",
+          "score": "106"
+        },
+        {
+          "name": "Detroit Pistons",
+          "score": "115"
+        }
+      ],
+      "periyotlar": [
+        [
+          30,
+          36
+        ],
+        [
+          28,
+          27
+        ],
+        [
+          25,
+          28
+        ],
+        [
+          23,
+          24
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910192",
+      "kaynak_mac": "Chicago Bulls - Detroit Pistons",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "c93e7c4124dedbbbdae8c014f49b46ce",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-27T01:10:00Z",
+      "completed": true,
+      "home_team": "Dallas Mavericks",
+      "away_team": "Phoenix Suns",
+      "scores": [
+        {
+          "name": "Dallas Mavericks",
+          "score": "117"
+        },
+        {
+          "name": "Phoenix Suns",
+          "score": "109"
+        }
+      ],
+      "periyotlar": [
+        [
+          29,
+          29
+        ],
+        [
+          23,
+          26
+        ],
+        [
+          32,
+          34
+        ],
+        [
+          33,
+          20
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910193",
+      "kaynak_mac": "Dallas Mavericks - Phoenix Suns",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "ab2c8ee57af001c27ae4db05e15e3b00",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-27T03:40:00Z",
+      "completed": true,
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Memphis Grizzlies",
+      "scores": [
+        {
+          "name": "Los Angeles Clippers",
+          "score": "100"
+        },
+        {
+          "name": "Memphis Grizzlies",
+          "score": "122"
+        }
+      ],
+      "periyotlar": [
+        [
+          19,
+          32
+        ],
+        [
+          28,
+          36
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          22,
+          23
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910194",
+      "kaynak_mac": "LA Clippers - Memphis Grizzlies",
+      "benzerlik": 0.85
     }
   ]
 }
