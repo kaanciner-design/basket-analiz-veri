@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-27T08:11:22Z",
+  "fetched_at_utc": "2026-12-27T12:23:16Z",
   "league": "basketball_nbl",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -47,6 +47,46 @@
       "kaynak": "espn",
       "kaynak_id": "401875337",
       "kaynak_mac": "Illawarra Hawks - New Zealand Breakers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "9da1a260dfc85a9450075be1dd747507",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-27T06:06:00Z",
+      "completed": true,
+      "home_team": "Brisbane Bullets",
+      "away_team": "Cairns Taipans",
+      "scores": [
+        {
+          "name": "Brisbane Bullets",
+          "score": "104"
+        },
+        {
+          "name": "Cairns Taipans",
+          "score": "88"
+        }
+      ],
+      "periyotlar": [
+        [
+          27,
+          21
+        ],
+        [
+          20,
+          19
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          32,
+          22
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875383",
+      "kaynak_mac": "Brisbane Bullets - Cairns Taipans",
       "benzerlik": 1.0
     }
   ]

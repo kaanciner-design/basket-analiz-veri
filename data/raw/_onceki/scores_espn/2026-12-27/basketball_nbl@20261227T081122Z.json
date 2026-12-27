@@ -1,0 +1,53 @@
+{
+  "fetched_at_utc": "2026-12-27T08:11:22Z",
+  "league": "basketball_nbl",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-26",
+      "2026-12-27"
+    ]
+  },
+  "response": [
+    {
+      "id": "93f2bdac0ce64661e8cdecf0cd2c23ee",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-27T04:06:00Z",
+      "completed": true,
+      "home_team": "Illawarra Hawks",
+      "away_team": "New Zealand Breakers",
+      "scores": [
+        {
+          "name": "Illawarra Hawks",
+          "score": "105"
+        },
+        {
+          "name": "New Zealand Breakers",
+          "score": "94"
+        }
+      ],
+      "periyotlar": [
+        [
+          32,
+          25
+        ],
+        [
+          27,
+          19
+        ],
+        [
+          23,
+          25
+        ],
+        [
+          23,
+          25
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875337",
+      "kaynak_mac": "Illawarra Hawks - New Zealand Breakers",
+      "benzerlik": 1.0
+    }
+  ]
+}
