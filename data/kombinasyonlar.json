@@ -2240,5 +2240,219 @@
       }
     },
     "kayit_utc": "2026-12-26T14:53:28Z"
+  },
+  "2026-12-27": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "1d08c42d1c7e9e05aa7999caa59e843d",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Houston Rockets",
+            "deplasman": "Oklahoma City Thunder",
+            "baslama_utc": "2026-12-27T20:40:00Z",
+            "kod": "ev_sayi:106",
+            "etiket": "Houston Rockets en az 106 sayı atar",
+            "olasilik": 0.8594,
+            "olasilik_ham": 0.8603
+          },
+          {
+            "mac_id": "0bc6f06ce733090aebc162502efa0d7d",
+            "lig": "basketball_nba",
+            "ev_sahibi": "New York Knicks",
+            "deplasman": "Brooklyn Nets",
+            "baslama_utc": "2026-12-27T23:10:00Z",
+            "kod": "ev_sayi:100",
+            "etiket": "New York Knicks en az 100 sayı atar",
+            "olasilik": 0.8662,
+            "olasilik_ham": 0.8671
+          },
+          {
+            "mac_id": "6096ed1bf26268622d4bc6f3da0f0c7d",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Miami Heat",
+            "deplasman": "Charlotte Hornets",
+            "baslama_utc": "2026-12-27T23:10:00Z",
+            "kod": "ev_sayi:102",
+            "etiket": "Miami Heat en az 102 sayı atar",
+            "olasilik": 0.8728,
+            "olasilik_ham": 0.8737
+          }
+        ],
+        "olasilik": 0.6498,
+        "mantik": "Houston ve New York'un evde yüksek skor potansiyeli, Brooklyn'in ise düşük skor savunması bu tercihleri destekliyor. Miami'nin evdeki gücü de göz önünde.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Houston and New York's high scoring potential at home, along with Brooklyn's low scoring defense, support these choices. Miami's strength at home is also a factor.",
+          "es": "El alto potencial de anotación de Houston y New York en casa, junto con la defensa de baja puntuación de Brooklyn, respaldan estas selecciones. La fortaleza de Miami en casa también es notable.",
+          "de": "Das hohe Punktpotenzial von Houston und New York zu Hause sowie Brooklyns starke Verteidigung bei niedrigen Punktzahlen unterstützen diese Entscheidungen. Miamis Heimstärke ist ebenfalls zu berücksichtigen.",
+          "fr": "Le potentiel de score élevé de Houston et New York à domicile, ainsi que la défense à faible score de Brooklyn, soutiennent ces choix. La force de Miami à domicile est également à considérer.",
+          "it": "L'alto potenziale di punteggio di Houston e New York in casa, unito alla difesa a basso punteggio di Brooklyn, supporta queste scelte. Anche la forza di Miami in casa è da considerare.",
+          "pt": "O alto potencial de pontuação do Houston e do New York em casa, e a defesa de baixa pontuação do Brooklyn apoiam essas escolhas. A força do Miami em casa também é notável."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "c5c7e995033853dc33d3f59eec77f0d5",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Cleveland Cavaliers",
+            "deplasman": "Washington Wizards",
+            "baslama_utc": "2026-12-27T23:10:00Z",
+            "kod": "ev_sayi:112",
+            "etiket": "Cleveland Cavaliers en az 112 sayı atar",
+            "olasilik": 0.7729,
+            "olasilik_ham": 0.7737
+          },
+          {
+            "mac_id": "5629844b64f516e3ac845e724ab277ff",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Orlando Magic",
+            "deplasman": "Milwaukee Bucks",
+            "baslama_utc": "2026-12-27T23:10:00Z",
+            "kod": "dep_sayi:98",
+            "etiket": "Milwaukee Bucks en az 98 sayı atar",
+            "olasilik": 0.7609,
+            "olasilik_ham": 0.7756
+          },
+          {
+            "mac_id": "f6dae664b09deb354075b57032fdf18c",
+            "lig": "basketball_nba",
+            "ev_sahibi": "San Antonio Spurs",
+            "deplasman": "Atlanta Hawks",
+            "baslama_utc": "2026-12-28T00:10:00Z",
+            "kod": "toplam_en_az:210",
+            "etiket": "Maçta toplam 210 veya daha fazla sayı olur",
+            "olasilik": 0.7684,
+            "olasilik_ham": 0.7417
+          },
+          {
+            "mac_id": "c15b99332759d26013dbcfb249f371cb",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Detroit Pistons",
+            "deplasman": "Portland Trail Blazers",
+            "baslama_utc": "2026-12-28T00:10:00Z",
+            "kod": "toplam_en_fazla:230",
+            "etiket": "Maçta toplam en fazla 230 sayı olur",
+            "olasilik": 0.7589,
+            "olasilik_ham": 0.7589
+          }
+        ],
+        "olasilik": 0.3429,
+        "mantik": "Cleveland'ın evdeki yüksek skor beklentisi, Milwaukee'nin deplasmanda daha az sayı atma eğilimi ve Spurs-Hawks maçının toplam sayısının ortalamada olması dengeli bir seçenek sunuyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Cleveland's expectation of a high score at home, Milwaukee's tendency to score fewer points on the road, and the average total points in the Spurs-Hawks game offer a balanced option.",
+          "es": "La alta expectativa de anotación de Cleveland en casa, la tendencia de Milwaukee a anotar menos puntos como visitante y el total de puntos promedio en el partido de los Spurs-Hawks ofrecen una opción equilibrada.",
+          "de": "Die hohe Erwartung an die Punktzahl von Cleveland zu Hause, die Tendenz von Milwaukee, auswärts weniger Punkte zu erzielen, und die durchschnittliche Gesamtzahl der Punkte im Spiel Spurs-Hawks bieten eine ausgeglichene Option.",
+          "fr": "L'attente d'un score élevé pour Cleveland à domicile, la tendance de Milwaukee à marquer moins de points à l'extérieur et le total de points moyen du match Spurs-Hawks offrent une option équilibrée.",
+          "it": "L'aspettativa di punteggio elevato in casa per Cleveland, la tendenza di Milwaukee a segnare meno punti in trasferta e il totale di punti nella partita Spurs-Hawks che si attesta sulla media offrono un'opzione equilibrata.",
+          "pt": "A expectativa de alta pontuação do Cleveland em casa, a tendência do Milwaukee de marcar menos pontos fora de casa e o total de pontos da partida entre Spurs e Hawks estarem na média oferecem uma opção equilibrada."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "1d08c42d1c7e9e05aa7999caa59e843d",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Houston Rockets",
+            "deplasman": "Oklahoma City Thunder",
+            "baslama_utc": "2026-12-27T20:40:00Z",
+            "kod": "1_toplam_en_az:216",
+            "etiket": "Houston Rockets kazanır ve maçta toplam 216 veya daha fazla sayı olur",
+            "olasilik": 0.5195,
+            "olasilik_ham": 0.5195
+          },
+          {
+            "mac_id": "c5c7e995033853dc33d3f59eec77f0d5",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Cleveland Cavaliers",
+            "deplasman": "Washington Wizards",
+            "baslama_utc": "2026-12-27T23:10:00Z",
+            "kod": "ev_fark:10",
+            "etiket": "Cleveland Cavaliers en az 10 sayı farkla kazanır",
+            "olasilik": 0.5891,
+            "olasilik_ham": 0.5562
+          },
+          {
+            "mac_id": "5629844b64f516e3ac845e724ab277ff",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Orlando Magic",
+            "deplasman": "Milwaukee Bucks",
+            "baslama_utc": "2026-12-27T23:10:00Z",
+            "kod": "ev_fark:8",
+            "etiket": "Orlando Magic en az 8 sayı farkla kazanır",
+            "olasilik": 0.5662,
+            "olasilik_ham": 0.5347
+          },
+          {
+            "mac_id": "905903cb978f25e3d19378be9f4d166a",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Los Angeles Clippers",
+            "deplasman": "Philadelphia 76ers",
+            "baslama_utc": "2026-12-28T02:10:00Z",
+            "kod": "2_toplam_en_az:210",
+            "etiket": "Philadelphia 76ers kazanır ve maçta toplam 210 veya daha fazla sayı olur",
+            "olasilik": 0.5612,
+            "olasilik_ham": 0.5612
+          },
+          {
+            "mac_id": "63b6ce78d173fb2b424ca34daf663502",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Los Angeles Lakers",
+            "deplasman": "Memphis Grizzlies",
+            "baslama_utc": "2026-12-28T02:10:00Z",
+            "kod": "1_toplam_en_fazla:234",
+            "etiket": "Los Angeles Lakers kazanır ve maçta toplam en fazla 234 sayı olur",
+            "olasilik": 0.4189,
+            "olasilik_ham": 0.4189
+          }
+        ],
+        "olasilik": 0.0407,
+        "mantik": "Oklahoma'daki önemli eksikliklere rağmen Rockets'ın kazanması, Cavaliers'ın farkı açması ve Clippers-76ers maçının düşük skorlu geçmesi riskli ama olası sonuçlar.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Despite significant absences in Oklahoma, the Rockets winning, the Cavaliers pulling away, and a low-scoring Clippers-76ers game are risky but possible outcomes.",
+          "es": "A pesar de las importantes ausencias de Oklahoma, la victoria de los Rockets, la ventaja de los Cavaliers y un partido de baja puntuación entre los Clippers y los 76ers son resultados arriesgados pero probables.",
+          "de": "Trotz erheblicher Ausfälle bei Oklahoma sind die folgenden Ergebnisse riskant, aber möglich: ein Sieg der Rockets, ein deutlicher Vorsprung der Cavaliers und ein Spiel mit niedriger Punktzahl zwischen den Clippers und den 76ers.",
+          "fr": "Malgré les absences importantes à Oklahoma, une victoire des Rockets, un écart important pour les Cavaliers et un match à faible score entre les Clippers et les 76ers sont des résultats risqués mais probables.",
+          "it": "Nonostante le importanti assenze degli Oklahoma, la vittoria dei Rockets, l'allungo dei Cavaliers e una partita a basso punteggio tra Clippers e 76ers sono risultati rischiosi ma probabili.",
+          "pt": "Apesar das ausências significativas em Oklahoma, a vitória dos Rockets, a vitória dos Cavaliers com diferença e um jogo de baixa pontuação entre Clippers e 76ers são resultados arriscados, mas possíveis."
+        }
+      }
+    },
+    "aday_mac": 12,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.00132,
+    "ogrenme": {
+      "ev_sayi": {
+        "n": 25,
+        "tutan": 21,
+        "beklenen": 21.1,
+        "katsayi": 0.999
+      },
+      "dep_sayi": {
+        "n": 29,
+        "tutan": 23,
+        "beklenen": 24.1,
+        "katsayi": 0.981
+      },
+      "toplam_en_az": {
+        "n": 42,
+        "tutan": 31,
+        "beklenen": 29.0,
+        "katsayi": 1.036
+      },
+      "ev_fark": {
+        "n": 27,
+        "tutan": 19,
+        "beklenen": 16.6,
+        "katsayi": 1.059
+      }
+    },
+    "kayit_utc": "2026-12-27T15:17:54Z"
   }
 }

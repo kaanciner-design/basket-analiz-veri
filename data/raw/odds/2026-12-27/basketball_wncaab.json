@@ -1,0 +1,31 @@
+{
+  "fetched_at_utc": "2026-12-27T15:16:44Z",
+  "league": "basketball_wncaab",
+  "endpoint": "/v4/sports/basketball_wncaab/odds",
+  "params": {
+    "regions": "eu",
+    "markets": "h2h,totals,spreads",
+    "oddsFormat": "decimal"
+  },
+  "slot": "aksam",
+  "response": [
+    {
+      "id": "a411d5e769ba7c04a3caa11f54dfcdd6",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-27T20:00:00Z",
+      "home_team": "LSU Tigers",
+      "away_team": "Alcorn St Braves",
+      "bookmakers": []
+    },
+    {
+      "id": "8811de907f6f9ad77ce137218a6b09e1",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-27T20:00:00Z",
+      "home_team": "Ole Miss Rebels",
+      "away_team": "Miss Valley St Delta Devilettes",
+      "bookmakers": []
+    }
+  ]
+}
