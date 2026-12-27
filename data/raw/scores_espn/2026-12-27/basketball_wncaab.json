@@ -1,0 +1,92 @@
+{
+  "fetched_at_utc": "2026-12-27T23:17:17Z",
+  "league": "basketball_wncaab",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-27"
+    ]
+  },
+  "response": [
+    {
+      "id": "a411d5e769ba7c04a3caa11f54dfcdd6",
+      "sport_key": "basketball_wncaab",
+      "commence_time": "2026-12-27T20:00:00Z",
+      "completed": true,
+      "home_team": "LSU Tigers",
+      "away_team": "Alcorn St Braves",
+      "scores": [
+        {
+          "name": "LSU Tigers",
+          "score": "125"
+        },
+        {
+          "name": "Alcorn St Braves",
+          "score": "37"
+        }
+      ],
+      "periyotlar": [
+        [
+          30,
+          13
+        ],
+        [
+          31,
+          8
+        ],
+        [
+          33,
+          13
+        ],
+        [
+          31,
+          3
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401912976",
+      "kaynak_mac": "LSU Tigers - Alcorn State Lady Braves",
+      "benzerlik": 0.9
+    },
+    {
+      "id": "8811de907f6f9ad77ce137218a6b09e1",
+      "sport_key": "basketball_wncaab",
+      "commence_time": "2026-12-27T20:00:00Z",
+      "completed": true,
+      "home_team": "Ole Miss Rebels",
+      "away_team": "Miss Valley St Delta Devilettes",
+      "scores": [
+        {
+          "name": "Ole Miss Rebels",
+          "score": "94"
+        },
+        {
+          "name": "Miss Valley St Delta Devilettes",
+          "score": "51"
+        }
+      ],
+      "periyotlar": [
+        [
+          21,
+          14
+        ],
+        [
+          25,
+          15
+        ],
+        [
+          20,
+          12
+        ],
+        [
+          28,
+          10
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401923422",
+      "kaynak_mac": "Ole Miss Rebels - Mississippi Valley State Devilettes",
+      "benzerlik": 0.89
+    }
+  ]
+}
