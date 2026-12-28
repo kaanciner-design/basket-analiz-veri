@@ -1,7 +1,39 @@
 {
-  "guncelleme_utc": "2026-12-28T18:41:21Z",
-  "mac_sayisi": 590,
+  "guncelleme_utc": "2026-12-28T22:35:59Z",
+  "mac_sayisi": 591,
   "maclar": [
+    {
+      "mac_id": "b0d271e9ede8a6cbda8abe843811259f",
+      "lig": "basketball_ncaab",
+      "ev_sahibi": "Old Dominion Monarchs",
+      "deplasman": "Charleston Southern Buccaneers",
+      "baslama_utc": "2026-12-28T22:00:00Z",
+      "gece": "2026-12-28",
+      "olasiliklar": {
+        "1": 0.8533,
+        "2": 0.1467
+      },
+      "tahmin": "1",
+      "guven": 0.7066,
+      "sayi": {
+        "toplam": 144.5,
+        "toplam_kaynak": 10,
+        "fark": 12.0,
+        "fark_kaynak": 11,
+        "ev_sayi": 78,
+        "dep_sayi": 66
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam": null,
+      "fark": null,
+      "periyotlar": null,
+      "uzatma": null,
+      "tuttu": null,
+      "ucretsiz": false
+    },
     {
       "mac_id": "905903cb978f25e3d19378be9f4d166a",
       "lig": "basketball_nba",
@@ -18497,47 +18529,6 @@
       ],
       "uzatma": false,
       "tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "be478ee5e460bd82b73625f531f20b3b",
-      "lig": "basketball_ncaab",
-      "ev_sahibi": "Georgia St Panthers",
-      "deplasman": "Texas Southern Tigers",
-      "baslama_utc": "2026-12-12T20:00:00Z",
-      "gece": "2026-12-12",
-      "olasiliklar": {
-        "1": 0.8819,
-        "2": 0.1181
-      },
-      "tahmin": "1",
-      "guven": 0.7638,
-      "sayi": {
-        "toplam": 146.5,
-        "toplam_kaynak": 7,
-        "fark": 13.5,
-        "fark_kaynak": 9,
-        "ev_sayi": 80,
-        "dep_sayi": 66
-      },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "gercek_sonuc": "1",
-      "skor": "85-80",
-      "toplam": 165,
-      "fark": 5,
-      "periyotlar": [
-        [
-          42,
-          50
-        ],
-        [
-          43,
-          30
-        ]
-      ],
-      "uzatma": false,
-      "tuttu": true,
       "ucretsiz": false
     }
   ]

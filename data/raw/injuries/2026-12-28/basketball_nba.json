@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-28T18:41:21Z",
+  "fetched_at_utc": "2026-12-28T22:36:00Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -556,6 +556,12 @@
     ],
     "Charlotte Hornets": [
       {
+        "oyuncu": "Coby White",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 18.1
+      },
+      {
         "oyuncu": "Moussa Diabate",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -592,16 +598,16 @@
     ],
     "Dallas Mavericks": [
       {
-        "oyuncu": "Dereck Lively II",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": null
-      },
-      {
         "oyuncu": "Kyrie Irving",
         "durum": "oynamayacak",
         "yildiz": true,
         "sayi_ort": 19.4
+      },
+      {
+        "oyuncu": "Dereck Lively II",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
       },
       {
         "oyuncu": "Jett Howard",
@@ -618,22 +624,16 @@
     ],
     "Denver Nuggets": [
       {
-        "oyuncu": "Spencer Jones",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 3.4
-      },
-      {
         "oyuncu": "Trevon Brazile",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 6.1
       },
       {
-        "oyuncu": "DeMar DeRozan",
+        "oyuncu": "Spencer Jones",
         "durum": "oynamayacak",
         "yildiz": false,
-        "sayi_ort": 9.8
+        "sayi_ort": 3.4
       }
     ],
     "Detroit Pistons": [
@@ -775,16 +775,16 @@
     ],
     "Milwaukee Bucks": [
       {
-        "oyuncu": "Kyle Kuzma",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 13.1
-      },
-      {
         "oyuncu": "Jaime Jaquez Jr.",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 14.8
+      },
+      {
+        "oyuncu": "Kyle Kuzma",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 13.1
       },
       {
         "oyuncu": "Myles Turner",
@@ -795,16 +795,34 @@
     ],
     "Minnesota Timberwolves": [
       {
-        "oyuncu": "Terrence Shannon Jr.",
+        "oyuncu": "Jonathan Kuminga",
         "durum": "oynamayacak",
         "yildiz": false,
-        "sayi_ort": 13.7
+        "sayi_ort": 14.4
       },
       {
         "oyuncu": "Joan Beringer",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 5.3
+      },
+      {
+        "oyuncu": "Jaylen Clark",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 4.2
+      },
+      {
+        "oyuncu": "Terrence Shannon Jr.",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 13.7
+      },
+      {
+        "oyuncu": "Bones Hyland",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 12.9
       },
       {
         "oyuncu": "Anthony Edwards",
@@ -867,6 +885,18 @@
     ],
     "Orlando Magic": [
       {
+        "oyuncu": "Jonathan Isaac",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Paolo Banchero",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 24.5
+      },
+      {
         "oyuncu": "Jase Richardson",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -879,12 +909,6 @@
         "sayi_ort": 24.7
       },
       {
-        "oyuncu": "Paolo Banchero",
-        "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 24.5
-      },
-      {
         "oyuncu": "Goga Bitadze",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -892,12 +916,6 @@
       },
       {
         "oyuncu": "Noah Penda",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": null
-      },
-      {
-        "oyuncu": "Jonathan Isaac",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": null
@@ -993,16 +1011,16 @@
     ],
     "Toronto Raptors": [
       {
-        "oyuncu": "Trayce Jackson-Davis",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 3.3
-      },
-      {
         "oyuncu": "Scottie Barnes",
         "durum": "oynamayacak",
         "yildiz": true,
         "sayi_ort": 28.0
+      },
+      {
+        "oyuncu": "Trayce Jackson-Davis",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.3
       },
       {
         "oyuncu": "Kawhi Leonard",
