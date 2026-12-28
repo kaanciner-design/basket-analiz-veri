@@ -2454,5 +2454,219 @@
       }
     },
     "kayit_utc": "2026-12-27T15:17:54Z"
+  },
+  "2026-12-28": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "ceaad85f17bd8cb38c3d891b53f18dc7",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Toronto Raptors",
+            "deplasman": "New Orleans Pelicans",
+            "baslama_utc": "2026-12-29T00:40:00Z",
+            "kod": "ev_sayi:101",
+            "etiket": "Toronto Raptors en az 101 sayı atar",
+            "olasilik": 0.8702,
+            "olasilik_ham": 0.8772
+          },
+          {
+            "mac_id": "c8af0d9a043ca46ba977a5446546b950",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Boston Celtics",
+            "deplasman": "Cleveland Cavaliers",
+            "baslama_utc": "2026-12-29T01:10:00Z",
+            "kod": "ev_sayi:104",
+            "etiket": "Boston Celtics en az 104 sayı atar",
+            "olasilik": 0.8627,
+            "olasilik_ham": 0.8697
+          },
+          {
+            "mac_id": "6e25088f50cd8557f2fbf145a870ad55",
+            "lig": "basketball_ncaab",
+            "ev_sahibi": "Mississippi St Bulldogs",
+            "deplasman": "Campbell Fighting Camels",
+            "baslama_utc": "2026-12-29T00:30:00Z",
+            "kod": "1",
+            "etiket": "Mississippi St Bulldogs kazanır",
+            "olasilik": 0.9239,
+            "olasilik_ham": 0.9239
+          }
+        ],
+        "olasilik": 0.6936,
+        "mantik": "Toronto'nun evde ortalama performansı ve Pelicans'ın deplasman zayıflığı, Celtics'in evdeki üstünlüğü ve Mississippi St'nin favoriliği göz önüne alındı.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Considering Toronto's average home performance and the Pelicans' road weakness, along with the Celtics' home advantage and Mississippi St's favoritism.",
+          "es": "Considerando el rendimiento promedio de Toronto en casa y la debilidad de los Pelicans como visitante, la superioridad de los Celtics en casa y la probabilidad de que Mississippi St gane.",
+          "de": "Die durchschnittliche Heimleistung von Toronto und die Auswärtsschwäche der Pelicans wurden berücksichtigt, ebenso wie die Heimstärke der Celtics und die Favoritenrolle von Mississippi St.",
+          "fr": "La performance moyenne de Toronto à domicile et la faiblesse de la Nouvelle-Orléans à l'extérieur ont été prises en compte, ainsi que la domination de Boston à domicile et la préférence pour Mississippi St.",
+          "it": "Considerando la performance media casalinga di Toronto e la debolezza esterna dei Pelicans, la superiorità casalinga dei Celtics e il favoritismo di Mississippi St.",
+          "pt": "A performance média do Toronto em casa e a fraqueza do Pelicans fora de casa foram consideradas, juntamente com a superioridade do Celtics em casa e o favoritismo do Mississippi St."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "df23cf6e2b3e81783be2f4e3a763b484",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Phoenix Suns",
+            "deplasman": "Golden State Warriors",
+            "baslama_utc": "2026-12-29T02:10:00Z",
+            "kod": "ev_sayi:106",
+            "etiket": "Phoenix Suns en az 106 sayı atar",
+            "olasilik": 0.7785,
+            "olasilik_ham": 0.7847
+          },
+          {
+            "mac_id": "0089ab0a60332be8537d525b8b1f2d65",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Denver Nuggets",
+            "deplasman": "Minnesota Timberwolves",
+            "baslama_utc": "2026-12-29T03:40:00Z",
+            "kod": "dep_sayi:104",
+            "etiket": "Minnesota Timberwolves en az 104 sayı atar",
+            "olasilik": 0.7627,
+            "olasilik_ham": 0.7887
+          },
+          {
+            "mac_id": "a356d27c94681d440ff9b7d7b815acdf",
+            "lig": "basketball_ncaab",
+            "ev_sahibi": "Central Arkansas Bears",
+            "deplasman": "Stetson Hatters",
+            "baslama_utc": "2026-12-29T00:30:00Z",
+            "kod": "toplam_en_az:150",
+            "etiket": "Maçta toplam 150 veya daha fazla sayı olur",
+            "olasilik": 0.7312,
+            "olasilik_ham": 0.7031
+          },
+          {
+            "mac_id": "5842eba937740ae02ed257b67881dc26",
+            "lig": "basketball_ncaab",
+            "ev_sahibi": "LSU Tigers",
+            "deplasman": "Washington St Cougars",
+            "baslama_utc": "2026-12-29T01:00:00Z",
+            "kod": "1_toplam_en_fazla:164",
+            "etiket": "LSU Tigers kazanır ve maçta toplam en fazla 164 sayı olur",
+            "olasilik": 0.736,
+            "olasilik_ham": 0.736
+          }
+        ],
+        "olasilik": 0.3196,
+        "mantik": "Suns'ın evdeki ortalaması, Timberwolves'un deplasman gücü, Central Arkansas'ın yüksek skor potansiyeli ve LSU'nun galibiyet serisi dikkate alındı.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "The Suns' home average, the Timberwolves' road strength, Central Arkansas's high scoring potential, and LSU's winning streak were considered.",
+          "es": "Se consideraron el promedio de los Suns en casa, la fortaleza de los Timberwolves como visitante, el alto potencial de anotación de Central Arkansas y la racha de victorias de LSU.",
+          "de": "Die Heimbilanz der Suns, die Auswärtsstärke der Timberwolves, das hohe Punktpotenzial von Central Arkansas und die Siegesserie von LSU wurden berücksichtigt.",
+          "fr": "La moyenne à domicile des Suns, la force à l'extérieur des Timberwolves, le potentiel de score élevé de Central Arkansas et la série de victoires de LSU ont été pris en compte.",
+          "it": "La media casalinga dei Suns, la forza in trasferta dei Timberwolves, l'alto potenziale di punteggio di Central Arkansas e la striscia vincente di LSU sono stati presi in considerazione.",
+          "pt": "A média do Suns em casa, a força do Timberwolves fora de casa, o alto potencial de pontuação do Central Arkansas e a sequência de vitórias do LSU foram considerados."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "ceaad85f17bd8cb38c3d891b53f18dc7",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Toronto Raptors",
+            "deplasman": "New Orleans Pelicans",
+            "baslama_utc": "2026-12-29T00:40:00Z",
+            "kod": "ev_fark:5",
+            "etiket": "Toronto Raptors en az 5 sayı farkla kazanır",
+            "olasilik": 0.5201,
+            "olasilik_ham": 0.4816
+          },
+          {
+            "mac_id": "c8af0d9a043ca46ba977a5446546b950",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Boston Celtics",
+            "deplasman": "Cleveland Cavaliers",
+            "baslama_utc": "2026-12-29T01:10:00Z",
+            "kod": "1_toplam_en_fazla:234",
+            "etiket": "Boston Celtics kazanır ve maçta toplam en fazla 234 sayı olur",
+            "olasilik": 0.569,
+            "olasilik_ham": 0.569
+          },
+          {
+            "mac_id": "df23cf6e2b3e81783be2f4e3a763b484",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Phoenix Suns",
+            "deplasman": "Golden State Warriors",
+            "baslama_utc": "2026-12-29T02:10:00Z",
+            "kod": "ev_fark:10",
+            "etiket": "Phoenix Suns en az 10 sayı farkla kazanır",
+            "olasilik": 0.5263,
+            "olasilik_ham": 0.4873
+          },
+          {
+            "mac_id": "b0d271e9ede8a6cbda8abe843811259f",
+            "lig": "basketball_ncaab",
+            "ev_sahibi": "Old Dominion Monarchs",
+            "deplasman": "Charleston Southern Buccaneers",
+            "baslama_utc": "2026-12-28T22:00:00Z",
+            "kod": "1_toplam_en_az:140",
+            "etiket": "Old Dominion Monarchs kazanır ve maçta toplam 140 veya daha fazla sayı olur",
+            "olasilik": 0.5381,
+            "olasilik_ham": 0.5381
+          },
+          {
+            "mac_id": "187caecaf091f8458d10647c13cb7c38",
+            "lig": "basketball_ncaab",
+            "ev_sahibi": "Tarleton State Texans",
+            "deplasman": "West Florida Argonauts",
+            "baslama_utc": "2026-12-29T01:00:00Z",
+            "kod": "ev_fark:10",
+            "etiket": "Tarleton State Texans en az 10 sayı farkla kazanır",
+            "olasilik": 0.4997,
+            "olasilik_ham": 0.4627
+          }
+        ],
+        "olasilik": 0.0419,
+        "mantik": "Toronto'nun farkı, Celtics'in yüksek skorlu galibiyeti, Suns'ın farkı, Old Dominion'un evdeki gücü ve Tarleton'un evdeki potansiyeli değerlendirildi.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Toronto's margin of victory, Celtics' high-scoring win, Suns' margin of victory, Old Dominion's home-court advantage, and Tarleton's home-court potential were assessed.",
+          "es": "Se evaluó la ventaja de Toronto, la victoria de alta puntuación de los Celtics, la ventaja de los Suns, la fortaleza de Old Dominion en casa y el potencial de Tarleton en casa.",
+          "de": "Die Dominanz von Toronto, der hohe Sieg der Celtics, die Dominanz der Suns, die Heimstärke von Old Dominion und das Heim-Potenzial von Tarleton wurden bewertet.",
+          "fr": "La domination de Toronto, la victoire à score élevé des Celtics, la domination des Suns, la force de Old Dominion à domicile et le potentiel de Tarleton à domicile ont été évalués.",
+          "it": "Valutazione del divario di Toronto, della vittoria ad alto punteggio dei Celtics, del divario dei Suns, della forza casalinga di Old Dominion e del potenziale casalingo di Tarleton.",
+          "pt": "A diferença do Toronto, a vitória de alta pontuação do Celtics, a diferença do Suns, a força do Old Dominion em casa e o potencial do Tarleton em casa foram avaliados."
+        }
+      }
+    },
+    "aday_mac": 10,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.0012,
+    "ogrenme": {
+      "ev_sayi": {
+        "n": 29,
+        "tutan": 24,
+        "beklenen": 24.4,
+        "katsayi": 0.992
+      },
+      "dep_sayi": {
+        "n": 30,
+        "tutan": 23,
+        "beklenen": 24.9,
+        "katsayi": 0.967
+      },
+      "toplam_en_az": {
+        "n": 43,
+        "tutan": 32,
+        "beklenen": 29.7,
+        "katsayi": 1.04
+      },
+      "ev_fark": {
+        "n": 32,
+        "tutan": 23,
+        "beklenen": 19.5,
+        "katsayi": 1.08
+      }
+    },
+    "kayit_utc": "2026-12-28T18:42:12Z"
   }
 }
