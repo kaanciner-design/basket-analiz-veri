@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-28T22:36:00Z",
+  "fetched_at_utc": "2026-12-28T23:17:16Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -510,6 +510,12 @@
   "response": {
     "Atlanta Hawks": [
       {
+        "oyuncu": "Jalen Johnson",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 19.7
+      },
+      {
         "oyuncu": "CJ McCollum",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -526,12 +532,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 13.7
-      },
-      {
-        "oyuncu": "Jalen Johnson",
-        "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 19.7
       },
       {
         "oyuncu": "Asa Newell",
@@ -556,16 +556,16 @@
     ],
     "Charlotte Hornets": [
       {
-        "oyuncu": "Coby White",
-        "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 18.1
-      },
-      {
         "oyuncu": "Moussa Diabate",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 9.8
+      },
+      {
+        "oyuncu": "Coby White",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 18.1
       },
       {
         "oyuncu": "Kon Knueppel",
@@ -598,6 +598,18 @@
     ],
     "Dallas Mavericks": [
       {
+        "oyuncu": "Tobi Lawal",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 1.4
+      },
+      {
+        "oyuncu": "P.J. Washington",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 14.0
+      },
+      {
         "oyuncu": "Kyrie Irving",
         "durum": "oynamayacak",
         "yildiz": true,
@@ -614,12 +626,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 1.9
-      },
-      {
-        "oyuncu": "P.J. Washington",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 14.0
       }
     ],
     "Denver Nuggets": [
