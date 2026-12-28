@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-28T02:54:58Z",
+  "fetched_at_utc": "2026-12-28T08:11:16Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -694,10 +694,28 @@
     ],
     "Golden State Warriors": [
       {
+        "oyuncu": "Draymond Green",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 4.1
+      },
+      {
         "oyuncu": "De'Anthony Melton",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 10.0
+      },
+      {
+        "oyuncu": "Al Horford",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 4.3
+      },
+      {
+        "oyuncu": "Stephen Curry",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 28.7
       },
       {
         "oyuncu": "Moses Moody",

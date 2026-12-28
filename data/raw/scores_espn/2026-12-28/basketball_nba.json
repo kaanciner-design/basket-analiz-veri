@@ -1,10 +1,11 @@
 {
-  "fetched_at_utc": "2026-12-28T02:54:53Z",
+  "fetched_at_utc": "2026-12-28T08:11:16Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ]
   },
   "response": [
@@ -246,6 +247,246 @@
       "kaynak": "espn",
       "kaynak_id": "401910200",
       "kaynak_mac": "Sacramento Kings - Utah Jazz",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "f6dae664b09deb354075b57032fdf18c",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-28T00:10:00Z",
+      "completed": true,
+      "home_team": "San Antonio Spurs",
+      "away_team": "Atlanta Hawks",
+      "scores": [
+        {
+          "name": "San Antonio Spurs",
+          "score": "132"
+        },
+        {
+          "name": "Atlanta Hawks",
+          "score": "96"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          19
+        ],
+        [
+          37,
+          22
+        ],
+        [
+          38,
+          31
+        ],
+        [
+          29,
+          24
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910202",
+      "kaynak_mac": "San Antonio Spurs - Atlanta Hawks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "c15b99332759d26013dbcfb249f371cb",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-28T00:10:00Z",
+      "completed": true,
+      "home_team": "Detroit Pistons",
+      "away_team": "Portland Trail Blazers",
+      "scores": [
+        {
+          "name": "Detroit Pistons",
+          "score": "104"
+        },
+        {
+          "name": "Portland Trail Blazers",
+          "score": "97"
+        }
+      ],
+      "periyotlar": [
+        [
+          34,
+          14
+        ],
+        [
+          31,
+          26
+        ],
+        [
+          22,
+          25
+        ],
+        [
+          17,
+          32
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910201",
+      "kaynak_mac": "Detroit Pistons - Portland Trail Blazers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "169054107e05e46cd457492d878e90fe",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-28T01:10:00Z",
+      "completed": true,
+      "home_team": "Denver Nuggets",
+      "away_team": "Indiana Pacers",
+      "scores": [
+        {
+          "name": "Denver Nuggets",
+          "score": "125"
+        },
+        {
+          "name": "Indiana Pacers",
+          "score": "102"
+        }
+      ],
+      "periyotlar": [
+        [
+          38,
+          23
+        ],
+        [
+          20,
+          19
+        ],
+        [
+          30,
+          29
+        ],
+        [
+          37,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910203",
+      "kaynak_mac": "Denver Nuggets - Indiana Pacers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "0c4be7559b2ad55500930c8d4fb66a9f",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-28T01:40:00Z",
+      "completed": true,
+      "home_team": "Golden State Warriors",
+      "away_team": "Minnesota Timberwolves",
+      "scores": [
+        {
+          "name": "Golden State Warriors",
+          "score": "105"
+        },
+        {
+          "name": "Minnesota Timberwolves",
+          "score": "104"
+        }
+      ],
+      "periyotlar": [
+        [
+          33,
+          16
+        ],
+        [
+          22,
+          32
+        ],
+        [
+          20,
+          31
+        ],
+        [
+          30,
+          25
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910204",
+      "kaynak_mac": "Golden State Warriors - Minnesota Timberwolves",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "905903cb978f25e3d19378be9f4d166a",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-28T02:10:00Z",
+      "completed": true,
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Philadelphia 76ers",
+      "scores": [
+        {
+          "name": "Los Angeles Clippers",
+          "score": "117"
+        },
+        {
+          "name": "Philadelphia 76ers",
+          "score": "119"
+        }
+      ],
+      "periyotlar": [
+        [
+          30,
+          34
+        ],
+        [
+          28,
+          27
+        ],
+        [
+          27,
+          28
+        ],
+        [
+          32,
+          30
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910205",
+      "kaynak_mac": "LA Clippers - Philadelphia 76ers",
+      "benzerlik": 0.85
+    },
+    {
+      "id": "63b6ce78d173fb2b424ca34daf663502",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-28T02:10:00Z",
+      "completed": true,
+      "home_team": "Los Angeles Lakers",
+      "away_team": "Memphis Grizzlies",
+      "scores": [
+        {
+          "name": "Los Angeles Lakers",
+          "score": "110"
+        },
+        {
+          "name": "Memphis Grizzlies",
+          "score": "98"
+        }
+      ],
+      "periyotlar": [
+        [
+          25,
+          30
+        ],
+        [
+          24,
+          27
+        ],
+        [
+          36,
+          16
+        ],
+        [
+          25,
+          25
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910206",
+      "kaynak_mac": "Los Angeles Lakers - Memphis Grizzlies",
       "benzerlik": 1.0
     }
   ]

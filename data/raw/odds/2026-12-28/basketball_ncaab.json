@@ -1,0 +1,6187 @@
+{
+  "fetched_at_utc": "2026-12-28T08:11:16Z",
+  "league": "basketball_ncaab",
+  "endpoint": "/v4/sports/basketball_ncaab/odds",
+  "params": {
+    "regions": "eu",
+    "markets": "h2h,totals,spreads",
+    "oddsFormat": "decimal"
+  },
+  "slot": "sabah",
+  "response": [
+    {
+      "id": "b0d271e9ede8a6cbda8abe843811259f",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-28T22:00:00Z",
+      "home_team": "Old Dominion Monarchs",
+      "away_team": "Charleston Southern Buccaneers",
+      "bookmakers": [
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Charleston Southern Buccaneers",
+                  "price": 7.0
+                },
+                {
+                  "name": "Old Dominion Monarchs",
+                  "price": 1.08
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Charleston Southern Buccaneers",
+                  "price": 1.83,
+                  "point": 12.5
+                },
+                {
+                  "name": "Old Dominion Monarchs",
+                  "price": 1.83,
+                  "point": -12.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 144.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 144.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-12-28T08:10:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Charleston Southern Buccaneers",
+                  "price": 6.25
+                },
+                {
+                  "name": "Old Dominion Monarchs",
+                  "price": 1.09
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Charleston Southern Buccaneers",
+                  "price": 1.85,
+                  "point": 12.5
+                },
+                {
+                  "name": "Old Dominion Monarchs",
+                  "price": 1.85,
+                  "point": -12.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.82,
+                  "point": 144.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 144.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-28T08:10:19Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Charleston Southern Buccaneers",
+                  "price": 7.0
+                },
+                {
+                  "name": "Old Dominion Monarchs",
+                  "price": 1.08
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Charleston Southern Buccaneers",
+                  "price": 1.83,
+                  "point": 12.5
+                },
+                {
+                  "name": "Old Dominion Monarchs",
+                  "price": 1.83,
+                  "point": -12.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 144.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 144.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-28T08:10:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:57Z",
+              "outcomes": [
+                {
+                  "name": "Charleston Southern Buccaneers",
+                  "price": 6.25
+                },
+                {
+                  "name": "Old Dominion Monarchs",
+                  "price": 1.09
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:41Z",
+              "outcomes": [
+                {
+                  "name": "Charleston Southern Buccaneers",
+                  "price": 7.0
+                },
+                {
+                  "name": "Old Dominion Monarchs",
+                  "price": 1.08
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:41Z",
+              "outcomes": [
+                {
+                  "name": "Charleston Southern Buccaneers",
+                  "price": 1.91,
+                  "point": 12.5
+                },
+                {
+                  "name": "Old Dominion Monarchs",
+                  "price": 1.8,
+                  "point": -12.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:41Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 144.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 144.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-28T08:10:30Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:30Z",
+              "outcomes": [
+                {
+                  "name": "Charleston Southern Buccaneers",
+                  "price": 1.87,
+                  "point": 12.5
+                },
+                {
+                  "name": "Old Dominion Monarchs",
+                  "price": 1.95,
+                  "point": -12.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:30Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 144.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.95,
+                  "point": 144.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-12-28T08:10:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Charleston Southern Buccaneers",
+                  "price": 7.6
+                },
+                {
+                  "name": "Old Dominion Monarchs",
+                  "price": 1.11
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Charleston Southern Buccaneers",
+                  "price": 1.88,
+                  "point": 12.5
+                },
+                {
+                  "name": "Old Dominion Monarchs",
+                  "price": 1.96,
+                  "point": -12.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 144.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.96,
+                  "point": 144.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d326057374497f1602ae8d72ef618254",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T00:00:00Z",
+      "home_team": "Kentucky Wildcats",
+      "away_team": "Gardner-Webb Bulldogs",
+      "bookmakers": [
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-28T08:10:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:57Z",
+              "outcomes": [
+                {
+                  "name": "Gardner-Webb Bulldogs",
+                  "price": 13.5
+                },
+                {
+                  "name": "Kentucky Wildcats",
+                  "price": 1.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Gardner-Webb Bulldogs",
+                  "price": 1.83,
+                  "point": 30.5
+                },
+                {
+                  "name": "Kentucky Wildcats",
+                  "price": 1.83,
+                  "point": -30.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 146.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 146.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-28T08:10:19Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Gardner-Webb Bulldogs",
+                  "price": 1.83,
+                  "point": 30.5
+                },
+                {
+                  "name": "Kentucky Wildcats",
+                  "price": 1.83,
+                  "point": -30.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 146.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 146.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Gardner-Webb Bulldogs",
+                  "price": 1.83,
+                  "point": 30.5
+                },
+                {
+                  "name": "Kentucky Wildcats",
+                  "price": 1.83,
+                  "point": -30.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 147.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 147.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-28T08:10:30Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:30Z",
+              "outcomes": [
+                {
+                  "name": "Gardner-Webb Bulldogs",
+                  "price": 1.91,
+                  "point": 30.5
+                },
+                {
+                  "name": "Kentucky Wildcats",
+                  "price": 1.91,
+                  "point": -30.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:30Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 146.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 146.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-28T08:10:31Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Gardner-Webb Bulldogs",
+                  "price": 1.88,
+                  "point": 31.5
+                },
+                {
+                  "name": "Kentucky Wildcats",
+                  "price": 1.92,
+                  "point": -31.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.95,
+                  "point": 148.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 148.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Gardner-Webb Bulldogs",
+                  "price": 1.88,
+                  "point": 31.5
+                },
+                {
+                  "name": "Kentucky Wildcats",
+                  "price": 1.92,
+                  "point": -31.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Gardner-Webb Bulldogs",
+                  "price": 1.87,
+                  "point": 31.5
+                },
+                {
+                  "name": "Kentucky Wildcats",
+                  "price": 1.89,
+                  "point": -31.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-28T08:02:09Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:02:09Z",
+              "outcomes": [
+                {
+                  "name": "Gardner-Webb Bulldogs",
+                  "price": 1.07
+                },
+                {
+                  "name": "Kentucky Wildcats",
+                  "price": 1.01
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c01d567fb86e496895ccc9337c1f16f",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T00:00:00Z",
+      "home_team": "Ole Miss Rebels",
+      "away_team": "Jackson St Tigers",
+      "bookmakers": [
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Jackson St Tigers",
+                  "price": 1.83,
+                  "point": 34.5
+                },
+                {
+                  "name": "Ole Miss Rebels",
+                  "price": 1.83,
+                  "point": -34.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 142.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 142.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-12-28T08:10:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Jackson St Tigers",
+                  "price": 13.5
+                },
+                {
+                  "name": "Ole Miss Rebels",
+                  "price": 1.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Jackson St Tigers",
+                  "price": 1.85,
+                  "point": 34.5
+                },
+                {
+                  "name": "Ole Miss Rebels",
+                  "price": 1.85,
+                  "point": -34.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.82,
+                  "point": 141.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 141.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-28T08:10:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:57Z",
+              "outcomes": [
+                {
+                  "name": "Jackson St Tigers",
+                  "price": 13.5
+                },
+                {
+                  "name": "Ole Miss Rebels",
+                  "price": 1.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-28T08:10:19Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Jackson St Tigers",
+                  "price": 1.83,
+                  "point": 34.5
+                },
+                {
+                  "name": "Ole Miss Rebels",
+                  "price": 1.83,
+                  "point": -34.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 142.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 142.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Jackson St Tigers",
+                  "price": 50.0
+                },
+                {
+                  "name": "Ole Miss Rebels",
+                  "price": 1.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Jackson St Tigers",
+                  "price": 1.83,
+                  "point": 34.5
+                },
+                {
+                  "name": "Ole Miss Rebels",
+                  "price": 1.83,
+                  "point": -34.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 140.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 140.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-28T08:10:30Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:30Z",
+              "outcomes": [
+                {
+                  "name": "Jackson St Tigers",
+                  "price": 1.91,
+                  "point": 34.5
+                },
+                {
+                  "name": "Ole Miss Rebels",
+                  "price": 1.91,
+                  "point": -34.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:30Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 141.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 141.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-28T08:10:31Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Jackson St Tigers",
+                  "price": 1.89,
+                  "point": 34.5
+                },
+                {
+                  "name": "Ole Miss Rebels",
+                  "price": 1.89,
+                  "point": -34.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 142.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 142.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Jackson St Tigers",
+                  "price": 1.89,
+                  "point": 34.5
+                },
+                {
+                  "name": "Ole Miss Rebels",
+                  "price": 1.89,
+                  "point": -34.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Jackson St Tigers",
+                  "price": 1.88,
+                  "point": 34.5
+                },
+                {
+                  "name": "Ole Miss Rebels",
+                  "price": 1.88,
+                  "point": -34.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-12-28T08:10:17Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Jackson St Tigers",
+                  "price": 1.92,
+                  "point": 34.5
+                },
+                {
+                  "name": "Ole Miss Rebels",
+                  "price": 1.92,
+                  "point": -34.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 141.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.96,
+                  "point": 141.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6e25088f50cd8557f2fbf145a870ad55",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T00:30:00Z",
+      "home_team": "Mississippi St Bulldogs",
+      "away_team": "Campbell Fighting Camels",
+      "bookmakers": [
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-12-28T08:10:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 10.0
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.03
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 1.82,
+                  "point": 18.5
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.88,
+                  "point": -18.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 153.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 153.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 11.0
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.03
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 1.83,
+                  "point": 18.5
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.83,
+                  "point": -18.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 153.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 153.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-28T08:10:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:57Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 10.0
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.03
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-28T08:10:19Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 11.0
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.03
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 1.83,
+                  "point": 18.5
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.83,
+                  "point": -18.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 153.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 153.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 13.0
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.02
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 2.0,
+                  "point": 17.5
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.73,
+                  "point": -17.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 153.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 153.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 13.0
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.01
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 1.87,
+                  "point": 18.5
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.93,
+                  "point": -18.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-28T08:10:31Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 13.0
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.02
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 1.87,
+                  "point": 18.5
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.93,
+                  "point": -18.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 153.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 153.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 13.0
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.01
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 1.85,
+                  "point": 18.5
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.91,
+                  "point": -18.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-28T08:10:30Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:29Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 12.56
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.04
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:29Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 1.91,
+                  "point": 18.0
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.91,
+                  "point": -18.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:29Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 154.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 154.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-12-28T08:10:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 13.2
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.04
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 1.92,
+                  "point": 18.0
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.92,
+                  "point": -18.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 153.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 153.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betanysports",
+          "title": "BetAnything",
+          "last_update": "2026-12-28T08:10:18Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 1.91,
+                  "point": 18.0
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.91,
+                  "point": -18.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-28T08:11:07Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:11:07Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 1.92,
+                  "point": 18.5
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.93,
+                  "point": -18.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:11:07Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 153.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.99,
+                  "point": 153.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "last_update": "2026-12-28T08:10:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:04Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 11.75
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.03
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:04Z",
+              "outcomes": [
+                {
+                  "name": "Campbell Fighting Camels",
+                  "price": 1.91,
+                  "point": 18.5
+                },
+                {
+                  "name": "Mississippi St Bulldogs",
+                  "price": 1.91,
+                  "point": -18.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 153.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 153.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a356d27c94681d440ff9b7d7b815acdf",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T00:30:00Z",
+      "home_team": "Central Arkansas Bears",
+      "away_team": "Stetson Hatters",
+      "bookmakers": [
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-28T08:10:30Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:30Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.87,
+                  "point": -14.0
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 1.95,
+                  "point": 14.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:30Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 156.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 156.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-28T08:10:19Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.07
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 7.5
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 2.0,
+                  "point": -14.5
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 1.73,
+                  "point": 14.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 156.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 156.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.06
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 7.5
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 2.0,
+                  "point": -14.5
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 1.73,
+                  "point": 14.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 156.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 156.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-12-28T08:10:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.09
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 8.35
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.92,
+                  "point": -14.5
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 1.92,
+                  "point": 14.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 156.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 156.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-12-28T08:10:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.07
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 7.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.9,
+                  "point": -14.5
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 1.8,
+                  "point": 14.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 156.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.82,
+                  "point": 156.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-28T08:10:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:57Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.07
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 7.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.06
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 8.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.73,
+                  "point": -13.5
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 2.0,
+                  "point": 13.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 156.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 156.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-28T08:10:31Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.08
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 8.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.87,
+                  "point": -13.5
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 1.93,
+                  "point": 13.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 156.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 156.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.06
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 8.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.87,
+                  "point": -13.5
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 1.93,
+                  "point": 13.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.06
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 8.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Central Arkansas Bears",
+                  "price": 1.85,
+                  "point": -13.5
+                },
+                {
+                  "name": "Stetson Hatters",
+                  "price": 1.92,
+                  "point": 13.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8bd1b32adc46d36cd86f9811570feed0",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T00:30:00Z",
+      "home_team": "Texas Tech Red Raiders",
+      "away_team": "Miss Valley St Delta Devils",
+      "bookmakers": [
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-28T08:10:30Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:30Z",
+              "outcomes": [
+                {
+                  "name": "Miss Valley St Delta Devils",
+                  "price": 1.87,
+                  "point": 38.5
+                },
+                {
+                  "name": "Texas Tech Red Raiders",
+                  "price": 1.95,
+                  "point": -38.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:30Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 132.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 132.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Miss Valley St Delta Devils",
+                  "price": 2.0,
+                  "point": 36.5
+                },
+                {
+                  "name": "Texas Tech Red Raiders",
+                  "price": 1.73,
+                  "point": -36.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 133.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 133.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-28T08:10:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:57Z",
+              "outcomes": [
+                {
+                  "name": "Miss Valley St Delta Devils",
+                  "price": 13.5
+                },
+                {
+                  "name": "Texas Tech Red Raiders",
+                  "price": 1.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-12-28T08:10:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Miss Valley St Delta Devils",
+                  "price": 13.5
+                },
+                {
+                  "name": "Texas Tech Red Raiders",
+                  "price": 1.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Miss Valley St Delta Devils",
+                  "price": 1.8,
+                  "point": 37.5
+                },
+                {
+                  "name": "Texas Tech Red Raiders",
+                  "price": 1.9,
+                  "point": -37.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 132.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.9,
+                  "point": 132.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Miss Valley St Delta Devils",
+                  "price": 100.0
+                },
+                {
+                  "name": "Texas Tech Red Raiders",
+                  "price": 1.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Miss Valley St Delta Devils",
+                  "price": 1.83,
+                  "point": 36.5
+                },
+                {
+                  "name": "Texas Tech Red Raiders",
+                  "price": 1.83,
+                  "point": -36.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 134.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 134.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-12-28T08:10:17Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Miss Valley St Delta Devils",
+                  "price": 1.88,
+                  "point": 37.5
+                },
+                {
+                  "name": "Texas Tech Red Raiders",
+                  "price": 1.96,
+                  "point": -37.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 132.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 132.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-28T08:10:19Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Miss Valley St Delta Devils",
+                  "price": 2.0,
+                  "point": 36.5
+                },
+                {
+                  "name": "Texas Tech Red Raiders",
+                  "price": 1.73,
+                  "point": -36.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 133.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 133.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Miss Valley St Delta Devils",
+                  "price": 1.81,
+                  "point": 36.5
+                },
+                {
+                  "name": "Texas Tech Red Raiders",
+                  "price": 1.94,
+                  "point": -36.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Miss Valley St Delta Devils",
+                  "price": 1.83,
+                  "point": 36.5
+                },
+                {
+                  "name": "Texas Tech Red Raiders",
+                  "price": 1.96,
+                  "point": -36.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-28T08:10:31Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Miss Valley St Delta Devils",
+                  "price": 1.83,
+                  "point": 36.5
+                },
+                {
+                  "name": "Texas Tech Red Raiders",
+                  "price": 1.96,
+                  "point": -36.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.0,
+                  "point": 135.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.82,
+                  "point": 135.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5842eba937740ae02ed257b67881dc26",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T01:00:00Z",
+      "home_team": "LSU Tigers",
+      "away_team": "Washington St Cougars",
+      "bookmakers": [
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.01
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 17.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.83,
+                  "point": -20.5
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 1.83,
+                  "point": 20.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 152.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 152.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.01
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 15.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.83,
+                  "point": -20.5
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 1.83,
+                  "point": 20.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 152.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 152.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-28T08:10:19Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.02
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 15.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.83,
+                  "point": -20.5
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 1.83,
+                  "point": 20.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 152.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 152.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-28T08:10:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:58Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.01
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 11.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-12-28T08:10:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.01
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 11.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.85,
+                  "point": -20.5
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 1.85,
+                  "point": 20.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.82,
+                  "point": 152.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 152.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.87,
+                  "point": -20.5
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 1.93,
+                  "point": 20.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.85,
+                  "point": -20.5
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 1.92,
+                  "point": 20.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-28T08:10:31Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.87,
+                  "point": -20.5
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 1.93,
+                  "point": 20.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 152.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 152.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-28T08:10:30Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:29Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.02
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 16.92
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:29Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.87,
+                  "point": -20.5
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 1.95,
+                  "point": 20.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:29Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 153.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 153.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-12-28T08:10:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.01
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 17.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.88,
+                  "point": -20.5
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 1.96,
+                  "point": 20.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 152.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 152.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betanysports",
+          "title": "BetAnything",
+          "last_update": "2026-12-28T08:10:18Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.91,
+                  "point": -20.5
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 1.91,
+                  "point": 20.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-28T08:11:07Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:11:07Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.95,
+                  "point": -21.0
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 1.9,
+                  "point": 21.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:11:07Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.86,
+                  "point": 152.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.96,
+                  "point": 152.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "last_update": "2026-12-28T08:10:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:04Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.02
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 14.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:04Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.91,
+                  "point": -20.5
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 1.91,
+                  "point": 20.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 153.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 153.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-28T08:11:08Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:11:08Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.02
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 24.0
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "last_update": "2026-12-28T08:11:08Z",
+              "outcomes": [
+                {
+                  "name": "LSU Tigers",
+                  "price": 1.05
+                },
+                {
+                  "name": "Washington St Cougars",
+                  "price": 110.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7fefbb55e86ca0d1c686e91830da7017",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T01:00:00Z",
+      "home_team": "Oklahoma Sooners",
+      "away_team": "UL Monroe Warhawks",
+      "bookmakers": [
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.0
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 41.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.83,
+                  "point": -27.5
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 1.83,
+                  "point": 27.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 142.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 142.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-28T08:10:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:58Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.0
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 13.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.0
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 29.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.83,
+                  "point": -27.5
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 1.83,
+                  "point": 27.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 142.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 142.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-28T08:10:19Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.0
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 29.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.83,
+                  "point": -27.5
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 1.83,
+                  "point": 27.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 142.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 142.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-12-28T08:10:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.0
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 13.5
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.85,
+                  "point": -27.5
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 1.85,
+                  "point": 27.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.82,
+                  "point": 142.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 142.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.93,
+                  "point": -27.5
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 1.87,
+                  "point": 27.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.91,
+                  "point": -27.5
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 1.85,
+                  "point": 27.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-28T08:10:31Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.93,
+                  "point": -27.5
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 1.87,
+                  "point": 27.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 143.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 143.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-28T08:10:30Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:29Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.87,
+                  "point": -27.5
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 1.95,
+                  "point": 27.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:29Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 143.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 143.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-12-28T08:10:17Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.92,
+                  "point": -27.5
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 1.92,
+                  "point": 27.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.96,
+                  "point": 143.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 143.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betanysports",
+          "title": "BetAnything",
+          "last_update": "2026-12-28T08:10:18Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.87,
+                  "point": -27.5
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 1.95,
+                  "point": 27.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-28T08:11:07Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:11:07Z",
+              "outcomes": [
+                {
+                  "name": "Oklahoma Sooners",
+                  "price": 1.95,
+                  "point": -27.5
+                },
+                {
+                  "name": "UL Monroe Warhawks",
+                  "price": 1.89,
+                  "point": 27.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:11:07Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 143.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 143.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "187caecaf091f8458d10647c13cb7c38",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T01:00:00Z",
+      "home_team": "Tarleton State Texans",
+      "away_team": "West Florida Argonauts",
+      "bookmakers": [
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Tarleton State Texans",
+                  "price": 1.26
+                },
+                {
+                  "name": "West Florida Argonauts",
+                  "price": 3.72
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Tarleton State Texans",
+                  "price": 1.83,
+                  "point": -7.5
+                },
+                {
+                  "name": "West Florida Argonauts",
+                  "price": 1.83,
+                  "point": 7.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 142.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 142.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-28T08:10:30Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:30Z",
+              "outcomes": [
+                {
+                  "name": "Tarleton State Texans",
+                  "price": 1.91,
+                  "point": -8.0
+                },
+                {
+                  "name": "West Florida Argonauts",
+                  "price": 1.91,
+                  "point": 8.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:30Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 143.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 143.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Tarleton State Texans",
+                  "price": 1.29
+                },
+                {
+                  "name": "West Florida Argonauts",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Tarleton State Texans",
+                  "price": 2.05,
+                  "point": -7.5
+                },
+                {
+                  "name": "West Florida Argonauts",
+                  "price": 1.78,
+                  "point": 7.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Tarleton State Texans",
+                  "price": 1.29
+                },
+                {
+                  "name": "West Florida Argonauts",
+                  "price": 3.45
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Tarleton State Texans",
+                  "price": 2.02,
+                  "point": -7.5
+                },
+                {
+                  "name": "West Florida Argonauts",
+                  "price": 1.76,
+                  "point": 7.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-12-28T08:10:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Tarleton State Texans",
+                  "price": 1.29
+                },
+                {
+                  "name": "West Florida Argonauts",
+                  "price": 3.7
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Tarleton State Texans",
+                  "price": 1.92,
+                  "point": -7.5
+                },
+                {
+                  "name": "West Florida Argonauts",
+                  "price": 1.92,
+                  "point": 7.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 142.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 142.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d98dd78f86ea6c6296b9191a1f193391",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T02:00:00Z",
+      "home_team": "Arizona Wildcats",
+      "away_team": "Incarnate Word Cardinals",
+      "bookmakers": [
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-12-28T08:10:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Arizona Wildcats",
+                  "price": 1.0
+                },
+                {
+                  "name": "Incarnate Word Cardinals",
+                  "price": 13.5
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Arizona Wildcats",
+                  "price": 1.85,
+                  "point": -36.5
+                },
+                {
+                  "name": "Incarnate Word Cardinals",
+                  "price": 1.85,
+                  "point": 36.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.82,
+                  "point": 150.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 150.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-28T08:10:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:58Z",
+              "outcomes": [
+                {
+                  "name": "Arizona Wildcats",
+                  "price": 1.0
+                },
+                {
+                  "name": "Incarnate Word Cardinals",
+                  "price": 13.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Arizona Wildcats",
+                  "price": 1.83,
+                  "point": -36.5
+                },
+                {
+                  "name": "Incarnate Word Cardinals",
+                  "price": 1.83,
+                  "point": 36.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 150.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 150.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-28T08:10:19Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Arizona Wildcats",
+                  "price": 1.83,
+                  "point": -36.5
+                },
+                {
+                  "name": "Incarnate Word Cardinals",
+                  "price": 1.83,
+                  "point": 36.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 150.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 150.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Arizona Wildcats",
+                  "price": 1.0
+                },
+                {
+                  "name": "Incarnate Word Cardinals",
+                  "price": 100.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Arizona Wildcats",
+                  "price": 1.83,
+                  "point": -36.5
+                },
+                {
+                  "name": "Incarnate Word Cardinals",
+                  "price": 1.83,
+                  "point": 36.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 151.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 151.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-28T08:10:30Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:30Z",
+              "outcomes": [
+                {
+                  "name": "Arizona Wildcats",
+                  "price": 1.91,
+                  "point": -37.0
+                },
+                {
+                  "name": "Incarnate Word Cardinals",
+                  "price": 1.91,
+                  "point": 37.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:30Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 151.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.95,
+                  "point": 151.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-28T08:10:31Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Arizona Wildcats",
+                  "price": 1.91,
+                  "point": -37.5
+                },
+                {
+                  "name": "Incarnate Word Cardinals",
+                  "price": 1.88,
+                  "point": 37.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.93,
+                  "point": 150.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 150.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Arizona Wildcats",
+                  "price": 1.91,
+                  "point": -37.5
+                },
+                {
+                  "name": "Incarnate Word Cardinals",
+                  "price": 1.88,
+                  "point": 37.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Arizona Wildcats",
+                  "price": 1.88,
+                  "point": -37.5
+                },
+                {
+                  "name": "Incarnate Word Cardinals",
+                  "price": 1.87,
+                  "point": 37.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-12-28T08:10:17Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Arizona Wildcats",
+                  "price": 1.92,
+                  "point": -36.5
+                },
+                {
+                  "name": "Incarnate Word Cardinals",
+                  "price": 1.92,
+                  "point": 36.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 151.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 151.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05df94b23600bcb58539bac252393ba0",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T03:00:00Z",
+      "home_team": "Washington Huskies",
+      "away_team": "Cornell Big Red",
+      "bookmakers": [
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-12-28T08:10:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 7.5
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.06
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 1.85,
+                  "point": 14.5
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.85,
+                  "point": -14.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 159.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 159.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 8.0
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.06
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 1.83,
+                  "point": 14.5
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.83,
+                  "point": -14.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 159.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 159.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-28T08:10:19Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 8.0
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.06
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 1.83,
+                  "point": 14.5
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.83,
+                  "point": -14.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 159.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 159.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-28T08:10:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:58Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 7.5
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.06
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 7.5
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.07
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 1.8,
+                  "point": 14.5
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.91,
+                  "point": -14.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 159.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 159.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 9.0
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.04
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 2.16,
+                  "point": 13.5
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.7,
+                  "point": -13.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-28T08:10:31Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 9.0
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.06
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 2.16,
+                  "point": 13.5
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.7,
+                  "point": -13.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 160.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 160.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 9.0
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.04
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 2.14,
+                  "point": 13.5
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.68,
+                  "point": -13.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-28T08:10:30Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:29Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 8.95
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.08
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:29Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 1.93,
+                  "point": 14.5
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.88,
+                  "point": -14.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:29Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 159.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 159.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "gtbets",
+          "title": "GTbets",
+          "last_update": "2026-12-28T08:10:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 9.05
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.08
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 1.92,
+                  "point": 14.5
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.92,
+                  "point": -14.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:17Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 159.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 159.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betanysports",
+          "title": "BetAnything",
+          "last_update": "2026-12-28T08:10:18Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 1.91,
+                  "point": 14.5
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.91,
+                  "point": -14.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "mybookieag",
+          "title": "MyBookie.ag",
+          "last_update": "2026-12-28T08:10:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:04Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 8.2
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.08
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:04Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 1.91,
+                  "point": 14.5
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.91,
+                  "point": -14.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:04Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 159.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 159.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-28T08:11:07Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:11:07Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 9.62
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.07
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:11:07Z",
+              "outcomes": [
+                {
+                  "name": "Cornell Big Red",
+                  "price": 1.93,
+                  "point": 14.5
+                },
+                {
+                  "name": "Washington Huskies",
+                  "price": 1.92,
+                  "point": -14.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:11:07Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 159.0
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 159.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a510424cdc0771e98b35466d95527fb2",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T17:00:00Z",
+      "home_team": "Clemson Tigers",
+      "away_team": "Virginia Cavaliers",
+      "bookmakers": [
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Clemson Tigers",
+                  "price": 5.0
+                },
+                {
+                  "name": "Virginia Cavaliers",
+                  "price": 1.14
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Clemson Tigers",
+                  "price": 2.0,
+                  "point": 10.5
+                },
+                {
+                  "name": "Virginia Cavaliers",
+                  "price": 1.73,
+                  "point": -10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 139.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 139.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-28T08:10:19Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Clemson Tigers",
+                  "price": 5.5
+                },
+                {
+                  "name": "Virginia Cavaliers",
+                  "price": 1.12
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Clemson Tigers",
+                  "price": 1.83,
+                  "point": 10.5
+                },
+                {
+                  "name": "Virginia Cavaliers",
+                  "price": 1.83,
+                  "point": -10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 139.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 139.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-28T08:10:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:58Z",
+              "outcomes": [
+                {
+                  "name": "Clemson Tigers",
+                  "price": 5.0
+                },
+                {
+                  "name": "Virginia Cavaliers",
+                  "price": 1.14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Clemson Tigers",
+                  "price": 5.5
+                },
+                {
+                  "name": "Virginia Cavaliers",
+                  "price": 1.12
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Clemson Tigers",
+                  "price": 1.83,
+                  "point": 10.5
+                },
+                {
+                  "name": "Virginia Cavaliers",
+                  "price": 1.83,
+                  "point": -10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 139.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 139.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-12-28T08:10:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Clemson Tigers",
+                  "price": 5.0
+                },
+                {
+                  "name": "Virginia Cavaliers",
+                  "price": 1.14
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Clemson Tigers",
+                  "price": 1.88,
+                  "point": 10.5
+                },
+                {
+                  "name": "Virginia Cavaliers",
+                  "price": 1.82,
+                  "point": -10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 139.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 139.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Clemson Tigers",
+                  "price": 6.1
+                },
+                {
+                  "name": "Virginia Cavaliers",
+                  "price": 1.11
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Clemson Tigers",
+                  "price": 1.91,
+                  "point": 10.5
+                },
+                {
+                  "name": "Virginia Cavaliers",
+                  "price": 1.88,
+                  "point": -10.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Clemson Tigers",
+                  "price": 6.1
+                },
+                {
+                  "name": "Virginia Cavaliers",
+                  "price": 1.11
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Clemson Tigers",
+                  "price": 1.88,
+                  "point": 10.5
+                },
+                {
+                  "name": "Virginia Cavaliers",
+                  "price": 1.87,
+                  "point": -10.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-28T08:10:31Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Clemson Tigers",
+                  "price": 6.1
+                },
+                {
+                  "name": "Virginia Cavaliers",
+                  "price": 1.12
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Clemson Tigers",
+                  "price": 1.91,
+                  "point": 10.5
+                },
+                {
+                  "name": "Virginia Cavaliers",
+                  "price": 1.88,
+                  "point": -10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 140.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 140.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "32b9775f096e2a7e0f7c41d7e35d20de",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-29T23:00:00Z",
+      "home_team": "Florida St Seminoles",
+      "away_team": "Syracuse Orange",
+      "bookmakers": [
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-12-28T08:10:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Florida St Seminoles",
+                  "price": 1.95
+                },
+                {
+                  "name": "Syracuse Orange",
+                  "price": 1.78
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Florida St Seminoles",
+                  "price": 1.82,
+                  "point": 1.5
+                },
+                {
+                  "name": "Syracuse Orange",
+                  "price": 1.88,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.82,
+                  "point": 157.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 157.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Florida St Seminoles",
+                  "price": 2.0
+                },
+                {
+                  "name": "Syracuse Orange",
+                  "price": 1.73
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Florida St Seminoles",
+                  "price": 1.83,
+                  "point": 1.5
+                },
+                {
+                  "name": "Syracuse Orange",
+                  "price": 1.83,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 156.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 156.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-28T08:10:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:58Z",
+              "outcomes": [
+                {
+                  "name": "Florida St Seminoles",
+                  "price": 1.95
+                },
+                {
+                  "name": "Syracuse Orange",
+                  "price": 1.78
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-28T08:10:19Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Florida St Seminoles",
+                  "price": 2.0
+                },
+                {
+                  "name": "Syracuse Orange",
+                  "price": 1.73
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Florida St Seminoles",
+                  "price": 1.83,
+                  "point": 1.5
+                },
+                {
+                  "name": "Syracuse Orange",
+                  "price": 1.83,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 157.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 157.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Florida St Seminoles",
+                  "price": 2.0
+                },
+                {
+                  "name": "Syracuse Orange",
+                  "price": 1.73
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Florida St Seminoles",
+                  "price": 1.83,
+                  "point": 1.5
+                },
+                {
+                  "name": "Syracuse Orange",
+                  "price": 1.83,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 157.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 157.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Florida St Seminoles",
+                  "price": 1.88
+                },
+                {
+                  "name": "Syracuse Orange",
+                  "price": 1.88
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Florida St Seminoles",
+                  "price": 2.02,
+                  "point": -1.5
+                },
+                {
+                  "name": "Syracuse Orange",
+                  "price": 1.8,
+                  "point": 1.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-28T08:10:31Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Florida St Seminoles",
+                  "price": 1.89
+                },
+                {
+                  "name": "Syracuse Orange",
+                  "price": 1.89
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Florida St Seminoles",
+                  "price": 2.02,
+                  "point": -1.5
+                },
+                {
+                  "name": "Syracuse Orange",
+                  "price": 1.8,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.02,
+                  "point": 160.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 160.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Florida St Seminoles",
+                  "price": 1.88
+                },
+                {
+                  "name": "Syracuse Orange",
+                  "price": 1.88
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Florida St Seminoles",
+                  "price": 2.0,
+                  "point": -1.5
+                },
+                {
+                  "name": "Syracuse Orange",
+                  "price": 1.78,
+                  "point": 1.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "234bc707ac290092cf9301880e952769",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-30T01:00:00Z",
+      "home_team": "Miami Hurricanes",
+      "away_team": "NC State Wolfpack",
+      "bookmakers": [
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "price": 1.14
+                },
+                {
+                  "name": "NC State Wolfpack",
+                  "price": 5.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "price": 2.0,
+                  "point": -10.5
+                },
+                {
+                  "name": "NC State Wolfpack",
+                  "price": 1.73,
+                  "point": 10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 155.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 155.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "price": 1.14
+                },
+                {
+                  "name": "NC State Wolfpack",
+                  "price": 5.25
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "price": 1.93,
+                  "point": -10.5
+                },
+                {
+                  "name": "NC State Wolfpack",
+                  "price": 1.85,
+                  "point": 10.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-28T08:10:31Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "price": 1.16
+                },
+                {
+                  "name": "NC State Wolfpack",
+                  "price": 5.25
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "price": 1.93,
+                  "point": -10.5
+                },
+                {
+                  "name": "NC State Wolfpack",
+                  "price": 1.85,
+                  "point": 10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 156.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 156.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "price": 1.14
+                },
+                {
+                  "name": "NC State Wolfpack",
+                  "price": 5.25
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "price": 1.92,
+                  "point": -10.5
+                },
+                {
+                  "name": "NC State Wolfpack",
+                  "price": 1.83,
+                  "point": 10.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-28T08:10:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:58Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "price": 1.18
+                },
+                {
+                  "name": "NC State Wolfpack",
+                  "price": 4.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-12-28T08:10:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "price": 1.18
+                },
+                {
+                  "name": "NC State Wolfpack",
+                  "price": 4.4
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 155.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.82,
+                  "point": 155.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "price": 1.17
+                },
+                {
+                  "name": "NC State Wolfpack",
+                  "price": 4.5
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "price": 1.83,
+                  "point": -10.5
+                },
+                {
+                  "name": "NC State Wolfpack",
+                  "price": 1.83,
+                  "point": 10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 155.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 155.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-28T08:10:19Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "price": 1.17
+                },
+                {
+                  "name": "NC State Wolfpack",
+                  "price": 4.5
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Miami Hurricanes",
+                  "price": 1.83,
+                  "point": -10.5
+                },
+                {
+                  "name": "NC State Wolfpack",
+                  "price": 1.83,
+                  "point": 10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 155.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 155.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acfeda6cc1ee0242b2126833f73262d5",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2026-12-30T03:00:00Z",
+      "home_team": "UCLA Bruins",
+      "away_team": "San Diego St Aztecs",
+      "bookmakers": [
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "San Diego St Aztecs",
+                  "price": 4.27
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.21
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "San Diego St Aztecs",
+                  "price": 1.8,
+                  "point": 9.5
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.91,
+                  "point": -9.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 148.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 148.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_nl",
+          "title": "Unibet (NL)",
+          "last_update": "2026-12-28T08:10:31Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "San Diego St Aztecs",
+                  "price": 5.0
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.17
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "San Diego St Aztecs",
+                  "price": 1.88,
+                  "point": 9.5
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.91,
+                  "point": -9.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:31Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 148.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 148.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_se",
+          "title": "Unibet (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "San Diego St Aztecs",
+                  "price": 5.0
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.16
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "San Diego St Aztecs",
+                  "price": 1.88,
+                  "point": 9.5
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.91,
+                  "point": -9.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2026-12-28T08:10:54Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "San Diego St Aztecs",
+                  "price": 5.0
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.16
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:54Z",
+              "outcomes": [
+                {
+                  "name": "San Diego St Aztecs",
+                  "price": 1.87,
+                  "point": 9.5
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.88,
+                  "point": -9.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2026-12-28T08:10:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "San Diego St Aztecs",
+                  "price": 4.7
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.15
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "San Diego St Aztecs",
+                  "price": 1.82,
+                  "point": 9.5
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.88,
+                  "point": -9.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:43Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.82,
+                  "point": 148.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 148.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-28T08:10:58Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:58Z",
+              "outcomes": [
+                {
+                  "name": "San Diego St Aztecs",
+                  "price": 4.7
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2026-12-28T08:10:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "San Diego St Aztecs",
+                  "price": 4.75
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.15
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "San Diego St Aztecs",
+                  "price": 1.83,
+                  "point": 9.5
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.83,
+                  "point": -9.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 148.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 148.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-28T08:10:19Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-28T08:10:19Z",
+              "outcomes": [
+                {
+                  "name": "San Diego St Aztecs",
+                  "price": 4.75
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.15
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-28T08:10:19Z",
+              "outcomes": [
+                {
+                  "name": "San Diego St Aztecs",
+                  "price": 1.83,
+                  "point": 9.5
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.83,
+                  "point": -9.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-28T08:10:19Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 148.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 148.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d09c21f35215b283f7dbe83fbef42919",
+      "sport_key": "basketball_ncaab",
+      "sport_title": "NCAAB",
+      "commence_time": "2027-01-02T23:00:00Z",
+      "home_team": "Texas Longhorns",
+      "away_team": "Florida Gators",
+      "bookmakers": []
+    }
+  ]
+}
