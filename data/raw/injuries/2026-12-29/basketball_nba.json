@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-29T16:30:17Z",
+  "fetched_at_utc": "2026-12-29T20:04:12Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -511,6 +511,12 @@
   "response": {
     "Atlanta Hawks": [
       {
+        "oyuncu": "CJ McCollum",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 14.5
+      },
+      {
         "oyuncu": "Mouhamed Gueye",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -527,12 +533,6 @@
         "durum": "oynamayacak",
         "yildiz": true,
         "sayi_ort": 19.7
-      },
-      {
-        "oyuncu": "CJ McCollum",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 14.5
       },
       {
         "oyuncu": "Asa Newell",
@@ -557,10 +557,10 @@
     ],
     "Charlotte Hornets": [
       {
-        "oyuncu": "Moussa Diabate",
+        "oyuncu": "Kon Knueppel",
         "durum": "oynamayacak",
         "yildiz": false,
-        "sayi_ort": 9.8
+        "sayi_ort": 3.0
       },
       {
         "oyuncu": "Coby White",
@@ -569,10 +569,10 @@
         "sayi_ort": 18.1
       },
       {
-        "oyuncu": "Kon Knueppel",
+        "oyuncu": "Moussa Diabate",
         "durum": "oynamayacak",
         "yildiz": false,
-        "sayi_ort": 3.0
+        "sayi_ort": 9.8
       }
     ],
     "Chicago Bulls": [
@@ -651,6 +651,12 @@
     ],
     "Detroit Pistons": [
       {
+        "oyuncu": "John Collins",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 12.2
+      },
+      {
         "oyuncu": "Taurean Prince",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -677,19 +683,7 @@
         "sayi_ort": 10.0
       },
       {
-        "oyuncu": "Moses Moody",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": null
-      },
-      {
         "oyuncu": "Jimmy Butler III",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": null
-      },
-      {
-        "oyuncu": "Kristaps Porzingis",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": null
@@ -776,6 +770,12 @@
       }
     ],
     "Milwaukee Bucks": [
+      {
+        "oyuncu": "Ryan Rollins",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 12.7
+      },
       {
         "oyuncu": "Jaime Jaquez Jr.",
         "durum": "oynamayacak",
@@ -891,12 +891,6 @@
         "durum": "oynamayacak",
         "yildiz": true,
         "sayi_ort": 24.5
-      },
-      {
-        "oyuncu": "Jase Richardson",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 4.3
       },
       {
         "oyuncu": "Franz Wagner",
@@ -1046,6 +1040,18 @@
       }
     ],
     "Washington Wizards": [
+      {
+        "oyuncu": "Kristaps Porzingis",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Moses Moody",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
       {
         "oyuncu": "Tristan Vukcevic",
         "durum": "oynamayacak",

@@ -1,10 +1,9 @@
 {
-  "fetched_at_utc": "2026-12-29T12:23:18Z",
+  "fetched_at_utc": "2026-12-29T20:04:12Z",
   "league": "basketball_ncaab",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2026-12-28",
       "2026-12-29"
     ]
   },
@@ -359,6 +358,38 @@
       "kaynak": "espn",
       "kaynak_id": "401924726",
       "kaynak_mac": "Washington Huskies - Cornell Big Red",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "a510424cdc0771e98b35466d95527fb2",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T17:00:00Z",
+      "completed": true,
+      "home_team": "Clemson Tigers",
+      "away_team": "Virginia Cavaliers",
+      "scores": [
+        {
+          "name": "Clemson Tigers",
+          "score": "65"
+        },
+        {
+          "name": "Virginia Cavaliers",
+          "score": "74"
+        }
+      ],
+      "periyotlar": [
+        [
+          36,
+          32
+        ],
+        [
+          29,
+          42
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401918095",
+      "kaynak_mac": "Clemson Tigers - Virginia Cavaliers",
       "benzerlik": 1.0
     }
   ]
