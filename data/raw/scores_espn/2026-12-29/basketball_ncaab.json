@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-29T20:04:12Z",
+  "fetched_at_utc": "2026-12-29T23:17:21Z",
   "league": "basketball_ncaab",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -391,6 +391,134 @@
       "kaynak_id": "401918095",
       "kaynak_mac": "Clemson Tigers - Virginia Cavaliers",
       "benzerlik": 1.0
+    },
+    {
+      "id": "80cf1893365d9d6196176172432033cb",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T19:00:00Z",
+      "completed": true,
+      "home_team": "Bryant Bulldogs",
+      "away_team": "Harvard Crimson",
+      "scores": [
+        {
+          "name": "Bryant Bulldogs",
+          "score": "51"
+        },
+        {
+          "name": "Harvard Crimson",
+          "score": "75"
+        }
+      ],
+      "periyotlar": [
+        [
+          27,
+          35
+        ],
+        [
+          24,
+          40
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401920361",
+      "kaynak_mac": "Bryant Bulldogs - Harvard Crimson",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "2241d9004e3a0d3aa31368ee8d222aa1",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T19:00:00Z",
+      "completed": true,
+      "home_team": "Dartmouth Big Green",
+      "away_team": "Stonehill Skyhawks",
+      "scores": [
+        {
+          "name": "Dartmouth Big Green",
+          "score": "47"
+        },
+        {
+          "name": "Stonehill Skyhawks",
+          "score": "55"
+        }
+      ],
+      "periyotlar": [
+        [
+          21,
+          24
+        ],
+        [
+          26,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401919855",
+      "kaynak_mac": "Dartmouth Big Green - Stonehill Skyhawks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "3a3b379e031c1e28f7d952f6aa9daaae",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T19:00:00Z",
+      "completed": true,
+      "home_team": "Oklahoma St Cowboys",
+      "away_team": "Houston Christian Huskies",
+      "scores": [
+        {
+          "name": "Oklahoma St Cowboys",
+          "score": "87"
+        },
+        {
+          "name": "Houston Christian Huskies",
+          "score": "52"
+        }
+      ],
+      "periyotlar": [
+        [
+          48,
+          26
+        ],
+        [
+          39,
+          26
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401919046",
+      "kaynak_mac": "Oklahoma State Cowboys - Houston Christian Huskies",
+      "benzerlik": 0.96
+    },
+    {
+      "id": "7e928129c7a4b7e375bd7eebc21b1e65",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T19:00:00Z",
+      "completed": true,
+      "home_team": "Houston Cougars",
+      "away_team": "Texas A&M-CC Islanders",
+      "scores": [
+        {
+          "name": "Houston Cougars",
+          "score": "95"
+        },
+        {
+          "name": "Texas A&M-CC Islanders",
+          "score": "58"
+        }
+      ],
+      "periyotlar": [
+        [
+          47,
+          26
+        ],
+        [
+          48,
+          32
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401925102",
+      "kaynak_mac": "Houston Cougars - Texas A&M-Corpus Christi Islanders",
+      "benzerlik": 0.89
     }
   ]
 }

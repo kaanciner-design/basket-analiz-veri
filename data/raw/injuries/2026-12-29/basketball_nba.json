@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-29T20:04:12Z",
+  "fetched_at_utc": "2026-12-29T23:17:22Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -506,16 +506,71 @@
       "4432819": 1.2,
       "2581184": 1.0,
       "4432187": 0.0
+    },
+    "2": {
+      "4065648": 27.6,
+      "4251": 18.5,
+      "4066354": 14.3,
+      "3078576": 13.8,
+      "4397424": 11.3,
+      "4065804": 7.9,
+      "4593841": 7.1,
+      "4683689": 5.8,
+      "4277951": 5.8,
+      "4351852": 5.4,
+      "5175647": 4.0,
+      "3195": 5.3,
+      "4397251": 3.1,
+      "5142621": 2.5,
+      "5106283": 0.7,
+      "4433188": 0.0,
+      "4702745": 0.0
+    },
+    "10": {
+      "4871144": 23.0,
+      "3202": 21.5,
+      "4684740": 16.6,
+      "4432639": 15.0,
+      "2991230": 12.1,
+      "4433192": 10.8,
+      "4711272": 8.7,
+      "2990992": 7.3,
+      "3037789": 4.3,
+      "4592857": 1.5,
+      "2991235": 3.6,
+      "4683860": 3.0,
+      "5105553": 3.0,
+      "3102529": 2.5,
+      "5105837": 2.5,
+      "4432827": 2.4,
+      "3136777": 0.8
+    },
+    "3": {
+      "4395628": 22.3,
+      "5144091": 15.1,
+      "4397136": 14.3,
+      "4869780": 10.9,
+      "4277813": 5.5,
+      "4997538": 5.4,
+      "5061589": 5.3,
+      "4397688": 17.2,
+      "4278104": 15.9,
+      "4437244": 15.6,
+      "3907497": 13.4,
+      "4277956": 12.6,
+      "4703115": 6.1,
+      "4576086": 6.0,
+      "4431675": 5.4,
+      "4683634": 5.1,
+      "3442": 2.9,
+      "3907823": 2.7,
+      "4712862": 2.0,
+      "4683742": 1.0,
+      "5170947": 1.0
     }
   },
   "response": {
     "Atlanta Hawks": [
-      {
-        "oyuncu": "CJ McCollum",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 14.5
-      },
       {
         "oyuncu": "Mouhamed Gueye",
         "durum": "oynamayacak",
@@ -547,6 +602,7 @@
         "sayi_ort": null
       }
     ],
+    "Boston Celtics": [],
     "Brooklyn Nets": [
       {
         "oyuncu": "Nolan Traore",
@@ -567,12 +623,6 @@
         "durum": "oynamayacak",
         "yildiz": true,
         "sayi_ort": 18.1
-      },
-      {
-        "oyuncu": "Moussa Diabate",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 9.8
       }
     ],
     "Chicago Bulls": [
@@ -651,6 +701,12 @@
     ],
     "Detroit Pistons": [
       {
+        "oyuncu": "Jalen Duren",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 12.3
+      },
+      {
         "oyuncu": "John Collins",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -661,12 +717,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 2.0
-      },
-      {
-        "oyuncu": "Jalen Duren",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 12.3
       },
       {
         "oyuncu": "Cade Cunningham",
@@ -689,6 +739,7 @@
         "sayi_ort": null
       }
     ],
+    "Houston Rockets": [],
     "Indiana Pacers": [
       {
         "oyuncu": "Tyrese Haliburton",
@@ -711,10 +762,10 @@
     ],
     "LA Clippers": [
       {
-        "oyuncu": "Isaiah Jackson",
+        "oyuncu": "Darius Garland",
         "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 7.1
+        "yildiz": true,
+        "sayi_ort": 18.9
       },
       {
         "oyuncu": "Bradley Beal",
@@ -827,18 +878,19 @@
         "sayi_ort": 33.2
       }
     ],
+    "New Orleans Pelicans": [],
     "New York Knicks": [
-      {
-        "oyuncu": "Mohamed Diawara",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 3.1
-      },
       {
         "oyuncu": "Miles McBride",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 6.7
+      },
+      {
+        "oyuncu": "Mohamed Diawara",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.1
       }
     ],
     "Oklahoma City Thunder": [
@@ -919,6 +971,12 @@
     ],
     "Philadelphia 76ers": [
       {
+        "oyuncu": "Jaylen Brown",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 19.9
+      },
+      {
         "oyuncu": "Ariel Hukporti",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -946,12 +1004,6 @@
       }
     ],
     "Portland Trail Blazers": [
-      {
-        "oyuncu": "Damian Lillard",
-        "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 20.9
-      },
       {
         "oyuncu": "Vit Krejci",
         "durum": "oynamayacak",
