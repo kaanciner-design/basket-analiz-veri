@@ -1,0 +1,119 @@
+{
+  "tarih": "2026-12-29",
+  "zaman_utc": "2026-12-29T16:30:16Z",
+  "hatalar": [],
+  "uyarilar": [
+    "2 AI çevirisi yapılamadı"
+  ],
+  "sayilar": {
+    "slot": "aksam",
+    "kredi_plani": {
+      "slot": "aksam",
+      "zorunlu": [
+        "basketball_nba",
+        "basketball_euroleague",
+        "basketball_ncaab"
+      ],
+      "tazeleme": [],
+      "atlanan_tazeleme": [],
+      "kalan_kredi": 162,
+      "ay_sonuna_gun": 3,
+      "bugun_harcanan_onceden": 9,
+      "gunluk_pay": 27.0
+    },
+    "oran_ligleri": [
+      "basketball_nba",
+      "basketball_euroleague",
+      "basketball_ncaab"
+    ],
+    "ucretsiz_sonuc": 0,
+    "skor_ligleri": [],
+    "ai_maliyet_usd": 0.05579,
+    "yeni_tahmin": 52,
+    "sonuclanan": 600,
+    "tutan": 407,
+    "bekleyen": 57,
+    "kural_yarisi": {
+      "aktif": "en_guvenli",
+      "skorlar": {
+        "en_guvenli": {
+          "gun": 14,
+          "tutan": 12
+        },
+        "en_olasi": {
+          "gun": 14,
+          "tutan": 12
+        },
+        "bant_orta": {
+          "gun": 14,
+          "tutan": 11
+        }
+      }
+    },
+    "kombinasyon_ogrenme": {
+      "ev_sayi": {
+        "n": 32,
+        "tutan": 27,
+        "beklenen": 27.0,
+        "katsayi": 1.0
+      },
+      "dep_sayi": {
+        "n": 31,
+        "tutan": 24,
+        "beklenen": 25.7,
+        "katsayi": 0.971
+      },
+      "toplam_en_az": {
+        "n": 45,
+        "tutan": 34,
+        "beklenen": 31.1,
+        "katsayi": 1.049
+      },
+      "toplam_en_fazla": {
+        "n": 14,
+        "tutan": 10,
+        "beklenen": 9.4,
+        "katsayi": 1.0
+      },
+      "ev_fark": {
+        "n": 36,
+        "tutan": 25,
+        "beklenen": 21.6,
+        "katsayi": 1.074
+      },
+      "1": {
+        "n": 24,
+        "tutan": 19,
+        "beklenen": 17.1,
+        "katsayi": 1.0
+      },
+      "dep_fark": {
+        "n": 12,
+        "tutan": 6,
+        "beklenen": 6.4,
+        "katsayi": 1.0
+      },
+      "1_toplam_en_fazla": {
+        "n": 8,
+        "tutan": 6,
+        "beklenen": 4.3,
+        "katsayi": 1.0
+      },
+      "2": {
+        "n": 14,
+        "tutan": 8,
+        "beklenen": 9.0,
+        "katsayi": 1.0
+      },
+      "1_toplam_en_az": {
+        "n": 5,
+        "tutan": 3,
+        "beklenen": 2.8,
+        "katsayi": 1.0
+      }
+    },
+    "bugun_mac": 64,
+    "kalan_kredi": 153,
+    "harcanan_kredi": 9
+  }
+}
