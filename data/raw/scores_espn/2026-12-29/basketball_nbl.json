@@ -1,0 +1,52 @@
+{
+  "fetched_at_utc": "2026-12-29T12:23:18Z",
+  "league": "basketball_nbl",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-29"
+    ]
+  },
+  "response": [
+    {
+      "id": "36709adcd363e7a66b1f5f8ae2468a9b",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-29T08:36:00Z",
+      "completed": true,
+      "home_team": "Sydney Kings",
+      "away_team": "Melbourne United",
+      "scores": [
+        {
+          "name": "Sydney Kings",
+          "score": "109"
+        },
+        {
+          "name": "Melbourne United",
+          "score": "97"
+        }
+      ],
+      "periyotlar": [
+        [
+          31,
+          28
+        ],
+        [
+          28,
+          24
+        ],
+        [
+          30,
+          19
+        ],
+        [
+          20,
+          26
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875343",
+      "kaynak_mac": "Sydney Kings - Melbourne United",
+      "benzerlik": 1.0
+    }
+  ]
+}

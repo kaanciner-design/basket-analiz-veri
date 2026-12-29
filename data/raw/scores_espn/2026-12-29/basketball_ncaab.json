@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-29T04:42:00Z",
+  "fetched_at_utc": "2026-12-29T12:23:18Z",
   "league": "basketball_ncaab",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -295,6 +295,70 @@
       "kaynak": "espn",
       "kaynak_id": "401922258",
       "kaynak_mac": "Tarleton State Texans - West Florida Argonauts",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "d98dd78f86ea6c6296b9191a1f193391",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T02:02:32Z",
+      "completed": true,
+      "home_team": "Arizona Wildcats",
+      "away_team": "Incarnate Word Cardinals",
+      "scores": [
+        {
+          "name": "Arizona Wildcats",
+          "score": "91"
+        },
+        {
+          "name": "Incarnate Word Cardinals",
+          "score": "61"
+        }
+      ],
+      "periyotlar": [
+        [
+          55,
+          24
+        ],
+        [
+          36,
+          37
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909749",
+      "kaynak_mac": "Arizona Wildcats - Incarnate Word Cardinals",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "05df94b23600bcb58539bac252393ba0",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T03:00:00Z",
+      "completed": true,
+      "home_team": "Washington Huskies",
+      "away_team": "Cornell Big Red",
+      "scores": [
+        {
+          "name": "Washington Huskies",
+          "score": "85"
+        },
+        {
+          "name": "Cornell Big Red",
+          "score": "64"
+        }
+      ],
+      "periyotlar": [
+        [
+          42,
+          25
+        ],
+        [
+          43,
+          39
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401924726",
+      "kaynak_mac": "Washington Huskies - Cornell Big Red",
       "benzerlik": 1.0
     }
   ]

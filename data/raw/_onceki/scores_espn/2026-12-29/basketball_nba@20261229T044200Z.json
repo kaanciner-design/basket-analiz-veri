@@ -1,0 +1,93 @@
+{
+  "fetched_at_utc": "2026-12-29T04:42:00Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-28",
+      "2026-12-29"
+    ]
+  },
+  "response": [
+    {
+      "id": "ceaad85f17bd8cb38c3d891b53f18dc7",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-29T00:42:00Z",
+      "completed": true,
+      "home_team": "Toronto Raptors",
+      "away_team": "New Orleans Pelicans",
+      "scores": [
+        {
+          "name": "Toronto Raptors",
+          "score": "108"
+        },
+        {
+          "name": "New Orleans Pelicans",
+          "score": "95"
+        }
+      ],
+      "periyotlar": [
+        [
+          27,
+          26
+        ],
+        [
+          28,
+          26
+        ],
+        [
+          31,
+          17
+        ],
+        [
+          22,
+          26
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910207",
+      "kaynak_mac": "Toronto Raptors - New Orleans Pelicans",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "c8af0d9a043ca46ba977a5446546b950",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-29T01:13:00Z",
+      "completed": true,
+      "home_team": "Boston Celtics",
+      "away_team": "Cleveland Cavaliers",
+      "scores": [
+        {
+          "name": "Boston Celtics",
+          "score": "134"
+        },
+        {
+          "name": "Cleveland Cavaliers",
+          "score": "120"
+        }
+      ],
+      "periyotlar": [
+        [
+          31,
+          26
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          35,
+          37
+        ],
+        [
+          39,
+          27
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910208",
+      "kaynak_mac": "Boston Celtics - Cleveland Cavaliers",
+      "benzerlik": 1.0
+    }
+  ]
+}

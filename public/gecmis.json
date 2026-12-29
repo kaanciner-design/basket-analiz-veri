@@ -1,7 +1,56 @@
 {
-  "guncelleme_utc": "2026-12-29T04:42:00Z",
-  "mac_sayisi": 600,
+  "guncelleme_utc": "2026-12-29T12:23:18Z",
+  "mac_sayisi": 601,
   "maclar": [
+    {
+      "mac_id": "36709adcd363e7a66b1f5f8ae2468a9b",
+      "lig": "basketball_nbl",
+      "ev_sahibi": "Sydney Kings",
+      "deplasman": "Melbourne United",
+      "baslama_utc": "2026-12-29T08:36:00Z",
+      "gece": "2026-12-29",
+      "olasiliklar": {
+        "1": 0.5551,
+        "2": 0.4449
+      },
+      "tahmin": "1",
+      "guven": 0.1102,
+      "sayi": {
+        "toplam": 189.5,
+        "toplam_kaynak": 4,
+        "fark": 2.5,
+        "fark_kaynak": 4,
+        "ev_sayi": 96,
+        "dep_sayi": 94
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "gercek_sonuc": "1",
+      "skor": "109-97",
+      "toplam": 206,
+      "fark": 12,
+      "periyotlar": [
+        [
+          31,
+          28
+        ],
+        [
+          28,
+          24
+        ],
+        [
+          30,
+          19
+        ],
+        [
+          20,
+          26
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
+      "ucretsiz": false
+    },
     {
       "mac_id": "0089ab0a60332be8537d525b8b1f2d65",
       "lig": "basketball_nba",
@@ -32,13 +81,30 @@
         "it": "I Denver Nuggets sono favoriti in casa con una probabilità di vittoria del 66% e ci si aspetta che vincano con un margine di circa 6 punti. I 230 punti totali previsti suggeriscono una partita ad alto ritmo. Tuttavia, l'infortunio del capocannoniere dei Minnesota Timberwolves, Anthony Edwards, e il fatto che entrambe le squadre giochino la seconda partita consecutiva, mantengono la probabilità di una sorpresa a un livello medio.",
         "pt": "O Denver Nuggets aparece como favorito em casa, com 66% de probabilidade de vitória, e espera-se que vença por uma margem de aproximadamente 6 pontos. Os 230 pontos totais esperados indicam um jogo com ritmo acelerado. No entanto, a lesão do principal pontuador do Minnesota Timberwolves, Anthony Edwards, e o fato de ambas as equipes estarem jogando o segundo jogo consecutivo em dias seguidos, mantêm a probabilidade de uma surpresa em um nível moderado."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "101-113",
+      "toplam": 214,
+      "fark": -12,
+      "periyotlar": [
+        [
+          22,
+          31
+        ],
+        [
+          27,
+          37
+        ],
+        [
+          24,
+          18
+        ],
+        [
+          28,
+          27
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
       "ucretsiz": false
     },
     {
@@ -64,13 +130,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "85-64",
+      "toplam": 149,
+      "fark": 21,
+      "periyotlar": [
+        [
+          42,
+          25
+        ],
+        [
+          43,
+          39
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -103,13 +178,30 @@
         "it": "Phoenix Suns è nettamente favorita con una probabilità di vittoria del 75% contro i Golden State Warriors. Con un totale di circa 220 punti previsti per la partita, si prevede che i Suns vincano con un margine di 10 punti. L'assenza di Curry è un grande svantaggio per i Warriors, mentre la mancanza di Brooks potrebbe influire sulla potenza di punteggio dei Suns. In questo scenario, la probabilità di una sorpresa da parte dei Warriors è moderata.",
         "pt": "Phoenix Suns é o claro favorito contra o Golden State Warriors, com uma probabilidade de vitória de 75%. Espera-se que a partida tenha aproximadamente 220 pontos totais, com os Suns previstos para vencer por 10 pontos. A ausência de Curry é uma grande desvantagem para os Warriors, enquanto a falta de Brooks pode afetar o poder de pontuação dos Suns. Neste cenário, a probabilidade de os Warriors surpreenderem é moderada."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "110-107",
+      "toplam": 217,
+      "fark": 3,
+      "periyotlar": [
+        [
+          21,
+          26
+        ],
+        [
+          39,
+          21
+        ],
+        [
+          31,
+          33
+        ],
+        [
+          19,
+          27
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -18514,47 +18606,6 @@
       ],
       "uzatma": false,
       "tuttu": true,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "704d4751e89e84f54e32b0b6f22eb0c0",
-      "lig": "basketball_ncaab",
-      "ev_sahibi": "Kentucky Wildcats",
-      "deplasman": "Louisville Cardinals",
-      "baslama_utc": "2026-12-12T21:00:00Z",
-      "gece": "2026-12-12",
-      "olasiliklar": {
-        "1": 0.423,
-        "2": 0.577
-      },
-      "tahmin": "2",
-      "guven": 0.154,
-      "sayi": {
-        "toplam": 153.0,
-        "toplam_kaynak": 6,
-        "fark": -2.5,
-        "fark_kaynak": 8,
-        "ev_sayi": 75,
-        "dep_sayi": 78
-      },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "gercek_sonuc": "1",
-      "skor": "68-66",
-      "toplam": 134,
-      "fark": 2,
-      "periyotlar": [
-        [
-          40,
-          38
-        ],
-        [
-          28,
-          28
-        ]
-      ],
-      "uzatma": false,
-      "tuttu": false,
       "ucretsiz": false
     }
   ]

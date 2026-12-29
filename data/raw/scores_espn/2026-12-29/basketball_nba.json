@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-29T04:42:00Z",
+  "fetched_at_utc": "2026-12-29T12:23:18Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
@@ -87,6 +87,86 @@
       "kaynak": "espn",
       "kaynak_id": "401910208",
       "kaynak_mac": "Boston Celtics - Cleveland Cavaliers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "df23cf6e2b3e81783be2f4e3a763b484",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-29T02:10:00Z",
+      "completed": true,
+      "home_team": "Phoenix Suns",
+      "away_team": "Golden State Warriors",
+      "scores": [
+        {
+          "name": "Phoenix Suns",
+          "score": "110"
+        },
+        {
+          "name": "Golden State Warriors",
+          "score": "107"
+        }
+      ],
+      "periyotlar": [
+        [
+          21,
+          26
+        ],
+        [
+          39,
+          21
+        ],
+        [
+          31,
+          33
+        ],
+        [
+          19,
+          27
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910209",
+      "kaynak_mac": "Phoenix Suns - Golden State Warriors",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "0089ab0a60332be8537d525b8b1f2d65",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-29T03:40:00Z",
+      "completed": true,
+      "home_team": "Denver Nuggets",
+      "away_team": "Minnesota Timberwolves",
+      "scores": [
+        {
+          "name": "Denver Nuggets",
+          "score": "101"
+        },
+        {
+          "name": "Minnesota Timberwolves",
+          "score": "113"
+        }
+      ],
+      "periyotlar": [
+        [
+          22,
+          31
+        ],
+        [
+          27,
+          37
+        ],
+        [
+          24,
+          18
+        ],
+        [
+          28,
+          27
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910210",
+      "kaynak_mac": "Denver Nuggets - Minnesota Timberwolves",
       "benzerlik": 1.0
     }
   ]
