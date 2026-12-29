@@ -1,0 +1,44 @@
+{
+  "fetched_at_utc": "2026-12-29T02:04:56Z",
+  "league": "basketball_ncaab",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-28"
+    ]
+  },
+  "response": [
+    {
+      "id": "b0d271e9ede8a6cbda8abe843811259f",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-28T22:00:00Z",
+      "completed": true,
+      "home_team": "Old Dominion Monarchs",
+      "away_team": "Charleston Southern Buccaneers",
+      "scores": [
+        {
+          "name": "Old Dominion Monarchs",
+          "score": "84"
+        },
+        {
+          "name": "Charleston Southern Buccaneers",
+          "score": "83"
+        }
+      ],
+      "periyotlar": [
+        [
+          38,
+          42
+        ],
+        [
+          46,
+          41
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401911388",
+      "kaynak_mac": "Old Dominion Monarchs - Charleston Southern Buccaneers",
+      "benzerlik": 1.0
+    }
+  ]
+}
