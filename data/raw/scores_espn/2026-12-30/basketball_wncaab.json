@@ -1,0 +1,132 @@
+{
+  "fetched_at_utc": "2026-12-30T23:17:17Z",
+  "league": "basketball_wncaab",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-30"
+    ]
+  },
+  "response": [
+    {
+      "id": "9c9f93c5dcb264429d96bd848e30ace6",
+      "sport_key": "basketball_wncaab",
+      "commence_time": "2026-12-30T17:00:00Z",
+      "completed": true,
+      "home_team": "George Mason Patriots",
+      "away_team": "Dayton Flyers",
+      "scores": [
+        {
+          "name": "George Mason Patriots",
+          "score": "57"
+        },
+        {
+          "name": "Dayton Flyers",
+          "score": "70"
+        }
+      ],
+      "periyotlar": [
+        [
+          13,
+          14
+        ],
+        [
+          20,
+          17
+        ],
+        [
+          12,
+          21
+        ],
+        [
+          12,
+          18
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401928875",
+      "kaynak_mac": "George Mason Patriots - Dayton Flyers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "8cdbefd86678a988692a27af21f4ab0d",
+      "sport_key": "basketball_wncaab",
+      "commence_time": "2026-12-30T18:00:00Z",
+      "completed": true,
+      "home_team": "Seton Hall Pirates",
+      "away_team": "Creighton Bluejays",
+      "scores": [
+        {
+          "name": "Seton Hall Pirates",
+          "score": "55"
+        },
+        {
+          "name": "Creighton Bluejays",
+          "score": "59"
+        }
+      ],
+      "periyotlar": [
+        [
+          8,
+          10
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          15,
+          15
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401923026",
+      "kaynak_mac": "Seton Hall Pirates - Creighton Bluejays",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "936de060c3fb1487fc811a129204d4d7",
+      "sport_key": "basketball_wncaab",
+      "commence_time": "2026-12-30T19:00:00Z",
+      "completed": true,
+      "home_team": "Colgate Raiders",
+      "away_team": "Bucknell Bison",
+      "scores": [
+        {
+          "name": "Colgate Raiders",
+          "score": "58"
+        },
+        {
+          "name": "Bucknell Bison",
+          "score": "72"
+        }
+      ],
+      "periyotlar": [
+        [
+          20,
+          15
+        ],
+        [
+          12,
+          22
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          14,
+          21
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401919540",
+      "kaynak_mac": "Colgate Raiders - Bucknell Bison",
+      "benzerlik": 1.0
+    }
+  ]
+}
