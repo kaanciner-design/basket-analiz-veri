@@ -1,0 +1,52 @@
+{
+  "fetched_at_utc": "2026-12-30T12:23:20Z",
+  "league": "basketball_nbl",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-30"
+    ]
+  },
+  "response": [
+    {
+      "id": "434026630f5695054655b034d942c7f4",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2026-12-30T08:36:00Z",
+      "completed": true,
+      "home_team": "Brisbane Bullets",
+      "away_team": "Adelaide 36ers",
+      "scores": [
+        {
+          "name": "Brisbane Bullets",
+          "score": "83"
+        },
+        {
+          "name": "Adelaide 36ers",
+          "score": "93"
+        }
+      ],
+      "periyotlar": [
+        [
+          24,
+          17
+        ],
+        [
+          22,
+          24
+        ],
+        [
+          20,
+          18
+        ],
+        [
+          17,
+          34
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875335",
+      "kaynak_mac": "Brisbane Bullets - Adelaide 36ers",
+      "benzerlik": 1.0
+    }
+  ]
+}
