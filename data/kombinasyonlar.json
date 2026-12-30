@@ -2868,5 +2868,225 @@
       }
     },
     "kayit_utc": "2026-12-29T16:31:53Z"
+  },
+  "2026-12-30": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "203d275cfb5d9df0f71128509ef9bef8",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Anadolu Efes",
+            "deplasman": "Barcelona",
+            "baslama_utc": "2026-12-30T17:30:00Z",
+            "kod": "ev_sayi:76",
+            "etiket": "Anadolu Efes en az 76 sayı atar",
+            "olasilik": 0.9078,
+            "olasilik_ham": 0.9032
+          },
+          {
+            "mac_id": "4e95ffcf3172f1913a2f19055a53c1a3",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "ASVEL",
+            "deplasman": "Olympiakos",
+            "baslama_utc": "2026-12-30T19:00:00Z",
+            "kod": "dep_sayi:79",
+            "etiket": "Olympiakos en az 79 sayı atar",
+            "olasilik": 0.8748,
+            "olasilik_ham": 0.9009
+          },
+          {
+            "mac_id": "ae9418c003f2ef25fca0475d187d4086",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Virtus Bologna",
+            "deplasman": "Olimpia Milano",
+            "baslama_utc": "2026-12-30T19:30:00Z",
+            "kod": "toplam_en_az:162",
+            "etiket": "Maçta toplam 162 veya daha fazla sayı olur",
+            "olasilik": 0.8416,
+            "olasilik_ham": 0.8069
+          }
+        ],
+        "olasilik": 0.6683,
+        "mantik": "Anadolu Efes ve Barcelona'nın skor beklentileri yüksek. Olympiakos'un deplasmanda etkili olması ve Bologna-Milano maçının düşük skorlu geçmesi bekleniyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Anadolu Efes and Barcelona are expected to have high scoring games. Olympiakos is expected to perform well on the road, and the Bologna-Milano game is anticipated to be low scoring.",
+          "es": "Las expectativas de puntos para Anadolu Efes y Barcelona son altas. Se espera que Olympiakos sea efectivo fuera de casa y que el partido entre Bologna y Milano tenga una puntuación baja.",
+          "de": "Die Punktewartungen für Anadolu Efes und Barcelona sind hoch. Olympiakos wird voraussichtlich auswärts stark auftreten, während das Spiel Bologna-Milano voraussichtlich wenige Punkte erzielen wird.",
+          "fr": "Les attentes de points pour Anadolu Efes et Barcelona sont élevées. Olympiakos devrait être performant à l'extérieur, et le match Bologna-Milano devrait avoir un faible total de points.",
+          "it": "Le aspettative di punteggio per Anadolu Efes e Barcelona sono alte. Si prevede che l'Olympiakos sarà efficace in trasferta e che la partita tra Bologna e Milano avrà un basso punteggio.",
+          "pt": "As expectativas de pontuação para Anadolu Efes e Barcelona são altas. Espera-se que o Olympiakos seja eficaz fora de casa e que o jogo entre Bologna e Milano tenha poucos pontos."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "1ed684c85a453acdae58f39ac0351b4d",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Bayern Münih",
+            "deplasman": "Beşiktaş",
+            "baslama_utc": "2026-12-30T19:00:00Z",
+            "kod": "dep_sayi:78",
+            "etiket": "Beşiktaş en az 78 sayı atar",
+            "olasilik": 0.779,
+            "olasilik_ham": 0.8023
+          },
+          {
+            "mac_id": "4e95ffcf3172f1913a2f19055a53c1a3",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "ASVEL",
+            "deplasman": "Olympiakos",
+            "baslama_utc": "2026-12-30T19:00:00Z",
+            "kod": "toplam_en_az:162",
+            "etiket": "Maçta toplam 162 veya daha fazla sayı olur",
+            "olasilik": 0.757,
+            "olasilik_ham": 0.7257
+          },
+          {
+            "mac_id": "1a7f36b268c716b94643afcf7c046ce9",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Paris",
+            "deplasman": "Kızılyıldız",
+            "baslama_utc": "2026-12-30T19:45:00Z",
+            "kod": "toplam_en_az:172",
+            "etiket": "Maçta toplam 172 veya daha fazla sayı olur",
+            "olasilik": 0.7333,
+            "olasilik_ham": 0.7031
+          },
+          {
+            "mac_id": "4e10de9a396f152d6bb6b718c7a30d2f",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Toronto Raptors",
+            "deplasman": "Washington Wizards",
+            "baslama_utc": "2026-12-31T00:40:00Z",
+            "kod": "toplam_en_az:210",
+            "etiket": "Maçta toplam 210 veya daha fazla sayı olur",
+            "olasilik": 0.7162,
+            "olasilik_ham": 0.6867
+          }
+        ],
+        "olasilik": 0.3097,
+        "mantik": "Bayern-Beşiktaş maçında Beşiktaş'ın skor potansiyeli, ASVEL-Olympiakos'un orta skorlu geçmesi, Paris-Kızılyıldız'ın yüksek skorlu olması ve Raptors-Wizards maçının ortalama skorlu olması öngörülüyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "In the Bayern-Beşiktaş game, Beşiktaş's scoring potential is anticipated. The ASVEL-Olympiakos game is expected to have a moderate score. The Paris-Kızılyıldız game is predicted to be high-scoring, and the Raptors-Wizards game is projected to have an average score.",
+          "es": "Se prevé que el potencial de anotación de Beşiktaş en el partido contra Bayern sea alto, que el partido entre ASVEL y Olympiakos tenga una puntuación moderada, que el partido entre Paris y Crvena Zvezda tenga una puntuación alta, y que el partido entre Raptors y Wizards tenga una puntuación promedio.",
+          "de": "Für das Spiel Bayern gegen Beşiktaş wird ein mittleres Punktpotenzial für Beşiktaş erwartet. Das Spiel ASVEL gegen Olympiakos wird voraussichtlich ein Spiel mit niedriger Punktzahl sein, während Paris gegen Roter Stern ein Spiel mit hoher Punktzahl sein wird. Das Spiel Raptors gegen Wizards wird voraussichtlich ein Spiel mit durchschnittlicher Punktzahl sein.",
+          "fr": "Pour le match Bayern-Beşiktaş, la probabilité de points pour Beşiktaş est estimée. Le match ASVEL-Olympiakos devrait avoir un score moyen, tandis que Paris-Kızılyıldız devrait être un match à score élevé. Le match Raptors-Wizards est prévu pour avoir un score moyen.",
+          "it": "Nella partita Bayern-Beşiktaş, si prevede che il Beşiktaş abbia un potenziale di punteggio, che la partita ASVEL-Olympiakos avrà un punteggio medio, che la partita Paris-Kızılyıldız avrà un punteggio alto e che la partita Raptors-Wizards avrà un punteggio medio.",
+          "pt": "Na partida entre Bayern e Beşiktaş, a expectativa é de que o Beşiktaş tenha um potencial de pontuação alto. A partida entre ASVEL e Olympiakos deve ter uma pontuação moderada, enquanto o jogo entre Paris e Kızılyıldız é previsto para ter uma pontuação alta. A partida entre Raptors e Wizards deve ter uma pontuação média."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "203d275cfb5d9df0f71128509ef9bef8",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Anadolu Efes",
+            "deplasman": "Barcelona",
+            "baslama_utc": "2026-12-30T17:30:00Z",
+            "kod": "ev_fark:5",
+            "etiket": "Anadolu Efes en az 5 sayı farkla kazanır",
+            "olasilik": 0.4939,
+            "olasilik_ham": 0.4805
+          },
+          {
+            "mac_id": "ae9418c003f2ef25fca0475d187d4086",
+            "lig": "basketball_euroleague",
+            "ev_sahibi": "Virtus Bologna",
+            "deplasman": "Olimpia Milano",
+            "baslama_utc": "2026-12-30T19:30:00Z",
+            "kod": "ev_fark:3",
+            "etiket": "Virtus Bologna en az 3 sayı farkla kazanır",
+            "olasilik": 0.5183,
+            "olasilik_ham": 0.5042
+          },
+          {
+            "mac_id": "9a72878e17a23550f37b45ef493181a6",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Detroit Pistons",
+            "deplasman": "New Orleans Pelicans",
+            "baslama_utc": "2026-12-31T00:10:00Z",
+            "kod": "ev_fark:8",
+            "etiket": "Detroit Pistons en az 8 sayı farkla kazanır",
+            "olasilik": 0.5666,
+            "olasilik_ham": 0.5512
+          },
+          {
+            "mac_id": "79a6bc9f88e9fe5c3bd2da5b741ff0b6",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Chicago Bulls",
+            "deplasman": "Boston Celtics",
+            "baslama_utc": "2026-12-31T01:10:00Z",
+            "kod": "dep_fark:8",
+            "etiket": "Boston Celtics en az 8 sayı farkla kazanır",
+            "olasilik": 0.5973,
+            "olasilik_ham": 0.5973
+          },
+          {
+            "mac_id": "9391e1cfef8d16e9f36568a37301f825",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Golden State Warriors",
+            "deplasman": "Houston Rockets",
+            "baslama_utc": "2026-12-31T03:10:00Z",
+            "kod": "dep_fark:5",
+            "etiket": "Houston Rockets en az 5 sayı farkla kazanır",
+            "olasilik": 0.5677,
+            "olasilik_ham": 0.5677
+          }
+        ],
+        "olasilik": 0.0492,
+        "mantik": "Anadolu Efes, Virtus Bologna, Detroit Pistons, Boston Celtics ve Houston Rockets'ın rakiplerine karşı belirgin üstünlük kurarak kazanması bekleniyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Anadolu Efes, Virtus Bologna, Detroit Pistons, Boston Celtics, and Houston Rockets are expected to win with a significant advantage over their opponents.",
+          "es": "Se espera que Anadolu Efes, Virtus Bologna, Detroit Pistons, Boston Celtics y Houston Rockets ganen con una clara superioridad sobre sus rivales.",
+          "de": "Es wird erwartet, dass Anadolu Efes, Virtus Bologna, Detroit Pistons, Boston Celtics und Houston Rockets mit deutlichem Vorsprung gegen ihre Gegner gewinnen.",
+          "fr": "Anadolu Efes, Virtus Bologna, Detroit Pistons, Boston Celtics et Houston Rockets devraient remporter leurs matchs avec une nette supériorité sur leurs adversaires.",
+          "it": "Si prevede che Anadolu Efes, Virtus Bologna, Detroit Pistons, Boston Celtics e Houston Rockets vincano con un netto vantaggio sui loro avversari.",
+          "pt": "Espera-se que Anadolu Efes, Virtus Bologna, Detroit Pistons, Boston Celtics e Houston Rockets vençam com uma vantagem significativa sobre seus oponentes."
+        }
+      }
+    },
+    "aday_mac": 11,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.00123,
+    "ogrenme": {
+      "ev_sayi": {
+        "n": 35,
+        "tutan": 30,
+        "beklenen": 29.7,
+        "katsayi": 1.005
+      },
+      "dep_sayi": {
+        "n": 31,
+        "tutan": 24,
+        "beklenen": 25.7,
+        "katsayi": 0.971
+      },
+      "toplam_en_az": {
+        "n": 51,
+        "tutan": 38,
+        "beklenen": 35.3,
+        "katsayi": 1.043
+      },
+      "ev_fark": {
+        "n": 40,
+        "tutan": 25,
+        "beklenen": 23.7,
+        "katsayi": 1.028
+      },
+      "1": {
+        "n": 25,
+        "tutan": 20,
+        "beklenen": 17.8,
+        "katsayi": 1.047
+      }
+    },
+    "kayit_utc": "2026-12-30T16:01:22Z"
   }
 }
