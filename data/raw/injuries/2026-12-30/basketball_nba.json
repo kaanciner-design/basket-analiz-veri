@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-30T16:00:21Z",
+  "fetched_at_utc": "2026-12-30T19:39:22Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -602,7 +602,14 @@
         "sayi_ort": null
       }
     ],
-    "Boston Celtics": [],
+    "Boston Celtics": [
+      {
+        "oyuncu": "Devin Carter",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 0.0
+      }
+    ],
     "Brooklyn Nets": [
       {
         "oyuncu": "Nolan Traore",
@@ -649,6 +656,12 @@
     ],
     "Dallas Mavericks": [
       {
+        "oyuncu": "Dereck Lively II",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
         "oyuncu": "Tobi Lawal",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -665,12 +678,6 @@
         "durum": "oynamayacak",
         "yildiz": true,
         "sayi_ort": 19.4
-      },
-      {
-        "oyuncu": "Dereck Lively II",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": null
       },
       {
         "oyuncu": "Jett Howard",
@@ -871,7 +878,14 @@
         "sayi_ort": 33.2
       }
     ],
-    "New Orleans Pelicans": [],
+    "New Orleans Pelicans": [
+      {
+        "oyuncu": "Saddiq Bey",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 14.3
+      }
+    ],
     "New York Knicks": [
       {
         "oyuncu": "Miles McBride",
@@ -1085,6 +1099,24 @@
       }
     ],
     "Washington Wizards": [
+      {
+        "oyuncu": "Draymond Green",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
+      },
+      {
+        "oyuncu": "Will Riley",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 5.4
+      },
+      {
+        "oyuncu": "Kyshawn George",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 17.6
+      },
       {
         "oyuncu": "Kristaps Porzingis",
         "durum": "oynamayacak",
