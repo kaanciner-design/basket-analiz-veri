@@ -1,7 +1,63 @@
 {
-  "guncelleme_utc": "2026-12-30T03:33:53Z",
-  "mac_sayisi": 656,
+  "guncelleme_utc": "2026-12-30T08:11:21Z",
+  "mac_sayisi": 657,
   "maclar": [
+    {
+      "mac_id": "d71e6cdb6fb61191229763c7fbf314cb",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Los Angeles Lakers",
+      "deplasman": "Houston Rockets",
+      "baslama_utc": "2026-12-30T03:40:00Z",
+      "gece": "2026-12-29",
+      "olasiliklar": {
+        "1": 0.4307,
+        "2": 0.5693
+      },
+      "tahmin": "2",
+      "guven": 0.1386,
+      "sayi": {
+        "toplam": 226.5,
+        "toplam_kaynak": 17,
+        "fark": -3.0,
+        "fark_kaynak": 16,
+        "ev_sayi": 112,
+        "dep_sayi": 115
+      },
+      "ai_metin": "Houston Rockets, %57 kazanma olasılığıyla hafif favori görünüyor. Yaklaşık 226 toplam sayı ve 3 sayı farkı beklentisi, tempolu ve yakın geçecek bir mücadeleye işaret ediyor. Lakers'ta Cameron Carr'ın yokluğu önemli bir dezavantaj yaratmıyor. Maçın dengeli yapısı göz önüne alındığında, Lakers'ın kazanma ihtimali %43 seviyesinde yüksek kalıyor.",
+      "ai_metinler": {
+        "en": "The Houston Rockets appear to be slight favorites with a 57% probability of winning. An expectation of approximately 226 total points and a 3-point difference suggests a fast-paced and close contest. Cameron Carr's absence for the Lakers does not create a significant disadvantage. Considering the balanced nature of the game, the Lakers' probability of winning remains high at 43%.",
+        "es": "Houston Rockets parece ser el ligero favorito con una probabilidad de ganar del 57%. La expectativa de aproximadamente 226 puntos totales y una diferencia de 3 puntos sugiere un partido rápido y reñido. La ausencia de Cameron Carr en los Lakers no representa una desventaja significativa. Dada la naturaleza equilibrada del partido, la probabilidad de que los Lakers ganen se mantiene alta en un 43%.",
+        "de": "Die Houston Rockets scheinen mit einer Gewinnwahrscheinlichkeit von 57% leichte Favoriten zu sein. Eine Erwartung von rund 226 Gesamtpunkten und einer Differenz von 3 Punkten deutet auf ein temporeiches und enges Spiel hin. Das Fehlen von Cameron Carr bei den Lakers stellt keinen wesentlichen Nachteil dar. Angesichts der ausgeglichenen Natur des Spiels bleibt die Gewinnwahrscheinlichkeit der Lakers mit 43% hoch.",
+        "fr": "Les Houston Rockets semblent être les légers favoris avec une probabilité de victoire de 57 %. L'attente d'environ 226 points au total et d'une différence de 3 points suggère un match au rythme soutenu et serré. L'absence de Cameron Carr chez les Lakers ne crée pas un désavantage majeur. Compte tenu de l'équilibre du match, la probabilité de victoire des Lakers reste élevée à 43 %.",
+        "it": "Houston Rockets appare leggermente favorita con una probabilità di vittoria del 57%. L'attesa di circa 226 punti totali e uno scarto di 3 punti suggerisce una partita intensa e combattuta. L'assenza di Cameron Carr per i Lakers non rappresenta uno svantaggio significativo. Considerando la natura equilibrata della partita, la probabilità di vittoria dei Lakers rimane alta, attestandosi al 43%.",
+        "pt": "O Houston Rockets aparece como um leve favorito, com uma probabilidade de vitória de 57%. A expectativa de aproximadamente 226 pontos totais e uma diferença de 3 pontos sugere uma partida com ritmo acelerado e disputada. A ausência de Cameron Carr no Lakers não representa uma desvantagem significativa. Considerando o equilíbrio da partida, a probabilidade de vitória do Lakers permanece alta, em 43%."
+      },
+      "gercek_sonuc": "1",
+      "skor": "131-113",
+      "toplam": 244,
+      "fark": 18,
+      "periyotlar": [
+        [
+          36,
+          27
+        ],
+        [
+          24,
+          32
+        ],
+        [
+          34,
+          24
+        ],
+        [
+          37,
+          30
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
+      "ucretsiz": false
+    },
     {
       "mac_id": "aac71b496263ce2637259cbac589d7bd",
       "lig": "basketball_nba",
@@ -32,13 +88,30 @@
         "it": "Portland Trail Blazers si presenta come netto favorito con una probabilità di vittoria del 74% contro i Brooklyn Nets. Con un totale di punti atteso di circa 222, si prevede che i favoriti vincano con un margine di 8 punti. Nonostante assenze importanti come Lillard, la performance in trasferta dei Nets mantiene una probabilità moderata di sorpresa.",
         "pt": "O Portland Trail Blazers se destaca como o claro favorito contra o Brooklyn Nets, com uma probabilidade de vitória de 74%. Espera-se que esta partida tenha aproximadamente 222 pontos totais, com o favorito vencendo por uma diferença de 8 pontos. Apesar de desfalques importantes como Lillard, o desempenho do Nets fora de casa mantém a probabilidade de surpresa em um nível moderado."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "132-118",
+      "toplam": 250,
+      "fark": 14,
+      "periyotlar": [
+        [
+          29,
+          28
+        ],
+        [
+          42,
+          30
+        ],
+        [
+          29,
+          34
+        ],
+        [
+          32,
+          26
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -71,13 +144,30 @@
         "it": "Philadelphia 76ers, con una probabilità di vittoria del 76%, è il chiaro favorito della partita. In questo incontro, in cui si prevedono circa 230 punti totali, si stima che i 76ers vinceranno con un margine di circa 10 punti, il che suggerisce uno scenario di partita veloce e ad alto punteggio. Con i Kings che hanno assenze significative, ci si aspetta che i 76ers sfruttino questo vantaggio. La probabilità di vittoria dei Sacramento Kings è del 24%, indicando che una sorpresa è moderatamente probabile.",
         "pt": "Philadelphia 76ers é o claro favorito, com uma probabilidade de vitória de 76%. Espera-se que esta partida tenha aproximadamente 230 pontos totais, com os 76ers previstos para vencer por cerca de 10 pontos. Isso sugere um cenário de jogo rápido e com alta pontuação. Com desfalques importantes para o Kings, espera-se que os 76ers aproveitem essa vantagem. A probabilidade de vitória do Sacramento Kings é de 24%, indicando que uma surpresa seria de nível moderado."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "85-128",
+      "toplam": 213,
+      "fark": -43,
+      "periyotlar": [
+        [
+          11,
+          33
+        ],
+        [
+          21,
+          29
+        ],
+        [
+          25,
+          38
+        ],
+        [
+          28,
+          28
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -103,13 +193,26 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "95-98",
+      "toplam": 193,
+      "fark": -3,
+      "periyotlar": [
+        [
+          37,
+          36
+        ],
+        [
+          43,
+          44
+        ],
+        [
+          15,
+          18
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
       "ucretsiz": false
     },
     {
@@ -135,13 +238,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "80-77",
+      "toplam": 157,
+      "fark": 3,
+      "periyotlar": [
+        [
+          40,
+          35
+        ],
+        [
+          40,
+          42
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
       "ucretsiz": false
     },
     {
@@ -167,13 +279,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "86-64",
+      "toplam": 150,
+      "fark": 22,
+      "periyotlar": [
+        [
+          37,
+          31
+        ],
+        [
+          49,
+          33
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -199,13 +320,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "97-87",
+      "toplam": 184,
+      "fark": 10,
+      "periyotlar": [
+        [
+          46,
+          33
+        ],
+        [
+          51,
+          54
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -231,13 +361,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "85-84",
+      "toplam": 169,
+      "fark": 1,
+      "periyotlar": [
+        [
+          41,
+          39
+        ],
+        [
+          44,
+          45
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -263,13 +402,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "77-61",
+      "toplam": 138,
+      "fark": 16,
+      "periyotlar": [
+        [
+          37,
+          28
+        ],
+        [
+          40,
+          33
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -295,13 +443,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "92-71",
+      "toplam": 163,
+      "fark": 21,
+      "periyotlar": [
+        [
+          50,
+          31
+        ],
+        [
+          42,
+          40
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -327,13 +484,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "118-106",
+      "toplam": 224,
+      "fark": 12,
+      "periyotlar": [
+        [
+          53,
+          47
+        ],
+        [
+          65,
+          59
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -359,13 +525,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "82-78",
+      "toplam": 160,
+      "fark": 4,
+      "periyotlar": [
+        [
+          29,
+          37
+        ],
+        [
+          53,
+          41
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
       "ucretsiz": false
     },
     {
@@ -391,13 +566,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "94-48",
+      "toplam": 142,
+      "fark": 46,
+      "periyotlar": [
+        [
+          49,
+          20
+        ],
+        [
+          45,
+          28
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -423,13 +607,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "81-53",
+      "toplam": 134,
+      "fark": 28,
+      "periyotlar": [
+        [
+          31,
+          16
+        ],
+        [
+          50,
+          37
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -455,13 +648,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "72-45",
+      "toplam": 117,
+      "fark": 27,
+      "periyotlar": [
+        [
+          36,
+          21
+        ],
+        [
+          36,
+          24
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -494,13 +696,30 @@
         "it": "Miami Heat appare leggermente favorito con una probabilità di vittoria del 53%. I 232 punti totali previsti e uno scarto di 2 punti suggeriscono una partita intensa e combattuta. L'assenza di giocatori chiave per Dallas mantiene la probabilità di una sorpresa in questa partita equilibrata al 47%.",
         "pt": "Miami Heat parece ser o leve favorito, com uma probabilidade de vitória de 53%. A expectativa de 232 pontos totais e uma diferença de 2 pontos indicam uma partida intensa e disputada. A ausência de jogadores importantes do Dallas mantém a probabilidade de uma surpresa em 47% neste jogo equilibrado."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "115-99",
+      "toplam": 214,
+      "fark": 16,
+      "periyotlar": [
+        [
+          41,
+          17
+        ],
+        [
+          28,
+          26
+        ],
+        [
+          23,
+          34
+        ],
+        [
+          23,
+          22
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
       "ucretsiz": false
     },
     {
@@ -533,13 +752,30 @@
         "it": "I San Antonio Spurs hanno una probabilità del 60% di vincere questa partita equilibrata in cui sono leggermente favoriti contro i Memphis Grizzlies in casa. Si prevede che vengano segnati circa 218 punti in totale, con gli Spurs che dovrebbero vincere con un margine di 4 punti. L'assenza dei leader di punteggio dei Grizzlies, Ty Jerome e GG Jackson, combinata con la serie di 5 vittorie consecutive in trasferta degli Spurs, mantiene la probabilità di una sorpresa al 40%.",
         "pt": "O San Antonio Spurs tem 60% de probabilidade de vencer o Memphis Grizzlies em casa nesta partida equilibrada, onde são os leves favoritos. Espera-se que um total de aproximadamente 218 pontos seja marcado, com os Spurs previstos para vencer por 4 pontos de diferença. A ausência de Ty Jerome e GG Jackson, líderes em pontuação dos Grizzlies, combinada com a sequência de 5 vitórias consecutivas dos Spurs fora de casa, mantém a probabilidade de uma surpresa em 40%."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "104-123",
+      "toplam": 227,
+      "fark": -19,
+      "periyotlar": [
+        [
+          17,
+          24
+        ],
+        [
+          18,
+          41
+        ],
+        [
+          41,
+          29
+        ],
+        [
+          28,
+          29
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -572,13 +808,30 @@
         "it": "Oklahoma City Thunder è nettamente favorita contro i Milwaukee Bucks. L'alta probabilità di vittoria e il margine di punti atteso suggeriscono che la squadra di casa otterrà una vittoria agevole. La forma recente dei Bucks nelle partite in trasferta e l'assenza di giocatori chiave per i Thunder riducono la probabilità di una sorpresa in questo scenario.",
         "pt": "Oklahoma City Thunder é o claro favorito contra o Milwaukee Bucks. A alta probabilidade de vitória e a diferença de pontos esperada indicam que a equipe da casa terá uma vitória tranquila. A forma recente dos Bucks em jogos fora de casa e a ausência de jogadores importantes do Thunder mantêm a probabilidade de uma surpresa baixa neste cenário."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "116-104",
+      "toplam": 220,
+      "fark": 12,
+      "periyotlar": [
+        [
+          30,
+          25
+        ],
+        [
+          32,
+          22
+        ],
+        [
+          26,
+          30
+        ],
+        [
+          28,
+          27
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": true
     },
     {
@@ -604,13 +857,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "84-67",
+      "toplam": 151,
+      "fark": 17,
+      "periyotlar": [
+        [
+          40,
+          26
+        ],
+        [
+          44,
+          41
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -636,13 +898,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "83-62",
+      "toplam": 145,
+      "fark": 21,
+      "periyotlar": [
+        [
+          43,
+          35
+        ],
+        [
+          40,
+          27
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -668,13 +939,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "73-66",
+      "toplam": 139,
+      "fark": 7,
+      "periyotlar": [
+        [
+          33,
+          34
+        ],
+        [
+          40,
+          32
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -700,13 +980,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "2",
+      "skor": "59-82",
+      "toplam": 141,
+      "fark": -23,
+      "periyotlar": [
+        [
+          29,
+          40
+        ],
+        [
+          30,
+          42
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -732,13 +1021,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "76-59",
+      "toplam": 135,
+      "fark": 17,
+      "periyotlar": [
+        [
+          36,
+          33
+        ],
+        [
+          40,
+          26
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -764,13 +1062,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "85-75",
+      "toplam": 160,
+      "fark": 10,
+      "periyotlar": [
+        [
+          39,
+          37
+        ],
+        [
+          46,
+          38
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -796,13 +1103,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "110-65",
+      "toplam": 175,
+      "fark": 45,
+      "periyotlar": [
+        [
+          61,
+          30
+        ],
+        [
+          49,
+          35
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -828,13 +1144,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "91-56",
+      "toplam": 147,
+      "fark": 35,
+      "periyotlar": [
+        [
+          50,
+          31
+        ],
+        [
+          41,
+          25
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -860,13 +1185,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "102-64",
+      "toplam": 166,
+      "fark": 38,
+      "periyotlar": [
+        [
+          46,
+          44
+        ],
+        [
+          56,
+          20
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -892,13 +1226,22 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam": null,
-      "fark": null,
-      "periyotlar": null,
-      "uzatma": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "78-67",
+      "toplam": 145,
+      "fark": 11,
+      "periyotlar": [
+        [
+          41,
+          30
+        ],
+        [
+          37,
+          37
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": true,
       "ucretsiz": false
     },
     {
@@ -18346,62 +18689,6 @@
       "uzatma": false,
       "tuttu": false,
       "ucretsiz": true
-    },
-    {
-      "mac_id": "a3ab4b705b9367f188a0e2d2d6f99258",
-      "lig": "basketball_nba",
-      "ev_sahibi": "Charlotte Hornets",
-      "deplasman": "Toronto Raptors",
-      "baslama_utc": "2026-12-15T00:10:00Z",
-      "gece": "2026-12-14",
-      "olasiliklar": {
-        "1": 0.5045,
-        "2": 0.4955
-      },
-      "tahmin": "1",
-      "guven": 0.009,
-      "sayi": {
-        "toplam": 210.5,
-        "toplam_kaynak": 18,
-        "fark": -0.5,
-        "fark_kaynak": 16,
-        "ev_sayi": 105,
-        "dep_sayi": 106
-      },
-      "ai_metin": "Bu dengeli maçta Charlotte Hornets hafifçe favori görünüyor. Kazanma olasılıklarının eşit olması ve beklenen düşük toplam sayı, maçın son çeyreğe kadar yakın geçebileceğine işaret ediyor. RJ Barrett'ın yokluğu Toronto Raptors için önemli bir dezavantaj. Maçın dengeli yapısı göz önüne alındığında, Toronto Raptors'ın kazanma sürprizi %50 seviyesinde.",
-      "ai_metinler": {
-        "en": "Charlotte Hornets appears to be a slight favorite in this balanced game. The equal probability of winning and the expected low total points suggest the game could be close until the final quarter. RJ Barrett's absence is a significant disadvantage for the Toronto Raptors. Given the balanced nature of the game, the probability of a Toronto Raptors upset win is 50%.",
-        "es": "En este partido igualado, Charlotte Hornets parece ser el ligero favorito. La probabilidad de que ganen es equitativa y el bajo total de puntos esperado sugiere que el partido podría estar reñido hasta el último cuarto. La ausencia de RJ Barrett es una desventaja significativa para Toronto Raptors. Dada la naturaleza equilibrada del partido, la probabilidad de que Toronto Raptors dé la sorpresa y gane es del 50%.",
-        "de": "In diesem ausgeglichenen Spiel scheinen die Charlotte Hornets leichte Favoriten zu sein. Die gleiche Gewinnwahrscheinlichkeit und die erwartete niedrige Gesamtpunktzahl deuten darauf hin, dass das Spiel bis ins letzte Viertel eng bleiben könnte. RJ Barretts Abwesenheit ist ein erheblicher Nachteil für die Toronto Raptors. Angesichts der ausgeglichenen Natur des Spiels liegt die Überraschungswahrscheinlichkeit für einen Sieg der Toronto Raptors bei 50 %.",
-        "fr": "Dans ce match équilibré, les Charlotte Hornets semblent être légèrement favoris. La probabilité égale de victoire et le total de points attendu bas suggèrent que le match pourrait rester serré jusqu'au dernier quart-temps. L'absence de RJ Barrett représente un désavantage significatif pour les Toronto Raptors. Compte tenu de la nature équilibrée du match, la probabilité d'une victoire surprise des Toronto Raptors est de 50 %.",
-        "it": "In questa partita equilibrata, i Charlotte Hornets appaiono leggermente favoriti. La probabilità di vittoria è pari e il totale di punti atteso basso suggerisce che la partita potrebbe rimanere combattuta fino all'ultimo quarto. L'assenza di RJ Barrett rappresenta uno svantaggio significativo per i Toronto Raptors. Data la natura equilibrata della partita, la probabilità di una vittoria a sorpresa dei Toronto Raptors è del 50%.",
-        "pt": "Nesta partida equilibrada, o Charlotte Hornets parece ser o leve favorito. A probabilidade igual de vitória e o total de pontos esperado baixo indicam que o jogo pode ser disputado até o último quarto. A ausência de RJ Barrett é uma desvantagem significativa para o Toronto Raptors. Dada a natureza equilibrada do jogo, a probabilidade de uma vitória surpresa do Toronto Raptors é de 50%."
-      },
-      "gercek_sonuc": "1",
-      "skor": "110-99",
-      "toplam": 209,
-      "fark": 11,
-      "periyotlar": [
-        [
-          23,
-          28
-        ],
-        [
-          30,
-          21
-        ],
-        [
-          29,
-          29
-        ],
-        [
-          28,
-          21
-        ]
-      ],
-      "uzatma": false,
-      "tuttu": true,
-      "ucretsiz": false
     }
   ]
 }

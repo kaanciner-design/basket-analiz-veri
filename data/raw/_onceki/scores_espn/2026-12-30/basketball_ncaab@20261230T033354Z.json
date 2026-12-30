@@ -1,0 +1,685 @@
+{
+  "fetched_at_utc": "2026-12-30T03:33:54Z",
+  "league": "basketball_ncaab",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-29",
+      "2026-12-30"
+    ]
+  },
+  "response": [
+    {
+      "id": "32b9775f096e2a7e0f7c41d7e35d20de",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T23:00:00Z",
+      "completed": true,
+      "home_team": "Florida St Seminoles",
+      "away_team": "Syracuse Orange",
+      "scores": [
+        {
+          "name": "Florida St Seminoles",
+          "score": "67"
+        },
+        {
+          "name": "Syracuse Orange",
+          "score": "53"
+        }
+      ],
+      "periyotlar": [
+        [
+          26,
+          23
+        ],
+        [
+          41,
+          30
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401918093",
+      "kaynak_mac": "Florida State Seminoles - Syracuse Orange",
+      "benzerlik": 0.97
+    },
+    {
+      "id": "0b8173b1fe345d3ee0f3a8527d357455",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T22:00:00Z",
+      "completed": true,
+      "home_team": "Cincinnati Bearcats",
+      "away_team": "Bethune-Cookman Wildcats",
+      "scores": [
+        {
+          "name": "Cincinnati Bearcats",
+          "score": "94"
+        },
+        {
+          "name": "Bethune-Cookman Wildcats",
+          "score": "59"
+        }
+      ],
+      "periyotlar": [
+        [
+          44,
+          25
+        ],
+        [
+          50,
+          34
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401921752",
+      "kaynak_mac": "Cincinnati Bearcats - Bethune-Cookman Wildcats",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "789fc672a7e1bc02e67870a13c325d88",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T23:00:00Z",
+      "completed": true,
+      "home_team": "Brown Bears",
+      "away_team": "Maine Black Bears",
+      "scores": [
+        {
+          "name": "Brown Bears",
+          "score": "62"
+        },
+        {
+          "name": "Maine Black Bears",
+          "score": "46"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          21
+        ],
+        [
+          34,
+          25
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401911318",
+      "kaynak_mac": "Brown Bears - Maine Black Bears",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "2e3854e1509bb52a433c352e3d493560",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T23:00:00Z",
+      "completed": true,
+      "home_team": "UMBC Retrievers",
+      "away_team": "Coppin St Eagles",
+      "scores": [
+        {
+          "name": "UMBC Retrievers",
+          "score": "63"
+        },
+        {
+          "name": "Coppin St Eagles",
+          "score": "75"
+        }
+      ],
+      "periyotlar": [
+        [
+          32,
+          31
+        ],
+        [
+          31,
+          44
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401921092",
+      "kaynak_mac": "UMBC Retrievers - Coppin State Eagles",
+      "benzerlik": 0.96
+    },
+    {
+      "id": "35931a43d787307ffa531a7a3e48c54f",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T23:00:00Z",
+      "completed": true,
+      "home_team": "Rutgers Scarlet Knights",
+      "away_team": "Delaware St Hornets",
+      "scores": [
+        {
+          "name": "Rutgers Scarlet Knights",
+          "score": "104"
+        },
+        {
+          "name": "Delaware St Hornets",
+          "score": "51"
+        }
+      ],
+      "periyotlar": [
+        [
+          49,
+          18
+        ],
+        [
+          55,
+          33
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401926137",
+      "kaynak_mac": "Rutgers Scarlet Knights - Delaware State Hornets",
+      "benzerlik": 0.96
+    },
+    {
+      "id": "6dd0539bcb9f818dbb4662981615c3c5",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T23:00:00Z",
+      "completed": true,
+      "home_team": "Florida Gators",
+      "away_team": "LIU Sharks",
+      "scores": [
+        {
+          "name": "Florida Gators",
+          "score": "77"
+        },
+        {
+          "name": "LIU Sharks",
+          "score": "48"
+        }
+      ],
+      "periyotlar": [
+        [
+          37,
+          17
+        ],
+        [
+          40,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401906778",
+      "kaynak_mac": "Florida Gators - Long Island University Sharks",
+      "benzerlik": 0.76
+    },
+    {
+      "id": "601b196e9b664b194e2ec3718a77dbfb",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T23:00:00Z",
+      "completed": true,
+      "home_team": "South Carolina Gamecocks",
+      "away_team": "South Carolina St Bulldogs",
+      "scores": [
+        {
+          "name": "South Carolina Gamecocks",
+          "score": "99"
+        },
+        {
+          "name": "South Carolina St Bulldogs",
+          "score": "63"
+        }
+      ],
+      "periyotlar": [
+        [
+          48,
+          30
+        ],
+        [
+          51,
+          33
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401921824",
+      "kaynak_mac": "South Carolina Gamecocks - South Carolina State Bulldogs",
+      "benzerlik": 0.97
+    },
+    {
+      "id": "869b6bd4addbc48bf1444c216ccffe09",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T23:30:00Z",
+      "completed": true,
+      "home_team": "Albany Great Danes",
+      "away_team": "Columbia Lions",
+      "scores": [
+        {
+          "name": "Albany Great Danes",
+          "score": "75"
+        },
+        {
+          "name": "Columbia Lions",
+          "score": "80"
+        }
+      ],
+      "periyotlar": [
+        [
+          40,
+          45
+        ],
+        [
+          35,
+          35
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401923321",
+      "kaynak_mac": "UAlbany Great Danes - Columbia Lions",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "ad3fc7deb612309e97a2a69a9e70594c",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-29T23:30:00Z",
+      "completed": true,
+      "home_team": "Maryland Terrapins",
+      "away_team": "Radford Highlanders",
+      "scores": [
+        {
+          "name": "Maryland Terrapins",
+          "score": "70"
+        },
+        {
+          "name": "Radford Highlanders",
+          "score": "53"
+        }
+      ],
+      "periyotlar": [
+        [
+          35,
+          21
+        ],
+        [
+          35,
+          32
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401916302",
+      "kaynak_mac": "Maryland Terrapins - Radford Highlanders",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "6688e77371778ceffe39287aae615527",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-30T00:00:00Z",
+      "completed": true,
+      "home_team": "Baylor Bears",
+      "away_team": "Miss Valley St Delta Devils",
+      "scores": [
+        {
+          "name": "Baylor Bears",
+          "score": "112"
+        },
+        {
+          "name": "Miss Valley St Delta Devils",
+          "score": "49"
+        }
+      ],
+      "periyotlar": [
+        [
+          58,
+          18
+        ],
+        [
+          54,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401909758",
+      "kaynak_mac": "Baylor Bears - Mississippi Valley State Delta Devils",
+      "benzerlik": 0.92
+    },
+    {
+      "id": "20771563994268bfbb649e8dd712c370",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-30T00:00:00Z",
+      "completed": true,
+      "home_team": "Belmont Bruins",
+      "away_team": "Northern Iowa Panthers",
+      "scores": [
+        {
+          "name": "Belmont Bruins",
+          "score": "58"
+        },
+        {
+          "name": "Northern Iowa Panthers",
+          "score": "69"
+        }
+      ],
+      "periyotlar": [
+        [
+          24,
+          34
+        ],
+        [
+          34,
+          35
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401922524",
+      "kaynak_mac": "Belmont Bruins - Northern Iowa Panthers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "bcdb3f90ebb8b7b78c46142973483a86",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-30T00:00:00Z",
+      "completed": true,
+      "home_team": "Indiana St Sycamores",
+      "away_team": "Drake Bulldogs",
+      "scores": [
+        {
+          "name": "Indiana St Sycamores",
+          "score": "74"
+        },
+        {
+          "name": "Drake Bulldogs",
+          "score": "66"
+        }
+      ],
+      "periyotlar": [
+        [
+          29,
+          26
+        ],
+        [
+          45,
+          40
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401922521",
+      "kaynak_mac": "Indiana State Sycamores - Drake Bulldogs",
+      "benzerlik": 0.97
+    },
+    {
+      "id": "a419c69099277bf2919715fd240568e1",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-30T00:00:00Z",
+      "completed": true,
+      "home_team": "Fairfield Stags",
+      "away_team": "Siena Saints",
+      "scores": [
+        {
+          "name": "Fairfield Stags",
+          "score": "72"
+        },
+        {
+          "name": "Siena Saints",
+          "score": "79"
+        }
+      ],
+      "periyotlar": [
+        [
+          39,
+          41
+        ],
+        [
+          33,
+          38
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401924767",
+      "kaynak_mac": "Fairfield Stags - Siena Saints",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "59ef96d3af11c50b6dfdba375bd716e2",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-30T00:00:00Z",
+      "completed": true,
+      "home_team": "Villanova Wildcats",
+      "away_team": "Fairleigh Dickinson Knights",
+      "scores": [
+        {
+          "name": "Villanova Wildcats",
+          "score": "78"
+        },
+        {
+          "name": "Fairleigh Dickinson Knights",
+          "score": "59"
+        }
+      ],
+      "periyotlar": [
+        [
+          32,
+          28
+        ],
+        [
+          46,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401928839",
+      "kaynak_mac": "Villanova Wildcats - Fairleigh Dickinson Knights",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "e4a173ceedb6f9421a2c066a9df5c45b",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-30T00:00:00Z",
+      "completed": true,
+      "home_team": "Georgia Bulldogs",
+      "away_team": "North Florida Ospreys",
+      "scores": [
+        {
+          "name": "Georgia Bulldogs",
+          "score": "106"
+        },
+        {
+          "name": "North Florida Ospreys",
+          "score": "61"
+        }
+      ],
+      "periyotlar": [
+        [
+          48,
+          36
+        ],
+        [
+          58,
+          25
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401906790",
+      "kaynak_mac": "Georgia Bulldogs - North Florida Ospreys",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "070de947c89536de31993d3914742500",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-30T00:00:00Z",
+      "completed": true,
+      "home_team": "Illinois Fighting Illini",
+      "away_team": "Seattle Redhawks",
+      "scores": [
+        {
+          "name": "Illinois Fighting Illini",
+          "score": "99"
+        },
+        {
+          "name": "Seattle Redhawks",
+          "score": "76"
+        }
+      ],
+      "periyotlar": [
+        [
+          51,
+          28
+        ],
+        [
+          48,
+          48
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401913534",
+      "kaynak_mac": "Illinois Fighting Illini - Seattle U Redhawks",
+      "benzerlik": 0.97
+    },
+    {
+      "id": "a322026082a2194d6bbb723425c92a8e",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-30T00:00:00Z",
+      "completed": true,
+      "home_team": "Merrimack Warriors",
+      "away_team": "Iona Gaels",
+      "scores": [
+        {
+          "name": "Merrimack Warriors",
+          "score": "64"
+        },
+        {
+          "name": "Iona Gaels",
+          "score": "61"
+        }
+      ],
+      "periyotlar": [
+        [
+          32,
+          24
+        ],
+        [
+          32,
+          37
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401921196",
+      "kaynak_mac": "Merrimack Warriors - Iona Gaels",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "d261f44b7731c19d82ff0e7c0e6d5bf7",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-30T00:00:00Z",
+      "completed": true,
+      "home_team": "Mt. St. Mary's Mountaineers",
+      "away_team": "Marist Red Foxes",
+      "scores": [
+        {
+          "name": "Mt. St. Mary's Mountaineers",
+          "score": "71"
+        },
+        {
+          "name": "Marist Red Foxes",
+          "score": "66"
+        }
+      ],
+      "periyotlar": [
+        [
+          26,
+          39
+        ],
+        [
+          45,
+          27
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401920929",
+      "kaynak_mac": "Mount St. Mary's Mountaineers - Marist Red Foxes",
+      "benzerlik": 0.97
+    },
+    {
+      "id": "ea1d74f219cf53aeb9855223398917da",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-30T00:00:00Z",
+      "completed": true,
+      "home_team": "Tennessee Volunteers",
+      "away_team": "Norfolk St Spartans",
+      "scores": [
+        {
+          "name": "Tennessee Volunteers",
+          "score": "80"
+        },
+        {
+          "name": "Norfolk St Spartans",
+          "score": "62"
+        }
+      ],
+      "periyotlar": [
+        [
+          38,
+          44
+        ],
+        [
+          42,
+          18
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401906859",
+      "kaynak_mac": "Tennessee Volunteers - Norfolk State Spartans",
+      "benzerlik": 0.96
+    },
+    {
+      "id": "3f552bb911233527cf368212bb4ad74a",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-30T00:00:00Z",
+      "completed": true,
+      "home_team": "Rider Broncs",
+      "away_team": "Quinnipiac Bobcats",
+      "scores": [
+        {
+          "name": "Rider Broncs",
+          "score": "61"
+        },
+        {
+          "name": "Quinnipiac Bobcats",
+          "score": "70"
+        }
+      ],
+      "periyotlar": [
+        [
+          29,
+          28
+        ],
+        [
+          32,
+          42
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401924864",
+      "kaynak_mac": "Rider Broncs - Quinnipiac Bobcats",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "6998c04998d58c1929b3cff6a1dbad12",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2026-12-30T00:30:00Z",
+      "completed": true,
+      "home_team": "Stephen F. Austin Lumberjacks",
+      "away_team": "Northwestern St Demons",
+      "scores": [
+        {
+          "name": "Stephen F. Austin Lumberjacks",
+          "score": "73"
+        },
+        {
+          "name": "Northwestern St Demons",
+          "score": "74"
+        }
+      ],
+      "periyotlar": [
+        [
+          31,
+          38
+        ],
+        [
+          42,
+          36
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401925082",
+      "kaynak_mac": "Stephen F. Austin Lumberjacks - Northwestern State Demons",
+      "benzerlik": 0.97
+    }
+  ]
+}

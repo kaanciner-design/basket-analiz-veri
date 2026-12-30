@@ -1,0 +1,133 @@
+{
+  "fetched_at_utc": "2026-12-30T03:33:54Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-29",
+      "2026-12-30"
+    ]
+  },
+  "response": [
+    {
+      "id": "4e44986e2a5932d1265491ca01915564",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-30T00:10:00Z",
+      "completed": true,
+      "home_team": "Atlanta Hawks",
+      "away_team": "Chicago Bulls",
+      "scores": [
+        {
+          "name": "Atlanta Hawks",
+          "score": "112"
+        },
+        {
+          "name": "Chicago Bulls",
+          "score": "111"
+        }
+      ],
+      "periyotlar": [
+        [
+          22,
+          28
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          33,
+          22
+        ],
+        [
+          35,
+          39
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910211",
+      "kaynak_mac": "Atlanta Hawks - Chicago Bulls",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "e8c2d04da871e5407475648c46072552",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-30T00:10:00Z",
+      "completed": true,
+      "home_team": "Charlotte Hornets",
+      "away_team": "Orlando Magic",
+      "scores": [
+        {
+          "name": "Charlotte Hornets",
+          "score": "102"
+        },
+        {
+          "name": "Orlando Magic",
+          "score": "79"
+        }
+      ],
+      "periyotlar": [
+        [
+          31,
+          23
+        ],
+        [
+          19,
+          23
+        ],
+        [
+          29,
+          16
+        ],
+        [
+          23,
+          17
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910212",
+      "kaynak_mac": "Charlotte Hornets - Orlando Magic",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "0282962cfa784857a9b7ca32edb5a172",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-30T00:10:00Z",
+      "completed": true,
+      "home_team": "Indiana Pacers",
+      "away_team": "Los Angeles Clippers",
+      "scores": [
+        {
+          "name": "Indiana Pacers",
+          "score": "120"
+        },
+        {
+          "name": "Los Angeles Clippers",
+          "score": "118"
+        }
+      ],
+      "periyotlar": [
+        [
+          30,
+          30
+        ],
+        [
+          18,
+          37
+        ],
+        [
+          32,
+          30
+        ],
+        [
+          40,
+          21
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910213",
+      "kaynak_mac": "Indiana Pacers - LA Clippers",
+      "benzerlik": 0.85
+    }
+  ]
+}
