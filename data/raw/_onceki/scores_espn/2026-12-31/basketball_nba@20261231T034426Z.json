@@ -1,0 +1,93 @@
+{
+  "fetched_at_utc": "2026-12-31T03:44:26Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2026-12-30",
+      "2026-12-31"
+    ]
+  },
+  "response": [
+    {
+      "id": "9a72878e17a23550f37b45ef493181a6",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-31T00:10:00Z",
+      "completed": true,
+      "home_team": "Detroit Pistons",
+      "away_team": "New Orleans Pelicans",
+      "scores": [
+        {
+          "name": "Detroit Pistons",
+          "score": "115"
+        },
+        {
+          "name": "New Orleans Pelicans",
+          "score": "97"
+        }
+      ],
+      "periyotlar": [
+        [
+          31,
+          23
+        ],
+        [
+          23,
+          34
+        ],
+        [
+          34,
+          14
+        ],
+        [
+          27,
+          26
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910220",
+      "kaynak_mac": "Detroit Pistons - New Orleans Pelicans",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "4e10de9a396f152d6bb6b718c7a30d2f",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-31T00:40:00Z",
+      "completed": true,
+      "home_team": "Toronto Raptors",
+      "away_team": "Washington Wizards",
+      "scores": [
+        {
+          "name": "Toronto Raptors",
+          "score": "113"
+        },
+        {
+          "name": "Washington Wizards",
+          "score": "100"
+        }
+      ],
+      "periyotlar": [
+        [
+          36,
+          26
+        ],
+        [
+          28,
+          32
+        ],
+        [
+          24,
+          16
+        ],
+        [
+          25,
+          26
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910221",
+      "kaynak_mac": "Toronto Raptors - Washington Wizards",
+      "benzerlik": 1.0
+    }
+  ]
+}
