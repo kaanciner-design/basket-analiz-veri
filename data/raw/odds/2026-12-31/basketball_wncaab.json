@@ -1,0 +1,1005 @@
+{
+  "fetched_at_utc": "2026-12-31T00:00:35Z",
+  "league": "basketball_wncaab",
+  "endpoint": "/v4/sports/basketball_wncaab/odds",
+  "params": {
+    "regions": "eu",
+    "markets": "h2h,totals,spreads",
+    "oddsFormat": "decimal"
+  },
+  "slot": "sabah",
+  "response": [
+    {
+      "id": "859087564d1daae042f19e430afcba6d",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-30T23:00:00Z",
+      "home_team": "VCU Rams",
+      "away_team": "St. Bonaventure Bonnies",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-31T00:00:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "St. Bonaventure Bonnies",
+                  "price": 8.0
+                },
+                {
+                  "name": "VCU Rams",
+                  "price": 1.06
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "St. Bonaventure Bonnies",
+                  "price": 1.83,
+                  "point": 12.5
+                },
+                {
+                  "name": "VCU Rams",
+                  "price": 1.83,
+                  "point": -12.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 115.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 115.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "159d111a2298697836b8939574e05cbc",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-30T23:30:00Z",
+      "home_team": "Ball State Cardinals",
+      "away_team": "Fresno St Bulldogs",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-31T00:00:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Ball State Cardinals",
+                  "price": 1.36
+                },
+                {
+                  "name": "Fresno St Bulldogs",
+                  "price": 3.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Ball State Cardinals",
+                  "price": 1.91,
+                  "point": -5.5
+                },
+                {
+                  "name": "Fresno St Bulldogs",
+                  "price": 1.8,
+                  "point": 5.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 132.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 132.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31aba19ea9f81d5384812c2bff530d05",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-30T23:30:00Z",
+      "home_team": "Cincinnati Bearcats",
+      "away_team": "UCF Knights",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-31T00:00:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Cincinnati Bearcats",
+                  "price": 1.04
+                },
+                {
+                  "name": "UCF Knights",
+                  "price": 10.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Cincinnati Bearcats",
+                  "price": 1.83,
+                  "point": -16.5
+                },
+                {
+                  "name": "UCF Knights",
+                  "price": 1.83,
+                  "point": 16.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 143.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 143.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "83fb797700f8c03d70379789d5fecee2",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-31T00:00:00Z",
+      "home_team": "Villanova Wildcats",
+      "away_team": "Georgetown Hoyas",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-31T00:00:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Georgetown Hoyas",
+                  "price": 6.5
+                },
+                {
+                  "name": "Villanova Wildcats",
+                  "price": 1.1
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Georgetown Hoyas",
+                  "price": 1.83,
+                  "point": 11.5
+                },
+                {
+                  "name": "Villanova Wildcats",
+                  "price": 1.83,
+                  "point": -11.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 139.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 139.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-31T00:00:26Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "Georgetown Hoyas",
+                  "price": 5.39
+                },
+                {
+                  "name": "Villanova Wildcats",
+                  "price": 1.14
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "Georgetown Hoyas",
+                  "price": 1.87,
+                  "point": 11.5
+                },
+                {
+                  "name": "Villanova Wildcats",
+                  "price": 1.87,
+                  "point": -11.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 138.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 138.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a03c4f5182de7925f075d8e302ffe77e",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-31T00:05:00Z",
+      "home_team": "West Virginia Mountaineers",
+      "away_team": "Kansas Jayhawks",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-31T00:00:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Kansas Jayhawks",
+                  "price": 6.5
+                },
+                {
+                  "name": "West Virginia Mountaineers",
+                  "price": 1.1
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Kansas Jayhawks",
+                  "price": 1.83,
+                  "point": 13.5
+                },
+                {
+                  "name": "West Virginia Mountaineers",
+                  "price": 1.83,
+                  "point": -13.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 137.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 137.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-31T00:00:26Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "Kansas Jayhawks",
+                  "price": 1.83,
+                  "point": 13.5
+                },
+                {
+                  "name": "West Virginia Mountaineers",
+                  "price": 1.91,
+                  "point": -13.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 137.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 137.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9df4e8d78e7817b43f3eb239ead4b196",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-31T00:30:00Z",
+      "home_team": "Iowa State Cyclones",
+      "away_team": "TCU Horned Frogs",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-31T00:00:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Iowa State Cyclones",
+                  "price": 5.5
+                },
+                {
+                  "name": "TCU Horned Frogs",
+                  "price": 1.12
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Iowa State Cyclones",
+                  "price": 1.83,
+                  "point": 10.5
+                },
+                {
+                  "name": "TCU Horned Frogs",
+                  "price": 1.83,
+                  "point": -10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 132.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 132.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-31T00:00:26Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "Iowa State Cyclones",
+                  "price": 4.91
+                },
+                {
+                  "name": "TCU Horned Frogs",
+                  "price": 1.17
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "Iowa State Cyclones",
+                  "price": 1.87,
+                  "point": 10.5
+                },
+                {
+                  "name": "TCU Horned Frogs",
+                  "price": 1.87,
+                  "point": -10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 132.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 132.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3474f8ff5a0e3a0e08168b00b13ad8d1",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-31T01:00:00Z",
+      "home_team": "Colorado Buffaloes",
+      "away_team": "Arizona St Sun Devils",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-31T00:00:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Arizona St Sun Devils",
+                  "price": 1.73
+                },
+                {
+                  "name": "Colorado Buffaloes",
+                  "price": 2.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Arizona St Sun Devils",
+                  "price": 1.83,
+                  "point": -1.5
+                },
+                {
+                  "name": "Colorado Buffaloes",
+                  "price": 1.83,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 127.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 127.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-31T00:00:26Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "Arizona St Sun Devils",
+                  "price": 1.74
+                },
+                {
+                  "name": "Colorado Buffaloes",
+                  "price": 2.05
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "Arizona St Sun Devils",
+                  "price": 1.91,
+                  "point": -2.0
+                },
+                {
+                  "name": "Colorado Buffaloes",
+                  "price": 1.83,
+                  "point": 2.0
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.87,
+                  "point": 128.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 128.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29fdcf0bb4b4cad6742ae47e06371aaf",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-31T02:00:00Z",
+      "home_team": "BYU Cougars",
+      "away_team": "Kansas St Wildcats",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-31T00:00:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "BYU Cougars",
+                  "price": 1.4
+                },
+                {
+                  "name": "Kansas St Wildcats",
+                  "price": 2.75
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "BYU Cougars",
+                  "price": 1.73,
+                  "point": -5.5
+                },
+                {
+                  "name": "Kansas St Wildcats",
+                  "price": 2.0,
+                  "point": 5.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 129.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 129.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-31T00:00:26Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "BYU Cougars",
+                  "price": 1.36
+                },
+                {
+                  "name": "Kansas St Wildcats",
+                  "price": 3.09
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "BYU Cougars",
+                  "price": 1.77,
+                  "point": -6.5
+                },
+                {
+                  "name": "Kansas St Wildcats",
+                  "price": 2.0,
+                  "point": 6.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 129.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 129.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f295c56df2d7dda7a31114d0ac68f06c",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-31T02:00:00Z",
+      "home_team": "Gonzaga Bulldogs",
+      "away_team": "South Dakota St Jackrabbits",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-31T00:00:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Gonzaga Bulldogs",
+                  "price": 2.0
+                },
+                {
+                  "name": "South Dakota St Jackrabbits",
+                  "price": 1.73
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Gonzaga Bulldogs",
+                  "price": 1.83,
+                  "point": 1.5
+                },
+                {
+                  "name": "South Dakota St Jackrabbits",
+                  "price": 1.83,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 140.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 140.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12cdded9f3cf3d0b72bf3daa32a5a470",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-31T02:00:00Z",
+      "home_team": "New Mexico Lobos",
+      "away_team": "UTEP Miners",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-30T23:55:48Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-30T23:55:48Z",
+              "outcomes": [
+                {
+                  "name": "New Mexico Lobos",
+                  "price": 1.15
+                },
+                {
+                  "name": "UTEP Miners",
+                  "price": 4.75
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-30T23:55:48Z",
+              "outcomes": [
+                {
+                  "name": "New Mexico Lobos",
+                  "price": 1.83,
+                  "point": -10.5
+                },
+                {
+                  "name": "UTEP Miners",
+                  "price": 1.83,
+                  "point": 10.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-30T23:55:48Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 124.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 124.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa59971f0dcddba0553c02364523cc69",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-31T02:00:00Z",
+      "home_team": "UCLA Bruins",
+      "away_team": "Northwestern Wildcats",
+      "bookmakers": [
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-31T00:00:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Northwestern Wildcats",
+                  "price": 41.0
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.0
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Northwestern Wildcats",
+                  "price": 1.83,
+                  "point": 26.5
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.83,
+                  "point": -26.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 131.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 131.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betonlineag",
+          "title": "BetOnline.ag",
+          "last_update": "2026-12-31T00:00:26Z",
+          "markets": [
+            {
+              "key": "spreads",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "Northwestern Wildcats",
+                  "price": 1.89,
+                  "point": 25.5
+                },
+                {
+                  "name": "UCLA Bruins",
+                  "price": 1.85,
+                  "point": -25.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2026-12-31T00:00:26Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 131.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 131.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c0be66912c7342b9329edc571166ae9",
+      "sport_key": "basketball_wncaab",
+      "sport_title": "WNCAAB",
+      "commence_time": "2026-12-31T04:00:00Z",
+      "home_team": "Hawai'i Rainbow Warriors",
+      "away_team": "Nevada Wolf Pack",
+      "bookmakers": []
+    }
+  ]
+}
