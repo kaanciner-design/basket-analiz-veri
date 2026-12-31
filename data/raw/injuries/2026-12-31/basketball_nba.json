@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-31T16:20:30Z",
+  "fetched_at_utc": "2026-12-31T19:56:19Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -567,10 +567,34 @@
       "4432819": 1.2,
       "2581184": 1.0,
       "4432187": 0.0
+    },
+    "14": {
+      "3032977": 26.7,
+      "4066261": 19.4,
+      "4278053": 14.7,
+      "6475": 13.9,
+      "4601025": 10.9,
+      "3059319": 8.0,
+      "5107157": 7.9,
+      "3064482": 7.1,
+      "4997528": 5.5,
+      "4431772": 3.9,
+      "2528210": 5.4,
+      "3899664": 3.5,
+      "4066993": 2.4,
+      "4278076": 1.6,
+      "4837356": 0.5,
+      "4431786": 0.0
     }
   },
   "response": {
     "Atlanta Hawks": [
+      {
+        "oyuncu": "Jock Landale",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 7.1
+      },
       {
         "oyuncu": "Mouhamed Gueye",
         "durum": "oynamayacak",
@@ -655,6 +679,12 @@
     ],
     "Dallas Mavericks": [
       {
+        "oyuncu": "Kyrie Irving",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 19.4
+      },
+      {
         "oyuncu": "Dereck Lively II",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -671,12 +701,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 14.0
-      },
-      {
-        "oyuncu": "Kyrie Irving",
-        "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 19.4
       },
       {
         "oyuncu": "Jett Howard",
@@ -748,16 +772,16 @@
     "Houston Rockets": [],
     "Indiana Pacers": [
       {
-        "oyuncu": "Tyrese Haliburton",
-        "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 19.9
-      },
-      {
         "oyuncu": "Quenton Jackson",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 9.1
+      },
+      {
+        "oyuncu": "Tyrese Haliburton",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 19.9
       },
       {
         "oyuncu": "Ben Sheppard",
@@ -768,10 +792,10 @@
     ],
     "LA Clippers": [
       {
-        "oyuncu": "Darius Garland",
+        "oyuncu": "Baba Miller",
         "durum": "oynamayacak",
-        "yildiz": true,
-        "sayi_ort": 18.9
+        "yildiz": false,
+        "sayi_ort": 5.7
       },
       {
         "oyuncu": "Bradley Beal",
@@ -819,6 +843,7 @@
         "sayi_ort": null
       }
     ],
+    "Miami Heat": [],
     "Milwaukee Bucks": [
       {
         "oyuncu": "Ryan Rollins",
@@ -883,7 +908,14 @@
         "sayi_ort": 33.2
       }
     ],
-    "New Orleans Pelicans": [],
+    "New Orleans Pelicans": [
+      {
+        "oyuncu": "Zion Williamson",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 22.3
+      }
+    ],
     "New York Knicks": [
       {
         "oyuncu": "Miles McBride",
@@ -1012,6 +1044,12 @@
     ],
     "Sacramento Kings": [
       {
+        "oyuncu": "De'Andre Hunter",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 14.1
+      },
+      {
         "oyuncu": "Leaky Black",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -1022,12 +1060,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 3.9
-      },
-      {
-        "oyuncu": "Keegan Murray",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 10.8
       },
       {
         "oyuncu": "Ben Simmons",

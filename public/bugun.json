@@ -1,255 +1,8 @@
 {
-  "guncelleme_utc": "2026-12-31T16:20:30Z",
+  "guncelleme_utc": "2026-12-31T19:56:19Z",
   "slot": "aksam",
-  "mac_sayisi": 10,
+  "mac_sayisi": 9,
   "maclar": [
-    {
-      "mac_id": "387a0bb14c3c956ac5d8064d804c8442",
-      "lig": "basketball_nba",
-      "ev_sahibi": "Charlotte Hornets",
-      "deplasman": "San Antonio Spurs",
-      "baslama_utc": "2026-12-31T18:10:00Z",
-      "gece": "2026-12-31",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.2533,
-        "2": 0.7467
-      },
-      "tahmin": "2",
-      "guven": 0.4934,
-      "sayi": {
-        "toplam": 210.5,
-        "toplam_kaynak": 11,
-        "fark": -8.5,
-        "fark_kaynak": 9,
-        "ev_sayi": 101,
-        "dep_sayi": 110
-      },
-      "dinlenme": {
-        "ev": {
-          "gun": 1,
-          "arka_arkaya": false
-        },
-        "dep": {
-          "gun": 1,
-          "arka_arkaya": false
-        }
-      },
-      "ai_metin": "San Antonio Spurs, Charlotte Hornets karşısında net favori görünüyor. Düşük beklenen toplam sayı ve Spurs lehine beklenen fark, maçın temposunun düşük ve favorinin rahat bir galibiyet alabileceği bir senaryoya işaret ediyor. Coby White'ın yokluğu Hornets için önemli bir dezavantaj. Hornets'ın kazanma ihtimali %25 seviyesinde, bu da sürprizin orta düzeyde olduğunu gösteriyor.",
-      "ai_metinler": {
-        "en": "The San Antonio Spurs are clear favorites against the Charlotte Hornets. The low expected total points and the projected point difference in favor of the Spurs suggest a scenario with a slow pace and a comfortable win for the favorite. Coby White's absence is a significant disadvantage for the Hornets. The probability of the Hornets winning is around 25%, indicating a moderate chance of an upset.",
-        "es": "San Antonio Spurs parece ser el claro favorito contra Charlotte Hornets. El bajo total de puntos esperado y la diferencia esperada a favor de los Spurs sugieren un escenario de ritmo bajo donde el favorito podría conseguir una victoria cómoda. La ausencia de Coby White es una desventaja significativa para los Hornets. La probabilidad de que los Hornets ganen es del 25%, lo que indica que una sorpresa es moderada.",
-        "de": "Die San Antonio Spurs sind klarer Favorit gegen die Charlotte Hornets. Die erwartete niedrige Gesamtpunktzahl und der erwartete Vorsprung für die Spurs deuten auf ein Szenario mit niedrigem Tempo und einem komfortablen Sieg für den Favoriten hin. Das Fehlen von Coby White ist ein erheblicher Nachteil für die Hornets. Die Gewinnwahrscheinlichkeit der Hornets liegt bei 25 %, was auf eine mittelschwere Überraschung hindeutet.",
-        "fr": "Les San Antonio Spurs semblent être les grands favoris face aux Charlotte Hornets. Le total de points attendu bas et l'écart attendu en faveur des Spurs suggèrent un scénario où le rythme du match sera lent et où le favori pourrait remporter une victoire confortable. L'absence de Coby White représente un désavantage significatif pour les Hornets. La probabilité de victoire des Hornets est d'environ 25 %, ce qui indique que la surprise est de niveau moyen.",
-        "it": "I San Antonio Spurs appaiono nettamente favoriti contro i Charlotte Hornets. Il basso totale di punti atteso e il margine atteso a favore degli Spurs suggeriscono uno scenario di basso ritmo e una vittoria comoda per la squadra favorita. L'assenza di Coby White rappresenta uno svantaggio significativo per gli Hornets. La probabilità di vittoria degli Hornets è del 25%, indicando che una sorpresa è di livello medio.",
-        "pt": "San Antonio Spurs parece ser o claro favorito contra o Charlotte Hornets. O baixo total de pontos esperado e a diferença esperada a favor dos Spurs indicam um cenário de ritmo lento e uma vitória confortável para o favorito. A ausência de Coby White é uma desvantagem significativa para os Hornets. A probabilidade de vitória dos Hornets está em torno de 25%, o que sugere que uma surpresa é moderada."
-      },
-      "kilit_utc": "2026-12-31T00:00:36Z",
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-30",
-              "lig": "basketball_nba",
-              "rakip": "Orlando Magic",
-              "ic_saha": true,
-              "atilan": 102,
-              "yenilen": 79,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-27",
-              "lig": "basketball_nba",
-              "rakip": "Miami Heat",
-              "ic_saha": false,
-              "atilan": 129,
-              "yenilen": 123,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-26",
-              "lig": "basketball_nba",
-              "rakip": "Atlanta Hawks",
-              "ic_saha": false,
-              "atilan": 111,
-              "yenilen": 107,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-24",
-              "lig": "basketball_nba",
-              "rakip": "Orlando Magic",
-              "ic_saha": false,
-              "atilan": 129,
-              "yenilen": 114,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-22",
-              "lig": "basketball_nba",
-              "rakip": "Philadelphia 76ers",
-              "ic_saha": true,
-              "atilan": 107,
-              "yenilen": 96,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 5,
-            "maglubiyet": 0,
-            "atilan_ort": 115.6,
-            "yenilen_ort": 103.8
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 4,
-            "maglubiyet": 1,
-            "atilan_ort": 109.4,
-            "yenilen_ort": 97.8
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 4,
-            "maglubiyet": 1,
-            "atilan_ort": 115.2,
-            "yenilen_ort": 110.2
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-30",
-              "lig": "basketball_nba",
-              "rakip": "Memphis Grizzlies",
-              "ic_saha": false,
-              "atilan": 123,
-              "yenilen": 104,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-28",
-              "lig": "basketball_nba",
-              "rakip": "Atlanta Hawks",
-              "ic_saha": true,
-              "atilan": 132,
-              "yenilen": 96,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-25",
-              "lig": "basketball_nba",
-              "rakip": "New York Knicks",
-              "ic_saha": false,
-              "atilan": 93,
-              "yenilen": 91,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-24",
-              "lig": "basketball_nba",
-              "rakip": "Brooklyn Nets",
-              "ic_saha": false,
-              "atilan": 94,
-              "yenilen": 90,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-22",
-              "lig": "basketball_nba",
-              "rakip": "Milwaukee Bucks",
-              "ic_saha": true,
-              "atilan": 118,
-              "yenilen": 103,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 5,
-            "maglubiyet": 0,
-            "atilan_ort": 112.0,
-            "yenilen_ort": 96.8
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 4,
-            "maglubiyet": 1,
-            "atilan_ort": 117.6,
-            "yenilen_ort": 105.0
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 5,
-            "maglubiyet": 0,
-            "atilan_ort": 105.0,
-            "yenilen_ort": 94.8
-          }
-        }
-      },
-      "sakatlik": {
-        "ev_sahibi": [
-          {
-            "oyuncu": "Grant Williams",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 7.9
-          },
-          {
-            "oyuncu": "Kon Knueppel",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 3.0
-          },
-          {
-            "oyuncu": "Coby White",
-            "durum": "oynamayacak",
-            "yildiz": true,
-            "sayi_ort": 18.1
-          }
-        ],
-        "deplasman": [
-          {
-            "oyuncu": "Jayden Quaintance",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": null
-          },
-          {
-            "oyuncu": "Keldon Johnson",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 8.3
-          },
-          {
-            "oyuncu": "De'Aaron Fox",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 12.7
-          }
-        ]
-      },
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "elenme": [],
-        "surpriz_ihtimali": false,
-        "secildi": false
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-31T00:00:35Z",
-        "son_utc": "2026-12-31T16:20:30Z",
-        "ilk": {
-          "1": 0.2533,
-          "2": 0.7467
-        },
-        "son": {
-          "1": 0.2441,
-          "2": 0.7559
-        }
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
       "lig": "basketball_nba",
@@ -436,6 +189,12 @@
       },
       "sakatlik": {
         "ev_sahibi": [
+          {
+            "oyuncu": "Jock Landale",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 7.1
+          },
           {
             "oyuncu": "Mouhamed Gueye",
             "durum": "oynamayacak",
@@ -913,16 +672,16 @@
       "sakatlik": {
         "ev_sahibi": [
           {
-            "oyuncu": "Tyrese Haliburton",
-            "durum": "oynamayacak",
-            "yildiz": true,
-            "sayi_ort": 19.9
-          },
-          {
             "oyuncu": "Quenton Jackson",
             "durum": "oynamayacak",
             "yildiz": false,
             "sayi_ort": 9.1
+          },
+          {
+            "oyuncu": "Tyrese Haliburton",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 19.9
           },
           {
             "oyuncu": "Ben Sheppard",
@@ -1427,6 +1186,12 @@
       "sakatlik": {
         "ev_sahibi": [
           {
+            "oyuncu": "De'Andre Hunter",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 14.1
+          },
+          {
             "oyuncu": "Leaky Black",
             "durum": "oynamayacak",
             "yildiz": false,
@@ -1437,12 +1202,6 @@
             "durum": "oynamayacak",
             "yildiz": false,
             "sayi_ort": 3.9
-          },
-          {
-            "oyuncu": "Keegan Murray",
-            "durum": "oynamayacak",
-            "yildiz": false,
-            "sayi_ort": 10.8
           },
           {
             "oyuncu": "Ben Simmons",
@@ -1655,7 +1414,14 @@
         }
       },
       "sakatlik": {
-        "ev_sahibi": [],
+        "ev_sahibi": [
+          {
+            "oyuncu": "Zion Williamson",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 22.3
+          }
+        ],
         "deplasman": []
       },
       "secim": {
@@ -2147,7 +1913,7 @@
       },
       "ai_metin": null,
       "ai_metinler": null,
-      "kilit_utc": "2026-12-31T18:45:00Z",
+      "kilit_utc": "2026-12-31T19:56:19Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
