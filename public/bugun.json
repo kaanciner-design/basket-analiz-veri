@@ -1,7 +1,7 @@
 {
-  "guncelleme_utc": "2026-12-31T12:23:20Z",
-  "slot": "sabah",
-  "mac_sayisi": 4,
+  "guncelleme_utc": "2026-12-31T16:20:30Z",
+  "slot": "aksam",
+  "mac_sayisi": 10,
   "maclar": [
     {
       "mac_id": "387a0bb14c3c956ac5d8064d804c8442",
@@ -190,6 +190,12 @@
       "sakatlik": {
         "ev_sahibi": [
           {
+            "oyuncu": "Grant Williams",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 7.9
+          },
+          {
             "oyuncu": "Kon Knueppel",
             "durum": "oynamayacak",
             "yildiz": false,
@@ -230,7 +236,18 @@
         "surpriz_ihtimali": false,
         "secildi": false
       },
-      "hareket": null,
+      "hareket": {
+        "ilk_utc": "2026-12-31T00:00:35Z",
+        "son_utc": "2026-12-31T16:20:30Z",
+        "ilk": {
+          "1": 0.2533,
+          "2": 0.7467
+        },
+        "son": {
+          "1": 0.2441,
+          "2": 0.7559
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -240,11 +257,21 @@
       "deplasman": "Milwaukee Bucks",
       "baslama_utc": "2026-12-31T20:10:00Z",
       "gece": "2026-12-31",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.7852,
+        "2": 0.2148
+      },
+      "tahmin": "1",
+      "guven": 0.5704,
+      "sayi": {
+        "toplam": 228.5,
+        "toplam_kaynak": 19,
+        "fark": 10.5,
+        "fark_kaynak": 16,
+        "ev_sayi": 120,
+        "dep_sayi": 109
+      },
       "dinlenme": {
         "ev": {
           "gun": 1,
@@ -255,9 +282,16 @@
           "arka_arkaya": false
         }
       },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-31T18:45:00Z",
+      "ai_metin": "Atlanta Hawks, Milwaukee Bucks karşısında net favori olarak çıkıyor. Yüksek beklenen toplam sayı ve fark, tempolu bir maç olabileceğine işaret ediyor. Hawks'ın sayı lideri Jalen Johnson'ın yokluğu önemli bir dezavantaj. Bucks'ın son dönemdeki kötü formu ve deplasmanlardaki başarısızlığı göz önüne alındığında, sürpriz ihtimali orta düzeyde kalıyor.",
+      "ai_metinler": {
+        "en": "Atlanta Hawks are clear favorites against the Milwaukee Bucks. The high expected total points and margin suggest a potentially fast-paced game. The absence of Hawks' leading scorer Jalen Johnson is a significant disadvantage. Considering the Bucks' recent poor form and struggles on the road, the probability of an upset remains moderate.",
+        "es": "Atlanta Hawks es el claro favorito contra Milwaukee Bucks. El alto total de puntos esperado y la diferencia sugieren que podría ser un partido de ritmo rápido. La ausencia del máximo anotador de los Hawks, Jalen Johnson, es una desventaja significativa. Dada la mala forma reciente de los Bucks y su falta de éxito como visitantes, la probabilidad de una sorpresa se mantiene moderada.",
+        "de": "Atlanta Hawks gehen als klarer Favorit gegen die Milwaukee Bucks ins Spiel. Die hohe erwartete Gesamtpunktzahl und die erwartete Differenz deuten auf ein schnelles Spiel hin. Das Fehlen von Jalen Johnson, dem Topscorer der Hawks, ist ein erheblicher Nachteil. Angesichts der jüngsten schlechten Form der Bucks und ihrer Auswärtsschwäche bleibt die Wahrscheinlichkeit einer Überraschung moderat.",
+        "fr": "Les Atlanta Hawks sont clairement favoris face aux Milwaukee Bucks. Le total de points attendu élevé et l'écart suggèrent un match au rythme soutenu. L'absence du meilleur marqueur des Hawks, Jalen Johnson, représente un désavantage significatif. Compte tenu de la mauvaise forme récente des Bucks et de leurs difficultés à l'extérieur, la probabilité d'une surprise reste modérée.",
+        "it": "Gli Atlanta Hawks sono nettamente favoriti contro i Milwaukee Bucks. L'alto totale di punti atteso e il divario suggeriscono una partita ad alto ritmo. L'assenza del leader dei punti degli Hawks, Jalen Johnson, rappresenta uno svantaggio significativo. Considerando il recente cattivo stato di forma dei Bucks e la loro scarsa performance in trasferta, la probabilità di una sorpresa rimane moderata.",
+        "pt": "Atlanta Hawks é o claro favorito contra o Milwaukee Bucks. O alto total de pontos esperado e a diferença sugerem que pode ser um jogo de ritmo acelerado. A ausência do principal pontuador dos Hawks, Jalen Johnson, é uma desvantagem significativa. Considerando a má fase recente dos Bucks e seu desempenho fora de casa, a probabilidade de uma surpresa permanece moderada."
+      },
+      "kilit_utc": "2026-12-31T16:20:31Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -460,8 +494,25 @@
           }
         ]
       },
-      "secim": null,
-      "hareket": null,
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": true
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-31T00:00:35Z",
+        "son_utc": "2026-12-31T16:20:30Z",
+        "ilk": {
+          "1": 0.7621,
+          "2": 0.2379
+        },
+        "son": {
+          "1": 0.7852,
+          "2": 0.2148
+        }
+      },
       "ucretsiz": false
     },
     {
@@ -471,11 +522,21 @@
       "deplasman": "Los Angeles Clippers",
       "baslama_utc": "2026-12-31T20:10:00Z",
       "gece": "2026-12-31",
-      "durum": "kilit_bekliyor",
-      "olasiliklar": null,
-      "tahmin": null,
-      "guven": null,
-      "sayi": null,
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.8091,
+        "2": 0.1909
+      },
+      "tahmin": "1",
+      "guven": 0.6182,
+      "sayi": {
+        "toplam": 229.5,
+        "toplam_kaynak": 19,
+        "fark": 11.5,
+        "fark_kaynak": 18,
+        "ev_sayi": 120,
+        "dep_sayi": 109
+      },
       "dinlenme": {
         "ev": {
           "gun": 2,
@@ -486,9 +547,16 @@
           "arka_arkaya": false
         }
       },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "kilit_utc": "2026-12-31T18:45:00Z",
+      "ai_metin": "Cleveland Cavaliers, %81'lik kazanma olasılığıyla maçın net favorisi. Yüksek beklenen toplam sayı ve ortalama 12 sayı farkı, tempolu ve Cavaliers'ın rahat bir galibiyet alacağı bir senaryoya işaret ediyor. Clippers'ın deplasmanlardaki 5 maçlık mağlubiyet serisi de bu beklentiyi destekliyor. Bu koşullarda Clippers'ın sürpriz yapma ihtimali düşük görünüyor.",
+      "ai_metinler": {
+        "en": "Cleveland Cavaliers are the clear favorites with an 81% probability of winning. The high expected total points and an average of 12 points difference suggest a fast-paced game where the Cavaliers will secure a comfortable victory. The Clippers' 5-game losing streak on the road further supports this expectation. Under these circumstances, the probability of the Clippers pulling off an upset appears low.",
+        "es": "Cleveland Cavaliers es el claro favorito para ganar el partido, con una probabilidad del 81%. El alto total de puntos esperado y una diferencia promedio de 12 puntos sugieren un escenario de ritmo rápido donde los Cavaliers obtendrán una victoria cómoda. La racha de 5 derrotas consecutivas de los Clippers como visitante también respalda esta expectativa. En estas condiciones, la probabilidad de que los Clippers den la sorpresa parece baja.",
+        "de": "Cleveland Cavaliers sind mit einer Gewinnwahrscheinlichkeit von 81% der klare Favorit. Die hohe erwartete Gesamtpunktzahl und ein durchschnittlicher Vorsprung von 12 Punkten deuten auf ein schnelles Spiel hin, bei dem die Cavaliers einen komfortablen Sieg einfahren werden. Die 5-Spiele-Niederlagenserie der Clippers auswärts stützt diese Erwartung. Unter diesen Umständen erscheint die Wahrscheinlichkeit einer Überraschung durch die Clippers gering.",
+        "fr": "Les Cleveland Cavaliers sont les grands favoris du match avec une probabilité de victoire de 81 %. Le total de points attendu élevé et une différence moyenne de 12 points suggèrent un scénario de match rapide où les Cavaliers remporteront une victoire confortable. La série de 5 défaites consécutives des Clippers à l'extérieur renforce cette attente. Dans ces conditions, la probabilité que les Clippers créent la surprise semble faible.",
+        "it": "Cleveland Cavaliers, con una probabilità di vittoria dell'81%, sono i chiari favoriti della partita. L'alto numero totale di punti attesi e uno scarto medio di 12 punti suggeriscono uno scenario di gioco veloce con una vittoria agevole per i Cavaliers. La serie di 5 sconfitte consecutive in trasferta dei Clippers supporta ulteriormente questa aspettativa. In queste condizioni, la probabilità di una sorpresa da parte dei Clippers appare bassa.",
+        "pt": "Cleveland Cavaliers é o claro favorito, com 81% de probabilidade de vitória. A alta expectativa de pontuação total e uma diferença média de 12 pontos indicam um cenário de jogo rápido, com uma vitória confortável para os Cavaliers. A sequência de 5 derrotas consecutivas dos Clippers fora de casa também reforça essa expectativa. Nessas condições, a probabilidade de uma surpresa por parte dos Clippers parece baixa."
+      },
+      "kilit_utc": "2026-12-31T16:20:32Z",
       "form": {
         "ev_sahibi": {
           "son_maclar": [
@@ -648,7 +716,1414 @@
         ],
         "deplasman": []
       },
-      "secim": null,
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": true
+      },
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "d1a909f847c9085dbe2bc5f154f47fe5",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Indiana Pacers",
+      "deplasman": "Orlando Magic",
+      "baslama_utc": "2026-12-31T20:10:00Z",
+      "gece": "2026-12-31",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5462,
+        "2": 0.4538
+      },
+      "tahmin": "1",
+      "guven": 0.0924,
+      "sayi": {
+        "toplam": 217.5,
+        "toplam_kaynak": 19,
+        "fark": 2.0,
+        "fark_kaynak": 16,
+        "ev_sayi": 110,
+        "dep_sayi": 108
+      },
+      "dinlenme": {
+        "ev": {
+          "gun": 1,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 1,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": "Indiana Pacers, evinde Orlando Magic'e karşı hafif favori görünüyor. Beklenen 218 sayı ve 2 sayılık fark, maçın son çeyreğe kadar çekişmeli geçebileceğine işaret ediyor. Magic'te Banchero ve Wagner gibi önemli eksikler, bu dengeli maçta sürpriz yapma ihtimalini %45 seviyesinde tutuyor.",
+      "ai_metinler": {
+        "en": "Indiana Pacers are slight favorites at home against the Orlando Magic. The projected total points of 218 and a 2-point difference suggest the game could be close until the final quarter. Key absences for the Magic, such as Banchero and Wagner, keep their probability of pulling off an upset in this evenly matched game at 45%.",
+        "es": "Indiana Pacers parece ser el ligero favorito en casa contra Orlando Magic. Se esperan 218 puntos totales y una diferencia de 2 puntos, lo que sugiere que el partido podría ser reñido hasta el último cuarto. Las ausencias importantes en Magic, como Banchero y Wagner, mantienen la probabilidad de una sorpresa en este partido igualado en un 45%.",
+        "de": "Die Indiana Pacers gelten zu Hause als leichter Favorit gegen die Orlando Magic. Die erwarteten 218 Punkte und ein Vorsprung von 2 Punkten deuten darauf hin, dass das Spiel bis ins letzte Viertel spannend bleiben könnte. Wichtige Ausfälle bei den Magic, wie Banchero und Wagner, halten die Wahrscheinlichkeit einer Überraschung in diesem ausgeglichenen Spiel bei 45%.",
+        "fr": "Les Indiana Pacers sont légèrement favoris à domicile contre le Orlando Magic. Le total de points attendu est de 218, et un écart de 2 points suggère que le match pourrait être serré jusqu'au dernier quart-temps. Les absences importantes chez le Magic, comme Banchero et Wagner, maintiennent la probabilité d'une surprise dans ce match équilibré à 45 %.",
+        "it": "Indiana Pacers, in casa contro gli Orlando Magic, appare leggermente favorita. I 218 punti previsti e una differenza di 2 punti suggeriscono che la partita potrebbe essere combattuta fino all'ultimo quarto. Le assenze significative nei Magic, come Banchero e Wagner, mantengono la probabilità di una sorpresa in questa partita equilibrata al 45%.",
+        "pt": "Indiana Pacers parece ser o leve favorito em casa contra o Orlando Magic. A expectativa de 218 pontos totais e uma diferença de 2 pontos sugere que o jogo pode ser disputado até o último quarto. A ausência de jogadores importantes como Banchero e Wagner no Magic mantém a probabilidade de uma surpresa neste jogo equilibrado em 45%."
+      },
+      "kilit_utc": "2026-12-31T16:20:33Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-30",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Clippers",
+              "ic_saha": true,
+              "atilan": 120,
+              "yenilen": 118,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-28",
+              "lig": "basketball_nba",
+              "rakip": "Denver Nuggets",
+              "ic_saha": false,
+              "atilan": 102,
+              "yenilen": 125,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "Utah Jazz",
+              "ic_saha": false,
+              "atilan": 118,
+              "yenilen": 114,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Phoenix Suns",
+              "ic_saha": false,
+              "atilan": 111,
+              "yenilen": 82,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Lakers",
+              "ic_saha": false,
+              "atilan": 108,
+              "yenilen": 109,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 111.8,
+            "yenilen_ort": 109.6
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 121.8,
+            "yenilen_ort": 110.0
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 114.2,
+            "yenilen_ort": 110.8
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-30",
+              "lig": "basketball_nba",
+              "rakip": "Charlotte Hornets",
+              "ic_saha": false,
+              "atilan": 79,
+              "yenilen": 102,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-27",
+              "lig": "basketball_nba",
+              "rakip": "Milwaukee Bucks",
+              "ic_saha": true,
+              "atilan": 113,
+              "yenilen": 92,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-27",
+              "lig": "basketball_nba",
+              "rakip": "Toronto Raptors",
+              "ic_saha": true,
+              "atilan": 94,
+              "yenilen": 84,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Charlotte Hornets",
+              "ic_saha": true,
+              "atilan": 114,
+              "yenilen": 129,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Sacramento Kings",
+              "ic_saha": true,
+              "atilan": 136,
+              "yenilen": 103,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 107.2,
+            "yenilen_ort": 102.0
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 113.8,
+            "yenilen_ort": 107.6
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 101.4,
+            "yenilen_ort": 100.6
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "Tyrese Haliburton",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 19.9
+          },
+          {
+            "oyuncu": "Quenton Jackson",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 9.1
+          },
+          {
+            "oyuncu": "Ben Sheppard",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 3.0
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "Franz Wagner",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 24.7
+          },
+          {
+            "oyuncu": "Noah Penda",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "Jonathan Isaac",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "Paolo Banchero",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 24.5
+          },
+          {
+            "oyuncu": "Goga Bitadze",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 5.7
+          },
+          {
+            "oyuncu": "Izaiyah Nelson",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ]
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "ca33b55d99e905c3ed048ef900ce25c4",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Minnesota Timberwolves",
+      "deplasman": "Denver Nuggets",
+      "baslama_utc": "2026-12-31T21:10:00Z",
+      "gece": "2026-12-31",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.4604,
+        "2": 0.5396
+      },
+      "tahmin": "2",
+      "guven": 0.0792,
+      "sayi": {
+        "toplam": 230.5,
+        "toplam_kaynak": 19,
+        "fark": -2.0,
+        "fark_kaynak": 16,
+        "ev_sayi": 114,
+        "dep_sayi": 116
+      },
+      "dinlenme": {
+        "ev": {
+          "gun": 2,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 2,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": "Denver Nuggets, %54 kazanma olasılığıyla hafif favori görünüyor. Beklenen 230 sayı ve 2 sayılık fark, tempolu ve başa baş bir mücadeleye işaret ediyor. Nuggets'ın deplasmanda aldığı 5 galibiyet, bu beklentiyi destekliyor. Maçın dengeli yapısı göz önüne alındığında, Timberwolves'un kazanma ihtimali %46 seviyesinde oldukça yüksek.",
+      "ai_metinler": {
+        "en": "Denver Nuggets are slight favorites with a 54% probability of winning. The projected 230 total points and a 2-point difference suggest a fast-paced and closely contested game. The Nuggets' 5 road wins support this expectation. Given the balanced nature of the matchup, the Timberwolves have a strong 46% probability of winning.",
+        "es": "Denver Nuggets parece el ligero favorito con una probabilidad de ganar del 54%. Se esperan 230 puntos en total y una diferencia de 2 puntos, lo que sugiere un partido de ritmo rápido y reñido. Las 5 victorias de los Nuggets como visitante respaldan esta expectativa. Dada la naturaleza equilibrada del partido, la probabilidad de que los Timberwolves ganen es bastante alta, del 46%.",
+        "de": "Die Denver Nuggets scheinen mit einer Gewinnwahrscheinlichkeit von 54% leichte Favoriten zu sein. Die erwarteten 230 Gesamtpunkte und eine Differenz von 2 Punkten deuten auf ein schnelles und ausgeglichenes Spiel hin. Die 5 Auswärtssiege der Nuggets stützen diese Erwartung. Angesichts der ausgeglichenen Natur des Spiels ist die Gewinnwahrscheinlichkeit der Timberwolves mit 46% recht hoch.",
+        "fr": "Les Denver Nuggets semblent être les légers favoris avec une probabilité de victoire de 54 %. Les 230 points attendus et une différence de 2 points suggèrent un match au rythme soutenu et serré. Les 5 victoires des Nuggets à l'extérieur étayent cette attente. Compte tenu de la nature équilibrée du match, les Timberwolves ont une probabilité de victoire assez élevée de 46 %.",
+        "it": "Denver Nuggets appare leggermente favorita con una probabilità di vittoria del 54%. I 230 punti previsti e uno scarto di 2 punti suggeriscono una partita veloce e combattuta. Le 5 vittorie esterne dei Nuggets supportano questa aspettativa. Considerando la natura equilibrata della partita, la probabilità di vittoria dei Timberwolves è piuttosto alta, attestandosi al 46%.",
+        "pt": "O Denver Nuggets parece ser o leve favorito, com uma probabilidade de vitória de 54%. A expectativa de 230 pontos totais e uma diferença de 2 pontos sugere um jogo rápido e disputado. As 5 vitórias fora de casa dos Nuggets reforçam essa expectativa. Dada a natureza equilibrada da partida, a probabilidade de vitória dos Timberwolves é alta, em 46%."
+      },
+      "kilit_utc": "2026-12-31T16:20:33Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-29",
+              "lig": "basketball_nba",
+              "rakip": "Denver Nuggets",
+              "ic_saha": false,
+              "atilan": 113,
+              "yenilen": 101,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-28",
+              "lig": "basketball_nba",
+              "rakip": "Golden State Warriors",
+              "ic_saha": false,
+              "atilan": 104,
+              "yenilen": 105,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "Oklahoma City Thunder",
+              "ic_saha": true,
+              "atilan": 107,
+              "yenilen": 114,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Milwaukee Bucks",
+              "ic_saha": false,
+              "atilan": 104,
+              "yenilen": 96,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Phoenix Suns",
+              "ic_saha": true,
+              "atilan": 113,
+              "yenilen": 119,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 108.2,
+            "yenilen_ort": 107.0
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 111.8,
+            "yenilen_ort": 117.8
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 114.2,
+            "yenilen_ort": 107.2
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-29",
+              "lig": "basketball_nba",
+              "rakip": "Minnesota Timberwolves",
+              "ic_saha": true,
+              "atilan": 101,
+              "yenilen": 113,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-28",
+              "lig": "basketball_nba",
+              "rakip": "Indiana Pacers",
+              "ic_saha": true,
+              "atilan": 125,
+              "yenilen": 102,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "Golden State Warriors",
+              "ic_saha": false,
+              "atilan": 116,
+              "yenilen": 108,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Lakers",
+              "ic_saha": false,
+              "atilan": 132,
+              "yenilen": 110,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Los Angeles Clippers",
+              "ic_saha": false,
+              "atilan": 126,
+              "yenilen": 88,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 120.0,
+            "yenilen_ort": 104.2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 112.4,
+            "yenilen_ort": 110.6
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 5,
+            "maglubiyet": 0,
+            "atilan_ort": 126.2,
+            "yenilen_ort": 108.0
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "Jaylen Clark",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 4.2
+          },
+          {
+            "oyuncu": "Bones Hyland",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 12.9
+          },
+          {
+            "oyuncu": "Jonathan Kuminga",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 14.3
+          },
+          {
+            "oyuncu": "Joan Beringer",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 5.3
+          },
+          {
+            "oyuncu": "Terrence Shannon Jr.",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 13.7
+          },
+          {
+            "oyuncu": "Anthony Edwards",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 33.2
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "Rui Hachimura",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 14.7
+          },
+          {
+            "oyuncu": "Derrick Jones Jr.",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 8.8
+          },
+          {
+            "oyuncu": "Trevon Brazile",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 6.1
+          },
+          {
+            "oyuncu": "Spencer Jones",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 3.4
+          }
+        ]
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "b7ccf8b2dade04b0ca055b43a1591b9b",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Sacramento Kings",
+      "deplasman": "Brooklyn Nets",
+      "baslama_utc": "2026-12-31T23:10:00Z",
+      "gece": "2026-12-31",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.3622,
+        "2": 0.6378
+      },
+      "tahmin": "2",
+      "guven": 0.2756,
+      "sayi": {
+        "toplam": 225.0,
+        "toplam_kaynak": 19,
+        "fark": -5.0,
+        "fark_kaynak": 18,
+        "ev_sayi": 110,
+        "dep_sayi": 115
+      },
+      "dinlenme": {
+        "ev": {
+          "gun": 1,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 1,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": "Brooklyn Nets deplasmanda favori olsa da, Sacramento Kings'in sürpriz yapma ihtimali %36 ile oldukça yüksek. Maçın yaklaşık 225 toplam sayı ile dengeli geçmesi bekleniyor, ancak Nets'in 5 sayı farkla kazanması öngörülüyor. Kings'in son 5 maçındaki mağlubiyet serisi ve Keegan Murray'in yokluğu göz önüne alındığında, bu deplasmanda zorlu bir mücadele onları bekliyor.",
+      "ai_metinler": {
+        "en": "Although the Brooklyn Nets are favored on the road, the Sacramento Kings have a significant 36% probability of causing an upset. The game is expected to be balanced with approximately 225 total points, but the Nets are projected to win by 5 points. Considering the Kings' 5-game losing streak and the absence of Keegan Murray, a tough challenge awaits them on the road.",
+        "es": "Aunque los Brooklyn Nets son los favoritos fuera de casa, los Sacramento Kings tienen una probabilidad considerable del 36% de dar la sorpresa. Se espera que el partido sea equilibrado con un total de puntos de aproximadamente 225, pero se prevé que los Nets ganen por 5 puntos de diferencia. Dada la racha de 5 derrotas consecutivas de los Kings y la ausencia de Keegan Murray, les espera un partido difícil fuera de casa.",
+        "de": "Obwohl die Brooklyn Nets auswärts favorisiert sind, besteht eine hohe Wahrscheinlichkeit von 36%, dass die Sacramento Kings eine Überraschung schaffen. Das Spiel wird voraussichtlich ausgeglichen mit insgesamt etwa 225 Punkten verlaufen, wobei ein Sieg der Nets mit 5 Punkten Vorsprung erwartet wird. Angesichts der 5-Spiele-Niederlagenserie der Kings und des Fehlens von Keegan Murray erwartet sie ein schwieriges Auswärtsspiel.",
+        "fr": "Bien que les Brooklyn Nets soient favoris à l'extérieur, la probabilité que les Sacramento Kings créent la surprise est assez élevée, à 36 %. Le match devrait être équilibré avec environ 225 points au total, mais on prévoit une victoire des Nets par 5 points d'écart. Compte tenu de la série de 5 défaites consécutives des Kings et de l'absence de Keegan Murray, un match difficile les attend à l'extérieur.",
+        "it": "Anche se i Brooklyn Nets sono favoriti in trasferta, la probabilità che i Sacramento Kings sorprendano è piuttosto alta, pari al 36%. Si prevede una partita equilibrata con circa 225 punti totali, ma si prevede che i Nets vincano con un margine di 5 punti. Considerando la serie di 5 sconfitte consecutive dei Kings nelle ultime 5 partite e l'assenza di Keegan Murray, una partita difficile li attende in trasferta.",
+        "pt": "Embora o Brooklyn Nets seja o favorito fora de casa, a probabilidade de o Sacramento Kings surpreender é bastante alta, em 36%. Espera-se que o jogo seja equilibrado, com aproximadamente 225 pontos totais, mas prevê-se que os Nets vençam por 5 pontos de diferença. Considerando a sequência de 5 derrotas consecutivas dos Kings e a ausência de Keegan Murray, uma partida difícil espera por eles fora de casa."
+      },
+      "kilit_utc": "2026-12-31T16:20:34Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-30",
+              "lig": "basketball_nba",
+              "rakip": "Philadelphia 76ers",
+              "ic_saha": true,
+              "atilan": 85,
+              "yenilen": 128,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-27",
+              "lig": "basketball_nba",
+              "rakip": "Utah Jazz",
+              "ic_saha": true,
+              "atilan": 117,
+              "yenilen": 122,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Dallas Mavericks",
+              "ic_saha": true,
+              "atilan": 111,
+              "yenilen": 117,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Orlando Magic",
+              "ic_saha": false,
+              "atilan": 103,
+              "yenilen": 136,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-20",
+              "lig": "basketball_nba",
+              "rakip": "Miami Heat",
+              "ic_saha": false,
+              "atilan": 107,
+              "yenilen": 119,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 0,
+            "maglubiyet": 5,
+            "atilan_ort": 104.6,
+            "yenilen_ort": 124.4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 106.4,
+            "yenilen_ort": 119.0
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 107.4,
+            "yenilen_ort": 119.0
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-30",
+              "lig": "basketball_nba",
+              "rakip": "Portland Trail Blazers",
+              "ic_saha": false,
+              "atilan": 118,
+              "yenilen": 132,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-27",
+              "lig": "basketball_nba",
+              "rakip": "New York Knicks",
+              "ic_saha": false,
+              "atilan": 106,
+              "yenilen": 115,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "New Orleans Pelicans",
+              "ic_saha": true,
+              "atilan": 113,
+              "yenilen": 110,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "San Antonio Spurs",
+              "ic_saha": true,
+              "atilan": 90,
+              "yenilen": 94,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Portland Trail Blazers",
+              "ic_saha": true,
+              "atilan": 112,
+              "yenilen": 95,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 107.8,
+            "yenilen_ort": 109.2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 103.4,
+            "yenilen_ort": 100.4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 113.8,
+            "yenilen_ort": 111.0
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "Leaky Black",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 3.6
+          },
+          {
+            "oyuncu": "Gabe Vincent",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 3.9
+          },
+          {
+            "oyuncu": "Keegan Murray",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 10.8
+          },
+          {
+            "oyuncu": "Ben Simmons",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "Nolan Traore",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 12.9
+          }
+        ]
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "676fea61db81a60da331758e3f6c434b",
+      "lig": "basketball_nba",
+      "ev_sahibi": "New Orleans Pelicans",
+      "deplasman": "Los Angeles Lakers",
+      "baslama_utc": "2027-01-01T01:10:00Z",
+      "gece": "2026-12-31",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.1908,
+        "2": 0.8092
+      },
+      "tahmin": "2",
+      "guven": 0.6184,
+      "sayi": {
+        "toplam": 226.5,
+        "toplam_kaynak": 19,
+        "fark": -10.5,
+        "fark_kaynak": 18,
+        "ev_sayi": 108,
+        "dep_sayi": 118
+      },
+      "dinlenme": {
+        "ev": {
+          "gun": 1,
+          "arka_arkaya": true
+        },
+        "dep": {
+          "gun": 1,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": "Lakers, Pelicans karşısında %81 gibi yüksek bir kazanma olasılığıyla net favori. Yaklaşık 10 sayı farkla kazanması beklenen maçta, 226 civarı bir toplam sayı öngörülüyor. Pelicans'ın arka arkaya ikinci gün maçı olması ve son 5 iç saha maçını kaybetmesi, bu senaryoyu destekliyor. Bu koşullar altında Pelicans'ın sürpriz yapma ihtimali düşük görünüyor.",
+      "ai_metinler": {
+        "en": "Lakers are clear favorites against the Pelicans with a high probability of winning at 81%. The game is expected to be won by approximately 10 points, with a total points prediction of around 226. The Pelicans playing on the second night of a back-to-back and having lost their last 5 home games support this scenario. Under these conditions, the probability of the Pelicans causing an upset appears low.",
+        "es": "Los Lakers son los claros favoritos contra los Pelicans, con una probabilidad de ganar del 81%. Se espera que ganen por unos 10 puntos, con una predicción de un total de puntos de alrededor de 226. El hecho de que los Pelicans jueguen su segundo partido consecutivo y hayan perdido sus últimos 5 partidos en casa respalda este escenario. Bajo estas circunstancias, la probabilidad de que los Pelicans den la sorpresa parece baja.",
+        "de": "Die Lakers sind mit einer hohen Gewinnwahrscheinlichkeit von 81% gegen die Pelicans klarer Favorit. Es wird erwartet, dass sie das Spiel mit etwa 10 Punkten Vorsprung gewinnen, mit einer prognostizierten Gesamtpunktzahl von rund 226. Dass die Pelicans ihr zweites Spiel in Folge an aufeinanderfolgenden Tagen bestreiten und ihre letzten 5 Heimspiele verloren haben, unterstützt dieses Szenario. Unter diesen Umständen erscheint die Wahrscheinlichkeit, dass die Pelicans eine Überraschung schaffen, gering.",
+        "fr": "Les Lakers sont clairement favoris contre les Pelicans, avec une probabilité de victoire élevée de 81 %. Le match devrait se dérouler avec une différence d'environ 10 points, et un total de points estimé autour de 226. Le fait que les Pelicans jouent leur deuxième match consécutif et aient perdu leurs 5 derniers matchs à domicile renforce ce scénario. Dans ces conditions, la probabilité que les Pelicans créent la surprise semble faible.",
+        "it": "I Lakers sono nettamente favoriti contro i Pelicans, con una probabilità di vittoria dell'81%. Ci si aspetta che vincano con un margine di circa 10 punti, con un totale di punti previsto intorno a 226. Il fatto che i Pelicans giochino la seconda partita consecutiva in due giorni e abbiano perso le ultime 5 partite in casa supporta questo scenario. In queste condizioni, la probabilità che i Pelicans vincano a sorpresa appare bassa.",
+        "pt": "Lakers são os claros favoritos contra os Pelicans, com uma alta probabilidade de vitória de 81%. Espera-se que vençam por cerca de 10 pontos, com um total de pontos previsto em torno de 226. O fato de os Pelicans estarem jogando o segundo jogo consecutivo em dias seguidos e terem perdido seus últimos 5 jogos em casa reforçam este cenário. Sob essas condições, a probabilidade de os Pelicans causarem uma surpresa parece baixa."
+      },
+      "kilit_utc": "2026-12-31T16:20:35Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-31",
+              "lig": "basketball_nba",
+              "rakip": "Detroit Pistons",
+              "ic_saha": false,
+              "atilan": 97,
+              "yenilen": 115,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-29",
+              "lig": "basketball_nba",
+              "rakip": "Toronto Raptors",
+              "ic_saha": false,
+              "atilan": 95,
+              "yenilen": 108,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "Brooklyn Nets",
+              "ic_saha": false,
+              "atilan": 110,
+              "yenilen": 113,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Oklahoma City Thunder",
+              "ic_saha": true,
+              "atilan": 98,
+              "yenilen": 108,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Memphis Grizzlies",
+              "ic_saha": true,
+              "atilan": 90,
+              "yenilen": 102,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 0,
+            "maglubiyet": 5,
+            "atilan_ort": 98.0,
+            "yenilen_ort": 109.2
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 0,
+            "maglubiyet": 5,
+            "atilan_ort": 101.8,
+            "yenilen_ort": 111.2
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 105.4,
+            "yenilen_ort": 111.4
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-30",
+              "lig": "basketball_nba",
+              "rakip": "Houston Rockets",
+              "ic_saha": true,
+              "atilan": 131,
+              "yenilen": 113,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-28",
+              "lig": "basketball_nba",
+              "rakip": "Memphis Grizzlies",
+              "ic_saha": true,
+              "atilan": 110,
+              "yenilen": 98,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-25",
+              "lig": "basketball_nba",
+              "rakip": "Philadelphia 76ers",
+              "ic_saha": true,
+              "atilan": 104,
+              "yenilen": 126,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Denver Nuggets",
+              "ic_saha": true,
+              "atilan": 110,
+              "yenilen": 132,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Indiana Pacers",
+              "ic_saha": true,
+              "atilan": 109,
+              "yenilen": 108,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 112.8,
+            "yenilen_ort": 115.4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 112.8,
+            "yenilen_ort": 115.4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 5,
+            "maglubiyet": 0,
+            "atilan_ort": 122.4,
+            "yenilen_ort": 115.2
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [],
+        "deplasman": []
+      },
+      "secim": {
+        "guclu": true,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": true
+      },
+      "hareket": null,
+      "ucretsiz": true
+    },
+    {
+      "mac_id": "8d621fd7ab8d2863f8d1423ea8953741",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Oklahoma City Thunder",
+      "deplasman": "Miami Heat",
+      "baslama_utc": "2027-01-01T01:10:00Z",
+      "gece": "2026-12-31",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.5475,
+        "2": 0.4525
+      },
+      "tahmin": "1",
+      "guven": 0.095,
+      "sayi": {
+        "toplam": 226.5,
+        "toplam_kaynak": 19,
+        "fark": 2.5,
+        "fark_kaynak": 16,
+        "ev_sayi": 114,
+        "dep_sayi": 112
+      },
+      "dinlenme": {
+        "ev": {
+          "gun": 2,
+          "arka_arkaya": false
+        },
+        "dep": {
+          "gun": 2,
+          "arka_arkaya": false
+        }
+      },
+      "ai_metin": "Oklahoma City Thunder, %55 kazanma olasılığıyla hafif favori görünüyor. Yaklaşık 226 sayılık beklenen toplam ve 2 sayılık fark, çekişmeli bir maç senaryosuna işaret ediyor. Takımın sayı liderlerinden Ajay Mitchell ve Jalen Williams'ın yokluğu önemli bir dezavantaj. Miami Heat'in %45'lik sürpriz kazanma ihtimali, maçın dengeli geçebileceğini gösteriyor.",
+      "ai_metinler": {
+        "en": "Oklahoma City Thunder appears to be the slight favorite with a 55% probability of winning. The projected total points of approximately 226 and a 2-point difference suggest a closely contested game. The absence of key scorers Ajay Mitchell and Jalen Williams is a significant disadvantage for the team. Miami Heat's 45% probability of an upset indicates the game could be balanced.",
+        "es": "Oklahoma City Thunder parece el ligero favorito con una probabilidad de ganar del 55%. El total de puntos esperado de aproximadamente 226 y una diferencia de 2 puntos sugieren un escenario de partido reñido. La ausencia de los líderes anotadores del equipo, Ajay Mitchell y Jalen Williams, representa una desventaja significativa. La probabilidad del 45% de que Miami Heat dé la sorpresa indica que el partido podría ser equilibrado.",
+        "de": "Oklahoma City Thunder wird mit einer Gewinnwahrscheinlichkeit von 55% leicht favorisiert. Die erwartete Gesamtpunktzahl von etwa 226 Punkten und eine Differenz von 2 Punkten deuten auf ein umkämpftes Spiel hin. Das Fehlen der Top-Punktesammler Ajay Mitchell und Jalen Williams stellt einen erheblichen Nachteil dar. Die 45%ige Chance von Miami Heat auf eine Überraschung deutet darauf hin, dass das Spiel ausgeglichen sein könnte.",
+        "fr": "Oklahoma City Thunder apparaît comme le léger favori avec une probabilité de victoire de 55 %. Le total de points attendu d'environ 226 et une différence de 2 points suggèrent un scénario de match serré. L'absence des leaders de l'équipe en matière de points, Ajay Mitchell et Jalen Williams, représente un désavantage significatif. La probabilité de surprise de 45 % pour le Miami Heat indique que le match pourrait être équilibré.",
+        "it": "Oklahoma City Thunder appare leggermente favorito con una probabilità di vittoria del 55%. Il totale di punti atteso di circa 226 e una differenza di 2 punti suggeriscono uno scenario di partita combattuta. L'assenza dei leader di punteggio della squadra, Ajay Mitchell e Jalen Williams, rappresenta uno svantaggio significativo. La probabilità del 45% di una vittoria a sorpresa per i Miami Heat indica che la partita potrebbe essere equilibrata.",
+        "pt": "Oklahoma City Thunder parece ser o leve favorito, com uma probabilidade de vitória de 55%. O total de pontos esperado de aproximadamente 226 e uma diferença de 2 pontos indicam um cenário de jogo disputado. A ausência dos líderes de pontuação da equipe, Ajay Mitchell e Jalen Williams, representa uma desvantagem significativa. A probabilidade de surpresa de 45% para o Miami Heat sugere que a partida pode ser equilibrada."
+      },
+      "kilit_utc": "2026-12-31T16:20:35Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-30",
+              "lig": "basketball_nba",
+              "rakip": "Milwaukee Bucks",
+              "ic_saha": true,
+              "atilan": 116,
+              "yenilen": 104,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-27",
+              "lig": "basketball_nba",
+              "rakip": "Houston Rockets",
+              "ic_saha": false,
+              "atilan": 119,
+              "yenilen": 102,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-26",
+              "lig": "basketball_nba",
+              "rakip": "Minnesota Timberwolves",
+              "ic_saha": false,
+              "atilan": 114,
+              "yenilen": 107,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "New Orleans Pelicans",
+              "ic_saha": false,
+              "atilan": 108,
+              "yenilen": 98,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-23",
+              "lig": "basketball_nba",
+              "rakip": "Detroit Pistons",
+              "ic_saha": true,
+              "atilan": 117,
+              "yenilen": 127,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 114.8,
+            "yenilen_ort": 107.6
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 115.0,
+            "yenilen_ort": 112.0
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 114.0,
+            "yenilen_ort": 107.6
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-30",
+              "lig": "basketball_nba",
+              "rakip": "Dallas Mavericks",
+              "ic_saha": false,
+              "atilan": 99,
+              "yenilen": 115,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-27",
+              "lig": "basketball_nba",
+              "rakip": "Charlotte Hornets",
+              "ic_saha": true,
+              "atilan": 123,
+              "yenilen": 129,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-25",
+              "lig": "basketball_nba",
+              "rakip": "Boston Celtics",
+              "ic_saha": false,
+              "atilan": 85,
+              "yenilen": 131,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Chicago Bulls",
+              "ic_saha": true,
+              "atilan": 110,
+              "yenilen": 143,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Chicago Bulls",
+              "ic_saha": true,
+              "atilan": 128,
+              "yenilen": 122,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 109.0,
+            "yenilen_ort": 128.0
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 119.4,
+            "yenilen_ort": 121.4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 105.0,
+            "yenilen_ort": 123.4
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "Chet Holmgren",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 12.0
+          },
+          {
+            "oyuncu": "Ajay Mitchell",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 17.2
+          },
+          {
+            "oyuncu": "Jalen Williams",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 13.7
+          },
+          {
+            "oyuncu": "Thomas Sorber",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          },
+          {
+            "oyuncu": "Cason Wallace",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 6.3
+          }
+        ],
+        "deplasman": []
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
+      "hareket": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "3d321437ea99e86cb237f71333fad8fc",
+      "lig": "basketball_nba",
+      "ev_sahibi": "Phoenix Suns",
+      "deplasman": "New York Knicks",
+      "baslama_utc": "2027-01-01T02:10:00Z",
+      "gece": "2026-12-31",
+      "durum": "ok",
+      "olasiliklar": {
+        "1": 0.444,
+        "2": 0.556
+      },
+      "tahmin": "2",
+      "guven": 0.112,
+      "sayi": {
+        "toplam": 213.5,
+        "toplam_kaynak": 19,
+        "fark": -2.5,
+        "fark_kaynak": 16,
+        "ev_sayi": 106,
+        "dep_sayi": 108
+      },
+      "dinlenme": {
+        "ev": {
+          "gun": 1,
+          "arka_arkaya": true
+        },
+        "dep": {
+          "gun": 1,
+          "arka_arkaya": true
+        }
+      },
+      "ai_metin": "New York Knicks hafifçe favori görünüyor, ancak maç oldukça dengeli geçecek. Düşük beklenen toplam sayı ve az fark, maçın son çeyreğe kadar yakın gidebileceğini gösteriyor. Brooks'un yokluğu Suns için önemli bir dezavantaj. Bu dengeli mücadelede Suns'ın kazanma ihtimali %44, yani sürpriz yaşanabilir.",
+      "ai_metinler": {
+        "en": "The New York Knicks appear to be slight favorites, but the game is expected to be quite balanced. The low projected total points and small point difference suggest the game could remain close until the final quarter. Brooks' absence is a significant disadvantage for the Suns. In this balanced matchup, the Suns have a 44% probability of winning, meaning an upset is possible.",
+        "es": "Los New York Knicks parecen ser los ligeros favoritos, pero el partido se espera que sea bastante igualado. El total de puntos esperado bajo y la poca diferencia sugieren que el partido podría estar reñido hasta el último cuarto. La ausencia de Brooks es una desventaja significativa para los Suns. En este encuentro equilibrado, la probabilidad de que los Suns ganen es del 44%, lo que indica que podría haber una sorpresa.",
+        "de": "Die New York Knicks scheinen leichte Favoriten zu sein, aber das Spiel wird voraussichtlich sehr ausgeglichen sein. Die erwartete niedrige Gesamtpunktzahl und die geringe Differenz deuten darauf hin, dass das Spiel bis ins letzte Viertel spannend bleiben könnte. Brooks' Abwesenheit ist ein erheblicher Nachteil für die Suns. In diesem ausgeglichenen Spiel liegt die Gewinnwahrscheinlichkeit für die Suns bei 44%, was auf eine mögliche Überraschung hindeutet.",
+        "fr": "Les New York Knicks semblent être légèrement favoris, mais le match s'annonce très équilibré. Le total de points attendu bas et la faible différence suggèrent que le match pourrait rester serré jusqu'au dernier quart-temps. L'absence de Brooks représente un désavantage significatif pour les Suns. Dans cette confrontation équilibrée, la probabilité de victoire des Suns est de 44 %, ce qui indique qu'une surprise est possible.",
+        "it": "I New York Knicks sembrano leggermente favoriti, ma la partita si preannuncia molto equilibrata. Il totale di punti atteso basso e il margine ridotto suggeriscono che la partita potrebbe rimanere combattuta fino all'ultimo quarto. L'assenza di Brooks rappresenta uno svantaggio significativo per i Suns. In questa sfida equilibrata, la probabilità di vittoria dei Suns è del 44%, il che significa che potrebbe esserci una sorpresa.",
+        "pt": "O New York Knicks parece ser o leve favorito, mas o jogo deve ser bastante equilibrado. O total de pontos esperado baixo e a pequena diferença indicam que a partida pode ser disputada até o último quarto. A ausência de Brooks é uma desvantagem significativa para os Suns. Neste confronto equilibrado, a probabilidade de vitória dos Suns é de 44%, o que significa que uma surpresa pode acontecer."
+      },
+      "kilit_utc": "2026-12-31T16:20:36Z",
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-31",
+              "lig": "basketball_nba",
+              "rakip": "Philadelphia 76ers",
+              "ic_saha": true,
+              "atilan": 123,
+              "yenilen": 117,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-29",
+              "lig": "basketball_nba",
+              "rakip": "Golden State Warriors",
+              "ic_saha": true,
+              "atilan": 110,
+              "yenilen": 107,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-27",
+              "lig": "basketball_nba",
+              "rakip": "Dallas Mavericks",
+              "ic_saha": false,
+              "atilan": 109,
+              "yenilen": 117,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Indiana Pacers",
+              "ic_saha": true,
+              "atilan": 82,
+              "yenilen": 111,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Minnesota Timberwolves",
+              "ic_saha": false,
+              "atilan": 119,
+              "yenilen": 113,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 108.6,
+            "yenilen_ort": 113.0
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 111.6,
+            "yenilen_ort": 114.4
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 4,
+            "maglubiyet": 1,
+            "atilan_ort": 114.4,
+            "yenilen_ort": 109.4
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-31",
+              "lig": "basketball_nba",
+              "rakip": "Utah Jazz",
+              "ic_saha": false,
+              "atilan": 115,
+              "yenilen": 111,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-27",
+              "lig": "basketball_nba",
+              "rakip": "Brooklyn Nets",
+              "ic_saha": true,
+              "atilan": 115,
+              "yenilen": 106,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-25",
+              "lig": "basketball_nba",
+              "rakip": "San Antonio Spurs",
+              "ic_saha": true,
+              "atilan": 91,
+              "yenilen": 93,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-24",
+              "lig": "basketball_nba",
+              "rakip": "Utah Jazz",
+              "ic_saha": true,
+              "atilan": 114,
+              "yenilen": 127,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "basketball_nba",
+              "rakip": "Cleveland Cavaliers",
+              "ic_saha": false,
+              "atilan": 100,
+              "yenilen": 107,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "maglubiyet": 3,
+            "atilan_ort": 107.0,
+            "yenilen_ort": 108.8
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 1,
+            "maglubiyet": 4,
+            "atilan_ort": 108.0,
+            "yenilen_ort": 114.6
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "maglubiyet": 2,
+            "atilan_ort": 109.4,
+            "yenilen_ort": 109.2
+          }
+        }
+      },
+      "sakatlik": {
+        "ev_sahibi": [
+          {
+            "oyuncu": "Koa Peat",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 2.6
+          },
+          {
+            "oyuncu": "Dillon Brooks",
+            "durum": "oynamayacak",
+            "yildiz": true,
+            "sayi_ort": 17.3
+          },
+          {
+            "oyuncu": "Mark Williams",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": null
+          }
+        ],
+        "deplasman": [
+          {
+            "oyuncu": "Miles McBride",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 6.7
+          },
+          {
+            "oyuncu": "Mohamed Diawara",
+            "durum": "oynamayacak",
+            "yildiz": false,
+            "sayi_ort": 3.1
+          }
+        ]
+      },
+      "secim": {
+        "guclu": false,
+        "net_favori": false,
+        "elenme": [],
+        "surpriz_ihtimali": false,
+        "secildi": false
+      },
       "hareket": null,
       "ucretsiz": false
     },
@@ -786,7 +2261,51 @@
     }
   ],
   "en_guclu_3": {
-    "gunler": [],
+    "gunler": [
+      {
+        "tarih": "2026-12-31",
+        "maclar": [
+          {
+            "mac_id": "676fea61db81a60da331758e3f6c434b",
+            "lig": "basketball_nba",
+            "ev_sahibi": "New Orleans Pelicans",
+            "deplasman": "Los Angeles Lakers",
+            "baslama_utc": "2027-01-01T01:10:00Z",
+            "tahmin": "2",
+            "olasilik": 0.8092,
+            "guven": 0.6184,
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "66abf40b523ff6a4121e1f6b3576635e",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Cleveland Cavaliers",
+            "deplasman": "Los Angeles Clippers",
+            "baslama_utc": "2026-12-31T20:10:00Z",
+            "tahmin": "1",
+            "olasilik": 0.8091,
+            "guven": 0.6182,
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Atlanta Hawks",
+            "deplasman": "Milwaukee Bucks",
+            "baslama_utc": "2026-12-31T20:10:00Z",
+            "tahmin": "1",
+            "olasilik": 0.7852,
+            "guven": 0.5704,
+            "skor": null,
+            "tuttu": null
+          }
+        ],
+        "tutan": 0,
+        "sonuclanan": 0
+      }
+    ],
     "dun": {
       "tarih": "2026-12-30",
       "maclar": [
@@ -838,7 +2357,125 @@
     }
   },
   "analiz_uclu": {
-    "gunler": [],
+    "gunler": [
+      {
+        "tarih": "2026-12-31",
+        "secimler": [
+          {
+            "mac_id": "66abf40b523ff6a4121e1f6b3576635e",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Cleveland Cavaliers",
+            "deplasman": "Los Angeles Clippers",
+            "baslama_utc": "2026-12-31T20:10:00Z",
+            "kod": "ev_fark:4",
+            "olasilik": 0.7389,
+            "gerekce": "Clippers'ın deplasmanda 5 maçlık mağlubiyet serisi ve önemli sakatlıkları varken, Cavaliers'ın evinde daha iyi performansı bu seçeneği güçlendiriyor.",
+            "gerekce_ceviri": {
+              "en": "With the Clippers on a 5-game road losing streak and facing significant injuries, the Cavaliers' stronger home performance makes this option more likely.",
+              "es": "La racha de 5 derrotas consecutivas de los Clippers como visitante y sus importantes lesiones, combinadas con el mejor rendimiento de los Cavaliers en casa, refuerzan esta opción.",
+              "de": "Während die Clippers eine Auswärtsserie von 5 Niederlagen haben und mit wichtigen Verletzungen zu kämpfen haben, stärkt die bessere Heimform der Cavaliers diese Option.",
+              "fr": "Alors que les Clippers sont sur une série de 5 défaites à l'extérieur et font face à des blessures importantes, la meilleure performance des Cavaliers à domicile renforce cette option.",
+              "it": "La serie di 5 sconfitte consecutive in trasferta dei Clippers e i loro infortuni significativi, uniti alle migliori prestazioni casalinghe dei Cavaliers, rafforzano questa opzione.",
+              "pt": "Com uma sequência de 5 derrotas fora de casa e desfalques importantes para os Clippers, o melhor desempenho dos Cavaliers em casa fortalece essa opção."
+            },
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "676fea61db81a60da331758e3f6c434b",
+            "lig": "basketball_nba",
+            "ev_sahibi": "New Orleans Pelicans",
+            "deplasman": "Los Angeles Lakers",
+            "baslama_utc": "2027-01-01T01:10:00Z",
+            "kod": "dep_fark:6",
+            "olasilik": 0.6554,
+            "gerekce": "Pelicans'ın 9 maçlık mağlubiyet serisi ve dün geceki maçın ardından yorgunluğu, Lakers'ın deplasmanda 5 maçlık galibiyet serisiyle birleşince bu seçeneği öne çıkarıyor.",
+            "gerekce_ceviri": {
+              "en": "The Pelicans' 9-game losing streak and fatigue from last night's game, combined with the Lakers' 5-game road winning streak, make this option stand out.",
+              "es": "La racha de 9 derrotas de los Pelicans y su fatiga tras el partido de anoche, combinada con la racha de 5 victorias consecutivas de los Lakers como visitantes, hacen que esta opción destaque.",
+              "de": "Die 9-Spiele-Niederlagenserie der Pelicans und ihre Müdigkeit nach dem gestrigen Spiel, kombiniert mit der 5-Spiele-Auswärtssiegesserie der Lakers, machen diese Option attraktiv.",
+              "fr": "La série de 9 défaites consécutives des Pelicans et leur fatigue après le match d'hier soir, combinées à la série de 5 victoires consécutives des Lakers à l'extérieur, rendent cette option plus probable.",
+              "it": "La striscia di 9 sconfitte consecutive dei Pelicans e la loro stanchezza dopo la partita di ieri sera, uniti alla striscia di 5 vittorie esterne dei Lakers, rendono questa opzione la più probabile.",
+              "pt": "A sequência de 9 derrotas dos Pelicans e o cansaço do jogo de ontem à noite, combinados com a sequência de 5 vitórias fora de casa dos Lakers, tornam esta opção mais provável."
+            },
+            "skor": null,
+            "tuttu": null
+          },
+          {
+            "mac_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Atlanta Hawks",
+            "deplasman": "Milwaukee Bucks",
+            "baslama_utc": "2026-12-31T20:10:00Z",
+            "kod": "toplam_en_az:218",
+            "olasilik": 0.7239,
+            "gerekce": "Bucks'ın son 10 maçında ortalama 104.6 sayı atması ve Hawks'ın son maçlarında yüksek skorlu maçlar oynaması, bu toplamın aşılma olasılığını artırıyor.",
+            "gerekce_ceviri": {
+              "en": "The Bucks averaging 104.6 points in their last 10 games and the Hawks playing in high-scoring recent games increases the probability of this total being exceeded.",
+              "es": "La probabilidad de que se superen los puntos totales aumenta porque los Bucks promedian 104.6 puntos en sus últimos 10 partidos y los Hawks han jugado partidos de alta puntuación en sus encuentros recientes.",
+              "de": "Die Bucks erzielen in ihren letzten 10 Spielen durchschnittlich 104,6 Punkte, und die Hawks haben in ihren letzten Spielen oft hohe Punktzahlen erzielt. Dies erhöht die Wahrscheinlichkeit, dass die Gesamtzahl überschritten wird.",
+              "fr": "La probabilité que le total de points soit dépassé est accrue par le fait que les Bucks ont marqué en moyenne 104.6 points lors de leurs 10 derniers matchs et que les Hawks ont joué des matchs à score élevé lors de leurs récentes rencontres.",
+              "it": "La probabilità che il totale venga superato è aumentata dal fatto che i Bucks hanno segnato una media di 104.6 punti nelle loro ultime 10 partite e che gli Hawks hanno disputato partite ad alto punteggio nelle loro ultime uscite.",
+              "pt": "A probabilidade de ultrapassar essa pontuação total é aumentada pelo fato de os Bucks terem uma média de 104.6 pontos nos seus últimos 10 jogos e os Hawks terem disputado partidas com pontuações altas recentemente."
+            },
+            "skor": null,
+            "tuttu": null
+          }
+        ],
+        "elenenler": [
+          {
+            "mac_id": "387a0bb14c3c956ac5d8064d804c8442",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Charlotte Hornets",
+            "deplasman": "San Antonio Spurs",
+            "baslama_utc": "2026-12-31T18:10:00Z",
+            "neden": "Her iki takımın da son 5 maçını kazanmış olması ve sakatlıkların dengeli olması, net bir favori belirlemeyi zorlaştırıyor.",
+            "neden_ceviri": {
+              "en": "With both teams having won their last 5 games and injuries being balanced, it's difficult to determine a clear favorite.",
+              "es": "El hecho de que ambos equipos hayan ganado sus últimos 5 partidos y las lesiones estén equilibradas dificulta la determinación de un favorito claro.",
+              "de": "Da beide Teams ihre letzten 5 Spiele gewonnen haben und die Verletzungen ausgeglichen sind, ist es schwierig, einen klaren Favoriten zu bestimmen.",
+              "fr": "Le fait que les deux équipes aient remporté leurs 5 derniers matchs et que les blessures soient équilibrées rend difficile la désignation d'un favori clair.",
+              "it": "Il fatto che entrambe le squadre abbiano vinto le ultime 5 partite e che gli infortuni siano equilibrati rende difficile determinare un chiaro favorito.",
+              "pt": "O fato de ambas as equipes terem vencido seus últimos 5 jogos e as lesões estarem equilibradas torna difícil determinar um favorito claro."
+            }
+          },
+          {
+            "mac_id": "ca33b55d99e905c3ed048ef900ce25c4",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Minnesota Timberwolves",
+            "deplasman": "Denver Nuggets",
+            "baslama_utc": "2026-12-31T21:10:00Z",
+            "neden": "Her iki takımın da üst üste maç oynaması ve son maçta Minnesota'nın Denver'ı yenmesi, bu maçın sonucunu belirsiz kılıyor.",
+            "neden_ceviri": {
+              "en": "Both teams are playing on consecutive nights, and Minnesota's recent win over Denver makes the outcome of this game uncertain.",
+              "es": "El hecho de que ambos equipos jueguen partidos consecutivos y que Minnesota haya ganado a Denver en su último encuentro hace que el resultado de este partido sea incierto.",
+              "de": "Da beide Teams in aufeinanderfolgenden Spielen antreten und Minnesota zuletzt Denver besiegt hat, ist das Ergebnis dieses Spiels ungewiss.",
+              "fr": "Le fait que les deux équipes aient joué des matchs consécutifs et que Minnesota ait battu Denver lors de leur dernière rencontre rend le résultat de ce match incertain.",
+              "it": "Entrambe le squadre hanno giocato partite consecutive e la recente vittoria di Minnesota contro Denver rende l'esito di questa partita incerto.",
+              "pt": "O fato de ambas as equipes terem jogado jogos consecutivos e o Minnesota ter vencido o Denver em seu último jogo torna o resultado desta partida incerto."
+            }
+          },
+          {
+            "mac_id": "3d321437ea99e86cb237f71333fad8fc",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Phoenix Suns",
+            "deplasman": "New York Knicks",
+            "baslama_utc": "2027-01-01T02:10:00Z",
+            "neden": "Her iki takımın da arka arkaya ikinci gün maç oynaması ve Suns'ın sayı lideri Dillon Brooks'un oynamayacak olması, sonucu tahmin etmeyi zorlaştırıyor.",
+            "neden_ceviri": {
+              "en": "With both teams playing their second game in as many days, and the Suns' leading scorer Dillon Brooks out, predicting the outcome is challenging.",
+              "es": "El hecho de que ambos equipos jueguen su segundo partido consecutivo en días seguidos y que el máximo anotador de los Suns, Dillon Brooks, no juegue, hace que predecir el resultado sea difícil.",
+              "de": "Da beide Teams am zweiten Tag in Folge spielen und der Topscorer der Suns, Dillon Brooks, nicht spielen wird, ist es schwierig, das Ergebnis vorherzusagen.",
+              "fr": "Le fait que les deux équipes jouent leur deuxième match consécutif et que le meilleur marqueur des Suns, Dillon Brooks, soit absent rend le résultat difficile à prédire.",
+              "it": "Giocando entrambe le squadre la seconda partita consecutiva in due giorni e con Dillon Brooks, leader dei Suns per punti, fuori causa infortunio, è difficile prevedere l'esito.",
+              "pt": "Ambas as equipes jogando pelo segundo dia consecutivo e o principal pontuador do Suns, Dillon Brooks, não jogando tornam o resultado difícil de prever."
+            }
+          }
+        ],
+        "tutan": 0,
+        "sonuclanan": 0
+      }
+    ],
     "dun": {
       "tarih": "2026-12-30",
       "secimler": [
@@ -964,7 +2601,208 @@
     }
   },
   "kombinasyonlar": {
-    "gunler": [],
+    "gunler": [
+      {
+        "tarih": "2026-12-31",
+        "paketler": {
+          "saglam": {
+            "ad": "Sağlam",
+            "olasilik": 0.6196,
+            "mantik": "Hornets ve Spurs'un formları yüksek. Hawks evinde kazanır, Cavaliers ise Clippers'a karşı favori. Sakatlıklar ve form durumları bu maçları destekliyor.",
+            "mantik_ceviri": {
+              "en": "Hornets and Spurs are in good form. Hawks win at home, and Cavaliers are favored against Clippers. Injuries and player form support these outcomes.",
+              "es": "Hornets y Spurs están en buena forma. Los Hawks ganan en casa y los Cavaliers son favoritos contra los Clippers. Las lesiones y el estado de forma respaldan estos partidos.",
+              "de": "Hornets und Spurs sind in guter Form. Die Hawks gewinnen zu Hause, und die Cavaliers sind Favoriten gegen die Clippers. Verletzungen und die aktuelle Form sprechen für diese Spiele.",
+              "fr": "Les Hornets et les Spurs sont en forme. Les Hawks gagnent à domicile, et les Cavaliers sont favoris contre les Clippers. Les blessures et la forme actuelle soutiennent ces matchs.",
+              "it": "Hornets e Spurs sono in ottima forma. Gli Hawks vincono in casa, mentre i Cavaliers sono favoriti contro i Clippers. Infortuni e condizioni fisiche supportano queste partite.",
+              "pt": "Hornets e Spurs estão em boa forma. Hawks vence em casa, e Cavaliers são favoritos contra os Clippers. Lesões e condições físicas apoiam esses jogos."
+            },
+            "secimler": [
+              {
+                "mac_id": "387a0bb14c3c956ac5d8064d804c8442",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Charlotte Hornets",
+                "deplasman": "San Antonio Spurs",
+                "baslama_utc": "2026-12-31T18:10:00Z",
+                "kod": "ev_sayi:89",
+                "etiket": "Charlotte Hornets en az 89 sayı atar",
+                "olasilik": 0.8813,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Atlanta Hawks",
+                "deplasman": "Milwaukee Bucks",
+                "baslama_utc": "2026-12-31T20:10:00Z",
+                "kod": "1",
+                "etiket": "Atlanta Hawks kazanır",
+                "olasilik": 0.826,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "66abf40b523ff6a4121e1f6b3576635e",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Cleveland Cavaliers",
+                "deplasman": "Los Angeles Clippers",
+                "baslama_utc": "2026-12-31T20:10:00Z",
+                "kod": "1",
+                "etiket": "Cleveland Cavaliers kazanır",
+                "olasilik": 0.8512,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          },
+          "dengeli": {
+            "ad": "Dengeli",
+            "olasilik": 0.3419,
+            "mantik": "Spurs'un sayı potansiyeli, Hawks'ın ev sahibi avantajı ve iki maçta da ortalama üstü skor beklentisi. Pacers-Magic maçında da benzer bir skor öngörülüyor.",
+            "mantik_ceviri": {
+              "en": "Spurs' scoring potential, Hawks' home-court advantage, and an expectation of above-average scoring in both games. A similar scoring outlook is predicted for the Pacers-Magic game.",
+              "es": "El potencial anotador de los Spurs, la ventaja de local de los Hawks y una expectativa de puntuación por encima del promedio en ambos partidos. Se prevé una puntuación similar en el partido Pacers-Magic.",
+              "de": "Die Punktewahrscheinlichkeit der Spurs, der Heimvorteil der Hawks und eine Erwartung von überdurchschnittlichen Punktzahlen in beiden Spielen. Ein ähnliches Ergebnis wird für das Spiel Pacers-Magic erwartet.",
+              "fr": "Le potentiel de points des Spurs, l'avantage du terrain des Hawks et une attente de score supérieure à la moyenne pour les deux matchs. Un score similaire est prévu pour le match Pacers-Magic.",
+              "it": "Potenziale di punteggio degli Spurs, vantaggio casalingo degli Hawks e aspettativa di punteggio superiore alla media in entrambe le partite. Si prevede un punteggio simile nella partita Pacers-Magic.",
+              "pt": "O potencial de pontuação dos Spurs, a vantagem de jogar em casa dos Hawks e a expectativa de pontuação acima da média em ambos os jogos. Uma pontuação semelhante é prevista para o jogo Pacers-Magic."
+            },
+            "secimler": [
+              {
+                "mac_id": "387a0bb14c3c956ac5d8064d804c8442",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Charlotte Hornets",
+                "deplasman": "San Antonio Spurs",
+                "baslama_utc": "2026-12-31T18:10:00Z",
+                "kod": "dep_sayi:101",
+                "etiket": "San Antonio Spurs en az 101 sayı atar",
+                "olasilik": 0.7504,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Atlanta Hawks",
+                "deplasman": "Milwaukee Bucks",
+                "baslama_utc": "2026-12-31T20:10:00Z",
+                "kod": "ev_fark:3",
+                "etiket": "Atlanta Hawks en az 3 sayı farkla kazanır",
+                "olasilik": 0.7628,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "66abf40b523ff6a4121e1f6b3576635e",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Cleveland Cavaliers",
+                "deplasman": "Los Angeles Clippers",
+                "baslama_utc": "2026-12-31T20:10:00Z",
+                "kod": "toplam_en_az:218",
+                "etiket": "Maçta toplam 218 veya daha fazla sayı olur",
+                "olasilik": 0.7729,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "d1a909f847c9085dbe2bc5f154f47fe5",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Indiana Pacers",
+                "deplasman": "Orlando Magic",
+                "baslama_utc": "2026-12-31T20:10:00Z",
+                "kod": "toplam_en_az:206",
+                "etiket": "Maçta toplam 206 veya daha fazla sayı olur",
+                "olasilik": 0.7729,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          },
+          "cesur": {
+            "ad": "Cesur",
+            "olasilik": 0.0331,
+            "mantik": "Spurs'un galibiyeti ve yüksek skor beklentisi. Hawks'ın evinde kazanıp yüksek skor yapması. Cavaliers'ın farkla kazanması. Magic'in sürpriz galibiyeti ve Nuggets'ın deplasmanda kazanıp yüksek skor yapması.",
+            "mantik_ceviri": {
+              "en": "Spurs win and high total points expected. Hawks win at home and high total points expected. Cavaliers win by a large margin. Magic surprise win and Nuggets win on the road with high total points expected.",
+              "es": "Victoria de los Spurs y expectativa de alta puntuación. Victoria de los Hawks en casa y alta puntuación. Victoria de los Cavaliers por un margen amplio. Victoria sorpresa de los Magic y victoria de los Nuggets fuera de casa con alta puntuación.",
+              "de": "Spurs-Sieg und Erwartung eines hohen Scores. Hawks gewinnen zu Hause und erzielen einen hohen Score. Cavaliers gewinnen mit deutlichem Vorsprung. Magic mit einer Überraschung und Nuggets gewinnen auswärts mit einem hohen Score.",
+              "fr": "Victoire des Spurs et attente d'un score élevé. Victoire des Hawks à domicile avec un score élevé. Victoire des Cavaliers avec un écart important. Victoire surprise du Magic et victoire des Nuggets à l'extérieur avec un score élevé.",
+              "it": "Vittoria degli Spurs e attesa di un punteggio elevato. Gli Hawks vincono in casa e segnano un punteggio elevato. I Cavaliers vincono con un ampio margine. Vittoria a sorpresa per i Magic e i Nuggets vincono in trasferta con un punteggio elevato.",
+              "pt": "Vitória dos Spurs e expectativa de placar alto. Vitória dos Hawks em casa com placar alto. Vitória dos Cavaliers com grande diferença. Vitória surpreendente do Magic e vitória dos Nuggets fora de casa com placar alto."
+            },
+            "secimler": [
+              {
+                "mac_id": "387a0bb14c3c956ac5d8064d804c8442",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Charlotte Hornets",
+                "deplasman": "San Antonio Spurs",
+                "baslama_utc": "2026-12-31T18:10:00Z",
+                "kod": "2_toplam_en_az:202",
+                "etiket": "San Antonio Spurs kazanır ve maçta toplam 202 veya daha fazla sayı olur",
+                "olasilik": 0.5128,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Atlanta Hawks",
+                "deplasman": "Milwaukee Bucks",
+                "baslama_utc": "2026-12-31T20:10:00Z",
+                "kod": "1_toplam_en_az:216",
+                "etiket": "Atlanta Hawks kazanır ve maçta toplam 216 veya daha fazla sayı olur",
+                "olasilik": 0.5959,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "66abf40b523ff6a4121e1f6b3576635e",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Cleveland Cavaliers",
+                "deplasman": "Los Angeles Clippers",
+                "baslama_utc": "2026-12-31T20:10:00Z",
+                "kod": "ev_fark:10",
+                "etiket": "Cleveland Cavaliers en az 10 sayı farkla kazanır",
+                "olasilik": 0.5822,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "d1a909f847c9085dbe2bc5f154f47fe5",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Indiana Pacers",
+                "deplasman": "Orlando Magic",
+                "baslama_utc": "2026-12-31T20:10:00Z",
+                "kod": "2",
+                "etiket": "Orlando Magic kazanır",
+                "olasilik": 0.4538,
+                "skor": null,
+                "tuttu": null
+              },
+              {
+                "mac_id": "ca33b55d99e905c3ed048ef900ce25c4",
+                "lig": "basketball_nba",
+                "ev_sahibi": "Minnesota Timberwolves",
+                "deplasman": "Denver Nuggets",
+                "baslama_utc": "2026-12-31T21:10:00Z",
+                "kod": "2_toplam_en_az:218",
+                "etiket": "Denver Nuggets kazanır ve maçta toplam 218 veya daha fazla sayı olur",
+                "olasilik": 0.4095,
+                "skor": null,
+                "tuttu": null
+              }
+            ],
+            "tuttu": null,
+            "tutan": 0
+          }
+        }
+      }
+    ],
     "dun": {
       "tarih": "2026-12-30",
       "paketler": {
@@ -1183,7 +3021,7 @@
   "lig_ortalamalari": {
     "basketball_nba": {
       "ortalama_toplam": 223.5,
-      "mac": 266
+      "mac": 274
     },
     "basketball_euroleague": {
       "ortalama_toplam": 174.2,

@@ -3088,5 +3088,225 @@
       }
     },
     "kayit_utc": "2026-12-30T16:01:22Z"
+  },
+  "2026-12-31": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "387a0bb14c3c956ac5d8064d804c8442",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Charlotte Hornets",
+            "deplasman": "San Antonio Spurs",
+            "baslama_utc": "2026-12-31T18:10:00Z",
+            "kod": "ev_sayi:89",
+            "etiket": "Charlotte Hornets en az 89 sayı atar",
+            "olasilik": 0.8813,
+            "olasilik_ham": 0.8751
+          },
+          {
+            "mac_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Atlanta Hawks",
+            "deplasman": "Milwaukee Bucks",
+            "baslama_utc": "2026-12-31T20:10:00Z",
+            "kod": "1",
+            "etiket": "Atlanta Hawks kazanır",
+            "olasilik": 0.826,
+            "olasilik_ham": 0.7852
+          },
+          {
+            "mac_id": "66abf40b523ff6a4121e1f6b3576635e",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Cleveland Cavaliers",
+            "deplasman": "Los Angeles Clippers",
+            "baslama_utc": "2026-12-31T20:10:00Z",
+            "kod": "1",
+            "etiket": "Cleveland Cavaliers kazanır",
+            "olasilik": 0.8512,
+            "olasilik_ham": 0.8091
+          }
+        ],
+        "olasilik": 0.6196,
+        "mantik": "Hornets ve Spurs'un formları yüksek. Hawks evinde kazanır, Cavaliers ise Clippers'a karşı favori. Sakatlıklar ve form durumları bu maçları destekliyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Hornets and Spurs are in good form. Hawks win at home, and Cavaliers are favored against Clippers. Injuries and player form support these outcomes.",
+          "es": "Hornets y Spurs están en buena forma. Los Hawks ganan en casa y los Cavaliers son favoritos contra los Clippers. Las lesiones y el estado de forma respaldan estos partidos.",
+          "de": "Hornets und Spurs sind in guter Form. Die Hawks gewinnen zu Hause, und die Cavaliers sind Favoriten gegen die Clippers. Verletzungen und die aktuelle Form sprechen für diese Spiele.",
+          "fr": "Les Hornets et les Spurs sont en forme. Les Hawks gagnent à domicile, et les Cavaliers sont favoris contre les Clippers. Les blessures et la forme actuelle soutiennent ces matchs.",
+          "it": "Hornets e Spurs sono in ottima forma. Gli Hawks vincono in casa, mentre i Cavaliers sono favoriti contro i Clippers. Infortuni e condizioni fisiche supportano queste partite.",
+          "pt": "Hornets e Spurs estão em boa forma. Hawks vence em casa, e Cavaliers são favoritos contra os Clippers. Lesões e condições físicas apoiam esses jogos."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "387a0bb14c3c956ac5d8064d804c8442",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Charlotte Hornets",
+            "deplasman": "San Antonio Spurs",
+            "baslama_utc": "2026-12-31T18:10:00Z",
+            "kod": "dep_sayi:101",
+            "etiket": "San Antonio Spurs en az 101 sayı atar",
+            "olasilik": 0.7504,
+            "olasilik_ham": 0.7808
+          },
+          {
+            "mac_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Atlanta Hawks",
+            "deplasman": "Milwaukee Bucks",
+            "baslama_utc": "2026-12-31T20:10:00Z",
+            "kod": "ev_fark:3",
+            "etiket": "Atlanta Hawks en az 3 sayı farkla kazanır",
+            "olasilik": 0.7628,
+            "olasilik_ham": 0.7356
+          },
+          {
+            "mac_id": "66abf40b523ff6a4121e1f6b3576635e",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Cleveland Cavaliers",
+            "deplasman": "Los Angeles Clippers",
+            "baslama_utc": "2026-12-31T20:10:00Z",
+            "kod": "toplam_en_az:218",
+            "etiket": "Maçta toplam 218 veya daha fazla sayı olur",
+            "olasilik": 0.7729,
+            "olasilik_ham": 0.7417
+          },
+          {
+            "mac_id": "d1a909f847c9085dbe2bc5f154f47fe5",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Indiana Pacers",
+            "deplasman": "Orlando Magic",
+            "baslama_utc": "2026-12-31T20:10:00Z",
+            "kod": "toplam_en_az:206",
+            "etiket": "Maçta toplam 206 veya daha fazla sayı olur",
+            "olasilik": 0.7729,
+            "olasilik_ham": 0.7417
+          }
+        ],
+        "olasilik": 0.3419,
+        "mantik": "Spurs'un sayı potansiyeli, Hawks'ın ev sahibi avantajı ve iki maçta da ortalama üstü skor beklentisi. Pacers-Magic maçında da benzer bir skor öngörülüyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Spurs' scoring potential, Hawks' home-court advantage, and an expectation of above-average scoring in both games. A similar scoring outlook is predicted for the Pacers-Magic game.",
+          "es": "El potencial anotador de los Spurs, la ventaja de local de los Hawks y una expectativa de puntuación por encima del promedio en ambos partidos. Se prevé una puntuación similar en el partido Pacers-Magic.",
+          "de": "Die Punktewahrscheinlichkeit der Spurs, der Heimvorteil der Hawks und eine Erwartung von überdurchschnittlichen Punktzahlen in beiden Spielen. Ein ähnliches Ergebnis wird für das Spiel Pacers-Magic erwartet.",
+          "fr": "Le potentiel de points des Spurs, l'avantage du terrain des Hawks et une attente de score supérieure à la moyenne pour les deux matchs. Un score similaire est prévu pour le match Pacers-Magic.",
+          "it": "Potenziale di punteggio degli Spurs, vantaggio casalingo degli Hawks e aspettativa di punteggio superiore alla media in entrambe le partite. Si prevede un punteggio simile nella partita Pacers-Magic.",
+          "pt": "O potencial de pontuação dos Spurs, a vantagem de jogar em casa dos Hawks e a expectativa de pontuação acima da média em ambos os jogos. Uma pontuação semelhante é prevista para o jogo Pacers-Magic."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "387a0bb14c3c956ac5d8064d804c8442",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Charlotte Hornets",
+            "deplasman": "San Antonio Spurs",
+            "baslama_utc": "2026-12-31T18:10:00Z",
+            "kod": "2_toplam_en_az:202",
+            "etiket": "San Antonio Spurs kazanır ve maçta toplam 202 veya daha fazla sayı olur",
+            "olasilik": 0.5128,
+            "olasilik_ham": 0.5128
+          },
+          {
+            "mac_id": "1cb16ad5e5d0dd34d9655220b5be52a7",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Atlanta Hawks",
+            "deplasman": "Milwaukee Bucks",
+            "baslama_utc": "2026-12-31T20:10:00Z",
+            "kod": "1_toplam_en_az:216",
+            "etiket": "Atlanta Hawks kazanır ve maçta toplam 216 veya daha fazla sayı olur",
+            "olasilik": 0.5959,
+            "olasilik_ham": 0.5959
+          },
+          {
+            "mac_id": "66abf40b523ff6a4121e1f6b3576635e",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Cleveland Cavaliers",
+            "deplasman": "Los Angeles Clippers",
+            "baslama_utc": "2026-12-31T20:10:00Z",
+            "kod": "ev_fark:10",
+            "etiket": "Cleveland Cavaliers en az 10 sayı farkla kazanır",
+            "olasilik": 0.5822,
+            "olasilik_ham": 0.5614
+          },
+          {
+            "mac_id": "d1a909f847c9085dbe2bc5f154f47fe5",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Indiana Pacers",
+            "deplasman": "Orlando Magic",
+            "baslama_utc": "2026-12-31T20:10:00Z",
+            "kod": "2",
+            "etiket": "Orlando Magic kazanır",
+            "olasilik": 0.4538,
+            "olasilik_ham": 0.4538
+          },
+          {
+            "mac_id": "ca33b55d99e905c3ed048ef900ce25c4",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Minnesota Timberwolves",
+            "deplasman": "Denver Nuggets",
+            "baslama_utc": "2026-12-31T21:10:00Z",
+            "kod": "2_toplam_en_az:218",
+            "etiket": "Denver Nuggets kazanır ve maçta toplam 218 veya daha fazla sayı olur",
+            "olasilik": 0.4095,
+            "olasilik_ham": 0.4095
+          }
+        ],
+        "olasilik": 0.0331,
+        "mantik": "Spurs'un galibiyeti ve yüksek skor beklentisi. Hawks'ın evinde kazanıp yüksek skor yapması. Cavaliers'ın farkla kazanması. Magic'in sürpriz galibiyeti ve Nuggets'ın deplasmanda kazanıp yüksek skor yapması.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Spurs win and high total points expected. Hawks win at home and high total points expected. Cavaliers win by a large margin. Magic surprise win and Nuggets win on the road with high total points expected.",
+          "es": "Victoria de los Spurs y expectativa de alta puntuación. Victoria de los Hawks en casa y alta puntuación. Victoria de los Cavaliers por un margen amplio. Victoria sorpresa de los Magic y victoria de los Nuggets fuera de casa con alta puntuación.",
+          "de": "Spurs-Sieg und Erwartung eines hohen Scores. Hawks gewinnen zu Hause und erzielen einen hohen Score. Cavaliers gewinnen mit deutlichem Vorsprung. Magic mit einer Überraschung und Nuggets gewinnen auswärts mit einem hohen Score.",
+          "fr": "Victoire des Spurs et attente d'un score élevé. Victoire des Hawks à domicile avec un score élevé. Victoire des Cavaliers avec un écart important. Victoire surprise du Magic et victoire des Nuggets à l'extérieur avec un score élevé.",
+          "it": "Vittoria degli Spurs e attesa di un punteggio elevato. Gli Hawks vincono in casa e segnano un punteggio elevato. I Cavaliers vincono con un ampio margine. Vittoria a sorpresa per i Magic e i Nuggets vincono in trasferta con un punteggio elevato.",
+          "pt": "Vitória dos Spurs e expectativa de placar alto. Vitória dos Hawks em casa com placar alto. Vitória dos Cavaliers com grande diferença. Vitória surpreendente do Magic e vitória dos Nuggets fora de casa com placar alto."
+        }
+      }
+    },
+    "aday_mac": 9,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.00126,
+    "ogrenme": {
+      "ev_sayi": {
+        "n": 36,
+        "tutan": 31,
+        "beklenen": 30.6,
+        "katsayi": 1.007
+      },
+      "dep_sayi": {
+        "n": 33,
+        "tutan": 25,
+        "beklenen": 27.4,
+        "katsayi": 0.961
+      },
+      "toplam_en_az": {
+        "n": 55,
+        "tutan": 41,
+        "beklenen": 38.2,
+        "katsayi": 1.042
+      },
+      "ev_fark": {
+        "n": 43,
+        "tutan": 27,
+        "beklenen": 25.2,
+        "katsayi": 1.037
+      },
+      "1": {
+        "n": 26,
+        "tutan": 21,
+        "beklenen": 18.6,
+        "katsayi": 1.052
+      }
+    },
+    "kayit_utc": "2026-12-31T16:21:29Z"
   }
 }
