@@ -1,10 +1,9 @@
 {
-  "fetched_at_utc": "2026-12-31T12:23:21Z",
+  "fetched_at_utc": "2026-12-31T23:17:13Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2026-12-30",
       "2026-12-31"
     ]
   },
@@ -247,6 +246,166 @@
       "kaynak": "espn",
       "kaynak_id": "401910225",
       "kaynak_mac": "Golden State Warriors - Houston Rockets",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "387a0bb14c3c956ac5d8064d804c8442",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-31T18:10:00Z",
+      "completed": true,
+      "home_team": "Charlotte Hornets",
+      "away_team": "San Antonio Spurs",
+      "scores": [
+        {
+          "name": "Charlotte Hornets",
+          "score": "93"
+        },
+        {
+          "name": "San Antonio Spurs",
+          "score": "115"
+        }
+      ],
+      "periyotlar": [
+        [
+          29,
+          24
+        ],
+        [
+          29,
+          31
+        ],
+        [
+          14,
+          27
+        ],
+        [
+          21,
+          33
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910226",
+      "kaynak_mac": "Charlotte Hornets - San Antonio Spurs",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "1cb16ad5e5d0dd34d9655220b5be52a7",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-31T20:10:00Z",
+      "completed": true,
+      "home_team": "Atlanta Hawks",
+      "away_team": "Milwaukee Bucks",
+      "scores": [
+        {
+          "name": "Atlanta Hawks",
+          "score": "128"
+        },
+        {
+          "name": "Milwaukee Bucks",
+          "score": "111"
+        }
+      ],
+      "periyotlar": [
+        [
+          31,
+          26
+        ],
+        [
+          25,
+          20
+        ],
+        [
+          37,
+          34
+        ],
+        [
+          35,
+          31
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910227",
+      "kaynak_mac": "Atlanta Hawks - Milwaukee Bucks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "66abf40b523ff6a4121e1f6b3576635e",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-31T20:10:00Z",
+      "completed": true,
+      "home_team": "Cleveland Cavaliers",
+      "away_team": "Los Angeles Clippers",
+      "scores": [
+        {
+          "name": "Cleveland Cavaliers",
+          "score": "135"
+        },
+        {
+          "name": "Los Angeles Clippers",
+          "score": "123"
+        }
+      ],
+      "periyotlar": [
+        [
+          35,
+          24
+        ],
+        [
+          30,
+          39
+        ],
+        [
+          36,
+          22
+        ],
+        [
+          34,
+          38
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910228",
+      "kaynak_mac": "Cleveland Cavaliers - LA Clippers",
+      "benzerlik": 0.85
+    },
+    {
+      "id": "d1a909f847c9085dbe2bc5f154f47fe5",
+      "sport_key": "basketball_nba",
+      "commence_time": "2026-12-31T20:10:00Z",
+      "completed": true,
+      "home_team": "Indiana Pacers",
+      "away_team": "Orlando Magic",
+      "scores": [
+        {
+          "name": "Indiana Pacers",
+          "score": "110"
+        },
+        {
+          "name": "Orlando Magic",
+          "score": "135"
+        }
+      ],
+      "periyotlar": [
+        [
+          19,
+          32
+        ],
+        [
+          27,
+          29
+        ],
+        [
+          26,
+          36
+        ],
+        [
+          38,
+          38
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910229",
+      "kaynak_mac": "Indiana Pacers - Orlando Magic",
       "benzerlik": 1.0
     }
   ]

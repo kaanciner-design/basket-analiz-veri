@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-31T19:56:19Z",
+  "fetched_at_utc": "2026-12-31T23:17:13Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -590,12 +590,6 @@
   "response": {
     "Atlanta Hawks": [
       {
-        "oyuncu": "Jock Landale",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 7.1
-      },
-      {
         "oyuncu": "Mouhamed Gueye",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -637,12 +631,6 @@
     ],
     "Charlotte Hornets": [
       {
-        "oyuncu": "Grant Williams",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 7.9
-      },
-      {
         "oyuncu": "Kon Knueppel",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -679,6 +667,12 @@
     ],
     "Dallas Mavericks": [
       {
+        "oyuncu": "Tobi Lawal",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 1.4
+      },
+      {
         "oyuncu": "Kyrie Irving",
         "durum": "oynamayacak",
         "yildiz": true,
@@ -689,12 +683,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": null
-      },
-      {
-        "oyuncu": "Tobi Lawal",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 1.4
       },
       {
         "oyuncu": "P.J. Washington",
@@ -757,6 +745,12 @@
     ],
     "Golden State Warriors": [
       {
+        "oyuncu": "Brandin Podziemski",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 17.0
+      },
+      {
         "oyuncu": "De'Anthony Melton",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -792,12 +786,6 @@
     ],
     "LA Clippers": [
       {
-        "oyuncu": "Baba Miller",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 5.7
-      },
-      {
         "oyuncu": "Bradley Beal",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -810,7 +798,14 @@
         "sayi_ort": null
       }
     ],
-    "Los Angeles Lakers": [],
+    "Los Angeles Lakers": [
+      {
+        "oyuncu": "Walker Kessler",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 12.1
+      }
+    ],
     "Memphis Grizzlies": [
       {
         "oyuncu": "Quinten Post",
@@ -845,12 +840,6 @@
     ],
     "Miami Heat": [],
     "Milwaukee Bucks": [
-      {
-        "oyuncu": "Ryan Rollins",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 12.7
-      },
       {
         "oyuncu": "Kyle Kuzma",
         "durum": "oynamayacak",
@@ -917,6 +906,18 @@
       }
     ],
     "New York Knicks": [
+      {
+        "oyuncu": "Landry Shamet",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 11.4
+      },
+      {
+        "oyuncu": "OG Anunoby",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 15.7
+      },
       {
         "oyuncu": "Miles McBride",
         "durum": "oynamayacak",
@@ -1130,16 +1131,16 @@
     ],
     "Washington Wizards": [
       {
-        "oyuncu": "Draymond Green",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": null
-      },
-      {
         "oyuncu": "Kyshawn George",
         "durum": "oynamayacak",
         "yildiz": true,
         "sayi_ort": 17.6
+      },
+      {
+        "oyuncu": "Draymond Green",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
       },
       {
         "oyuncu": "Kristaps Porzingis",
