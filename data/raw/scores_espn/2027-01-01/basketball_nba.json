@@ -1,10 +1,11 @@
 {
-  "fetched_at_utc": "2027-01-01T03:50:48Z",
+  "fetched_at_utc": "2027-01-01T08:11:13Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ]
   },
   "response": [
@@ -86,6 +87,126 @@
       "kaynak": "espn",
       "kaynak_id": "401910231",
       "kaynak_mac": "Sacramento Kings - Brooklyn Nets",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "676fea61db81a60da331758e3f6c434b",
+      "sport_key": "basketball_nba",
+      "commence_time": "2027-01-01T01:10:00Z",
+      "completed": true,
+      "home_team": "New Orleans Pelicans",
+      "away_team": "Los Angeles Lakers",
+      "scores": [
+        {
+          "name": "New Orleans Pelicans",
+          "score": "111"
+        },
+        {
+          "name": "Los Angeles Lakers",
+          "score": "116"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          32
+        ],
+        [
+          31,
+          37
+        ],
+        [
+          19,
+          21
+        ],
+        [
+          33,
+          26
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910232",
+      "kaynak_mac": "New Orleans Pelicans - Los Angeles Lakers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "8d621fd7ab8d2863f8d1423ea8953741",
+      "sport_key": "basketball_nba",
+      "commence_time": "2027-01-01T01:10:00Z",
+      "completed": true,
+      "home_team": "Oklahoma City Thunder",
+      "away_team": "Miami Heat",
+      "scores": [
+        {
+          "name": "Oklahoma City Thunder",
+          "score": "114"
+        },
+        {
+          "name": "Miami Heat",
+          "score": "109"
+        }
+      ],
+      "periyotlar": [
+        [
+          23,
+          24
+        ],
+        [
+          33,
+          30
+        ],
+        [
+          30,
+          33
+        ],
+        [
+          28,
+          22
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910233",
+      "kaynak_mac": "Oklahoma City Thunder - Miami Heat",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "3d321437ea99e86cb237f71333fad8fc",
+      "sport_key": "basketball_nba",
+      "commence_time": "2027-01-01T02:10:00Z",
+      "completed": true,
+      "home_team": "Phoenix Suns",
+      "away_team": "New York Knicks",
+      "scores": [
+        {
+          "name": "Phoenix Suns",
+          "score": "121"
+        },
+        {
+          "name": "New York Knicks",
+          "score": "102"
+        }
+      ],
+      "periyotlar": [
+        [
+          33,
+          25
+        ],
+        [
+          38,
+          27
+        ],
+        [
+          23,
+          29
+        ],
+        [
+          27,
+          21
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910234",
+      "kaynak_mac": "Phoenix Suns - New York Knicks",
       "benzerlik": 1.0
     }
   ]
