@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2027-01-01T16:36:43Z",
+  "fetched_at_utc": "2027-01-01T19:57:03Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -620,7 +620,26 @@
         "sayi_ort": null
       }
     ],
-    "Boston Celtics": [],
+    "Boston Celtics": [
+      {
+        "oyuncu": "Devin Carter",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 0.0
+      },
+      {
+        "oyuncu": "Mitchell Robinson",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 5.3
+      },
+      {
+        "oyuncu": "Jayson Tatum",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 27.4
+      }
+    ],
     "Brooklyn Nets": [
       {
         "oyuncu": "Nolan Traore",
@@ -779,6 +798,18 @@
       }
     ],
     "LA Clippers": [
+      {
+        "oyuncu": "Baba Miller",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 5.7
+      },
+      {
+        "oyuncu": "Darius Garland",
+        "durum": "oynamayacak",
+        "yildiz": true,
+        "sayi_ort": 18.9
+      },
       {
         "oyuncu": "Bradley Beal",
         "durum": "oynamayacak",
@@ -1040,16 +1071,28 @@
     ],
     "San Antonio Spurs": [
       {
-        "oyuncu": "Jayden Quaintance",
+        "oyuncu": "Julian Champagnie",
         "durum": "oynamayacak",
         "yildiz": false,
-        "sayi_ort": null
+        "sayi_ort": 10.5
       },
       {
         "oyuncu": "Keldon Johnson",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 8.3
+      },
+      {
+        "oyuncu": "Stephon Castle",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 17.6
+      },
+      {
+        "oyuncu": "Jayden Quaintance",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": null
       },
       {
         "oyuncu": "De'Aaron Fox",
