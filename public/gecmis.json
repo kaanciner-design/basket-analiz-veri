@@ -1,7 +1,56 @@
 {
-  "guncelleme_utc": "2027-01-01T08:11:12Z",
-  "mac_sayisi": 680,
+  "guncelleme_utc": "2027-01-01T12:23:13Z",
+  "mac_sayisi": 681,
   "maclar": [
+    {
+      "mac_id": "77b0e238e3dfc24db06738dac91fd91f",
+      "lig": "basketball_nbl",
+      "ev_sahibi": "Tasmania JackJumpers",
+      "deplasman": "Perth Wildcats",
+      "baslama_utc": "2027-01-01T08:30:00Z",
+      "gece": "2027-01-01",
+      "olasiliklar": {
+        "1": 0.6623,
+        "2": 0.3377
+      },
+      "tahmin": "1",
+      "guven": 0.3246,
+      "sayi": {
+        "toplam": 185.5,
+        "toplam_kaynak": 4,
+        "fark": 5.5,
+        "fark_kaynak": 4,
+        "ev_sayi": 96,
+        "dep_sayi": 90
+      },
+      "ai_metin": null,
+      "ai_metinler": null,
+      "gercek_sonuc": "2",
+      "skor": "69-96",
+      "toplam": 165,
+      "fark": -27,
+      "periyotlar": [
+        [
+          18,
+          27
+        ],
+        [
+          25,
+          28
+        ],
+        [
+          19,
+          25
+        ],
+        [
+          7,
+          16
+        ]
+      ],
+      "uzatma": false,
+      "tuttu": false,
+      "ucretsiz": false
+    },
     {
       "mac_id": "3d321437ea99e86cb237f71333fad8fc",
       "lig": "basketball_nba",
@@ -18731,47 +18780,6 @@
       ],
       "uzatma": false,
       "tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "21eb32d28c8d9e6bbad3e98111e823dc",
-      "lig": "basketball_ncaab",
-      "ev_sahibi": "Pittsburgh Panthers",
-      "deplasman": "Drexel Dragons",
-      "baslama_utc": "2026-12-16T00:00:00Z",
-      "gece": "2026-12-15",
-      "olasiliklar": {
-        "1": 0.937,
-        "2": 0.063
-      },
-      "tahmin": "1",
-      "guven": 0.874,
-      "sayi": {
-        "toplam": 137.0,
-        "toplam_kaynak": 10,
-        "fark": 20.5,
-        "fark_kaynak": 12,
-        "ev_sayi": 79,
-        "dep_sayi": 58
-      },
-      "ai_metin": null,
-      "ai_metinler": null,
-      "gercek_sonuc": "1",
-      "skor": "93-67",
-      "toplam": 160,
-      "fark": 26,
-      "periyotlar": [
-        [
-          43,
-          39
-        ],
-        [
-          50,
-          28
-        ]
-      ],
-      "uzatma": false,
-      "tuttu": true,
       "ucretsiz": false
     }
   ]

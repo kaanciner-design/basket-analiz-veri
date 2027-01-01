@@ -1,0 +1,52 @@
+{
+  "fetched_at_utc": "2027-01-01T12:23:13Z",
+  "league": "basketball_nbl",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2027-01-01"
+    ]
+  },
+  "response": [
+    {
+      "id": "77b0e238e3dfc24db06738dac91fd91f",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2027-01-01T08:30:00Z",
+      "completed": true,
+      "home_team": "Tasmania JackJumpers",
+      "away_team": "Perth Wildcats",
+      "scores": [
+        {
+          "name": "Tasmania JackJumpers",
+          "score": "69"
+        },
+        {
+          "name": "Perth Wildcats",
+          "score": "96"
+        }
+      ],
+      "periyotlar": [
+        [
+          18,
+          27
+        ],
+        [
+          25,
+          28
+        ],
+        [
+          19,
+          25
+        ],
+        [
+          7,
+          16
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875371",
+      "kaynak_mac": "Tasmania JackJumpers - Perth Wildcats",
+      "benzerlik": 1.0
+    }
+  ]
+}
