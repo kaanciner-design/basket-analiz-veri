@@ -3308,5 +3308,225 @@
       }
     },
     "kayit_utc": "2026-12-31T16:21:29Z"
+  },
+  "2027-01-01": {
+    "paketler": {
+      "saglam": {
+        "ad": "Sağlam",
+        "secimler": [
+          {
+            "mac_id": "6aaf2faa33b42f9639075b084d480ddb",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Washington Wizards",
+            "deplasman": "San Antonio Spurs",
+            "baslama_utc": "2027-01-01T22:10:00Z",
+            "kod": "dep_sayi:103",
+            "etiket": "San Antonio Spurs en az 103 sayı atar",
+            "olasilik": 0.8349,
+            "olasilik_ham": 0.8652
+          },
+          {
+            "mac_id": "fd7f1e2627194d4c3aac56e52b2313f2",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Detroit Pistons",
+            "deplasman": "Orlando Magic",
+            "baslama_utc": "2027-01-02T00:40:00Z",
+            "kod": "ev_sayi:97",
+            "etiket": "Detroit Pistons en az 97 sayı atar",
+            "olasilik": 0.8695,
+            "olasilik_ham": 0.8617
+          },
+          {
+            "mac_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Milwaukee Bucks",
+            "deplasman": "Philadelphia 76ers",
+            "baslama_utc": "2027-01-02T01:10:00Z",
+            "kod": "2",
+            "etiket": "Philadelphia 76ers kazanır",
+            "olasilik": 0.8408,
+            "olasilik_ham": 0.8408
+          }
+        ],
+        "olasilik": 0.6104,
+        "mantik": "San Antonio Spurs'un form durumu ve Wizards'ın sakatlıkları, Detroit'in evinde skor üretme potansiyeli ve 76ers'ın galibiyet beklentisi yüksek.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "San Antonio Spurs's current form and Wizards's injuries, Detroit's home scoring potential, and 76ers's high win probability.",
+          "es": "La forma actual de los San Antonio Spurs y las lesiones de los Wizards, el potencial de anotación de Detroit en casa y las altas expectativas de victoria de los 76ers.",
+          "de": "Die aktuelle Form der San Antonio Spurs und die Verletzungen der Wizards, das Potenzial von Detroit, zu Hause Punkte zu erzielen, und die hohen Erwartungen an die Siege der 76ers.",
+          "fr": "La forme des San Antonio Spurs et les blessures des Wizards, le potentiel de Detroit à marquer à domicile et les attentes de victoire des 76ers sont élevées.",
+          "it": "La forma dei San Antonio Spurs e gli infortuni dei Wizards, il potenziale di punteggio casalingo dei Detroit e le alte aspettative di vittoria dei 76ers.",
+          "pt": "A forma do San Antonio Spurs e os desfalques do Wizards, o potencial de pontuação do Detroit em casa e a alta expectativa de vitória do 76ers."
+        }
+      },
+      "dengeli": {
+        "ad": "Dengeli",
+        "secimler": [
+          {
+            "mac_id": "6aaf2faa33b42f9639075b084d480ddb",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Washington Wizards",
+            "deplasman": "San Antonio Spurs",
+            "baslama_utc": "2027-01-01T22:10:00Z",
+            "kod": "dep_fark:3",
+            "etiket": "San Antonio Spurs en az 3 sayı farkla kazanır",
+            "olasilik": 0.7679,
+            "olasilik_ham": 0.7679
+          },
+          {
+            "mac_id": "fd7f1e2627194d4c3aac56e52b2313f2",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Detroit Pistons",
+            "deplasman": "Orlando Magic",
+            "baslama_utc": "2027-01-02T00:40:00Z",
+            "kod": "toplam_en_fazla:222",
+            "etiket": "Maçta toplam en fazla 222 sayı olur",
+            "olasilik": 0.7417,
+            "olasilik_ham": 0.7417
+          },
+          {
+            "mac_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Toronto Raptors",
+            "deplasman": "Los Angeles Clippers",
+            "baslama_utc": "2027-01-02T00:40:00Z",
+            "kod": "dep_sayi:97",
+            "etiket": "Los Angeles Clippers en az 97 sayı atar",
+            "olasilik": 0.7505,
+            "olasilik_ham": 0.7777
+          },
+          {
+            "mac_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Milwaukee Bucks",
+            "deplasman": "Philadelphia 76ers",
+            "baslama_utc": "2027-01-02T01:10:00Z",
+            "kod": "dep_fark:3",
+            "etiket": "Philadelphia 76ers en az 3 sayı farkla kazanır",
+            "olasilik": 0.7757,
+            "olasilik_ham": 0.7757
+          }
+        ],
+        "olasilik": 0.3316,
+        "mantik": "Spurs'un galibiyet farkı, Pistons-Magic maçında toplam sayı tahmini, Clippers'ın deplasman zayıflığı ve 76ers'ın fark beklentisi dengeli bir yaklaşım sunuyor.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "The Spurs' margin of victory, the total points prediction for the Pistons-Magic game, the Clippers' road weakness, and the 76ers' expected margin offer a balanced approach.",
+          "es": "La diferencia de victoria de los Spurs, la predicción de puntos totales en el partido Pistons-Magic, la debilidad de los Clippers como visitante y la expectativa de diferencia de los 76ers ofrecen un enfoque equilibrado.",
+          "de": "Die Gewinnspanne der Spurs, die Gesamtpunktzahlvorhersage für das Spiel Pistons-Magic, die Auswärtsschwäche der Clippers und die erwartete Punktedifferenz der 76ers bieten einen ausgewogenen Ansatz.",
+          "fr": "La marge de victoire des Spurs, la prédiction du total de points dans le match Pistons-Magic, la faiblesse des Clippers à l'extérieur et l'attente de marge des 76ers offrent une approche équilibrée.",
+          "it": "Il margine di vittoria dei Spurs, la previsione del totale punti nella partita Pistons-Magic, la debolezza in trasferta dei Clippers e il margine atteso dei 76ers offrono un approccio equilibrato.",
+          "pt": "A margem de vitória dos Spurs, a estimativa de total de pontos no jogo Pistons-Magic, a fraqueza dos Clippers fora de casa e a expectativa de margem dos 76ers oferecem uma abordagem equilibrada."
+        }
+      },
+      "cesur": {
+        "ad": "Cesur",
+        "secimler": [
+          {
+            "mac_id": "6aaf2faa33b42f9639075b084d480ddb",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Washington Wizards",
+            "deplasman": "San Antonio Spurs",
+            "baslama_utc": "2027-01-01T22:10:00Z",
+            "kod": "2_toplam_en_az:210",
+            "etiket": "San Antonio Spurs kazanır ve maçta toplam 210 veya daha fazla sayı olur",
+            "olasilik": 0.565,
+            "olasilik_ham": 0.565
+          },
+          {
+            "mac_id": "fd7f1e2627194d4c3aac56e52b2313f2",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Detroit Pistons",
+            "deplasman": "Orlando Magic",
+            "baslama_utc": "2027-01-02T00:40:00Z",
+            "kod": "ev_fark:8",
+            "etiket": "Detroit Pistons en az 8 sayı farkla kazanır",
+            "olasilik": 0.5033,
+            "olasilik_ham": 0.4775
+          },
+          {
+            "mac_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Toronto Raptors",
+            "deplasman": "Los Angeles Clippers",
+            "baslama_utc": "2027-01-02T00:40:00Z",
+            "kod": "ev_fark:10",
+            "etiket": "Toronto Raptors en az 10 sayı farkla kazanır",
+            "olasilik": 0.5246,
+            "olasilik_ham": 0.4978
+          },
+          {
+            "mac_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Milwaukee Bucks",
+            "deplasman": "Philadelphia 76ers",
+            "baslama_utc": "2027-01-02T01:10:00Z",
+            "kod": "2_toplam_en_fazla:238",
+            "etiket": "Philadelphia 76ers kazanır ve maçta toplam en fazla 238 sayı olur",
+            "olasilik": 0.5774,
+            "olasilik_ham": 0.5774
+          },
+          {
+            "mac_id": "73848306120bddb1683f27c1ce84357a",
+            "lig": "basketball_nba",
+            "ev_sahibi": "Houston Rockets",
+            "deplasman": "Dallas Mavericks",
+            "baslama_utc": "2027-01-02T01:40:00Z",
+            "kod": "1_toplam_en_az:212",
+            "etiket": "Houston Rockets kazanır ve maçta toplam 212 veya daha fazla sayı olur",
+            "olasilik": 0.563,
+            "olasilik_ham": 0.563
+          }
+        ],
+        "olasilik": 0.0485,
+        "mantik": "Spurs'un galibiyeti ve toplam sayı, Pistons'ın evinde farkı, Raptors'ın evinde farkı, 76ers'ın galibiyeti ve toplam sayı ile Mavericks'in deplasman zayıflığına rağmen Rockets'ın kazanması riskli ama olası senaryolar.",
+        "kaynak": "yapay_zeka",
+        "mantik_ceviri": {
+          "en": "Spurs win and total points, Pistons' home margin, Raptors' home margin, 76ers win and total points, and the scenario of Rockets winning despite Mavericks' road weakness are risky but possible.",
+          "es": "Victoria de los Spurs y total de puntos, diferencia en casa de los Pistons, diferencia en casa de los Raptors, victoria de los 76ers y total de puntos, y la victoria de los Rockets a pesar de la debilidad de los Mavericks fuera de casa son escenarios arriesgados pero probables.",
+          "de": "Spurs' Sieg und Gesamtpunktzahl, Pistons' Heimniederlage, Raptors' Heimniederlage, 76ers' Sieg und Gesamtpunktzahl sowie Rockets' Sieg trotz der Auswärtsschwäche der Mavericks sind riskante, aber mögliche Szenarien.",
+          "fr": "Victoire des Spurs et total de points, écart à domicile des Pistons, écart à domicile des Raptors, victoire des 76ers et total de points, et victoire des Rockets malgré la faiblesse des Mavericks à l'extérieur sont des scénarios risqués mais probables.",
+          "it": "Vittoria degli Spurs e punti totali, margine dei Pistons in casa, margine dei Raptors in casa, vittoria dei 76ers e punti totali, e la vittoria dei Rockets nonostante la debolezza esterna dei Mavericks sono scenari rischiosi ma possibili.",
+          "pt": "Vitória do Spurs e total de pontos, diferença em casa do Pistons, diferença em casa do Raptors, vitória do 76ers e total de pontos, e a vitória do Rockets apesar da fraqueza do Mavericks fora de casa são cenários arriscados, mas possíveis."
+        }
+      }
+    },
+    "aday_mac": 14,
+    "model": "google/gemini-2.5-flash-lite",
+    "maliyet_usd": 0.00135,
+    "ogrenme": {
+      "ev_sayi": {
+        "n": 37,
+        "tutan": 32,
+        "beklenen": 31.4,
+        "katsayi": 1.009
+      },
+      "dep_sayi": {
+        "n": 34,
+        "tutan": 26,
+        "beklenen": 28.2,
+        "katsayi": 0.965
+      },
+      "toplam_en_az": {
+        "n": 58,
+        "tutan": 44,
+        "beklenen": 40.4,
+        "katsayi": 1.053
+      },
+      "ev_fark": {
+        "n": 46,
+        "tutan": 30,
+        "beklenen": 27.2,
+        "katsayi": 1.054
+      },
+      "1": {
+        "n": 28,
+        "tutan": 23,
+        "beklenen": 20.2,
+        "katsayi": 1.058
+      }
+    },
+    "kayit_utc": "2027-01-01T16:37:23Z"
   }
 }

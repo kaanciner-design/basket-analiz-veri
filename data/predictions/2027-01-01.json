@@ -219,5 +219,569 @@
     "ai_model": null,
     "kayit_utc": "2027-01-01T08:11:13Z",
     "kilit_slotu": "sabah"
+  },
+  {
+    "mac_id": "6aaf2faa33b42f9639075b084d480ddb",
+    "lig": "basketball_nba",
+    "ev_sahibi": "Washington Wizards",
+    "deplasman": "San Antonio Spurs",
+    "baslama_utc": "2027-01-01T22:10:00Z",
+    "olasiliklar": {
+      "1": 0.1655,
+      "2": 0.8345
+    },
+    "tahmin": "2",
+    "guven": 0.669,
+    "gecerli_kaynak_sayisi": 25,
+    "kaynak_sapma": 0.0098,
+    "sayi": {
+      "toplam": 218.0,
+      "toplam_kaynak": 19,
+      "fark": -12.5,
+      "fark_kaynak": 16,
+      "ev_sayi": 103,
+      "dep_sayi": 115
+    },
+    "dinlenme": {
+      "ev": {
+        "gun": 1,
+        "arka_arkaya": false
+      },
+      "dep": {
+        "gun": 1,
+        "arka_arkaya": true
+      }
+    },
+    "ai_metin": "San Antonio Spurs, Washington Wizards karşısında %83'lük galibiyet olasılığıyla net favori. Yaklaşık 12 sayı farkla kazanması beklenen Spurs'ün maçta daha baskın olması öngörülüyor. Wizards'ın sayı liderlerinden Kyshawn George'un yokluğu, deplasmanda 5 maçtır kazanan Spurs'ün işini kolaylaştırabilir. Bu senaryoda Wizards'ın sürpriz yapma ihtimali düşük.",
+    "ai_model": "google/gemini-2.5-flash-lite",
+    "kayit_utc": "2027-01-01T16:36:45Z",
+    "kilit_slotu": "aksam",
+    "ai_metinler": {
+      "en": "San Antonio Spurs are the clear favorites against the Washington Wizards with an 83% probability of winning. The Spurs are expected to win by approximately 12 points and are predicted to be the dominant team in the game. The absence of Kyshawn George, one of the Wizards' leading scorers, could make things easier for the Spurs, who have won their last 5 away games. In this scenario, the probability of the Wizards pulling off an upset is low.",
+      "es": "Los San Antonio Spurs son los claros favoritos con una probabilidad de victoria del 83% contra los Washington Wizards. Se espera que los Spurs ganen por una diferencia de aproximadamente 12 puntos, y se prevé que dominen el partido. La ausencia de Kyshawn George, uno de los líderes anotadores de los Wizards, podría facilitar las cosas para los Spurs, que han ganado sus últimos 5 partidos como visitantes. En este escenario, la probabilidad de que los Wizards den la sorpresa es baja.",
+      "de": "Die San Antonio Spurs sind mit einer Gewinnwahrscheinlichkeit von 83% der klare Favorit gegen die Washington Wizards. Es wird erwartet, dass die Spurs das Spiel mit einem Vorsprung von etwa 12 Punkten gewinnen und das Spiel dominieren werden. Das Fehlen von Kyshawn George, einem der Topscorer der Wizards, könnte den Spurs, die ihre letzten 5 Auswärtsspiele gewonnen haben, das Spiel erleichtern. In diesem Szenario ist die Wahrscheinlichkeit, dass die Wizards eine Überraschung schaffen, gering.",
+      "fr": "Les San Antonio Spurs sont clairement favoris avec une probabilité de victoire de 83 % contre les Washington Wizards. Les Spurs devraient dominer le match, avec une victoire attendue d'environ 12 points. L'absence de Kyshawn George, l'un des meilleurs marqueurs des Wizards, pourrait faciliter la tâche des Spurs qui ont remporté leurs 5 derniers matchs à l'extérieur. Dans ce scénario, la probabilité d'une surprise de la part des Wizards est faible.",
+      "it": "I San Antonio Spurs sono nettamente favoriti contro i Washington Wizards, con una probabilità di vittoria dell'83%. Ci si aspetta che gli Spurs vincano con un margine di circa 12 punti, dominando la partita. L'assenza di Kyshawn George, uno dei leader di punti dei Wizards, potrebbe facilitare il compito agli Spurs, che hanno vinto le ultime 5 partite in trasferta. In questo scenario, la probabilità che i Wizards ottengano una vittoria a sorpresa è bassa.",
+      "pt": "San Antonio Spurs é o claro favorito contra o Washington Wizards, com uma probabilidade de vitória de 83%. Espera-se que os Spurs vençam por uma margem de aproximadamente 12 pontos, com uma performance mais dominante na partida. A ausência de Kyshawn George, um dos líderes de pontuação dos Wizards, pode facilitar a tarefa dos Spurs, que venceram 5 jogos consecutivos fora de casa. Neste cenário, a probabilidade de os Wizards surpreenderem é baixa."
+    },
+    "ceviri_deneme": {}
+  },
+  {
+    "mac_id": "fd7f1e2627194d4c3aac56e52b2313f2",
+    "lig": "basketball_nba",
+    "ev_sahibi": "Detroit Pistons",
+    "deplasman": "Orlando Magic",
+    "baslama_utc": "2027-01-02T00:40:00Z",
+    "olasiliklar": {
+      "1": 0.6927,
+      "2": 0.3073
+    },
+    "tahmin": "1",
+    "guven": 0.3854,
+    "gecerli_kaynak_sayisi": 25,
+    "kaynak_sapma": 0.0112,
+    "sayi": {
+      "toplam": 210.5,
+      "toplam_kaynak": 19,
+      "fark": 7.0,
+      "fark_kaynak": 16,
+      "ev_sayi": 109,
+      "dep_sayi": 102
+    },
+    "dinlenme": {
+      "ev": {
+        "gun": 2,
+        "arka_arkaya": false
+      },
+      "dep": {
+        "gun": 1,
+        "arka_arkaya": true
+      }
+    },
+    "ai_metin": "Detroit Pistons, %69'luk kazanma olasılığıyla evinde Orlando Magic'e karşı favori konumda. Beklenen 210 toplam sayı ve 7 sayı farkı, favorinin kontrolünde, nispeten düşük tempolu bir maç öngörüyor. Ancak, her iki takımın da sayı liderlerinden Cade Cunningham, Franz Wagner ve Paolo Banchero'nun yokluğu, maçın gidişatını etkileyebilir. Magic'in arka arkaya ikinci gün oynaması da sürpriz ihtimalini orta seviyede tutuyor.",
+    "ai_model": "google/gemini-2.5-flash-lite",
+    "kayit_utc": "2027-01-01T16:36:46Z",
+    "kilit_slotu": "aksam",
+    "ai_metinler": {
+      "en": "Detroit Pistons are favored at home against the Orlando Magic with a 69% probability of winning. The projected 210 total points and a 7-point difference suggest a relatively low-paced game with the favorite in control. However, the absence of key scorers Cade Cunningham, Franz Wagner, and Paolo Banchero for their respective teams could impact the game's flow. The Magic playing on the second night of a back-to-back also keeps the probability of an upset at a moderate level.",
+      "es": "Los Detroit Pistons son los favoritos en casa contra los Orlando Magic, con una probabilidad de ganar del 69%. Se espera un total de 210 puntos y una diferencia de 7 puntos, lo que sugiere un partido de ritmo relativamente bajo bajo el control del favorito. Sin embargo, la ausencia de los líderes anotadores de ambos equipos, Cade Cunningham, Franz Wagner y Paolo Banchero, podría afectar el curso del partido. El hecho de que los Magic jueguen su segundo partido consecutivo también mantiene la probabilidad de una sorpresa en un nivel medio.",
+      "de": "Die Detroit Pistons sind mit einer Gewinnwahrscheinlichkeit von 69% der Favorit gegen die Orlando Magic zu Hause. Die erwarteten 210 Gesamtpunkte und ein Vorsprung von 7 Punkten deuten auf ein Spiel mit relativ niedrigem Tempo hin, das vom Favoriten kontrolliert wird. Das Fehlen von Schlüsselspielern wie Cade Cunningham, Franz Wagner und Paolo Banchero auf beiden Seiten könnte jedoch den Spielverlauf beeinflussen. Dass die Magic am zweiten Tag in Folge spielen, hält die Überraschungswahrscheinlichkeit auf einem mittleren Niveau.",
+      "fr": "Les Detroit Pistons sont favoris à domicile contre le Orlando Magic avec une probabilité de victoire de 69 %. Les 210 points totaux attendus et une différence de 7 points prévoient un match à rythme relativement lent, sous le contrôle du favori. Cependant, l'absence des leaders de points des deux équipes, Cade Cunningham, Franz Wagner et Paolo Banchero, pourrait influencer le déroulement du match. Le fait que le Magic joue un deuxième jour consécutif maintient la probabilité d'une surprise à un niveau moyen.",
+      "it": "I Detroit Pistons sono favoriti in casa contro gli Orlando Magic, con una probabilità di vittoria del 69%. Si prevede una partita a ritmo relativamente basso, con un totale di 210 punti attesi e un margine di 7 punti a favore dei favoriti. Tuttavia, l'assenza di importanti marcatori come Cade Cunningham, Franz Wagner e Paolo Banchero potrebbe influenzare l'andamento della partita. Il fatto che i Magic giochino la seconda partita consecutiva mantiene una probabilità moderata di una sorpresa.",
+      "pt": "O Detroit Pistons é o favorito em casa contra o Orlando Magic, com uma probabilidade de vitória de 69%. A expectativa de 210 pontos totais e uma diferença de 7 pontos sugere um jogo com ritmo relativamente baixo, sob o controle do favorito. No entanto, a ausência de líderes de pontuação de ambas as equipes, Cade Cunningham, Franz Wagner e Paolo Banchero, pode afetar o curso da partida. O fato de o Magic jogar o segundo dia consecutivo também mantém a probabilidade de uma surpresa em um nível moderado."
+    },
+    "ceviri_deneme": {}
+  },
+  {
+    "mac_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
+    "lig": "basketball_nba",
+    "ev_sahibi": "Toronto Raptors",
+    "deplasman": "Los Angeles Clippers",
+    "baslama_utc": "2027-01-02T00:40:00Z",
+    "olasiliklar": {
+      "1": 0.7625,
+      "2": 0.2375
+    },
+    "tahmin": "1",
+    "guven": 0.525,
+    "gecerli_kaynak_sayisi": 25,
+    "kaynak_sapma": 0.0085,
+    "sayi": {
+      "toplam": 219.5,
+      "toplam_kaynak": 19,
+      "fark": 9.5,
+      "fark_kaynak": 16,
+      "ev_sayi": 114,
+      "dep_sayi": 105
+    },
+    "dinlenme": {
+      "ev": {
+        "gun": 2,
+        "arka_arkaya": false
+      },
+      "dep": {
+        "gun": 1,
+        "arka_arkaya": true
+      }
+    },
+    "ai_metin": "Toronto Raptors, evinde Los Angeles Clippers karşısında net favori olarak çıkıyor. Yaklaşık 220 sayılık beklenen toplam ve 10 sayılık fark, tempolu bir maç yerine favorinin kontrolünde geçecek bir senaryoya işaret ediyor. Clippers'ın arka arkaya ikinci gün oynaması ve Scottie Barnes gibi önemli bir eksiklik, Raptors'ın galibiyet şansını %76'ya taşıyor. Bu koşullar altında Clippers'ın sürpriz yapma ihtimali orta düzeyde.",
+    "ai_model": "google/gemini-2.5-flash-lite",
+    "kayit_utc": "2027-01-01T16:36:47Z",
+    "kilit_slotu": "aksam",
+    "ai_metinler": {
+      "en": "Toronto Raptors are clear favorites at home against the Los Angeles Clippers. The projected total points of around 220 and a 10-point difference suggest a scenario where the favorite controls the game, rather than a fast-paced match. The Clippers playing on the second night of a back-to-back and a significant absence like Scottie Barnes increase the Raptors' probability of winning to 76%. Under these conditions, the Clippers have a moderate probability of causing an upset.",
+      "es": "Toronto Raptors es el claro favorito en casa contra Los Angeles Clippers. Un total de puntos esperado de aproximadamente 220 y una diferencia de 10 puntos sugieren un escenario en el que el favorito controla el partido, en lugar de un encuentro de ritmo rápido. El hecho de que los Clippers jueguen su segundo día consecutivo y la ausencia de un jugador clave como Scottie Barnes elevan la probabilidad de victoria de los Raptors al 76%. Bajo estas circunstancias, la probabilidad de que los Clippers den la sorpresa es moderada.",
+      "de": "Die Toronto Raptors gehen als klarer Favorit in ihr Heimspiel gegen die Los Angeles Clippers. Die erwartete Gesamtpunktzahl von rund 220 und eine erwartete Differenz von 10 Punkten deuten auf ein Spiel hin, das eher vom Favoriten kontrolliert wird, als auf ein schnelles Spiel. Die Tatsache, dass die Clippers am zweiten Tag in Folge spielen und wichtige Ausfälle wie Scottie Barnes haben, erhöht die Gewinnwahrscheinlichkeit der Raptors auf 76%. Unter diesen Umständen ist die Wahrscheinlichkeit für eine Überraschung durch die Clippers mittelmäßig.",
+      "fr": "Les Toronto Raptors sont clairement favoris à domicile contre les Los Angeles Clippers. Un total de points attendu d'environ 220 et un écart de 10 points suggèrent un scénario où le favori contrôle le match, plutôt qu'un match au rythme effréné. Le fait que les Clippers jouent leur deuxième jour consécutif et l'absence notable de Scottie Barnes portent la probabilité de victoire des Raptors à 76 %. Dans ces conditions, la probabilité d'une surprise de la part des Clippers est modérée.",
+      "it": "I Toronto Raptors sono nettamente favoriti in casa contro i Los Angeles Clippers. Un totale di punti atteso di circa 220 e uno scarto di 10 punti suggeriscono uno scenario in cui la partita sarà controllata dai favoriti, piuttosto che una partita ad alto ritmo. Il fatto che i Clippers giochino la seconda partita consecutiva e l'assenza di un giocatore chiave come Scottie Barnes aumentano la probabilità di vittoria dei Raptors al 76%. In queste condizioni, la probabilità che i Clippers vincano a sorpresa è moderata.",
+      "pt": "O Toronto Raptors entra como claro favorito em casa contra o Los Angeles Clippers. O total de pontos esperado em torno de 220 e uma diferença de 10 pontos indicam um cenário onde o favorito controla o jogo, em vez de uma partida de ritmo acelerado. O fato de os Clippers jogarem no segundo dia consecutivo e a ausência de um jogador importante como Scottie Barnes elevam a probabilidade de vitória dos Raptors para 76%. Sob essas condições, a probabilidade de os Clippers causarem uma surpresa é moderada."
+    },
+    "ceviri_deneme": {}
+  },
+  {
+    "mac_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
+    "lig": "basketball_nba",
+    "ev_sahibi": "Milwaukee Bucks",
+    "deplasman": "Philadelphia 76ers",
+    "baslama_utc": "2027-01-02T01:10:00Z",
+    "olasiliklar": {
+      "1": 0.1592,
+      "2": 0.8408
+    },
+    "tahmin": "2",
+    "guven": 0.6816,
+    "gecerli_kaynak_sayisi": 25,
+    "kaynak_sapma": 0.0057,
+    "sayi": {
+      "toplam": 229.5,
+      "toplam_kaynak": 19,
+      "fark": -13.5,
+      "fark_kaynak": 16,
+      "ev_sayi": 108,
+      "dep_sayi": 122
+    },
+    "dinlenme": {
+      "ev": {
+        "gun": 1,
+        "arka_arkaya": true
+      },
+      "dep": {
+        "gun": 1,
+        "arka_arkaya": false
+      }
+    },
+    "ai_metin": "Philadelphia 76ers, Milwaukee Bucks karşısında net favori görünüyor. Yüksek beklenen toplam sayı ve fark, tempolu ve bol skorlu bir maç senaryosuna işaret ediyor. Bucks'ın arka arkaya ikinci gün oynaması ve son maçlardaki formsuzluğu, 76ers'ın galibiyet şansını artırıyor. Bucks'ın kazanma ihtimali düşük bir sürpriz olarak değerlendiriliyor.",
+    "ai_model": "google/gemini-2.5-flash-lite",
+    "kayit_utc": "2027-01-01T16:36:48Z",
+    "kilit_slotu": "aksam",
+    "ai_metinler": {
+      "en": "The Philadelphia 76ers appear to be the clear favorite against the Milwaukee Bucks. The high expected total points and point difference suggest a fast-paced, high-scoring game scenario. The Bucks playing on the second night of a back-to-back and their recent poor form increase the 76ers' probability of winning. A Bucks victory is considered a low-probability upset.",
+      "es": "Los Philadelphia 76ers parecen ser los claros favoritos contra los Milwaukee Bucks. El alto total de puntos esperado y la diferencia sugieren un escenario de partido rápido y con muchas anotaciones. El hecho de que los Bucks jueguen su segundo día consecutivo y su falta de forma en los últimos partidos aumentan las posibilidades de victoria de los 76ers. La probabilidad de que los Bucks ganen se considera una sorpresa con baja probabilidad.",
+      "de": "Die Philadelphia 76ers scheinen klare Favoriten gegen die Milwaukee Bucks zu sein. Die hohe erwartete Gesamtpunktzahl und die Differenz deuten auf ein schnelles Spiel mit vielen Punkten hin. Dass die Bucks am zweiten Tag in Folge spielen und ihre jüngste Form schwach ist, erhöht die Gewinnwahrscheinlichkeit der 76ers. Ein Sieg der Bucks wird als unwahrscheinliche Überraschung eingeschätzt.",
+      "fr": "Les Philadelphia 76ers semblent être les grands favoris face aux Milwaukee Bucks. Le total de points attendu élevé et l'écart suggèrent un scénario de match au rythme soutenu et avec beaucoup de points. Le fait que les Bucks jouent leur deuxième jour consécutif et leur manque de forme lors des derniers matchs augmentent les chances de victoire des 76ers. La probabilité d'une victoire des Bucks est considérée comme une surprise peu probable.",
+      "it": "I Philadelphia 76ers appaiono nettamente favoriti contro i Milwaukee Bucks. L'alto totale di punti atteso e il divario suggeriscono uno scenario di partita veloce e ad alto punteggio. Il fatto che i Bucks giochino la seconda partita consecutiva e la loro recente forma incostante aumentano le probabilità di vittoria dei 76ers. La vittoria dei Bucks è considerata una sorpresa a bassa probabilità.",
+      "pt": "O Philadelphia 76ers parece ser o claro favorito contra o Milwaukee Bucks. O alto total de pontos esperado e a diferença sugerem um cenário de jogo rápido e com muitas pontuações. O fato de os Bucks estarem jogando no segundo dia consecutivo e sua má forma nos últimos jogos aumentam as chances de vitória dos 76ers. A probabilidade de vitória dos Bucks é considerada uma surpresa de baixa probabilidade."
+    },
+    "ceviri_deneme": {}
+  },
+  {
+    "mac_id": "73848306120bddb1683f27c1ce84357a",
+    "lig": "basketball_nba",
+    "ev_sahibi": "Houston Rockets",
+    "deplasman": "Dallas Mavericks",
+    "baslama_utc": "2027-01-02T01:40:00Z",
+    "olasiliklar": {
+      "1": 0.8437,
+      "2": 0.1563
+    },
+    "tahmin": "1",
+    "guven": 0.6874,
+    "gecerli_kaynak_sayisi": 25,
+    "kaynak_sapma": 0.008,
+    "sayi": {
+      "toplam": 219.5,
+      "toplam_kaynak": 19,
+      "fark": 13.5,
+      "fark_kaynak": 16,
+      "ev_sayi": 116,
+      "dep_sayi": 103
+    },
+    "dinlenme": {
+      "ev": {
+        "gun": 1,
+        "arka_arkaya": false
+      },
+      "dep": {
+        "gun": 3,
+        "arka_arkaya": false
+      }
+    },
+    "ai_metin": "Houston Rockets, %84 kazanma olasılığıyla net favori görünüyor. Yaklaşık 14 sayılık fark ve 220 civarı beklenen toplam sayı, Rockets'ın kontrolünde, tempolu bir maç senaryosuna işaret ediyor. Ancak, Dallas Mavericks'in önemli oyuncuları Kyrie Irving ve Dereck Lively II'nin sakatlığı, sürpriz ihtimalini %16 gibi düşük bir seviyede tutuyor.",
+    "ai_model": "google/gemini-2.5-flash-lite",
+    "kayit_utc": "2027-01-01T16:36:48Z",
+    "kilit_slotu": "aksam",
+    "ai_metinler": {
+      "en": "Houston Rockets are the clear favorite with an 84% probability of winning. An estimated 14-point difference and an expected total points of around 220 suggest a fast-paced game scenario under Rockets' control. However, the injuries to key Dallas Mavericks players Kyrie Irving and Dereck Lively II keep the probability of an upset low at 16%.",
+      "es": "Houston Rockets parece ser el claro favorito con una probabilidad de ganar del 84%. Una diferencia de aproximadamente 14 puntos y un total de puntos esperado de alrededor de 220 sugieren un escenario de partido rápido y controlado por los Rockets. Sin embargo, las lesiones de jugadores clave de los Dallas Mavericks, Kyrie Irving y Dereck Lively II, mantienen la probabilidad de una sorpresa en un bajo 16%.",
+      "de": "Die Houston Rockets scheinen mit einer Gewinnwahrscheinlichkeit von 84% der klare Favorit zu sein. Ein erwarteter Vorsprung von etwa 14 Punkten und eine erwartete Gesamtpunktzahl von rund 220 deuten auf ein schnelles Spiel unter der Kontrolle der Rockets hin. Die Verletzungen von wichtigen Spielern der Dallas Mavericks, Kyrie Irving und Dereck Lively II, halten jedoch die Wahrscheinlichkeit einer Überraschung bei niedrigen 16%.",
+      "fr": "Les Houston Rockets apparaissent comme les grands favoris avec une probabilité de victoire de 84 %. Un écart d'environ 14 points et un total de points attendu autour de 220 suggèrent un scénario de match à rythme soutenu, sous le contrôle des Rockets. Cependant, les blessures de joueurs clés des Dallas Mavericks, Kyrie Irving et Dereck Lively II, maintiennent la probabilité d'une surprise à un faible niveau de 16 %.",
+      "it": "Houston Rockets appare come il netto favorito con una probabilità di vittoria dell'84%. Un margine di circa 14 punti e un totale di punti atteso intorno a 220 suggeriscono uno scenario di partita in cui i Rockets mantengono il controllo e giocano a un ritmo elevato. Tuttavia, le assenze di giocatori chiave per i Dallas Mavericks, Kyrie Irving e Dereck Lively II, mantengono la probabilità di una sorpresa a un basso 16%.",
+      "pt": "Houston Rockets, com 84% de probabilidade de vitória, parece ser o claro favorito. Uma diferença de aproximadamente 14 pontos e um total de pontos esperado em torno de 220 indicam um cenário de jogo controlado e em ritmo acelerado para os Rockets. No entanto, as lesões de jogadores importantes do Dallas Mavericks, Kyrie Irving e Dereck Lively II, mantêm a probabilidade de uma surpresa em um nível baixo de 16%."
+    },
+    "ceviri_deneme": {}
+  },
+  {
+    "mac_id": "1ab2241c43e97bc22420e000a1521e9e",
+    "lig": "basketball_nba",
+    "ev_sahibi": "Utah Jazz",
+    "deplasman": "Boston Celtics",
+    "baslama_utc": "2027-01-02T02:40:00Z",
+    "olasiliklar": {
+      "1": 0.2479,
+      "2": 0.7521
+    },
+    "tahmin": "2",
+    "guven": 0.5042,
+    "gecerli_kaynak_sayisi": 25,
+    "kaynak_sapma": 0.0062,
+    "sayi": {
+      "toplam": 225.5,
+      "toplam_kaynak": 19,
+      "fark": -8.5,
+      "fark_kaynak": 16,
+      "ev_sayi": 108,
+      "dep_sayi": 117
+    },
+    "dinlenme": {
+      "ev": {
+        "gun": 2,
+        "arka_arkaya": false
+      },
+      "dep": {
+        "gun": 2,
+        "arka_arkaya": false
+      }
+    },
+    "ai_metin": "Boston Celtics, Utah Jazz karşısında net favori olarak öne çıkıyor. Celtics'in %75 kazanma olasılığı, 8 sayı fark beklentisi ve ortalama 226 toplam sayı, tempolu bir maç ve deplasman ekibinin rahat bir galibiyetine işaret ediyor. Jazz'ın iç sahada zorlanması ve önemli oyuncularının eksikliği bu durumu destekliyor. Jazz'ın kazanma ihtimali %25 seviyesinde, bu da orta düzeyde bir sürpriz potansiyeli taşıyor.",
+    "ai_model": "google/gemini-2.5-flash-lite",
+    "kayit_utc": "2027-01-01T16:36:49Z",
+    "kilit_slotu": "aksam",
+    "ai_metinler": {
+      "en": "The Boston Celtics are the clear favorites against the Utah Jazz. The Celtics' 75% probability of winning, an expected margin of 8 points, and an average of 226 total points suggest a fast-paced game and a comfortable victory for the visiting team. The Jazz's struggles at home and the absence of key players support this outlook. The Jazz's probability of winning stands at 25%, indicating a moderate potential for an upset.",
+      "es": "Boston Celtics se perfila como claro favorito contra Utah Jazz. La probabilidad de victoria del Celtics del 75%, una expectativa de diferencia de 8 puntos y un total de 226 puntos sugieren un partido de ritmo rápido y una victoria cómoda para el equipo visitante. Las dificultades del Jazz en casa y la ausencia de jugadores clave respaldan esta situación. La probabilidad de que el Jazz gane se sitúa en el 25%, lo que representa un potencial de sorpresa de nivel medio.",
+      "de": "Die Boston Celtics sind klarer Favorit gegen die Utah Jazz. Die Celtics haben eine Gewinnwahrscheinlichkeit von 75%, eine erwartete Punktedifferenz von 8 Punkten und eine durchschnittliche Gesamtzahl von 226 Punkten, was auf ein schnelles Spiel und einen komfortablen Sieg für das Auswärtsteam hindeutet. Die Schwierigkeiten der Jazz zu Hause und das Fehlen wichtiger Spieler unterstützen diese Einschätzung. Die Gewinnwahrscheinlichkeit der Jazz liegt bei 25%, was ein moderates Überraschungspotenzial birgt.",
+      "fr": "Les Boston Celtics sont clairement favoris contre le Utah Jazz. La probabilité de victoire des Celtics est de 75 %, avec une attente de 8 points d'écart et une moyenne de 226 points au total, ce qui suggère un match au rythme soutenu et une victoire confortable pour l'équipe visiteuse. Les difficultés du Jazz à domicile et l'absence de joueurs clés soutiennent cette prévision. La probabilité de victoire du Jazz est de 25 %, ce qui représente un potentiel de surprise modéré.",
+      "it": "I Boston Celtics sono nettamente favoriti contro gli Utah Jazz. La probabilità di vittoria dei Celtics del 75%, con un'aspettativa di scarto di 8 punti e una media di 226 punti totali, suggerisce una partita ad alto ritmo e una vittoria agevole per la squadra in trasferta. Le difficoltà dei Jazz in casa e l'assenza di giocatori chiave supportano questa situazione. La probabilità di vittoria dei Jazz è del 25%, il che indica un potenziale di sorpresa di livello medio.",
+      "pt": "O Boston Celtics se destaca como o claro favorito contra o Utah Jazz. A probabilidade de vitória de 75% do Celtics, a expectativa de uma diferença de 8 pontos e uma média de 226 pontos totais indicam um jogo rápido e uma vitória confortável para a equipe visitante. A dificuldade do Jazz em casa e a ausência de jogadores importantes reforçam essa situação. A probabilidade de vitória do Jazz está em 25%, o que representa um potencial de surpresa de nível médio."
+    },
+    "ceviri_deneme": {}
+  },
+  {
+    "mac_id": "8e87fa5e34ac437cf621769f3e737a77",
+    "lig": "basketball_nbl",
+    "ev_sahibi": "Illawarra Hawks",
+    "deplasman": "Cairns Taipans",
+    "baslama_utc": "2027-01-02T06:30:00Z",
+    "olasiliklar": {
+      "1": 0.6117,
+      "2": 0.3883
+    },
+    "tahmin": "1",
+    "guven": 0.2234,
+    "gecerli_kaynak_sayisi": 5,
+    "kaynak_sapma": 0.0068,
+    "sayi": {
+      "toplam": 196.5,
+      "toplam_kaynak": 4,
+      "fark": 3.5,
+      "fark_kaynak": 4,
+      "ev_sayi": 100,
+      "dep_sayi": 96
+    },
+    "dinlenme": {
+      "ev": {
+        "gun": 1,
+        "arka_arkaya": false
+      },
+      "dep": {
+        "gun": 1,
+        "arka_arkaya": false
+      }
+    },
+    "ai_metin": null,
+    "ai_model": null,
+    "kayit_utc": "2027-01-01T16:36:49Z",
+    "kilit_slotu": "aksam"
+  },
+  {
+    "mac_id": "327d02234a3c8deb9d916417bbcfe43f",
+    "lig": "basketball_nbl",
+    "ev_sahibi": "Adelaide 36ers",
+    "deplasman": "S.E. Melbourne Phoenix",
+    "baslama_utc": "2027-01-02T08:30:00Z",
+    "olasiliklar": {
+      "1": 0.6214,
+      "2": 0.3786
+    },
+    "tahmin": "1",
+    "guven": 0.2428,
+    "gecerli_kaynak_sayisi": 6,
+    "kaynak_sapma": 0.0092,
+    "sayi": {
+      "toplam": 188.5,
+      "toplam_kaynak": 4,
+      "fark": 4.5,
+      "fark_kaynak": 4,
+      "ev_sayi": 96,
+      "dep_sayi": 92
+    },
+    "dinlenme": {
+      "ev": {
+        "gun": 2,
+        "arka_arkaya": false
+      },
+      "dep": {
+        "gun": 2,
+        "arka_arkaya": false
+      }
+    },
+    "ai_metin": null,
+    "ai_model": null,
+    "kayit_utc": "2027-01-01T16:36:49Z",
+    "kilit_slotu": "aksam"
+  },
+  {
+    "mac_id": "706ddd597f8bd6c7e362ef0d510b126f",
+    "lig": "basketball_ncaab",
+    "ev_sahibi": "Siena Saints",
+    "deplasman": "Iona Gaels",
+    "baslama_utc": "2027-01-01T20:00:00Z",
+    "olasiliklar": {
+      "1": 0.757,
+      "2": 0.243
+    },
+    "tahmin": "1",
+    "guven": 0.514,
+    "gecerli_kaynak_sayisi": 14,
+    "kaynak_sapma": 0.0117,
+    "sayi": {
+      "toplam": 165.5,
+      "toplam_kaynak": 12,
+      "fark": 8.5,
+      "fark_kaynak": 13,
+      "ev_sayi": 87,
+      "dep_sayi": 78
+    },
+    "dinlenme": {
+      "ev": {
+        "gun": 2,
+        "arka_arkaya": false
+      },
+      "dep": {
+        "gun": 2,
+        "arka_arkaya": false
+      }
+    },
+    "ai_metin": null,
+    "ai_model": null,
+    "kayit_utc": "2027-01-01T16:36:49Z",
+    "kilit_slotu": "aksam"
+  },
+  {
+    "mac_id": "9eb85c17dc63339be5ac93ef340d328c",
+    "lig": "basketball_ncaab",
+    "ev_sahibi": "Murray St Racers",
+    "deplasman": "Drake Bulldogs",
+    "baslama_utc": "2027-01-01T21:00:00Z",
+    "olasiliklar": {
+      "1": 0.9089,
+      "2": 0.0911
+    },
+    "tahmin": "1",
+    "guven": 0.8178,
+    "gecerli_kaynak_sayisi": 14,
+    "kaynak_sapma": 0.0104,
+    "sayi": {
+      "toplam": 155.5,
+      "toplam_kaynak": 12,
+      "fark": 16.5,
+      "fark_kaynak": 13,
+      "ev_sayi": 86,
+      "dep_sayi": 70
+    },
+    "dinlenme": {
+      "ev": {
+        "gun": 2,
+        "arka_arkaya": false
+      },
+      "dep": {
+        "gun": 2,
+        "arka_arkaya": false
+      }
+    },
+    "ai_metin": null,
+    "ai_model": null,
+    "kayit_utc": "2027-01-01T16:36:49Z",
+    "kilit_slotu": "aksam"
+  },
+  {
+    "mac_id": "68af42c668fabc145b027991b4bf6b3b",
+    "lig": "basketball_ncaab",
+    "ev_sahibi": "Radford Highlanders",
+    "deplasman": "Presbyterian Blue Hose",
+    "baslama_utc": "2027-01-01T21:00:00Z",
+    "olasiliklar": {
+      "1": 0.5321,
+      "2": 0.4679
+    },
+    "tahmin": "1",
+    "guven": 0.0642,
+    "gecerli_kaynak_sayisi": 11,
+    "kaynak_sapma": 0.0073,
+    "sayi": {
+      "toplam": 139.5,
+      "toplam_kaynak": 10,
+      "fark": 1.5,
+      "fark_kaynak": 11,
+      "ev_sayi": 70,
+      "dep_sayi": 69
+    },
+    "dinlenme": {
+      "ev": {
+        "gun": 2,
+        "arka_arkaya": false
+      }
+    },
+    "ai_metin": null,
+    "ai_model": null,
+    "kayit_utc": "2027-01-01T16:36:49Z",
+    "kilit_slotu": "aksam"
+  },
+  {
+    "mac_id": "be0c477711bf07b464662259c000e141",
+    "lig": "basketball_ncaab",
+    "ev_sahibi": "Belmont Bruins",
+    "deplasman": "UIC Flames",
+    "baslama_utc": "2027-01-01T22:00:00Z",
+    "olasiliklar": {
+      "1": 0.4717,
+      "2": 0.5283
+    },
+    "tahmin": "2",
+    "guven": 0.0566,
+    "gecerli_kaynak_sayisi": 15,
+    "kaynak_sapma": 0.0082,
+    "sayi": {
+      "toplam": 135.0,
+      "toplam_kaynak": 12,
+      "fark": -1.5,
+      "fark_kaynak": 13,
+      "ev_sayi": 67,
+      "dep_sayi": 68
+    },
+    "dinlenme": {
+      "ev": {
+        "gun": 2,
+        "arka_arkaya": false
+      },
+      "dep": {
+        "gun": 2,
+        "arka_arkaya": false
+      }
+    },
+    "ai_metin": null,
+    "ai_model": null,
+    "kayit_utc": "2027-01-01T16:36:49Z",
+    "kilit_slotu": "aksam"
+  },
+  {
+    "mac_id": "02b88c739a71904e3d56b4d8a114e37d",
+    "lig": "basketball_ncaab",
+    "ev_sahibi": "Longwood Lancers",
+    "deplasman": "Charleston Southern Buccaneers",
+    "baslama_utc": "2027-01-01T22:00:00Z",
+    "olasiliklar": {
+      "1": 0.6218,
+      "2": 0.3782
+    },
+    "tahmin": "1",
+    "guven": 0.2436,
+    "gecerli_kaynak_sayisi": 11,
+    "kaynak_sapma": 0.0071,
+    "sayi": {
+      "toplam": 162.0,
+      "toplam_kaynak": 10,
+      "fark": 4.5,
+      "fark_kaynak": 11,
+      "ev_sayi": 83,
+      "dep_sayi": 79
+    },
+    "dinlenme": {
+      "dep": {
+        "gun": 4,
+        "arka_arkaya": false
+      }
+    },
+    "ai_metin": null,
+    "ai_model": null,
+    "kayit_utc": "2027-01-01T16:36:49Z",
+    "kilit_slotu": "aksam"
+  },
+  {
+    "mac_id": "ccf526641364c7061383bd004a3f12f7",
+    "lig": "basketball_ncaab",
+    "ev_sahibi": "Rider Broncs",
+    "deplasman": "Fairfield Stags",
+    "baslama_utc": "2027-01-02T00:00:00Z",
+    "olasiliklar": {
+      "1": 0.2132,
+      "2": 0.7868
+    },
+    "tahmin": "2",
+    "guven": 0.5736,
+    "gecerli_kaynak_sayisi": 14,
+    "kaynak_sapma": 0.0089,
+    "sayi": {
+      "toplam": 139.5,
+      "toplam_kaynak": 12,
+      "fark": -9.0,
+      "fark_kaynak": 13,
+      "ev_sayi": 65,
+      "dep_sayi": 74
+    },
+    "dinlenme": {
+      "ev": {
+        "gun": 3,
+        "arka_arkaya": false
+      },
+      "dep": {
+        "gun": 3,
+        "arka_arkaya": false
+      }
+    },
+    "ai_metin": null,
+    "ai_model": null,
+    "kayit_utc": "2027-01-01T16:36:49Z",
+    "kilit_slotu": "aksam"
   }
 ]
