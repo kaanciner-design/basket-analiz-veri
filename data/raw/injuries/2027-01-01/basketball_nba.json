@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2027-01-01T19:57:03Z",
+  "fetched_at_utc": "2027-01-01T23:17:14Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -590,6 +590,12 @@
   "response": {
     "Atlanta Hawks": [
       {
+        "oyuncu": "Jock Landale",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 7.1
+      },
+      {
         "oyuncu": "Mouhamed Gueye",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -718,6 +724,12 @@
     ],
     "Denver Nuggets": [
       {
+        "oyuncu": "Derrick Jones Jr.",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 8.8
+      },
+      {
         "oyuncu": "Rui Hachimura",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -823,26 +835,19 @@
         "sayi_ort": null
       }
     ],
-    "Los Angeles Lakers": [
-      {
-        "oyuncu": "Walker Kessler",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 12.1
-      }
-    ],
+    "Los Angeles Lakers": [],
     "Memphis Grizzlies": [
-      {
-        "oyuncu": "Quinten Post",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 3.5
-      },
       {
         "oyuncu": "Karim Lopez",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 1.3
+      },
+      {
+        "oyuncu": "Quinten Post",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 3.5
       },
       {
         "oyuncu": "Ty Jerome",
@@ -866,6 +871,12 @@
     "Miami Heat": [],
     "Milwaukee Bucks": [
       {
+        "oyuncu": "Ryan Rollins",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 12.7
+      },
+      {
         "oyuncu": "Kyle Kuzma",
         "durum": "oynamayacak",
         "yildiz": false,
@@ -886,16 +897,22 @@
     ],
     "Minnesota Timberwolves": [
       {
-        "oyuncu": "Jaylen Clark",
+        "oyuncu": "Terrence Shannon Jr.",
         "durum": "oynamayacak",
         "yildiz": false,
-        "sayi_ort": 4.2
+        "sayi_ort": 13.7
       },
       {
         "oyuncu": "Bones Hyland",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 12.9
+      },
+      {
+        "oyuncu": "Jaylen Clark",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 4.2
       },
       {
         "oyuncu": "Jonathan Kuminga",
@@ -908,12 +925,6 @@
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 5.3
-      },
-      {
-        "oyuncu": "Terrence Shannon Jr.",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 13.7
       },
       {
         "oyuncu": "Anthony Edwards",
@@ -1103,6 +1114,12 @@
     ],
     "Toronto Raptors": [
       {
+        "oyuncu": "Jakob Poeltl",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 11.0
+      },
+      {
         "oyuncu": "Scottie Barnes",
         "durum": "oynamayacak",
         "yildiz": true,
@@ -1154,6 +1171,12 @@
       }
     ],
     "Washington Wizards": [
+      {
+        "oyuncu": "Will Riley",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 5.4
+      },
       {
         "oyuncu": "Draymond Green",
         "durum": "oynamayacak",
