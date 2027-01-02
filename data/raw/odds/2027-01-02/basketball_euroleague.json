@@ -1,0 +1,361 @@
+{
+  "fetched_at_utc": "2027-01-02T00:09:53Z",
+  "league": "basketball_euroleague",
+  "endpoint": "/v4/sports/basketball_euroleague/odds",
+  "params": {
+    "regions": "eu",
+    "markets": "h2h,totals,spreads",
+    "oddsFormat": "decimal"
+  },
+  "slot": "sabah",
+  "response": [
+    {
+      "id": "3da68ff22801820fed93d977f2ddf31b",
+      "sport_key": "basketball_euroleague",
+      "sport_title": "Basketball Euroleague",
+      "commence_time": "2027-01-06T19:30:00Z",
+      "home_team": "FC Barcelona Bàsquet",
+      "away_team": "Beşiktaş J.K.",
+      "bookmakers": [
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2027-01-02T00:09:42Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T00:09:42Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 3.89
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.28
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2027-01-02T00:09:42Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 1.9,
+                  "point": 8.5
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.84,
+                  "point": -8.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2027-01-02T00:09:42Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.86,
+                  "point": 178.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 178.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "unibet_fr",
+          "title": "Unibet (FR)",
+          "last_update": "2027-01-02T00:09:31Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T00:09:31Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 3.25
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2027-01-02T00:08:55Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T00:08:55Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 3.82
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.26
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2027-01-02T00:08:55Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 1.9,
+                  "point": 8.5
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.85,
+                  "point": -8.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "last_update": "2027-01-02T00:08:55Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 178.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 178.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "leovegas_se",
+          "title": "LeoVegas (SE)",
+          "last_update": "2027-01-02T00:09:14Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T00:09:14Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 3.4
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.24
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2027-01-02T00:09:14Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 1.83,
+                  "point": 8.5
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.8,
+                  "point": -8.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2027-01-02T00:09:51Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T00:09:51Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 3.75
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sport888",
+          "title": "888sport",
+          "last_update": "2027-01-02T00:09:11Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T00:09:11Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 3.75
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.25
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2027-01-02T00:09:11Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 1.91,
+                  "point": 8.5
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.91,
+                  "point": -8.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_fr",
+          "title": "Winamax (FR)",
+          "last_update": "2027-01-02T00:09:13Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T00:09:13Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 3.15
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "winamax_de",
+          "title": "Winamax (DE)",
+          "last_update": "2027-01-02T00:09:40Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T00:09:40Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 3.6
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "nordicbet",
+          "title": "Nordic Bet",
+          "last_update": "2027-01-02T00:08:08Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T00:08:08Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 3.7
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.28
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2027-01-02T00:08:08Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 1.88,
+                  "point": 8.5
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.88,
+                  "point": -8.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2027-01-02T00:09:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "last_update": "2027-01-02T00:09:43Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 3.7
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.28
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "last_update": "2027-01-02T00:09:43Z",
+              "outcomes": [
+                {
+                  "name": "Beşiktaş J.K.",
+                  "price": 1.88,
+                  "point": 8.5
+                },
+                {
+                  "name": "FC Barcelona Bàsquet",
+                  "price": 1.88,
+                  "point": -8.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
