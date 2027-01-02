@@ -1,10 +1,11 @@
 {
-  "fetched_at_utc": "2027-01-02T00:09:54Z",
+  "fetched_at_utc": "2027-01-02T03:31:44Z",
   "league": "basketball_ncaab",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ]
   },
   "response": [
@@ -70,6 +71,102 @@
       "kaynak": "espn",
       "kaynak_id": "401924033",
       "kaynak_mac": "Radford Highlanders - Presbyterian Blue Hose",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "be0c477711bf07b464662259c000e141",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2027-01-01T22:04:16Z",
+      "completed": true,
+      "home_team": "Belmont Bruins",
+      "away_team": "UIC Flames",
+      "scores": [
+        {
+          "name": "Belmont Bruins",
+          "score": "78"
+        },
+        {
+          "name": "UIC Flames",
+          "score": "66"
+        }
+      ],
+      "periyotlar": [
+        [
+          31,
+          32
+        ],
+        [
+          47,
+          34
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401922527",
+      "kaynak_mac": "Belmont Bruins - UIC Flames",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "02b88c739a71904e3d56b4d8a114e37d",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2027-01-01T22:03:27Z",
+      "completed": true,
+      "home_team": "Longwood Lancers",
+      "away_team": "Charleston Southern Buccaneers",
+      "scores": [
+        {
+          "name": "Longwood Lancers",
+          "score": "71"
+        },
+        {
+          "name": "Charleston Southern Buccaneers",
+          "score": "75"
+        }
+      ],
+      "periyotlar": [
+        [
+          37,
+          35
+        ],
+        [
+          34,
+          40
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401924031",
+      "kaynak_mac": "Longwood Lancers - Charleston Southern Buccaneers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "ccf526641364c7061383bd004a3f12f7",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2027-01-02T00:00:00Z",
+      "completed": true,
+      "home_team": "Rider Broncs",
+      "away_team": "Fairfield Stags",
+      "scores": [
+        {
+          "name": "Rider Broncs",
+          "score": "67"
+        },
+        {
+          "name": "Fairfield Stags",
+          "score": "87"
+        }
+      ],
+      "periyotlar": [
+        [
+          37,
+          42
+        ],
+        [
+          30,
+          45
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401924768",
+      "kaynak_mac": "Rider Broncs - Fairfield Stags",
       "benzerlik": 1.0
     }
   ]

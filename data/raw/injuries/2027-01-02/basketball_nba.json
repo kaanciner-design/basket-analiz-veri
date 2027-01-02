@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2027-01-02T00:09:53Z",
+  "fetched_at_utc": "2027-01-02T03:31:44Z",
   "league": "basketball_nba",
   "endpoint": "espn/nba/injuries",
   "params": {},
@@ -783,16 +783,22 @@
     ],
     "Golden State Warriors": [
       {
-        "oyuncu": "Brandin Podziemski",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 17.3
-      },
-      {
         "oyuncu": "De'Anthony Melton",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 10.0
+      },
+      {
+        "oyuncu": "Gary Payton II",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 5.2
+      },
+      {
+        "oyuncu": "Brandin Podziemski",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 17.3
       },
       {
         "oyuncu": "Jimmy Butler III",
@@ -801,7 +807,14 @@
         "sayi_ort": null
       }
     ],
-    "Houston Rockets": [],
+    "Houston Rockets": [
+      {
+        "oyuncu": "Marcus Smart",
+        "durum": "oynamayacak",
+        "yildiz": false,
+        "sayi_ort": 7.3
+      }
+    ],
     "Indiana Pacers": [
       {
         "oyuncu": "Quenton Jackson",
@@ -1113,22 +1126,10 @@
     ],
     "San Antonio Spurs": [
       {
-        "oyuncu": "Julian Champagnie",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 10.6
-      },
-      {
         "oyuncu": "Keldon Johnson",
         "durum": "oynamayacak",
         "yildiz": false,
         "sayi_ort": 8.3
-      },
-      {
-        "oyuncu": "Stephon Castle",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 17.9
       },
       {
         "oyuncu": "Jayden Quaintance",
@@ -1202,12 +1203,6 @@
       }
     ],
     "Washington Wizards": [
-      {
-        "oyuncu": "Will Riley",
-        "durum": "oynamayacak",
-        "yildiz": false,
-        "sayi_ort": 5.4
-      },
       {
         "oyuncu": "Draymond Green",
         "durum": "oynamayacak",

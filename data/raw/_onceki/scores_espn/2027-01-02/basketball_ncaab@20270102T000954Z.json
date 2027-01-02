@@ -1,0 +1,76 @@
+{
+  "fetched_at_utc": "2027-01-02T00:09:54Z",
+  "league": "basketball_ncaab",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2027-01-01"
+    ]
+  },
+  "response": [
+    {
+      "id": "9eb85c17dc63339be5ac93ef340d328c",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2027-01-01T21:00:00Z",
+      "completed": true,
+      "home_team": "Murray St Racers",
+      "away_team": "Drake Bulldogs",
+      "scores": [
+        {
+          "name": "Murray St Racers",
+          "score": "88"
+        },
+        {
+          "name": "Drake Bulldogs",
+          "score": "67"
+        }
+      ],
+      "periyotlar": [
+        [
+          41,
+          40
+        ],
+        [
+          47,
+          27
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401922526",
+      "kaynak_mac": "Murray State Racers - Drake Bulldogs",
+      "benzerlik": 0.96
+    },
+    {
+      "id": "68af42c668fabc145b027991b4bf6b3b",
+      "sport_key": "basketball_ncaab",
+      "commence_time": "2027-01-01T21:00:00Z",
+      "completed": true,
+      "home_team": "Radford Highlanders",
+      "away_team": "Presbyterian Blue Hose",
+      "scores": [
+        {
+          "name": "Radford Highlanders",
+          "score": "77"
+        },
+        {
+          "name": "Presbyterian Blue Hose",
+          "score": "69"
+        }
+      ],
+      "periyotlar": [
+        [
+          36,
+          29
+        ],
+        [
+          41,
+          40
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401924033",
+      "kaynak_mac": "Radford Highlanders - Presbyterian Blue Hose",
+      "benzerlik": 1.0
+    }
+  ]
+}
