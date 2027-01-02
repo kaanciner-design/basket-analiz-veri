@@ -1,0 +1,97 @@
+{
+  "fetched_at_utc": "2027-01-02T12:23:11Z",
+  "league": "basketball_nbl",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2027-01-01",
+      "2027-01-02"
+    ]
+  },
+  "response": [
+    {
+      "id": "8e87fa5e34ac437cf621769f3e737a77",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2027-01-02T06:30:00Z",
+      "completed": true,
+      "home_team": "Illawarra Hawks",
+      "away_team": "Cairns Taipans",
+      "scores": [
+        {
+          "name": "Illawarra Hawks",
+          "score": "107"
+        },
+        {
+          "name": "Cairns Taipans",
+          "score": "89"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          32
+        ],
+        [
+          27,
+          24
+        ],
+        [
+          35,
+          9
+        ],
+        [
+          17,
+          24
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875382",
+      "kaynak_mac": "Illawarra Hawks - Cairns Taipans",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "327d02234a3c8deb9d916417bbcfe43f",
+      "sport_key": "basketball_nbl",
+      "commence_time": "2027-01-02T08:30:00Z",
+      "completed": true,
+      "home_team": "Adelaide 36ers",
+      "away_team": "S.E. Melbourne Phoenix",
+      "scores": [
+        {
+          "name": "Adelaide 36ers",
+          "score": "65"
+        },
+        {
+          "name": "S.E. Melbourne Phoenix",
+          "score": "87"
+        }
+      ],
+      "periyotlar": [
+        [
+          15,
+          18
+        ],
+        [
+          20,
+          23
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          14,
+          22
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401875345",
+      "kaynak_mac": "Adelaide 36ers - South East Melbourne Phoenix",
+      "benzerlik": 0.93
+    }
+  ]
+}

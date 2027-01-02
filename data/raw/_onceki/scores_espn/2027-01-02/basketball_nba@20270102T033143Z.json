@@ -1,0 +1,52 @@
+{
+  "fetched_at_utc": "2027-01-02T03:31:43Z",
+  "league": "basketball_nba",
+  "endpoint": "espn/scoreboard",
+  "params": {
+    "dates": [
+      "2027-01-01"
+    ]
+  },
+  "response": [
+    {
+      "id": "6aaf2faa33b42f9639075b084d480ddb",
+      "sport_key": "basketball_nba",
+      "commence_time": "2027-01-01T22:12:00Z",
+      "completed": true,
+      "home_team": "Washington Wizards",
+      "away_team": "San Antonio Spurs",
+      "scores": [
+        {
+          "name": "Washington Wizards",
+          "score": "101"
+        },
+        {
+          "name": "San Antonio Spurs",
+          "score": "120"
+        }
+      ],
+      "periyotlar": [
+        [
+          31,
+          38
+        ],
+        [
+          22,
+          24
+        ],
+        [
+          20,
+          37
+        ],
+        [
+          28,
+          21
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910235",
+      "kaynak_mac": "Washington Wizards - San Antonio Spurs",
+      "benzerlik": 1.0
+    }
+  ]
+}

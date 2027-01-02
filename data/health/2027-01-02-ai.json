@@ -1,73 +1,78 @@
 {
   "tarih": "2027-01-02",
-  "zaman_utc": "2027-01-02T03:31:43Z",
+  "zaman_utc": "2027-01-02T12:23:11Z",
   "hatalar": [],
   "uyarilar": [],
   "sayilar": {
     "slot": "sabah",
-    "ucretsiz_sonuc": 4,
-    "sonuclanan": 693,
-    "tutan": 476,
-    "bekleyen": 46,
+    "ucretsiz_sonuc": 7,
+    "sonuclanan": 700,
+    "tutan": 481,
+    "bekleyen": 39,
     "kural_yarisi": {
       "aktif": "en_guvenli",
       "skorlar": {
         "en_guvenli": {
-          "gun": 17,
+          "gun": 18,
           "tutan": 15
         },
         "en_olasi": {
-          "gun": 17,
+          "gun": 18,
           "tutan": 15
         },
         "bant_orta": {
-          "gun": 17,
-          "tutan": 14
+          "gun": 18,
+          "tutan": 15
         }
       }
     },
-    "ai_maliyet_usd": 6e-05,
     "kombinasyon_ogrenme": {
       "ev_sayi": {
-        "n": 37,
-        "tutan": 32,
-        "beklenen": 31.4,
-        "katsayi": 1.009
+        "n": 38,
+        "tutan": 33,
+        "beklenen": 32.3,
+        "katsayi": 1.011
       },
       "dep_sayi": {
-        "n": 34,
-        "tutan": 26,
-        "beklenen": 28.2,
-        "katsayi": 0.965
+        "n": 36,
+        "tutan": 27,
+        "beklenen": 29.8,
+        "katsayi": 0.955
       },
       "toplam_en_az": {
-        "n": 58,
-        "tutan": 44,
-        "beklenen": 40.4,
-        "katsayi": 1.053
+        "n": 59,
+        "tutan": 45,
+        "beklenen": 41.1,
+        "katsayi": 1.057
       },
       "toplam_en_fazla": {
-        "n": 14,
+        "n": 15,
         "tutan": 10,
-        "beklenen": 9.4,
+        "beklenen": 10.2,
         "katsayi": 1.0
       },
       "ev_fark": {
-        "n": 46,
-        "tutan": 30,
-        "beklenen": 27.2,
-        "katsayi": 1.054
+        "n": 49,
+        "tutan": 33,
+        "beklenen": 28.8,
+        "katsayi": 1.08
       },
       "1": {
-        "n": 28,
-        "tutan": 23,
-        "beklenen": 20.2,
-        "katsayi": 1.058
+        "n": 29,
+        "tutan": 24,
+        "beklenen": 20.9,
+        "katsayi": 1.062
+      },
+      "2_toplam_en_az": {
+        "n": 5,
+        "tutan": 4,
+        "beklenen": 2.5,
+        "katsayi": 1.0
       },
       "dep_fark": {
-        "n": 17,
-        "tutan": 9,
-        "beklenen": 9.7,
+        "n": 19,
+        "tutan": 11,
+        "beklenen": 11.2,
         "katsayi": 1.0
       },
       "1_toplam_en_fazla": {
@@ -77,18 +82,18 @@
         "katsayi": 1.0
       },
       "2": {
-        "n": 16,
-        "tutan": 10,
-        "beklenen": 10.0,
+        "n": 17,
+        "tutan": 11,
+        "beklenen": 10.9,
         "katsayi": 1.0
       },
       "1_toplam_en_az": {
-        "n": 6,
+        "n": 7,
         "tutan": 4,
-        "beklenen": 3.3,
+        "beklenen": 3.9,
         "katsayi": 1.0
       }
     },
-    "bugun_mac": 80
+    "bugun_mac": 78
   }
 }

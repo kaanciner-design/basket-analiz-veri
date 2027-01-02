@@ -1,10 +1,11 @@
 {
-  "fetched_at_utc": "2027-01-02T03:31:43Z",
+  "fetched_at_utc": "2027-01-02T12:23:11Z",
   "league": "basketball_nba",
   "endpoint": "espn/scoreboard",
   "params": {
     "dates": [
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ]
   },
   "response": [
@@ -46,6 +47,206 @@
       "kaynak": "espn",
       "kaynak_id": "401910235",
       "kaynak_mac": "Washington Wizards - San Antonio Spurs",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "fd7f1e2627194d4c3aac56e52b2313f2",
+      "sport_key": "basketball_nba",
+      "commence_time": "2027-01-02T00:40:00Z",
+      "completed": true,
+      "home_team": "Detroit Pistons",
+      "away_team": "Orlando Magic",
+      "scores": [
+        {
+          "name": "Detroit Pistons",
+          "score": "119"
+        },
+        {
+          "name": "Orlando Magic",
+          "score": "104"
+        }
+      ],
+      "periyotlar": [
+        [
+          34,
+          23
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          22,
+          18
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910236",
+      "kaynak_mac": "Detroit Pistons - Orlando Magic",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
+      "sport_key": "basketball_nba",
+      "commence_time": "2027-01-02T00:40:00Z",
+      "completed": true,
+      "home_team": "Toronto Raptors",
+      "away_team": "Los Angeles Clippers",
+      "scores": [
+        {
+          "name": "Toronto Raptors",
+          "score": "130"
+        },
+        {
+          "name": "Los Angeles Clippers",
+          "score": "95"
+        }
+      ],
+      "periyotlar": [
+        [
+          33,
+          29
+        ],
+        [
+          27,
+          18
+        ],
+        [
+          28,
+          25
+        ],
+        [
+          42,
+          23
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910237",
+      "kaynak_mac": "Toronto Raptors - LA Clippers",
+      "benzerlik": 0.85
+    },
+    {
+      "id": "8e77ce35933c6111ecd32e5cfd7bf93f",
+      "sport_key": "basketball_nba",
+      "commence_time": "2027-01-02T01:10:00Z",
+      "completed": true,
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Philadelphia 76ers",
+      "scores": [
+        {
+          "name": "Milwaukee Bucks",
+          "score": "101"
+        },
+        {
+          "name": "Philadelphia 76ers",
+          "score": "113"
+        }
+      ],
+      "periyotlar": [
+        [
+          19,
+          29
+        ],
+        [
+          32,
+          24
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          21,
+          30
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910238",
+      "kaynak_mac": "Milwaukee Bucks - Philadelphia 76ers",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "73848306120bddb1683f27c1ce84357a",
+      "sport_key": "basketball_nba",
+      "commence_time": "2027-01-02T01:40:00Z",
+      "completed": true,
+      "home_team": "Houston Rockets",
+      "away_team": "Dallas Mavericks",
+      "scores": [
+        {
+          "name": "Houston Rockets",
+          "score": "104"
+        },
+        {
+          "name": "Dallas Mavericks",
+          "score": "114"
+        }
+      ],
+      "periyotlar": [
+        [
+          20,
+          26
+        ],
+        [
+          27,
+          38
+        ],
+        [
+          31,
+          26
+        ],
+        [
+          26,
+          24
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910239",
+      "kaynak_mac": "Houston Rockets - Dallas Mavericks",
+      "benzerlik": 1.0
+    },
+    {
+      "id": "1ab2241c43e97bc22420e000a1521e9e",
+      "sport_key": "basketball_nba",
+      "commence_time": "2027-01-02T02:40:00Z",
+      "completed": true,
+      "home_team": "Utah Jazz",
+      "away_team": "Boston Celtics",
+      "scores": [
+        {
+          "name": "Utah Jazz",
+          "score": "107"
+        },
+        {
+          "name": "Boston Celtics",
+          "score": "121"
+        }
+      ],
+      "periyotlar": [
+        [
+          28,
+          35
+        ],
+        [
+          36,
+          39
+        ],
+        [
+          24,
+          23
+        ],
+        [
+          19,
+          24
+        ]
+      ],
+      "kaynak": "espn",
+      "kaynak_id": "401910240",
+      "kaynak_mac": "Utah Jazz - Boston Celtics",
       "benzerlik": 1.0
     }
   ]
